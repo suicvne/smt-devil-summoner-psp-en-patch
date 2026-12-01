@@ -11,9 +11,9 @@
       "height": 13,
       "overlay": "datatit/section_0001.overlay.png",
       "mask": "datatit/section_0001.mask.png",
-      "changed_pixels": 381,
+      "changed_pixels": 377,
       "baseline_rgba_sha256": "72ec8f707503b54c27fee7846721a01496062dcb8858cc10cbd8814517cd1093",
-      "result_rgba_sha256": "fe337e78dd8409f78a8c037dd320f3cab7791e3e04f4294ad0412e07545e5115"
+      "result_rgba_sha256": "5c401f4d839edc28ebd51b25af292d0934a9db4009d7a65df1f7942d7018a47c"
     },
     {
       "png": "datatit/section_0002.png",

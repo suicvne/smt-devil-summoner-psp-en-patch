@@ -32,7 +32,7 @@ Patches are in [`release/`](release/):
 
 | Patch | Built | Patched ISO SHA-256 | Notes |
 | --- | --- | --- | --- |
-| **`smtds-en-20260917.xdelta`** (recommended) | 2026-09-17 | `9fe000948184572d696ca7b6e4d36cb4285afbd6869dcc40f35e2789524c7f05` | Current source tree. Includes every fix below. |
+| **`smtds-en-20260917.xdelta`** (recommended) | 2026-09-17 | `c6b030962de7797af816baf1413ef02b18865a41fedf4b48432619e14bd4baec` | Current source tree. Includes every fix below. |
 | `smtds-en-20260910-title.xdelta` | 2026-09-10 | `9c427029749808d309e02cb0420f1b9444becfd8f2e36fadb69ac4eca3dd898a` | Previous long-playtest build. Has the overworld/library transition bug; kept for reference. |
 
 Apply with any xdelta3 tool ([Delta Patcher](https://github.com/marco-calautti/DeltaPatcher),
@@ -48,8 +48,9 @@ as **"SMT Devil Summoner (EN)"**. Tested in PPSSPP and on real hardware (PSP Go)
 
 ### What changed between the two patches
 
-The 2026-09-17 build adds the following to the 2026-09-10 "title" build. Both have
-identical sprites, font, title screen and launcher icon.
+The 2026-09-17 build adds the following to the 2026-09-10 "title" build. The font,
+launcher icon and all other sprite edits are identical; the only art change is the
+title-screen version stamp, which goes from "EN v0.8 9/10/26" to "EN v0.9 9/17/26".
 
 - **Overworld/library transition fix.** The older build modified 157 bytes of native
   overworld map data. This could leave a stuck "H" banner, trap the player when
@@ -87,7 +88,7 @@ passes the offline CPU-emulation tests and build checks.
 | Locations, compass, elevator floors, overworld city/district banner & destinations | Complete | Visually confirmed. |
 | Fusion chart, Goumaden/service menus, compendium list & status pages, battle results, auto-equip | Complete | Fusion chart, Goumaden layout, compendium list and results visually confirmed. Compendium status pages not yet checked in-game. |
 | Player-name inserters (name / district / city in dialogue) | Working | Uppercase names confirmed. |
-| Sprites with baked-in Japanese | 12 sheets + launcher icon hand-edited (stored as pixel patches) | Title logo and copyright line (`datatit`); status screen labels, icons, overlays and personality names (`statusw`); `ICON0.PNG`. |
+| Sprites with baked-in Japanese | 12 sheets + launcher icon hand-edited (stored as pixel patches) | Title logo and copyright line with version stamp "EN v0.9 9/17/26" (`datatit`); status screen labels, icons, overlays and personality names (`statusw`); `ICON0.PNG`. |
 
 Overall, nearly all text is translated. The remaining work is the handful of
 untranslated screens below, plus a full-game QA pass.
