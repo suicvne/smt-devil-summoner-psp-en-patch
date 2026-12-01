@@ -270,6 +270,13 @@ This project was developed with substantial AI assistance:
 Testing is done by a human in PPSSPP and on real hardware (PSP Go). The automated
 tests check that each patch behaves as intended. They don't replace playing the game.
 
+## License
+
+The tools, patches and translation in this repository are released under the
+[GNU General Public License v3.0](LICENSE). You're free to use, modify and
+redistribute them, including to build a patch for another language. Modified
+versions you distribute must also be released under GPL-3.0, with source.
+
 ## Legal
 
 This repository contains no game data. You must supply your own legally obtained copy
