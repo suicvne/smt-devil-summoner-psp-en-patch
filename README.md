@@ -14,6 +14,10 @@ including for another language.
 > screens and dynamic text are still Japanese; see [Known gaps](#known-gaps). No
 > complete playthrough on the patched build has been verified yet.
 
+> **AI disclosure:** AI was used to develop both the patch and its tools, and to
+> produce the first-pass translation. A human reviews the translation message by
+> message and tests the patch in-game. See [AI usage](#ai-usage).
+
 ---
 
 ## Applying the patch
@@ -57,8 +61,8 @@ identical sprites, font, title screen and launcher icon.
   uses. Overflowing replies and two broken-English lines are fixed.
 - Dialogue flow and overflow passes over `loc_0000` and `loc_0002` (including the
   Yatou Building police officer) and an awkward-phrasing sweep.
-- New **"Type 4" plain black window border** in Config. You confirmed it in-game:
-  it can be selected, draws correctly and persists across save/load.
+- New **"Type 4" plain black window border** in Config. Confirmed in-game: it can be
+  selected, draws correctly and persists across save/load.
 
 ---
 
@@ -244,16 +248,27 @@ repository only covers the PSP English patch.
 
 ## AI usage
 
-AI assistance was used heavily to research and build the tooling. A local Qwen model
-produced the first-pass JP→EN translation in chunks. A human reviews every message in
-the game through the preview tool, checking that the text:
+This project was developed with substantial AI assistance:
 
-- reads and flows well;
-- doesn't overflow;
-- makes sense, including in the context of Soul Hackers;
-- doesn't feel dry.
+- **Patch and tools.** AI coding assistants were used for the reverse engineering
+  behind the patch, the EBOOT patches themselves (MIPS code caves and renderer
+  hooks), the build, extraction and sprite tooling, the preview tool, and the test
+  suite. They also wrote most of the engineering write-ups in `artifacts/` and much
+  of this documentation. The human maintainer directs the work, decides what gets
+  merged, and verifies results in-game.
+- **Translation.** A local Qwen3.5 model produced the first-pass JP→EN translation,
+  in chunks because the script files are too large to process whole. A human then
+  reviews every message in the game through the preview tool, checking that the
+  text:
+  - reads and flows well;
+  - doesn't overflow;
+  - makes sense, including in the context of Soul Hackers;
+  - doesn't feel dry.
+- **Art.** The sprite edits (title logo, status screen, launcher icon) were made by
+  hand.
 
-Testing happens in PPSSPP and on real hardware (PSP Go).
+Testing is done by a human in PPSSPP and on real hardware (PSP Go). The automated
+tests check that each patch behaves as intended. They don't replace playing the game.
 
 ## Legal
 
