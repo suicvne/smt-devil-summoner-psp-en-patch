@@ -1,0 +1,33 @@
+{
+  "source_sha256": "740350f0dc9969662475633f6fceee148d98214256b762aaa7f8efd612f3ca60",
+  "entries": [
+    {
+      "source_offset": "0x178674",
+      "source_hex": "43008a0c24011d01640102000611300124012a015701320124010800f2ff",
+      "jp": "＞誰かいる。話しかけますか？",
+      "en": "Someone is here. Talk?",
+      "hooks": [
+        "0xa2b58"
+      ]
+    },
+    {
+      "source_offset": "0x178694",
+      "source_hex": "f400e000ee00f2ff",
+      "jp": "ＹＥＳ",
+      "en": "Yes",
+      "hooks": [
+        "0xa2b7c",
+        "0xa2c00"
+      ]
+    },
+    {
+      "source_offset": "0x17869c",
+      "source_hex": "e900ea00f2ff",
+      "jp": "ＮＯ",
+      "en": "No",
+      "hooks": [
+        "0xa2b98"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1902 @@
+{
+  "format": "rr-shop-item-names-v1",
+  "regdata_sha256": "d9916886ea6bffe13e1eeeaf3558d5602f8b2b2a9f1987acc45a766511cc0bd2",
+  "notes": "Expanded section-4 item names through two shop wrappers and four inventory/equipment loops. Unresolved native glyphs, reserved entries and other consumers remain explicit gaps; native records stay unchanged.",
+  "entries": [
+    {
+      "index": 1,
+      "jp": "アセイミーナイフ",
+      "source_offset": "0xf9d4",
+      "source_hex": "007600830077009500ad008a00770091",
+      "en": "Athame Knife"
+    },
+    {
+      "index": 2,
+      "jp": "ランドールナイフ",
+      "source_offset": "0xfa3c",
+      "source_hex": "009c00a300f500ad009e008a00770091",
+      "en": "Randall Knife"
+    },
+    {
+      "index": 3,
+      "jp": "ジャンビーヤ",
+      "source_offset": "0xfaa4",
+      "source_hex": "00ed00aa00a300f700ad009900000000",
+      "en": "Jambiya"
+    },
+    {
+      "index": 4,
+      "jp": "鉄<0x061B>",
+      "source_offset": "0xfb0c",
+      "source_hex": "0539061b000000000000000000000000",
+      "en": "Iron Fan"
+    },
+    {
+      "index": 5,
+      "jp": "カタール",
+      "source_offset": "0xfb74",
+      "source_hex": "007b008500ad009e0000000000000000",
+      "en": "Katar"
+    },
+    {
+      "index": 6,
+      "jp": "<0x05FA>心<0x060D>",
+      "source_offset": "0xfbdc",
+      "source_hex": "05fa0210060d00000000000000000000",
+      "en": "Zashinrai"
+    },
+    {
+      "index": 7,
+      "jp": "変わり十手",
+      "source_offset": "0xfc44",
+      "source_hex": "017d006a006602d0032f000000000000",
+      "en": "Odd Jitte"
+    },
+    {
+      "index": 8,
+      "jp": "<0x061C>割り",
+      "source_offset": "0xfcac",
+      "source_hex": "061c0236006600000000000000000000",
+      "en": "Helmet Splitter"
+    },
+    {
+      "index": 9,
+      "jp": "<0x061D><0x061E><0x066B>",
+      "source_offset": "0xfd14",
+      "source_hex": "061d061e066b00000000000000000000",
+      "en": "Uroboros Whip",
+      "full_en": "Ourobouros Whip"
+    },
+    {
+      "index": 10,
+      "jp": "練<0x0620>鬼剣",
+      "source_offset": "0xfd7c",
+      "source_hex": "034806200115032d0000000000000000",
+      "en": "Twin Ogre",
+      "full_en": "Forged Ogre Sword"
+    },
+    {
+      "index": 12,
+      "jp": "コテツブレード",
+      "source_offset": "0xfe4c",
+      "source_hex": "007f0088008700f8009f00ad00f50000",
+      "en": "Kotetsu Blade"
+    },
+    {
+      "index": 13,
+      "jp": "マサムネブレード",
+      "source_offset": "0xfeb4",
+      "source_hex": "009400800096008d00f8009f00ad00f5",
+      "en": "Masamune"
+    },
+    {
+      "index": 14,
+      "jp": "ヤスツナブレード",
+      "source_offset": "0xff1c",
+      "source_hex": "009900820087008a00f8009f00ad00f5",
+      "en": "Yasutsuna"
+    },
+    {
+      "index": 15,
+      "jp": "チタンショテル",
+      "source_offset": "0xff84",
+      "source_hex": "0086008500a3008100ac0088009e0000",
+      "en": "Ti. Shotel"
+    },
+    {
+      "index": 16,
+      "jp": "カザックナイフ",
+      "source_offset": "0xffec",
+      "source_hex": "007b00ec00a9007d008a007700910000",
+      "en": "Cossack Knife"
+    },
+    {
+      "index": 17,
+      "jp": "夜<0x066C>ヌンチャク",
+      "source_offset": "0x10054",
+      "source_hex": "013a066c008c00a3008600aa007d0000",
+      "en": "Yaksha Chucks",
+      "full_en": "Yaksha Nunchaku"
+    },
+    {
+      "index": 18,
+      "jp": "ヘヴィザグナル",
+      "source_offset": "0x100bc",
+      "source_hex": "009200e600a500ec00e9008a009e0000",
+      "en": "Heavy Zaghnal"
+    },
+    {
+      "index": 19,
+      "jp": "鬼神の鉄<0x0604>",
+      "source_offset": "0x10124",
+      "source_hex": "01150114005705390604000000000000",
+      "en": "Kishin Pipe",
+      "full_en": "Kishin Iron Club"
+    },
+    {
+      "index": 20,
+      "jp": "三<0x0624><0x0625>剣",
+      "source_offset": "0x1018c",
+      "source_hex": "045b06240625032d0000000000000000",
+      "en": "Needle Rain",
+      "full_en": "Three-Needle Sword"
+    },
+    {
+      "index": 21,
+      "jp": "鬼包<0x0626>",
+      "source_offset": "0x101f4",
+      "source_hex": "0115027e062600000000000000000000",
+      "en": "Ogre Cleaver"
+    },
+    {
+      "index": 22,
+      "jp": "チェインバスター",
+      "source_offset": "0x1025c",
+      "source_hex": "008600a7007700a300f60082008500ad",
+      "en": "Chain Buster"
+    },
+    {
+      "index": 23,
+      "jp": "ラビドリホーンズ",
+      "source_offset": "0x102c4",
+      "source_hex": "009c00f700f5009d009300ad00a300ee",
+      "en": "Rabidly Horns"
+    },
+    {
+      "index": 24,
+      "jp": "桃の木剣",
+      "source_offset": "0x1032c",
+      "source_hex": "044e00570450032d0000000000000000",
+      "en": "Peach Sword"
+    },
+    {
+      "index": 25,
+      "jp": "<0x0639>龍<0x061A>剣",
+      "source_offset": "0x10394",
+      "source_hex": "06390119061a032d0000000000000000",
+      "en": "Nine Dragons",
+      "full_en": "Nine Dragon Sword"
+    },
+    {
+      "index": 26,
+      "jp": "カイザーソード",
+      "source_offset": "0x103fc",
+      "source_hex": "007b007700ec00ad008400ad00f50000",
+      "en": "Kaiser Sword"
+    },
+    {
+      "index": 27,
+      "jp": "天<0x0627><0x0628><0x0629>",
+      "source_offset": "0x10464",
+      "source_hex": "01180627062806290000000000000000",
+      "en": "Tenpoh-Rinpa"
+    },
+    {
+      "index": 28,
+      "jp": "ヴァジュラメイス",
+      "source_offset": "0x104cc",
+      "source_hex": "00e600a400ed00ab009c009700770082",
+      "en": "Vajra Mace"
+    },
+    {
+      "index": 29,
+      "jp": "オリハルコンパタ",
+      "source_offset": "0x10534",
+      "source_hex": "007a009d008f009e007f00a300fb0085",
+      "en": "Ori. Pata"
+    },
+    {
+      "index": 30,
+      "jp": "デスサイズ",
+      "source_offset": "0x1059c",
+      "source_hex": "00f400820080007700ee000000000000",
+      "en": "Death Scythe"
+    },
+    {
+      "index": 31,
+      "jp": "エクスゼスソード",
+      "source_offset": "0x10604",
+      "source_hex": "0079007d008200ef0082008400ad00f5",
+      "en": "Exzes Sword"
+    },
+    {
+      "index": 32,
+      "jp": "ガリアン・ソード",
+      "source_offset": "0x1066c",
+      "source_hex": "00e7009d007600a300ae008400ad00f5",
+      "en": "Galian Sword"
+    },
+    {
+      "index": 33,
+      "jp": "プラズナーソード",
+      "source_offset": "0x106d4",
+      "source_hex": "00fd009c00ee008a00ad008400ad00f5",
+      "en": "Plasma Sword"
+    },
+    {
+      "index": 34,
+      "jp": "鬼丸の太刀",
+      "source_offset": "0x1073c",
+      "source_hex": "011505920057043105c9000000000000",
+      "en": "Onimaru"
+    },
+    {
+      "index": 35,
+      "jp": "ソードトマホーク",
+      "source_offset": "0x107a4",
+      "source_hex": "008400ad00f500890094009300ad007d",
+      "en": "Sword Tmhk."
+    },
+    {
+      "index": 36,
+      "jp": "斬馬刀",
+      "source_offset": "0x1080c",
+      "source_hex": "05cd03b105c900000000000000000000",
+      "en": "Zanbato"
+    },
+    {
+      "index": 37,
+      "jp": "マルジアムアクス",
+      "source_offset": "0x10874",
+      "source_hex": "0094009e00ed007600960076007d0082",
+      "en": "Mardium Axe"
+    },
+    {
+      "index": 38,
+      "jp": "<0x062A><0x063D>刀",
+      "source_offset": "0x108dc",
+      "source_hex": "062a063d05c900000000000000000000",
+      "en": "Dragonfang",
+      "full_en": "Dragon Fang Blade"
+    },
+    {
+      "index": 39,
+      "jp": "ピクシーナイフ",
+      "source_offset": "0x10944",
+      "source_hex": "00fc007d008100ad008a007700910000",
+      "en": "Pixie Knife"
+    },
+    {
+      "index": 40,
+      "jp": "シャドゥジャック",
+      "source_offset": "0x109ac",
+      "source_hex": "008100aa00f500a600ed00aa00a9007d",
+      "en": "Shadow Jack"
+    },
+    {
+      "index": 43,
+      "jp": "<0x0638>足長刀",
+      "source_offset": "0x10ae4",
+      "source_hex": "063802ee023005c90000000000000000",
+      "en": "Eight-Leg",
+      "full_en": "Eight-Leg Blade"
+    },
+    {
+      "index": 44,
+      "jp": "トライランス",
+      "source_offset": "0x10b4c",
+      "source_hex": "0089009c0077009c00a3008200000000",
+      "en": "Tri-Lance"
+    },
+    {
+      "index": 45,
+      "jp": "操<0x0654><0x0620><0x062E>",
+      "source_offset": "0x10bb4",
+      "source_hex": "04b406540620062e0000000000000000",
+      "en": "Puppet Spear"
+    },
+    {
+      "index": 46,
+      "jp": "ヒートグレイブ",
+      "source_offset": "0x10c1c",
+      "source_hex": "009000ad008900e9009f007700f80000",
+      "en": "Heat Glaive"
+    },
+    {
+      "index": 48,
+      "jp": "ゲイボルグ",
+      "source_offset": "0x10cec",
+      "source_hex": "00ea007700fa009e00e9000000000000",
+      "en": "Gae Bolg"
+    },
+    {
+      "index": 50,
+      "jp": "ズフタフの<0x062E>",
+      "source_offset": "0x10dbc",
+      "source_hex": "00ee0091008500910057062e00000000",
+      "en": "Zuftaf Spear"
+    },
+    {
+      "index": 51,
+      "jp": "ベルセルクパイル",
+      "source_offset": "0x10e24",
+      "source_hex": "00f9009e0083009e007d00fb0077009e",
+      "en": "Berserk Pile"
+    },
+    {
+      "index": 52,
+      "jp": "火<0x062F><0x0655>",
+      "source_offset": "0x10e8c",
+      "source_hex": "0146062f065500000000000000000000",
+      "en": "Fire Spear",
+      "full_en": "Fire-Tipped Spear"
+    },
+    {
+      "index": 53,
+      "jp": "ローゼスロッド",
+      "source_offset": "0x10ef4",
+      "source_hex": "00a000ad00ef008200a000a900f50000",
+      "en": "Rose Rod"
+    },
+    {
+      "index": 54,
+      "jp": "法<0x066D>",
+      "source_offset": "0x10f5c",
+      "source_hex": "0133066d000000000000000000000000",
+      "en": "Ritual Whip"
+    },
+    {
+      "index": 55,
+      "jp": "龍頭<0x066E><0x0646>",
+      "source_offset": "0x10fc4",
+      "source_hex": "011902df066e06460000000000000000",
+      "en": "Dragon Staff",
+      "full_en": "Dragonhead Staff"
+    },
+    {
+      "index": 56,
+      "jp": "<0x0639>節<0x0630>",
+      "source_offset": "0x1102c",
+      "source_hex": "06390379063000000000000000000000",
+      "en": "Ninefold Whip",
+      "full_en": "Nine-Section Whip"
+    },
+    {
+      "index": 57,
+      "jp": "ヒートウィップ",
+      "source_offset": "0x11094",
+      "source_hex": "009000ad0089007800a500a900fd0000",
+      "en": "Heat Whip"
+    },
+    {
+      "index": 59,
+      "jp": "ビームウィップ",
+      "source_offset": "0x11164",
+      "source_hex": "00f700ad0096007800a500a900fd0000",
+      "en": "Beam Whip"
+    },
+    {
+      "index": 60,
+      "jp": "<0x0638><0x0632>の蛇<0x0630>",
+      "source_offset": "0x111cc",
+      "source_hex": "06380632005702900630000000000000",
+      "en": "Yamatas Whip"
+    },
+    {
+      "index": 61,
+      "jp": "チャクラム",
+      "source_offset": "0x11234",
+      "source_hex": "008600aa007d009c0096000000000000",
+      "en": "Chakram"
+    },
+    {
+      "index": 62,
+      "jp": "鉄<0x0633><0x0634>",
+      "source_offset": "0x1129c",
+      "source_hex": "05390633063400000000000000000000",
+      "en": "Iron Yuanyang"
+    },
+    {
+      "index": 63,
+      "jp": "ビームホイール",
+      "source_offset": "0x11304",
+      "source_hex": "00f700ad00960093007700ad009e0000",
+      "en": "Beam Wheel"
+    },
+    {
+      "index": 64,
+      "jp": "ビガラの法<0x0635>",
+      "source_offset": "0x1136c",
+      "source_hex": "00f700e7009c00570133063500000000",
+      "en": "Vikaralas Ring"
+    },
+    {
+      "index": 65,
+      "jp": "無<0x0636>の刀",
+      "source_offset": "0x113d4",
+      "source_hex": "01620636005705c90000000000000000",
+      "en": "Nameless Blade"
+    },
+    {
+      "index": 67,
+      "jp": "<0x063A>利<0x063B><0x063C>の小太刀",
+      "source_offset": "0x114a4",
+      "source_hex": "063a0278063b063c0057038a043105c9",
+      "en": "Kurikara Blade",
+      "full_en": "Kurikaras Sword"
+    },
+    {
+      "index": 68,
+      "jp": "蛇<0x063D>刀",
+      "source_offset": "0x1150c",
+      "source_hex": "0290063d05c900000000000000000000",
+      "en": "Serpent Fang"
+    },
+    {
+      "index": 69,
+      "jp": "首<0x0657>りマンダウ",
+      "source_offset": "0x11574",
+      "source_hex": "02b506570066009400a300f100780000",
+      "en": "Head Mandau",
+      "full_en": "Headhunt Mandau"
+    },
+    {
+      "index": 70,
+      "jp": "闇風のクナイ",
+      "source_offset": "0x115dc",
+      "source_hex": "0446024c0057007d008a007700000000",
+      "en": "Dark Kunai",
+      "full_en": "Darkwind Kunai"
+    },
+    {
+      "index": 71,
+      "jp": "練気の剣",
+      "source_offset": "0x11644",
+      "source_hex": "034802180057032d0000000000000000",
+      "en": "Spirit Sword"
+    },
+    {
+      "index": 72,
+      "jp": "村雨丸",
+      "source_offset": "0x116ac",
+      "source_hex": "043d0515059200000000000000000000",
+      "en": "Murasamemaru"
+    },
+    {
+      "index": 73,
+      "jp": "妖刀ニヒル",
+      "source_offset": "0x11714",
+      "source_hex": "012805c9008b0090009e000000000000",
+      "en": "Nihil Blade"
+    },
+    {
+      "index": 74,
+      "jp": "黒炎剣",
+      "source_offset": "0x1177c",
+      "source_hex": "05650147032d00000000000000000000",
+      "en": "Blackflame",
+      "full_en": "Black Flame Blade"
+    },
+    {
+      "index": 75,
+      "jp": "化<0x063F>御身刀",
+      "source_offset": "0x117e4",
+      "source_hex": "0163063f012d017e05c9000000000000",
+      "en": "Keshougoshinto"
+    },
+    {
+      "index": 76,
+      "jp": "斬<0x0640>剣",
+      "source_offset": "0x1184c",
+      "source_hex": "05cd0640032d00000000000000000000",
+      "en": "Demon Slayer"
+    },
+    {
+      "index": 77,
+      "jp": "五火神<0x0641><0x061B>",
+      "source_offset": "0x118b4",
+      "source_hex": "03f0014601140641061b000000000000",
+      "en": "Five-Fire Fan"
+    },
+    {
+      "index": 78,
+      "jp": "剛<0x0642>刀",
+      "source_offset": "0x1191c",
+      "source_hex": "059e064205c900000000000000000000",
+      "en": "Strongflame",
+      "full_en": "Strongflame Blade"
+    },
+    {
+      "index": 79,
+      "jp": "<0x0643><0x0644>の剣",
+      "source_offset": "0x11984",
+      "source_hex": "064306440057032d0000000000000000",
+      "en": "Hokuto Blade",
+      "full_en": "Seven-Star Blade"
+    },
+    {
+      "index": 80,
+      "jp": "輝<0x0607>星剣",
+      "source_offset": "0x119ec",
+      "source_hex": "02070607056b032d0000000000000000",
+      "en": "Shining Star",
+      "full_en": "Shining Star Sword"
+    },
+    {
+      "index": 81,
+      "jp": "<0x0645>意<0x0646>",
+      "source_offset": "0x11a54",
+      "source_hex": "064501c5064600000000000000000000",
+      "en": "Ruyi Staff"
+    },
+    {
+      "index": 82,
+      "jp": "トールハンマー",
+      "source_offset": "0x11abc",
+      "source_hex": "008900ad009e008f00a3009400ad0000",
+      "en": "Thor Hammer"
+    },
+    {
+      "index": 83,
+      "jp": "<0x0647>氷月影",
+      "source_offset": "0x11b24",
+      "source_hex": "0647014e019f05340000000000000000",
+      "en": "Ice Moonblade"
+    },
+    {
+      "index": 84,
+      "jp": "陽<0x0648><0x061A>剣",
+      "source_offset": "0x11b8c",
+      "source_hex": "025e0648061a032d0000000000000000",
+      "en": "Solar Slayer",
+      "full_en": "Solar Dragon Sword"
+    },
+    {
+      "index": 85,
+      "jp": "トカレフ",
+      "source_offset": "0x11bf4",
+      "source_hex": "0089007b009f00910000000000000000",
+      "en": "Tokarev"
+    },
+    {
+      "index": 86,
+      "jp": "レディ・スミス",
+      "source_offset": "0x11c5c",
+      "source_hex": "009f00f400a500ae0082009500820000",
+      "en": "Lady Smith"
+    },
+    {
+      "index": 87,
+      "jp": "デザートイーグル",
+      "source_offset": "0x11cc4",
+      "source_hex": "00f400ec00ad0089007700ad00e9009e",
+      "en": "Desert Eagle"
+    },
+    {
+      "index": 88,
+      "jp": "アストラＭ９０２",
+      "source_offset": "0x11d2c",
+      "source_hex": "007600820089009c0017000a00010003",
+      "en": "Astra M902"
+    },
+    {
+      "index": 89,
+      "jp": "ナンブ百式",
+      "source_offset": "0x11d94",
+      "source_hex": "008a00a300f805330531000000000000",
+      "en": "Nambu 100",
+      "full_en": "Nambu Type 100"
+    },
+    {
+      "index": 90,
+      "jp": "バスターショット",
+      "source_offset": "0x11dfc",
+      "source_hex": "00f60082008500ad008100ac00a90089",
+      "en": "Buster Shot"
+    },
+    {
+      "index": 91,
+      "jp": "サンダラーコルト",
+      "source_offset": "0x11e64",
+      "source_hex": "008000a300f1009c00ad007f009e0089",
+      "en": "Colt Thunderer"
+    },
+    {
+      "index": 92,
+      "jp": "ブルドッグ",
+      "source_offset": "0x11ecc",
+      "source_hex": "00f8009e00f500a900e9000000000000",
+      "en": "Bulldog"
+    },
+    {
+      "index": 93,
+      "jp": "ＳＰＡＳ１２",
+      "source_offset": "0x11f34",
+      "source_hex": "001d001a000b001d0002000300000000",
+      "en": "SPAS-12"
+    },
+    {
+      "index": 94,
+      "jp": "ＳＰＡＳ１５",
+      "source_offset": "0x11f9c",
+      "source_hex": "001d001a000b001d0002000600000000",
+      "en": "SPAS-15"
+    },
+    {
+      "index": 95,
+      "jp": "ナックルブラスタ",
+      "source_offset": "0x12004",
+      "source_hex": "008a00a9007d009e00f8009c00820085",
+      "en": "Knuckle Blaster"
+    },
+    {
+      "index": 96,
+      "jp": "スコーピオン",
+      "source_offset": "0x1206c",
+      "source_hex": "0082007f00ad00fc007a00a300000000",
+      "en": "Scorpion"
+    },
+    {
+      "index": 97,
+      "jp": "ステアーＴＭＰ",
+      "source_offset": "0x120d4",
+      "source_hex": "00820088007600ad001e0017001a0000",
+      "en": "Steyr TMP"
+    },
+    {
+      "index": 98,
+      "jp": "ルガーＭＰ９",
+      "source_offset": "0x1213c",
+      "source_hex": "009e00e700ad0017001a000a00000000",
+      "en": "Ruger MP9"
+    },
+    {
+      "index": 99,
+      "jp": "イングラムＭ１０",
+      "source_offset": "0x121a4",
+      "source_hex": "007700a300e9009c0096001700020001",
+      "en": "Ingram M10"
+    },
+    {
+      "index": 100,
+      "jp": "ジリオニウムガン",
+      "source_offset": "0x1220c",
+      "source_hex": "00ed009d007a008b0078009600e700a3",
+      "en": "Jirionium Gun"
+    },
+    {
+      "index": 101,
+      "jp": "ドラグノフ",
+      "source_offset": "0x12274",
+      "source_hex": "00f5009c00e9008e0091000000000000",
+      "en": "Dragunov"
+    },
+    {
+      "index": 102,
+      "jp": "タンクゲベール",
+      "source_offset": "0x122dc",
+      "source_hex": "008500a3007d00ea00f900ad009e0000",
+      "en": "Tankgewehr"
+    },
+    {
+      "index": 103,
+      "jp": "バレットＭ９０",
+      "source_offset": "0x12344",
+      "source_hex": "00f6009f00a900890017000a00010000",
+      "en": "Barrett M90"
+    },
+    {
+      "index": 104,
+      "jp": "ソロサーンＳ１８",
+      "source_offset": "0x123ac",
+      "source_hex": "008400a0008000ad00a3001d00020009",
+      "en": "Solothurn S18"
+    },
+    {
+      "index": 105,
+      "jp": "ネコパンチバズ",
+      "source_offset": "0x12414",
+      "source_hex": "008d007f00fb00a3008600f600ee0000",
+      "en": "Cat Punch Baz."
+    },
+    {
+      "index": 106,
+      "jp": "インサニティ・Ｈ",
+      "source_offset": "0x1247c",
+      "source_hex": "007700a30080008b008800a500ae0012",
+      "en": "Insanity H"
+    },
+    {
+      "index": 107,
+      "jp": "Ｍ１６Ａ２",
+      "source_offset": "0x124e4",
+      "source_hex": "001700020007000b0003000000000000",
+      "en": "M16A2"
+    },
+    {
+      "index": 108,
+      "jp": "ＡＫ４７",
+      "source_offset": "0x1254c",
+      "source_hex": "000b0015000500080000000000000000",
+      "en": "AK-47"
+    },
+    {
+      "index": 109,
+      "jp": "Ｍ２４９ミニミ",
+      "source_offset": "0x125b4",
+      "source_hex": "001700030005000a0095008b00950000",
+      "en": "M249 Minimi"
+    },
+    {
+      "index": 110,
+      "jp": "Ｍ１３４バルカン",
+      "source_offset": "0x1261c",
+      "source_hex": "001700020004000500f6009e007b00a3",
+      "en": "M134 Vulcan"
+    },
+    {
+      "index": 111,
+      "jp": "クラウドバスター",
+      "source_offset": "0x12684",
+      "source_hex": "007d009c007800f500f60082008500ad",
+      "en": "Cloud Buster"
+    },
+    {
+      "index": 112,
+      "jp": "バーストライザー",
+      "source_offset": "0x126ec",
+      "source_hex": "00f600ad00820089009c007700ec00ad",
+      "en": "Burst Riser"
+    },
+    {
+      "index": 113,
+      "jp": "通常弾",
+      "source_offset": "0x12754",
+      "source_hex": "01ba01bb01e800000000000000000000",
+      "en": "Normal Ammo"
+    },
+    {
+      "index": 114,
+      "jp": "<0x0649>裂弾",
+      "source_offset": "0x127bc",
+      "source_hex": "064904d201e800000000000000000000",
+      "en": "Blast Ammo",
+      "full_en": "Explosive Ammo"
+    },
+    {
+      "index": 115,
+      "jp": "ベノンショット",
+      "source_offset": "0x12824",
+      "source_hex": "00f9008e00a3008100ac00a900890000",
+      "en": "Venom Shot"
+    },
+    {
+      "index": 116,
+      "jp": "ショットシェル",
+      "source_offset": "0x1288c",
+      "source_hex": "008100ac00a90089008100a7009e0000",
+      "en": "Shot Shell"
+    },
+    {
+      "index": 117,
+      "jp": "ランディショット",
+      "source_offset": "0x128f4",
+      "source_hex": "009c00a300f400a5008100ac00a90089",
+      "en": "Randy Shot"
+    },
+    {
+      "index": 118,
+      "jp": "スタンショット",
+      "source_offset": "0x1295c",
+      "source_hex": "0082008500a3008100ac00a900890000",
+      "en": "Stun Shot"
+    },
+    {
+      "index": 119,
+      "jp": "麻酔弾",
+      "source_offset": "0x129c4",
+      "source_hex": "017b04c301e800000000000000000000",
+      "en": "Tranquilizer"
+    },
+    {
+      "index": 120,
+      "jp": "<0x064A>甲弾",
+      "source_offset": "0x12a2c",
+      "source_hex": "064a023d01e800000000000000000000",
+      "en": "Piercing Ammo"
+    },
+    {
+      "index": 121,
+      "jp": "デスペルショット",
+      "source_offset": "0x12a94",
+      "source_hex": "00f4008200fe009e008100ac00a90089",
+      "en": "Dispel Shot"
+    },
+    {
+      "index": 122,
+      "jp": "スラッグショット",
+      "source_offset": "0x12afc",
+      "source_hex": "0082009c00a900e9008100ac00a90089",
+      "en": "Slug Shot"
+    },
+    {
+      "index": 123,
+      "jp": "ライジングカート",
+      "source_offset": "0x12b64",
+      "source_hex": "009c007700ed00a300e9007b00ad0089",
+      "en": "Rising Cart"
+    },
+    {
+      "index": 124,
+      "jp": "メデューサカート",
+      "source_offset": "0x12bcc",
+      "source_hex": "009700f400ab00ad0080007b00ad0089",
+      "en": "Medusa Cart"
+    },
+    {
+      "index": 125,
+      "jp": "ボンバーブリット",
+      "source_offset": "0x12c34",
+      "source_hex": "00fa00a300f600ad00f8009d00a90089",
+      "en": "Bomber Bullet"
+    },
+    {
+      "index": 126,
+      "jp": "金剛弾",
+      "source_offset": "0x12c9c",
+      "source_hex": "0229059e01e800000000000000000000",
+      "en": "Diamond Shot",
+      "full_en": "Diamond Ammo"
+    },
+    {
+      "index": 127,
+      "jp": "プラズマカート",
+      "source_offset": "0x12d04",
+      "source_hex": "00fd009c00ee0094007b00ad00890000",
+      "en": "Plasma Cart"
+    },
+    {
+      "index": 128,
+      "jp": "マーキュリーボム",
+      "source_offset": "0x12d6c",
+      "source_hex": "009400ad007c00ab009d00ad00fa0096",
+      "en": "Mercury Bomb"
+    },
+    {
+      "index": 129,
+      "jp": "Ｓ’Ａチェーン",
+      "source_offset": "0x12dd4",
+      "source_hex": "001d00b2000b008600a700ad00a30000",
+      "en": "S'A Chain"
+    },
+    {
+      "index": 130,
+      "jp": "６’ｓチョーカー",
+      "source_offset": "0x12e3c",
+      "source_hex": "000700b20037008600ac00ad007b00ad",
+      "en": "6's Choker"
+    },
+    {
+      "index": 131,
+      "jp": "ハードテンガロン",
+      "source_offset": "0x12ea4",
+      "source_hex": "008f00ad00f5008800a300e700a000a3",
+      "en": "Ten-Gallon",
+      "full_en": "Hard Ten-Gallon"
+    },
+    {
+      "index": 132,
+      "jp": "チェインベレー",
+      "source_offset": "0x12f0c",
+      "source_hex": "008600a7007700a300f9009f00ad0000",
+      "en": "Chain Beret"
+    },
+    {
+      "index": 133,
+      "jp": "プレートバンダナ",
+      "source_offset": "0x12f74",
+      "source_hex": "00fd009f00ad008900f600a300f1008a",
+      "en": "Plate Bandana"
+    },
+    {
+      "index": 134,
+      "jp": "フリッツヘルム",
+      "source_offset": "0x12fdc",
+      "source_hex": "0091009d00a900870092009e00960000",
+      "en": "Fritz Helm"
+    },
+    {
+      "index": 136,
+      "jp": "スターヘルム",
+      "source_offset": "0x130ac",
+      "source_hex": "0082008500ad0092009e009600000000",
+      "en": "Star Helm"
+    },
+    {
+      "index": 137,
+      "jp": "コーンハット",
+      "source_offset": "0x13114",
+      "source_hex": "007f00ad00a3008f00a9008900000000",
+      "en": "Cone Hat"
+    },
+    {
+      "index": 138,
+      "jp": "一字<0x064E>",
+      "source_offset": "0x1317c",
+      "source_hex": "01b702f9064e00000000000000000000",
+      "en": "Ichimonji Helm"
+    },
+    {
+      "index": 139,
+      "jp": "ドルフィンヘルム",
+      "source_offset": "0x131e4",
+      "source_hex": "00f5009e009100a500a30092009e0096",
+      "en": "Dolphin Helm"
+    },
+    {
+      "index": 140,
+      "jp": "Ａマックスヘルム",
+      "source_offset": "0x1324c",
+      "source_hex": "000b009400a9007d00820092009e0096",
+      "en": "A-Max Helm"
+    },
+    {
+      "index": 141,
+      "jp": "<0x0638><0x064B>の<0x064C>玉",
+      "source_offset": "0x132b4",
+      "source_hex": "0638064b0057064c0588000000000000",
+      "en": "Yasakani Jewel"
+    },
+    {
+      "index": 142,
+      "jp": "カラミティヘルム",
+      "source_offset": "0x1331c",
+      "source_hex": "007b009c0095008800a50092009e0096",
+      "en": "Calamity Helm"
+    },
+    {
+      "index": 143,
+      "jp": "光<0x0635>の<0x061C>",
+      "source_offset": "0x13384",
+      "source_hex": "046d06350057061c0000000000000000",
+      "en": "Halo Helmet"
+    },
+    {
+      "index": 144,
+      "jp": "炎の半首",
+      "source_offset": "0x133ec",
+      "source_hex": "0147005704a102b50000000000000000",
+      "en": "Flame Mask"
+    },
+    {
+      "index": 145,
+      "jp": "<0x0620>鬼<0x064D>",
+      "source_offset": "0x13454",
+      "source_hex": "06200115064d00000000000000000000",
+      "en": "Twin Ogre",
+      "full_en": "Forged Ogre Helm"
+    },
+    {
+      "index": 146,
+      "jp": "ヤクシャの仮面",
+      "source_offset": "0x134bc",
+      "source_hex": "0099007d008100aa005702a4041a0000",
+      "en": "Yaksha Mask"
+    },
+    {
+      "index": 147,
+      "jp": "<0x065A>女の<0x064C>玉",
+      "source_offset": "0x13524",
+      "source_hex": "065a01260057064c0588000000000000",
+      "en": "Isoora Jewel"
+    },
+    {
+      "index": 148,
+      "jp": "フロスト頭<0x064E>",
+      "source_offset": "0x1358c",
+      "source_hex": "009100a00082008902df064e00000000",
+      "en": "Frost Hood"
+    },
+    {
+      "index": 149,
+      "jp": "ランタンハット",
+      "source_offset": "0x135f4",
+      "source_hex": "009c00a3008500a3008f00a900890000",
+      "en": "Lantern Hat"
+    },
+    {
+      "index": 150,
+      "jp": "ガルチェのスーツ",
+      "source_offset": "0x1365c",
+      "source_hex": "00e7009e008600a70057008200ad0087",
+      "en": "Gaultier Suit"
+    },
+    {
+      "index": 151,
+      "jp": "サニエスのスーツ",
+      "source_offset": "0x136c4",
+      "source_hex": "0080008b007900820057008200ad0087",
+      "en": "Sanies Suit"
+    },
+    {
+      "index": 152,
+      "jp": "コートジャケット",
+      "source_offset": "0x1372c",
+      "source_hex": "007f00ad008900ed00aa007e00a90089",
+      "en": "Coat Jacket"
+    },
+    {
+      "index": 153,
+      "jp": "チタンコルセット",
+      "source_offset": "0x13794",
+      "source_hex": "0086008500a3007f009e008300a90089",
+      "en": "Titan Corset"
+    },
+    {
+      "index": 154,
+      "jp": "ケブラーベスト",
+      "source_offset": "0x137fc",
+      "source_hex": "007e00f8009c00ad00f9008200890000",
+      "en": "Kevlar Vest"
+    },
+    {
+      "index": 155,
+      "jp": "スペクトラコート",
+      "source_offset": "0x13864",
+      "source_hex": "008200fe007d0089009c007f00ad0089",
+      "en": "Spectra Coat"
+    },
+    {
+      "index": 156,
+      "jp": "呪紙甲",
+      "source_offset": "0x138cc",
+      "source_hex": "01550557023d00000000000000000000",
+      "en": "Charm Armor",
+      "full_en": "Paper Charm Armor"
+    },
+    {
+      "index": 157,
+      "jp": "シルバーメイル",
+      "source_offset": "0x13934",
+      "source_hex": "0081009e00f600ad00970077009e0000",
+      "en": "Silver Mail"
+    },
+    {
+      "index": 158,
+      "jp": "スピリットローブ",
+      "source_offset": "0x1399c",
+      "source_hex": "008200fc009d00a9008900a000ad00f8",
+      "en": "Spirit Robe"
+    },
+    {
+      "index": 159,
+      "jp": "白桃海青",
+      "source_offset": "0x13a04",
+      "source_hex": "0460044e0212021d0000000000000000",
+      "en": "Peach Robe",
+      "full_en": "White Peach Robe"
+    },
+    {
+      "index": 160,
+      "jp": "テトラジャマー",
+      "source_offset": "0x13a6c",
+      "source_hex": "00880089009c00ed00aa009400ad0000",
+      "en": "Tetra Jammer"
+    },
+    {
+      "index": 161,
+      "jp": "Ａマックススーツ",
+      "source_offset": "0x13ad4",
+      "source_hex": "000b009400a9007d0082008200ad0087",
+      "en": "A-Max Suit"
+    },
+    {
+      "index": 162,
+      "jp": "白鳥の衣",
+      "source_offset": "0x13b3c",
+      "source_hex": "0460011a005705750000000000000000",
+      "en": "Swan Robe"
+    },
+    {
+      "index": 163,
+      "jp": "カラミティスーツ",
+      "source_offset": "0x13ba4",
+      "source_hex": "007b009c0095008800a5008200ad0087",
+      "en": "Calamity Suit"
+    },
+    {
+      "index": 164,
+      "jp": "<0x0615><0x064F>子の<0x0650>",
+      "source_offset": "0x13c0c",
+      "source_hex": "0615064f024e00570650000000000000",
+      "en": "Lion Armor",
+      "full_en": "Tang Lion Armor"
+    },
+    {
+      "index": 165,
+      "jp": "メギンギョルズ",
+      "source_offset": "0x13c74",
+      "source_hex": "009700e800a300e800ac009e00ee0000",
+      "en": "Megingjord"
+    },
+    {
+      "index": 166,
+      "jp": "白炎<0x0650>",
+      "source_offset": "0x13cdc",
+      "source_hex": "04600147065000000000000000000000",
+      "en": "Whiteflame",
+      "full_en": "Whiteflame Armor"
+    },
+    {
+      "index": 167,
+      "jp": "黄泉の<0x0650>甲",
+      "source_offset": "0x13d44",
+      "source_hex": "0228036d00570650023d000000000000",
+      "en": "Yomi Armor"
+    },
+    {
+      "index": 168,
+      "jp": "スプリガンベスト",
+      "source_offset": "0x13dac",
+      "source_hex": "008200fd009d00e700a300f900820089",
+      "en": "Spriggan Vest"
+    },
+    {
+      "index": 169,
+      "jp": "ブリザードローブ",
+      "source_offset": "0x13e14",
+      "source_hex": "00f8009d00ec00ad00f500a000ad00f8",
+      "en": "Blizzard Robe"
+    },
+    {
+      "index": 170,
+      "jp": "召鬼<0x0650><0x0635>",
+      "source_offset": "0x13e7c",
+      "source_hex": "019d0115065006350000000000000000",
+      "en": "Summon Ring",
+      "full_en": "Summoner Ring"
+    },
+    {
+      "index": 171,
+      "jp": "降魔の指<0x0635>",
+      "source_offset": "0x13ee4",
+      "source_hex": "04e70116005701cc0635000000000000",
+      "en": "Demon Ring",
+      "full_en": "Demonbane Ring"
+    },
+    {
+      "index": 172,
+      "jp": "リベットナックル",
+      "source_offset": "0x13f4c",
+      "source_hex": "009d00f900a90089008a00a9007d009e",
+      "en": "Rivet Knuckle"
+    },
+    {
+      "index": 173,
+      "jp": "カイザーリング",
+      "source_offset": "0x13fb4",
+      "source_hex": "007b007700ec00ad009d00a300e90000",
+      "en": "Kaiser Ring"
+    },
+    {
+      "index": 174,
+      "jp": "ダマスカスグラブ",
+      "source_offset": "0x1401c",
+      "source_hex": "00f100940082007b008200e9009c00f8",
+      "en": "Damascus Glv.",
+      "full_en": "Damascus Glove"
+    },
+    {
+      "index": 175,
+      "jp": "マッスルアーム",
+      "source_offset": "0x14084",
+      "source_hex": "009400a90082009e007600ad00960000",
+      "en": "Muscle Arm"
+    },
+    {
+      "index": 176,
+      "jp": "呪紙<0x065B>",
+      "source_offset": "0x140ec",
+      "source_hex": "01550557065b00000000000000000000",
+      "en": "Charm Shield"
+    },
+    {
+      "index": 177,
+      "jp": "トライシールド",
+      "source_offset": "0x14154",
+      "source_hex": "0089009c0077008100ad009e00f50000",
+      "en": "Tri-Shield"
+    },
+    {
+      "index": 178,
+      "jp": "ペンタグラブ",
+      "source_offset": "0x141bc",
+      "source_hex": "00fe00a3008500e9009c00f800000000",
+      "en": "Penta Glove"
+    },
+    {
+      "index": 179,
+      "jp": "桃の木<0x0651>手",
+      "source_offset": "0x14224",
+      "source_hex": "044e005704500651032f000000000000",
+      "en": "Peach Guard",
+      "full_en": "Peachwood Guard"
+    },
+    {
+      "index": 180,
+      "jp": "ジャミングアーム",
+      "source_offset": "0x1428c",
+      "source_hex": "00ed00aa009500a300e9007600ad0096",
+      "en": "Jamming Arm"
+    },
+    {
+      "index": 181,
+      "jp": "Ａマックスアーム",
+      "source_offset": "0x142f4",
+      "source_hex": "000b009400a9007d0082007600ad0096",
+      "en": "A-Max Arm"
+    },
+    {
+      "index": 182,
+      "jp": "<0x0638><0x0652>の<0x0653>",
+      "source_offset": "0x1435c",
+      "source_hex": "06380652005706530000000000000000",
+      "en": "Yata Mirror"
+    },
+    {
+      "index": 183,
+      "jp": "カラミティクロウ",
+      "source_offset": "0x143c4",
+      "source_hex": "007b009c0095008800a5007d00a00078",
+      "en": "Calamity Claw"
+    },
+    {
+      "index": 184,
+      "jp": "<0x0642>火の<0x0651>手",
+      "source_offset": "0x1442c",
+      "source_hex": "0642014600570651032f000000000000",
+      "en": "Fire Guard",
+      "full_en": "Ragingfire Guard"
+    },
+    {
+      "index": 185,
+      "jp": "ライジンググラブ",
+      "source_offset": "0x14494",
+      "source_hex": "009c007700ed00a300e900e9009c00f8",
+      "en": "Rising Glove"
+    },
+    {
+      "index": 186,
+      "jp": "青炎の<0x0651>手",
+      "source_offset": "0x144fc",
+      "source_hex": "021d014700570651032f000000000000",
+      "en": "Bluefire Guard",
+      "full_en": "Blueflame Guard"
+    },
+    {
+      "index": 187,
+      "jp": "爆<0x0650><0x0635>",
+      "source_offset": "0x14564",
+      "source_hex": "045d0650063500000000000000000000",
+      "en": "Blast Ring",
+      "full_en": "Blast Armor Ring"
+    },
+    {
+      "index": 188,
+      "jp": "カワンチャガード",
+      "source_offset": "0x145cc",
+      "source_hex": "007b00a100a3008600aa00e700ad00f5",
+      "en": "Kawanja Guard"
+    },
+    {
+      "index": 189,
+      "jp": "ガネーシャリング",
+      "source_offset": "0x14634",
+      "source_hex": "00e7008d00ad008100aa009d00a300e9",
+      "en": "Ganesha Ring"
+    },
+    {
+      "index": 190,
+      "jp": "サイドゴアブーツ",
+      "source_offset": "0x1469c",
+      "source_hex": "0080007700f500eb007600f800ad0087",
+      "en": "Chelsea Boots"
+    },
+    {
+      "index": 191,
+      "jp": "シェラガモブーツ",
+      "source_offset": "0x14704",
+      "source_hex": "008100a7009c00e7009800f800ad0087",
+      "en": "Ferragamo",
+      "full_en": "Ferragamo Boots"
+    },
+    {
+      "index": 192,
+      "jp": "バットウィングス",
+      "source_offset": "0x1476c",
+      "source_hex": "00f600a90089007800a500a300e90082",
+      "en": "Bat Wings"
+    },
+    {
+      "index": 193,
+      "jp": "フルメタルヒール",
+      "source_offset": "0x147d4",
+      "source_hex": "0091009e00970085009e009000ad009e",
+      "en": "Metal Heels",
+      "full_en": "Full Metal Heels"
+    },
+    {
+      "index": 194,
+      "jp": "ジャックブーツ",
+      "source_offset": "0x1483c",
+      "source_hex": "00ed00aa00a9007d00f800ad00870000",
+      "en": "Jackboots"
+    },
+    {
+      "index": 195,
+      "jp": "ケブラーチャプス",
+      "source_offset": "0x148a4",
+      "source_hex": "007e00f8009c00ad008600aa00fd0082",
+      "en": "Kevlar Chaps"
+    },
+    {
+      "index": 196,
+      "jp": "呪紙<0x066F><0x065C>",
+      "source_offset": "0x1490c",
+      "source_hex": "01550557066f065c0000000000000000",
+      "en": "Charm Legs",
+      "full_en": "Charm Leggings"
+    },
+    {
+      "index": 197,
+      "jp": "ガイアガード",
+      "source_offset": "0x14974",
+      "source_hex": "00e70077007600e700ad00f500000000",
+      "en": "Gaia Guard"
+    },
+    {
+      "index": 198,
+      "jp": "ウィッチパンプス",
+      "source_offset": "0x149dc",
+      "source_hex": "007800a500a9008600fb00a300fd0082",
+      "en": "Witch Pumps"
+    },
+    {
+      "index": 199,
+      "jp": "桃の木靴",
+      "source_offset": "0x14a44",
+      "source_hex": "044e0057045004d40000000000000000",
+      "en": "Peach Shoes",
+      "full_en": "Peachwood Shoes"
+    },
+    {
+      "index": 200,
+      "jp": "レッガースラム",
+      "source_offset": "0x14aac",
+      "source_hex": "009f00a900e700ad0082009c00960000",
+      "en": "Legger Slam"
+    },
+    {
+      "index": 201,
+      "jp": "Ａマックスレッグ",
+      "source_offset": "0x14b14",
+      "source_hex": "000b009400a9007d0082009f00a900e9",
+      "en": "A-Max Legs"
+    },
+    {
+      "index": 202,
+      "jp": "スサノオの具足",
+      "source_offset": "0x14b7c",
+      "source_hex": "00820080008e007a0057022a02ee0000",
+      "en": "Susanoo Legs",
+      "full_en": "Susanoo Greaves"
+    },
+    {
+      "index": 203,
+      "jp": "カラミティブーツ",
+      "source_offset": "0x14be4",
+      "source_hex": "007b009c0095008800a500f800ad0087",
+      "en": "Calamity Boots"
+    },
+    {
+      "index": 204,
+      "jp": "金剛の具足",
+      "source_offset": "0x14c4c",
+      "source_hex": "0229059e0057022a02ee000000000000",
+      "en": "Diamond Legs",
+      "full_en": "Diamond Greaves"
+    },
+    {
+      "index": 205,
+      "jp": "黄炎の具足",
+      "source_offset": "0x14cb4",
+      "source_hex": "022801470057022a02ee000000000000",
+      "en": "Yellowflame",
+      "full_en": "Yellowflame Boots"
+    },
+    {
+      "index": 206,
+      "jp": "制蛇の具足",
+      "source_offset": "0x14d1c",
+      "source_hex": "056702900057022a02ee000000000000",
+      "en": "Serpent Legs",
+      "full_en": "Serpent Greaves"
+    },
+    {
+      "index": 207,
+      "jp": "テングの下駄",
+      "source_offset": "0x14d84",
+      "source_hex": "008800a300e90057022b037d00000000",
+      "en": "Tengu Geta"
+    },
+    {
+      "index": 208,
+      "jp": "リーオヒール",
+      "source_offset": "0x14dec",
+      "source_hex": "009d00ad007a009000ad009e00000000",
+      "en": "Leo Heels"
+    },
+    {
+      "index": 209,
+      "jp": "ドラゴンＡＴＭ",
+      "source_offset": "0x14e54",
+      "source_hex": "00f5009c00eb00a3000b001e00170000",
+      "en": "Dragon ATM"
+    },
+    {
+      "index": 210,
+      "jp": "スティンガー",
+      "source_offset": "0x14ebc",
+      "source_hex": "0082008800a500a300e700ad00000000",
+      "en": "Stinger"
+    },
+    {
+      "index": 211,
+      "jp": "ＰＺファウスト",
+      "source_offset": "0x14f24",
+      "source_hex": "001a0024009100a40078008200890000",
+      "en": "Pz. Faust"
+    },
+    {
+      "index": 212,
+      "jp": "龍角",
+      "source_offset": "0x14f8c",
+      "source_hex": "011905ca000000000000000000000000",
+      "en": "Dragon Horn"
+    },
+    {
+      "index": 213,
+      "jp": "ギャッラルホルン",
+      "source_offset": "0x14ff4",
+      "source_hex": "00e800aa00a9009c009e0093009e00a3",
+      "en": "Gjallarhorn"
+    },
+    {
+      "index": 214,
+      "jp": "点<0x065D><0x065E>",
+      "source_offset": "0x1505c",
+      "source_hex": "034d065d065e00000000000000000000",
+      "en": "Acupoint Pin"
+    },
+    {
+      "index": 215,
+      "jp": "傷薬",
+      "source_offset": "0x150c4",
+      "source_hex": "03e80284000000000000000000000000",
+      "en": "Medicine"
+    },
+    {
+      "index": 216,
+      "jp": "禁<0x065F>符",
+      "source_offset": "0x1512c",
+      "source_hex": "040f065f04e800000000000000000000",
+      "en": "Ward Charm",
+      "full_en": "Forbidden Charm"
+    },
+    {
+      "index": 217,
+      "jp": "外法覚醒符",
+      "source_offset": "0x15194",
+      "source_hex": "011f0133026f027004e8000000000000",
+      "en": "Revival Charm"
+    },
+    {
+      "index": 218,
+      "jp": "ディストーン",
+      "source_offset": "0x151fc",
+      "source_hex": "00f400a50082008900ad00a300000000",
+      "en": "Dis-Stone"
+    },
+    {
+      "index": 219,
+      "jp": "ディスパライズ",
+      "source_offset": "0x15264",
+      "source_hex": "00f400a5008200fb009c007700ee0000",
+      "en": "Dis-Paralyze"
+    },
+    {
+      "index": 220,
+      "jp": "ディスポイズン",
+      "source_offset": "0x152cc",
+      "source_hex": "00f400a5008200ff007700ee00a30000",
+      "en": "Dis-Poison"
+    },
+    {
+      "index": 221,
+      "jp": "ディスチャーム",
+      "source_offset": "0x15334",
+      "source_hex": "00f400a50082008600aa00ad00960000",
+      "en": "Dis-Charm"
+    },
+    {
+      "index": 222,
+      "jp": "<0x0660>心符",
+      "source_offset": "0x1539c",
+      "source_hex": "0660021004e800000000000000000000",
+      "en": "Calming Charm"
+    },
+    {
+      "index": 223,
+      "jp": "<0x0661>甲<0x063C><0x0662>",
+      "source_offset": "0x15404",
+      "source_hex": "0661023d063c06620000000000000000",
+      "en": "Tonkou Dial",
+      "full_en": "Tonkou Compass"
+    },
+    {
+      "index": 224,
+      "jp": "<0x0663><0x0664>",
+      "source_offset": "0x1546c",
+      "source_hex": "06630664000000000000000000000000",
+      "en": "Musk"
+    },
+    {
+      "index": 225,
+      "jp": "ファイナルガード",
+      "source_offset": "0x154d4",
+      "source_hex": "009100a40077008a009e00e700ad00f5",
+      "en": "Final Guard"
+    },
+    {
+      "index": 226,
+      "jp": "<0x0660>怪符",
+      "source_offset": "0x1553c",
+      "source_hex": "066003cb04e800000000000000000000",
+      "en": "Warding Charm"
+    },
+    {
+      "index": 229,
+      "jp": "美しい絵",
+      "source_offset": "0x15674",
+      "source_hex": "042a004a004004ad0000000000000000",
+      "en": "Beautiful Art"
+    },
+    {
+      "index": 230,
+      "jp": "高価な像",
+      "source_offset": "0x156dc",
+      "source_hex": "025c054e005304610000000000000000",
+      "en": "Precious Statue"
+    },
+    {
+      "index": 231,
+      "jp": "珍しい<0x0665>",
+      "source_offset": "0x15744",
+      "source_hex": "0132004a004006650000000000000000",
+      "en": "Strange Vase"
+    },
+    {
+      "index": 232,
+      "jp": "宝玉",
+      "source_offset": "0x157ac",
+      "source_hex": "02050588000000000000000000000000",
+      "en": "Bead"
+    },
+    {
+      "index": 233,
+      "jp": "魔石",
+      "source_offset": "0x15814",
+      "source_hex": "01160178000000000000000000000000",
+      "en": "Life Stone"
+    },
+    {
+      "index": 234,
+      "jp": "チャクラドロップ",
+      "source_offset": "0x1587c",
+      "source_hex": "008600aa007d009c00f500a000a900fd",
+      "en": "Chakra Drop"
+    },
+    {
+      "index": 235,
+      "jp": "チャクラチップ",
+      "source_offset": "0x158e4",
+      "source_hex": "008600aa007d009c008600a900fd0000",
+      "en": "Chakra Chip"
+    },
+    {
+      "index": 236,
+      "jp": "チャクラポット",
+      "source_offset": "0x1594c",
+      "source_hex": "008600aa007d009c00ff00a900890000",
+      "en": "Chakra Pot"
+    },
+    {
+      "index": 237,
+      "jp": "ソーマ",
+      "source_offset": "0x159b4",
+      "source_hex": "008400ad009400000000000000000000",
+      "en": "Soma"
+    },
+    {
+      "index": 238,
+      "jp": "反魂香",
+      "source_offset": "0x15a1c",
+      "source_hex": "0189012e027f00000000000000000000",
+      "en": "Balm of Life"
+    },
+    {
+      "index": 239,
+      "jp": "金<0x0666>",
+      "source_offset": "0x15a84",
+      "source_hex": "02290666000000000000000000000000",
+      "en": "Golden Pill",
+      "source_note": "User gameplay identifies 金丹; native atlas glyph 0x0666 is outside the extraction character table."
+    },
+    {
+      "index": 240,
+      "jp": "サマナーズ・ハイ",
+      "source_offset": "0x15aec",
+      "source_hex": "00800094008a00ad00ee00ae008f0077",
+      "en": "Summoner Hi"
+    },
+    {
+      "index": 241,
+      "jp": "力の香",
+      "source_offset": "0x15b54",
+      "source_hex": "01430057027f00000000000000000000",
+      "en": "STR Incense"
+    },
+    {
+      "index": 242,
+      "jp": "知恵の香",
+      "source_offset": "0x15bbc",
+      "source_hex": "01bc01bd0057027f0000000000000000",
+      "en": "WIS Incense"
+    },
+    {
+      "index": 243,
+      "jp": "魔力の香",
+      "source_offset": "0x15c24",
+      "source_hex": "011601430057027f0000000000000000",
+      "en": "Magic Incense"
+    },
+    {
+      "index": 244,
+      "jp": "耐力の香",
+      "source_offset": "0x15c8c",
+      "source_hex": "01e701430057027f0000000000000000",
+      "en": "VIT Incense"
+    },
+    {
+      "index": 245,
+      "jp": "速さの香",
+      "source_offset": "0x15cf4",
+      "source_hex": "01be00490057027f0000000000000000",
+      "en": "AGI Incense"
+    },
+    {
+      "index": 246,
+      "jp": "運の香",
+      "source_offset": "0x15d5c",
+      "source_hex": "01bf0057027f00000000000000000000",
+      "en": "Luck Incense"
+    },
+    {
+      "index": 247,
+      "jp": "コアシールド",
+      "source_offset": "0x15dc4",
+      "source_hex": "007f0076008100ad009e00f500000000",
+      "en": "Core Shield"
+    },
+    {
+      "index": 248,
+      "jp": "招鬼<0x0653>",
+      "source_offset": "0x15e2c",
+      "source_hex": "04d00115065300000000000000000000",
+      "en": "Demon Mirror",
+      "full_en": "Demon-Lure Mirror"
+    },
+    {
+      "index": 249,
+      "jp": "禁呪符",
+      "source_offset": "0x15e94",
+      "source_hex": "040f015504e800000000000000000000",
+      "en": "Curse Charm"
+    },
+    {
+      "index": 250,
+      "jp": "グレイプニル",
+      "source_offset": "0x15efc",
+      "source_hex": "00e9009f007700fd008b009e00000000",
+      "en": "Gleipnir"
+    },
+    {
+      "index": 252,
+      "jp": "スタングレネード",
+      "source_offset": "0x15fcc",
+      "source_hex": "0082008500a300e9009f008d00ad00f5",
+      "en": "Stun Grenade"
+    },
+    {
+      "index": 255,
+      "jp": "バックアッパーＲ",
+      "source_offset": "0x16104",
+      "source_hex": "00f600a9007d007600a900fb00ad001c",
+      "en": "Backupper R"
+    },
+    {
+      "index": 256,
+      "jp": "ガーネット",
+      "source_offset": "0x1616c",
+      "source_hex": "00e700ad008d00a90089000000000000",
+      "en": "Garnet"
+    },
+    {
+      "index": 257,
+      "jp": "アメジスト",
+      "source_offset": "0x161d4",
+      "source_hex": "0076009700ed00820089000000000000",
+      "en": "Amethyst"
+    },
+    {
+      "index": 258,
+      "jp": "アクアマリン",
+      "source_offset": "0x1623c",
+      "source_hex": "0076007d00760094009d00a300000000",
+      "en": "Aquamarine"
+    },
+    {
+      "index": 259,
+      "jp": "ダイヤモンド",
+      "source_offset": "0x162a4",
+      "source_hex": "00f100770099009800a300f500000000",
+      "en": "Diamond"
+    },
+    {
+      "index": 260,
+      "jp": "エメラルド",
+      "source_offset": "0x1630c",
+      "source_hex": "00790097009c009e00f5000000000000",
+      "en": "Emerald"
+    },
+    {
+      "index": 261,
+      "jp": "パール",
+      "source_offset": "0x16374",
+      "source_hex": "00fb00ad009e00000000000000000000",
+      "en": "Pearl"
+    },
+    {
+      "index": 262,
+      "jp": "ルビー",
+      "source_offset": "0x163dc",
+      "source_hex": "009e00f700ad00000000000000000000",
+      "en": "Ruby"
+    },
+    {
+      "index": 263,
+      "jp": "オニキス",
+      "source_offset": "0x16444",
+      "source_hex": "007a008b007c00820000000000000000",
+      "en": "Onyx"
+    },
+    {
+      "index": 264,
+      "jp": "サファイア",
+      "source_offset": "0x164ac",
+      "source_hex": "0080009100a400770076000000000000",
+      "en": "Sapphire"
+    },
+    {
+      "index": 265,
+      "jp": "オパール",
+      "source_offset": "0x16514",
+      "source_hex": "007a00fb00ad009e0000000000000000",
+      "en": "Opal"
+    },
+    {
+      "index": 266,
+      "jp": "トパーズ",
+      "source_offset": "0x1657c",
+      "source_hex": "008900fb00ad00ee0000000000000000",
+      "en": "Topaz"
+    },
+    {
+      "index": 267,
+      "jp": "ターコイズ",
+      "source_offset": "0x165e4",
+      "source_hex": "008500ad007f007700ee000000000000",
+      "en": "Turquoise"
+    },
+    {
+      "index": 272,
+      "jp": "謎の人形",
+      "source_offset": "0x167ec",
+      "source_hex": "04290057012404620000000000000000",
+      "en": "Strange Doll"
+    },
+    {
+      "index": 273,
+      "jp": "ドリーカドモン",
+      "source_offset": "0x16854",
+      "source_hex": "00f5009d00ad007b00f5009800a30000",
+      "en": "Dolly Kadmon"
+    },
+    {
+      "index": 274,
+      "jp": "ペトラノン",
+      "source_offset": "0x168bc",
+      "source_hex": "00fe0089009c008e00a3000000000000",
+      "en": "Petranon"
+    },
+    {
+      "index": 275,
+      "jp": "シャッフラーの書",
+      "source_offset": "0x16924",
+      "source_hex": "008100aa00a90091009c00ad00570289",
+      "en": "Shuffler Book"
+    },
+    {
+      "index": 276,
+      "jp": "偽造ＩＤカード",
+      "source_offset": "0x1698c",
+      "source_hex": "037101230013000e007b00ad00f50000",
+      "en": "Forged ID"
+    },
+    {
+      "index": 277,
+      "jp": "議事堂の鍵",
+      "source_offset": "0x169f4",
+      "source_hex": "027c01f903b7005705ce000000000000",
+      "en": "Assembly Key"
+    },
+    {
+      "index": 278,
+      "jp": "吾妻教授のメモ",
+      "source_offset": "0x16a5c",
+      "source_hex": "04560457033004140057009700980000",
+      "en": "Azuma Notes"
+    },
+    {
+      "index": 279,
+      "jp": "ヒーホー人形",
+      "source_offset": "0x16ac4",
+      "source_hex": "009000ad009300ad0124046200000000",
+      "en": "Hee-Ho Doll"
+    },
+    {
+      "index": 280,
+      "jp": "他界の割符",
+      "source_offset": "0x16b2c",
+      "source_hex": "0302028d0057023604e8000000000000",
+      "en": "Discount Token"
+    },
+    {
+      "index": 281,
+      "jp": "悪魔全書別巻",
+      "source_offset": "0x16b94",
+      "source_hex": "013d0116014d02890282051b00000000",
+      "en": "Compend. II"
+    }
+  ]
+}

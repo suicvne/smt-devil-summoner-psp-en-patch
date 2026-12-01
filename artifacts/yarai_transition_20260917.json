@@ -1,0 +1,208 @@
+[
+  {
+    "iso": "smtds-en-library-fix.iso",
+    "eboot_sha256": "3dae1bc665ad02faaaeb6ec6b9b5600cece448013d590d3e2e1c30e961e6f829",
+    "changed_overworld_bytes": 0,
+    "changed_destinations": []
+  },
+  {
+    "iso": "smtds-en-playtest-20260910.iso",
+    "eboot_sha256": "3dae1bc665ad02faaaeb6ec6b9b5600cece448013d590d3e2e1c30e961e6f829",
+    "changed_overworld_bytes": 0,
+    "changed_destinations": []
+  },
+  {
+    "iso": "smtds-en-playtest-fixes-20260910.iso",
+    "eboot_sha256": "9494e4415a427ecb4eb0c50c217eee0e1b74807d0640a2c6cca00c79d64d5dc4",
+    "changed_overworld_bytes": 0,
+    "changed_destinations": []
+  },
+  {
+    "iso": "smtds-en.iso",
+    "eboot_sha256": "07e831825da5803eb461feb027eb90e2019aec3f3d0fd13fc4b705345a1dd347",
+    "changed_overworld_bytes": 157,
+    "changed_destinations": [
+      {
+        "id": 2,
+        "original": null,
+        "patched": [
+          1,
+          28,
+          0
+        ]
+      },
+      {
+        "id": 10,
+        "original": null,
+        "patched": [
+          0,
+          16,
+          33
+        ]
+      },
+      {
+        "id": 14,
+        "original": null,
+        "patched": [
+          1,
+          30,
+          0
+        ]
+      },
+      {
+        "id": 26,
+        "original": null,
+        "patched": [
+          1,
+          31,
+          4
+        ]
+      },
+      {
+        "id": 32,
+        "original": null,
+        "patched": [
+          1,
+          27,
+          0
+        ]
+      },
+      {
+        "id": 36,
+        "original": null,
+        "patched": [
+          0,
+          20,
+          33
+        ]
+      },
+      {
+        "id": 44,
+        "original": null,
+        "patched": [
+          1,
+          0,
+          4
+        ]
+      },
+      {
+        "id": 45,
+        "original": null,
+        "patched": [
+          1,
+          4,
+          3
+        ]
+      },
+      {
+        "id": 48,
+        "original": [
+          1,
+          17,
+          28
+        ],
+        "patched": [
+          1,
+          3,
+          4
+        ]
+      },
+      {
+        "id": 49,
+        "original": [
+          1,
+          8,
+          8
+        ],
+        "patched": [
+          1,
+          33,
+          4
+        ]
+      },
+      {
+        "id": 51,
+        "original": [
+          1,
+          29,
+          28
+        ],
+        "patched": [
+          1,
+          19,
+          3
+        ]
+      },
+      {
+        "id": 53,
+        "original": null,
+        "patched": [
+          1,
+          22,
+          0
+        ]
+      },
+      {
+        "id": 54,
+        "original": [
+          1,
+          9,
+          25
+        ],
+        "patched": [
+          1,
+          0,
+          5
+        ]
+      },
+      {
+        "id": 58,
+        "original": [
+          1,
+          11,
+          17
+        ],
+        "patched": [
+          1,
+          2,
+          4
+        ]
+      },
+      {
+        "id": 96,
+        "original": [
+          3,
+          29,
+          14
+        ],
+        "patched": [
+          1,
+          34,
+          4
+        ]
+      },
+      {
+        "id": 104,
+        "original": [
+          3,
+          21,
+          29
+        ],
+        "patched": [
+          0,
+          5,
+          33
+        ]
+      },
+      {
+        "id": 202,
+        "original": null,
+        "patched": [
+          1,
+          10,
+          1
+        ]
+      }
+    ]
+  }
+]

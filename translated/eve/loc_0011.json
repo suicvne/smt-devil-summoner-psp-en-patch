@@ -1,0 +1,2223 @@
+{
+ "schema": "eve-dialogue/1",
+ "source": "flwdat/eve_files.bin",
+ "location": 11,
+ "entries": [
+  {
+   "jp": "あら。\n\n\n<PAUSE>\n<$80><$10>の友達、いるのねー。\n\nよろしくオネガイよ<$80><$26>◆<$80><$20>\n<CLEAR>\nダイジにしてくんないと、\n\n\n<DPAUSE>\nショーチしないんだから<$80><$26>◆<$80><$20>\n<END>",
+   "en": "Oh.\n\n\n<PAUSE>\n<$80><$10>.\n\nBe nice to me<$80><$26>!<$80><$20>\n<CLEAR>\nYou had better treat me right,\n\n\n<DPAUSE>\nor I will not forgive you<$80><$26>!<$80><$20>\n<END>"
+  },
+  {
+   "jp": "あら。\n\n\n<PAUSE>\n<$80><$10>の友達、いるのねー。\n\nよろしくオネガイよ<$80><$26>◆<$80><$20>\n<CLEAR>\n<$80><$14>、\n<DPAUSE>\nア\n<DPAUSE>\nゲ\n<DPAUSE>\nル\n<DPAUSE>\n<$80><$26>◆<$80><$20>\n\n\n<PAUSE>\n友達ダイジにしてくんないと、\n\n\n<DPAUSE>\nショーチしないんだから<$80><$26>◆<$80><$20>\n<END>",
+   "en": "Oh.\n\n\n<PAUSE>\n<$80><$10>.\n\nBe nice to me<$80><$26>!<$80><$20>\n<CLEAR>\n<$80><$14>,\n<DPAUSE>\nG\n<DPAUSE>\nI\n<DPAUSE>\nV\n<DPAUSE>\n<$80><$26>!<$80><$20>\n\n\n<PAUSE>\nYou had better treat your friends right,\n\n\n<DPAUSE>\nor I will not forgive you<$80><$26>!<$80><$20>\n<END>"
+  },
+  {
+   "jp": "あら。\n\n\n<PAUSE>\n<$80><$10>の友達、いるのねー。\n\nよろしくオネガイよ<$80><$26>◆<$80><$20>\n<CLEAR>\n<$80><$14>、\n<DPAUSE>\nア\n<DPAUSE>\nゲ\n<DPAUSE>\nル\n<DPAUSE>\n<$80><$26>◆<$80><$20>\n\n\n<PAUSE>\n友達ダイジにしてくんないと、\n\n\n<DPAUSE>\nショーチしないんだから<$80><$26>◆<$80><$20>\n<END>",
+   "en": "Oh.\n\n\n<PAUSE>\n<$80><$10>.\n\nBe nice to me<$80><$26>!<$80><$20>\n<CLEAR>\n<$80><$14>,\n<DPAUSE>\nG\n<DPAUSE>\nI\n<DPAUSE>\nV\n<DPAUSE>\n<$80><$26>!<$80><$20>\n\n\n<PAUSE>\nYou had better treat your friends right,\n\n\n<DPAUSE>\nor I will not forgive you<$80><$26>!<$80><$20>\n<END>"
+  },
+  {
+   "jp": "あら。\n\n\n<PAUSE>\n<$80><$10>の友達、いるのねー。\n\nよろしくオネガイよ<$80><$26>◆<$80><$20>\n<CLEAR>\nはい、\n<DPAUSE>\n<NNAME>ほうぎょく<$80><$20>、\n<DPAUSE>\n使ったげる。\n\n\n<DPAUSE>\nムリしちゃダメだからね！\n<END>",
+   "en": "Oh.\n\n\n<PAUSE>\n<$80><$10>.\n\nBe nice to me<$80><$26>!<$80><$20>\n<CLEAR>\nOkay,\n<DPAUSE>\n<NNAME> bead<$80><$20>,\n<DPAUSE>\nI will use it for you.\n\n\n<DPAUSE>\nDo not push yourself!\n<END>"
+  },
+  {
+   "jp": "友達ダイジにしてくんないと、\n\n\n<DPAUSE>\nショーチしないんだから<$80><$26>◆<$80><$20>\n<END>",
+   "en": "You had better treat your friends right,\n\n\n<DPAUSE>\nor I will not forgive you<$80><$26>!<$80><$20>\n<END>"
+  },
+  {
+   "jp": "あ。\n\n\n<PAUSE>\n見ーつけた。\n<CLEAR>\n誰か、クビにしてくれたー？\n\n\n<PAUSE>\nウソー、\n<DPAUSE>\nまだなワケー！？\n<CLEAR>\nもー、待てないってカンジー。\n<END>",
+   "en": "Ah.\n\n\n<PAUSE>\nFound you.\n<CLEAR>\nDid you dismiss someone for me?\n\n\n<PAUSE>\nNo way,\n<DPAUSE>\nnot yet!?\n<CLEAR>\nI cannot wait any longer.\n<END>"
+  },
+  {
+   "jp": "あ。\n\n\n<PAUSE>\n見ーつけた。\n<CLEAR>\n誰か、クビにしてくれたー？\n<END>",
+   "en": "Ah.\n\n\n<PAUSE>\nFound you.\n<CLEAR>\nDid you dismiss someone for me?\n<END>"
+  },
+  {
+   "jp": "アタシ、ナカマになっていーの？\n<END>",
+   "en": "Can I join you?\n<END>"
+  },
+  {
+   "jp": "もちろん\n<END>",
+   "en": "Of course\n<END>"
+  },
+  {
+   "jp": "だめだ\n<END>",
+   "en": "No\n<END>"
+  },
+  {
+   "jp": "もー、じらさないで<$80><$26>◆<$80><$20>\n<END>",
+   "en": "Do not tease me<$80><$26>!<$80><$20>\n<END>"
+  },
+  {
+   "jp": "待たせたオワビは、してもらうワヨ<$80><$26>◆<$80><$20>\n<END>",
+   "en": "You owe me for making me wait<$80><$26>!<$80><$20>\n<END>"
+  },
+  {
+   "jp": "ナニよー！\n\n他にオンナができたのねー！！\n<CLEAR>\nだれがアンタなんか！\n\n\n<PAUSE>\nこっちから、オコトワリよっ！！\n<END>",
+   "en": "What!?\n\nYou found another woman!!\n<CLEAR>\nLike I would want you!\n\n\n<PAUSE>\nI am dumping you first!!\n<END>"
+  },
+  {
+   "jp": "ナニよー！\n\n他にオンナができたのねー！！\n<CLEAR>\n刺してやる。\n<END>",
+   "en": "What!?\n\nYou found another woman!!\n<CLEAR>\nI will stab you.\n<END>"
+  },
+  {
+   "jp": "見つけたわよ。\n<END>",
+   "en": "I found you.\n<END>"
+  },
+  {
+   "jp": "刺してやる。\n<END>",
+   "en": "I will stab you.\n<END>"
+  },
+  {
+   "jp": "返り討ちにしてやる\n<END>",
+   "en": "I will beat you first\n<END>"
+  },
+  {
+   "jp": "人違いだ\n<END>",
+   "en": "Wrong person\n<END>"
+  },
+  {
+   "jp": "やってみなさいよー！！\n<END>",
+   "en": "Just try it!!\n<END>"
+  },
+  {
+   "jp": "やってみなさいよー！！\n<END>",
+   "en": "Just try it!!\n<END>"
+  },
+  {
+   "jp": "え。\n\n\n<PAUSE>\nあ、\n<DPAUSE>\nごめーん。\n<CLEAR>\nキミによく似たヤツでー、\n\nスゲー\n<DPAUSE>\nムカつくのが、いるのよー。\n\n\n<PAUSE>\n見つけたら、教えてー。\n<END>",
+   "en": "Huh.\n\n\n<PAUSE>\nAh,\n<DPAUSE>\nSorry.\n<CLEAR>\nThere is someone who looks like you,\n\nreally\n<DPAUSE>\nand he really ticks me off.\n\n\n<PAUSE>\nTell me if you find him.\n<END>"
+  },
+  {
+   "jp": "え。\n\n\n<PAUSE>\nあ、\n<DPAUSE>\nごめーん。\n<CLEAR>\nキミによく似たヤツでー、\n\nスゲー\n<DPAUSE>\nムカつくのが、いるのよー。\n\n\n<PAUSE>\nソックリだからー、\n<DPAUSE>\nキミでいーや。\n<END>",
+   "en": "Huh.\n\n\n<PAUSE>\nAh,\n<DPAUSE>\nSorry.\n<CLEAR>\nThere is someone who looks like you,\n\nreally\n<DPAUSE>\nand he really ticks me off.\n\n\n<PAUSE>\nYou look just like him,\n<DPAUSE>\nso you will do.\n<END>"
+  },
+  {
+   "jp": "おまたせー<$80><$26>◆<$80><$20>\n<CLEAR>\nどう、この服。\n\nオキニイリなの。\n<END>",
+   "en": "Thanks for waiting<$80><$26>!<$80><$20>\n<CLEAR>\nHow are these clothes?\n\nThey are my favorite.\n<END>"
+  },
+  {
+   "jp": "カワイーイ？\n<END>",
+   "en": "Am I cute?\n<END>"
+  },
+  {
+   "jp": "かわいい\n<END>",
+   "en": "Cute\n<END>"
+  },
+  {
+   "jp": "趣味じゃない\n<END>",
+   "en": "Not my type\n<END>"
+  },
+  {
+   "jp": "ウレシー<$80><$26>◆<$80><$20>\n\n\n<PAUSE>\nシアワセー<$80><$26>◆<$80><$20>\n<END>",
+   "en": "I am so happy<$80><$26>!<$80><$20>\n\n\n<PAUSE>\nSo happy<$80><$26>!<$80><$20>\n<END>"
+  },
+  {
+   "jp": "気に入ってくれた？\n\nウレシー<$80><$26>◆<$80><$20>\n<CLEAR>\nでも。\n\n\n<PAUSE>\nコトバだけじゃ、愛情が伝わってこないの。\n<END>",
+   "en": "You like it?\n\nI am so happy<$80><$26>!<$80><$20>\n<CLEAR>\nBut...\n\n\n<PAUSE>\nWords alone do not prove love.\n<END>"
+  },
+  {
+   "jp": "おせじの１つも、言えないワケー？\n\nま、\n<DPAUSE>\nいーわ。\n<CLEAR>\nそのぶん、高くつくワヨ！\n<END>",
+   "en": "You cannot even flatter me?\n\nWell,\n<DPAUSE>\nFine.\n<CLEAR>\nThen it will cost you more!\n<END>"
+  },
+  {
+   "jp": "おせじの１つも、言えないワケー？\n\n\n<PAUSE>\nサイテー！\n<CLEAR>\nやっぱりあの時、刺しとくべきだったわ！！\n<END>",
+   "en": "You cannot even flatter me?\n\n\n<PAUSE>\nYou are the worst!\n<CLEAR>\nI should have stabbed you back then!!\n<END>"
+  },
+  {
+   "jp": "ねー、ちょっとー！\n\n<$80><$10>も、いるのよー。\n\n\n<PAUSE>\nアタシとは、話ができないってワケー！？\n<CLEAR>\nつきあいなさいよー！\n<END>",
+   "en": "Hey, wait!\n\n<$80><$10> is here too.\n\n\n<PAUSE>\nYou will not talk to me!?\n<CLEAR>\nKeep me company!\n<END>"
+  },
+  {
+   "jp": "ごめん。\n\nちょっと、いーい？\n<END>",
+   "en": "Sorry.\n\nCan we talk?\n<END>"
+  },
+  {
+   "jp": "あーあ。\n\nシラケちゃう。\n<CLEAR>\n<$80><$10>とも、話してよー。\n<END>",
+   "en": "Aww.\n\nYou killed the mood.\n<CLEAR>\nTalk to <$80><$10> too.\n<END>"
+  },
+  {
+   "jp": "ずるーい！\n\n\n<PAUSE>\nそっちばっか、楽しそーでさー。\n<END>",
+   "en": "No fair!\n\n\n<PAUSE>\nYou two look like you\nare having all the fun.\n<END>"
+  },
+  {
+   "jp": "キャーーーーッ！！\n\n\n<PAUSE>\nゴメンなさい、\n<DPAUSE>\nゴメンなさい…\n\n\n<DPAUSE>\nユルして<$80><$26>◆<$80><$20>\n<CLEAR>\nあんなコトも、\n<DPAUSE>\nこんなコトも、\n\n\n<DPAUSE>\nしてアゲルから…\n<END>",
+   "en": "Eeeek!!\n\n\n<PAUSE>\nI am sorry,\n<DPAUSE>\nI am sorry...\n\n\n<DPAUSE>\nForgive me<$80><$26>!<$80><$20>\n<CLEAR>\nI will do that,\n<DPAUSE>\nand this,\n\n\n<DPAUSE>\nanything for you...\n<END>"
+  },
+  {
+   "jp": "ね<$80><$26>◆<$80><$20>　\n<DPAUSE>\nね<$80><$26>◆<$80><$20>\n<END>",
+   "en": "please<$80><$26>!<$80><$20>\n<DPAUSE>\nplease<$80><$26>!<$80><$20>\n<END>"
+  },
+  {
+   "jp": "許す\n<END>",
+   "en": "Forgive her\n<END>"
+  },
+  {
+   "jp": "許さん\n<END>",
+   "en": "No forgiveness\n<END>"
+  },
+  {
+   "jp": "でも。\n\n\n<PAUSE>\nタダってワケにはいかないの。\n<CLEAR>\nそれが、世の中ってモンよ。\n<END>",
+   "en": "But...\n\n\n<PAUSE>\nIt cannot be free.\n<CLEAR>\nThat is how the world works.\n<END>"
+  },
+  {
+   "jp": "でも。\n\n\n<PAUSE>\nお洋服、汚れちゃったしー。\n<CLEAR>\n着がえてくるね<$80><$26>◆<$80><$20>\n\n\n<PAUSE>\nそれまでブラブラしてて、\n<DPAUSE>\nダーリン<$80><$26>◆<$80><$20>\n<END>",
+   "en": "But...\n\n\n<PAUSE>\nMy clothes got dirty.\n<CLEAR>\nI am going to change<$80><$26>!<$80><$20>\n\n\n<PAUSE>\nWander around until then,\n<DPAUSE>\ndarling<$80><$26>!<$80><$20>\n<END>"
+  },
+  {
+   "jp": "スキありーッ！\n<CLEAR>\nオボエてらっしゃーい！！\n<END>",
+   "en": "You left an opening!\n<CLEAR>\nRemember this!!\n<END>"
+  },
+  {
+   "jp": "そんなコト言っちゃって。\n\n\n<PAUSE>\nいいの？　\n<DPAUSE>\nコーカイするわよ。\n<CLEAR>\nナカマになったげても、いーのよ<$80><$26>◆<$80><$20>\n\n\n<PAUSE>\nもちろん、\n\nタダってワケにはいかないケド。\n<END>",
+   "en": "You say that now.\n\n\n<PAUSE>\nAre you sure?\n<DPAUSE>\nYou will regret it.\n<CLEAR>\nI could join you, you know<$80><$26>!<$80><$20>\n\n\n<PAUSE>\nOf course, it will not be free.\n<END>"
+  },
+  {
+   "jp": "まだまだ、これからが花なのよ。\n\nそれなのに…\n<CLEAR>\nこんなトコで倒されちゃ、\n\nタマんないわよ！！\n<END>",
+   "en": "My best years are still ahead.\n\nAnd yet...\n<CLEAR>\nIf I fall in a place like this,\n\nI cannot stand it!!\n<END>"
+  },
+  {
+   "jp": "まだまだ、これからが花なのよ。\n\nそれなのに…\n<CLEAR>\nこんなトコで倒されちゃ、\n\nタマんないわよ！！\n<END>",
+   "en": "My best years are still ahead.\n\nAnd yet...\n<CLEAR>\nIf I fall in a place like this,\n\nI cannot stand it!!\n<END>"
+  },
+  {
+   "jp": "<$80><$14>を、手に入れた。\n<END>",
+   "en": "You got <$80><$14>.\n<END>"
+  },
+  {
+   "jp": "あら。\n\nもう、ケッコー持ってるじゃん。\n\n\n<PAUSE>\nやっぱ、やーめた！\n<CLEAR>\nんじゃねー、サマナーちゃん<$80><$26>◆<$80><$20>\n<END>",
+   "en": "Oh.\n\nYou already have plenty.\n\n\n<PAUSE>\nNever mind!\n<CLEAR>\nSee you, Summoner<$80><$26>!<$80><$20>\n<END>"
+  },
+  {
+   "jp": "なによー、持ってないじゃん！\n\n\n<PAUSE>\nウソつきー！！\n<END>",
+   "en": "What, you do not have it!\n\n\n<PAUSE>\nLiar!!\n<END>"
+  },
+  {
+   "jp": "刺すわよ！\n<END>",
+   "en": "I will stab you!\n<END>"
+  },
+  {
+   "jp": "アンタと同じ空気吸ってると思うと、\n\nムカついてきたわ！\n\n\n<PAUSE>\nマジで！！\n<END>",
+   "en": "Knowing I breathe the same air as you\n\nis making me mad!\n\n\n<PAUSE>\nSeriously!!\n<END>"
+  },
+  {
+   "jp": "めずらしートコで、\n\nめずらしーヒトに会うじゃなーい。\n<END>",
+   "en": "In a rare place, I meet a rare person.\n<END>"
+  },
+  {
+   "jp": "なに？\n<END>",
+   "en": "What?\n<END>"
+  },
+  {
+   "jp": "仲魔になれ\n<END>",
+   "en": "Join me\n<END>"
+  },
+  {
+   "jp": "なんかくれ\n<END>",
+   "en": "Give me something\n<END>"
+  },
+  {
+   "jp": "話がある\n<END>",
+   "en": "Let us talk\n<END>"
+  },
+  {
+   "jp": "去れ\n<END>",
+   "en": "Leave\n<END>"
+  },
+  {
+   "jp": "え。\n\n<$80><$10>をー！？\n\n\n<PAUSE>\nんー…\n<END>",
+   "en": "Huh.\n\nYou want <$80><$10>!?\n\n\n<PAUSE>\nHmm...\n<END>"
+  },
+  {
+   "jp": "んー…\n\n\n<PAUSE>\nちょっとカンガエさしてー。\n\n\n<PAUSE>\nいきなり、そんなコト言われてもさー。\n<END>",
+   "en": "Hmm...\n\n\n<PAUSE>\nLet me think a bit.\n\n\n<PAUSE>\nYou cannot just spring that on me.\n<END>"
+  },
+  {
+   "jp": "え。\n\n\n<PAUSE>\n<$80><$10>がー？　キミにー？？\n\nったく、モー<$80><$26>◆<$80><$20>\n<CLEAR>\n必要なモノくらい、自分で買えないワケ？\n\n\n<PAUSE>\n<$80><$14>でいーい？\n\n…って、\n<DPAUSE>\nモンクは言わせないわよっ！\n<CLEAR>\nんじゃねー、ビンボーさん<$80><$26>◆<$80><$20>\n<END>",
+   "en": "Huh.\n\n\n<PAUSE>\n<$80><$10>? With you??\n\nHonestly<$80><$26>!<$80><$20>\n<CLEAR>\nCan you not buy what you need yourself?\n\n\n<PAUSE>\nWill <$80><$14> do?\n\nAnd,\n<DPAUSE>\nI will not hear complaints!\n<CLEAR>\nSee you, poor boy<$80><$26>!<$80><$20>\n<END>"
+  },
+  {
+   "jp": "え。\n\n\n<PAUSE>\nキミ、他人にモノたかるクセさー。\n\n直したほーがいーよ！\n<CLEAR>\nったく。\n\nこのビンボーオトコは…\n<END>",
+   "en": "Huh.\n\n\n<PAUSE>\nYou have a habit of begging from\npeople. You should fix that!\n<CLEAR>\nHonestly. What a poor man...\n<END>"
+  },
+  {
+   "jp": "<$80><$10>もさー。\n\nキミに話があんの。\n\n\n<PAUSE>\nちょーどいーわ。\n<END>",
+   "en": "<$80><$10> also has something to say to you.\n\n\n<PAUSE>\nPerfect timing.\n<END>"
+  },
+  {
+   "jp": "ちょーどいーわ。\n\n\n<PAUSE>\nキミに聞きたいコト、あったのよー。\n\n\n<DPAUSE>\nちょっと、いーい？\n<END>",
+   "en": "Perfect timing.\n\n\n<PAUSE>\nI had something to ask you.\n\n\n<DPAUSE>\nCan we talk?\n<END>"
+  },
+  {
+   "jp": "まーた、\n<DPAUSE>\nつまんないコト聞くんでしょ。\n\n\n<PAUSE>\nキミの話ってー、\n\n\n<DPAUSE>\n長いだけでー、つまん\n<DPAUSE>\nなー\n<DPAUSE>\nい\n<DPAUSE>\nのよー！\n<END>",
+   "en": "Again, \n<DPAUSE>\n another dull question?\n\n\n<PAUSE>\n Your stories \n<DPAUSE>\n are long and bor\n<DPAUSE>\ni\n<DPAUSE>\nn\n<DPAUSE>\ng!\n<END>\n"
+  },
+  {
+   "jp": "まーた、そんなコト言っちゃってー<$80><$26>◆<$80><$20>\n\n\n<PAUSE>\n<$80><$10>が欲しいんでしょー。\n\n\n<DPAUSE>\nホントはー<$80><$26>◆<$80><$20>\n<CLEAR>\nそーならそーと、早く言えばいーじゃん。\n\n\n<PAUSE>\nま、\n<DPAUSE>\nとーぜん、\n<DPAUSE>\nもらうモンはもらうケドー。\n<END>",
+   "en": "There you go saying that<$80><$26>!<$80><$20>\n\n\n<PAUSE>\nYou want <$80><$10>, right?\n\n\n<DPAUSE>\nDeep down<$80><$26>!<$80><$20>\n<CLEAR>\nThen just say so already.\n\n\n<PAUSE>\nWell,\n<DPAUSE>\nOf course,\n<DPAUSE>\nI will\nstill take payment.\n<END>"
+  },
+  {
+   "jp": "はあぁーーーーーーん？\n\n\n<DPAUSE>\nキミー、ここドコだと思ってるワケー！？\n\n\n<PAUSE>\n異界よ、<$80><$26>\n<DPAUSE>\nイ\n<DPAUSE>\nカ\n<DPAUSE>\nイ<$80><$20>！\n<CLEAR>\nアクマさんの、おうちなのよ、\n<DPAUSE>\nワカルー？\n\n\n<PAUSE>\nヒトんち、勝手にあがりこんどいて、\n\nそりゃないでしょー。\n<END>",
+   "en": "Haaaaah?\n\n\n<DPAUSE>\nWhere do you think you are!?\n\n\n<PAUSE>\nThe Otherworld, <$80><$26>\n<DPAUSE>\nO\n<DPAUSE>\nT\n<DPAUSE>\nH<$80><$20>!\n<CLEAR>\nThis is a demon home,\n<DPAUSE>\nget it?\n\n\n<PAUSE>\nYou barge into someone house,\n\nthen say that?\n<END>"
+  },
+  {
+   "jp": "う。\n\nそーいうコト、言っちゃうワケー？\n\nおんなのコにー？\n<CLEAR>\nまー、ちょっとくらい、いーじゃん！\n\nつきあいなさいよ。\n<END>",
+   "en": "Uh.\n\nYou say that sort of thing?\n\nTo a girl?\n<CLEAR>\nCome on, a little is fine!\n\nKeep me company.\n<END>"
+  },
+  {
+   "jp": "どーしたの？\n\nなんかあったの？\n\n\n<PAUSE>\nサマナーが、こんなトコで。\n<END>",
+   "en": "What happened?\n\nDid something happen?\n\n\n<PAUSE>\nA Summoner in a place like this.\n<END>"
+  },
+  {
+   "jp": "いったい、ナニしてるワケー？\n<END>",
+   "en": "What are you doing here?\n<END>"
+  },
+  {
+   "jp": "ＭＡＰ作り\n<END>",
+   "en": "Making a map\n<END>"
+  },
+  {
+   "jp": "仲魔探し\n<END>",
+   "en": "Finding allies\n<END>"
+  },
+  {
+   "jp": "鍛練\n<END>",
+   "en": "Training\n<END>"
+  },
+  {
+   "jp": "悪魔退治\n<END>",
+   "en": "Demon hunting\n<END>"
+  },
+  {
+   "jp": "ブラブラしてるだけ\n<END>",
+   "en": "Hmph.\n<END>"
+  },
+  {
+   "jp": "え。\n\nマジー？\n\nここの地図、作ってんのー？\n<CLEAR>\n手伝ったげよっかなー…\n<END>",
+   "en": "Huh.\n\nSeriously?\n\nYou are mapping this place?\n<CLEAR>\nMaybe I will help...\n<END>"
+  },
+  {
+   "jp": "え。\n\nマジー？\n<CLEAR>\nここの地図なんか作って、どーすんの？\n\n売れないわよ、そんなの。\n<CLEAR>\nあ、そーそー。\n\n\n<PAUSE>\n話、かわるケドさー。\n<END>",
+   "en": "Huh.\n\nSeriously?\n<CLEAR>\nWhy make a map of this place?\n\nIt will never sell.\n<CLEAR>\nOh, right.\n\n\n<PAUSE>\nChanging the subject.\n<END>"
+  },
+  {
+   "jp": "まー<$80><$26>◆<$80><$20>\n\nそれって…\n\n\n<PAUSE>\n<$80><$10>が欲しいってコトー？\n<CLEAR>\nんー…\n\n\n<PAUSE>\nいーわよ<$80><$26>◆<$80><$20>　ユルしちゃう<$80><$26>◆<$80><$20>\n<END>",
+   "en": "Cut it out!\n\nDoes that mean...\n\n\n<PAUSE>\nyou want <$80><$10>?\n<CLEAR>\nHmm...\n\n\n<PAUSE>\nFine<$80><$26>!<$80><$20> I forgive you<$80><$26>!<$80><$20>\n<END>"
+  },
+  {
+   "jp": "ま<$80><$26>◆<$80><$20>\n\nそれって…\n\n\n<PAUSE>\n<$80><$10>が欲しいってコトー？\n<CLEAR>\nんー…\n\n\n<PAUSE>\nそれはそれでー、カンガエとくとしてー。\n<END>",
+   "en": "Cut it out!\n\nDoes that mean...\n\n\n<PAUSE>\nyou want <$80><$10>?\n<CLEAR>\nHmm...\n\n\n<PAUSE>\nI will think about that.\n<END>"
+  },
+  {
+   "jp": "へー。\n\nイマドキ、感心じゃん。\n<CLEAR>\n手伝ったげよっか？\n<END>",
+   "en": "Really.\n\nThat is admirable these days.\n<CLEAR>\nWant me to help?\n<END>"
+  },
+  {
+   "jp": "へー。\n\nそりゃー、タイヘンだー。\n\n\n<PAUSE>\nで…\n<CLEAR>\n<$80><$26>タンレン<$80><$20>て、\n<DPAUSE>\nだれ？\n\n\n<PAUSE>\nチューゴクの、エラいおぼーさん？\n<CLEAR>\nま、いいやー。\n<END>",
+   "en": "Really.\n\nThat sounds rough.\n\n\n<PAUSE>\nSo...\n<CLEAR>\nThis <$80><$26>training<$80><$20>,\n<DPAUSE>\nwho is that?\n\n\n<PAUSE>\nSome great Chinese monk?\n<CLEAR>\nWell, whatever.\n<END>"
+  },
+  {
+   "jp": "げ。\n\n\n<PAUSE>\nその<$80><$26>モミアゲ<$80><$20>で、そーいうコト言われると…\n\n\n<DPAUSE>\nなーんか、セットクリョクあるなー。\n<END>",
+   "en": "Ugh.\n\n\n<PAUSE>\nWhen those <$80><$26>sideburns<$80><$20> say that...\n\n\n<DPAUSE>\nit sounds weirdly convincing.\n<END>"
+  },
+  {
+   "jp": "げ。\n\n\n<PAUSE>\nその<$80><$26>モミアゲ<$80><$20>といい、白いスーツといい…\n\n\n<DPAUSE>\nヤバいヒトかなー、なんて思ったケドー。\n<CLEAR>\nヤッパ、<$80><$26>せなかに絵がある系<$80><$20>なんだー。\n<END>",
+   "en": "Ugh.\n\n\n<PAUSE>\n<$80><$26><$80><$20>\n\n\n<DPAUSE>\nHmph.\n<CLEAR>\n<$80><$26><$80><$20>\n<END>"
+  },
+  {
+   "jp": "そーゆートシゴロだもんねー。\n\nわかるわー。\n<CLEAR>\nねー。\n<END>",
+   "en": "You are at that age.\n\nI get it.\n<CLEAR>\nHey.\n<END>"
+  },
+  {
+   "jp": "キミも、年金はらうトシゴロなんだしー。\n\nチョットはオチツキなさいよー！\n<CLEAR>\nいーい！？\n\n\n<PAUSE>\n今度またブラブラしてたら、\n\nショーチしないわよ！\n<END>",
+   "en": "You are old enough to pay pension\ndues. Calm down a little!\n<CLEAR>\nGot it!?\n\n\n<PAUSE>\nIf I catch you wandering again, I will\nnot forgive you!\n<END>"
+  },
+  {
+   "jp": "アクマに話しかけるなんて、\n\nイカレたニンゲンだわね。\n<END>",
+   "en": "Talking to demons\n\nmakes you one crazy human.\n<END>"
+  },
+  {
+   "jp": "\n<DPAUSE>\nなんか用なんでしょー？\n<END>",
+   "en": "\n<DPAUSE>\nYou want something, right?\n<END>"
+  },
+  {
+   "jp": "仲魔になれ\n<END>",
+   "en": "Join me\n<END>"
+  },
+  {
+   "jp": "なんかくれ\n<END>",
+   "en": "Give me something\n<END>"
+  },
+  {
+   "jp": "話がある\n<END>",
+   "en": "Let us talk\n<END>"
+  },
+  {
+   "jp": "去れ\n<END>",
+   "en": "Leave\n<END>"
+  },
+  {
+   "jp": "マジー？\n\nナカマー？？\n\n\n<PAUSE>\n話しかけるだけでもヘンなのに…\n<CLEAR>\nキミー、いちど医者行ったほーがいーわよ。\n<CLEAR>\nま、タイクツしてたトコだしー。\n\n話だけは、聞いたげるわ。\n<END>",
+   "en": "Seriously?\n\nally-??\n\n\n<PAUSE>\nHmph.\n<CLEAR>\nHmph.\n<CLEAR>\nHmph.\n\nHmph.\n<END>"
+  },
+  {
+   "jp": "どーしてこの<$80><$10>が、\n\nキミの言ーなりになんなきゃ、\n\nいけないワケー？\n<CLEAR>\nナットク、いかないなー。\n<END>",
+   "en": "<$80><$10>.\n\nHmph.\n\nWhat is that?\n<CLEAR>\nHmph.\n<END>"
+  },
+  {
+   "jp": "え。\n\n\n<PAUSE>\n<$80><$10>が？　キミにー！？\n\n\n<PAUSE>\nったく、モー！\n<CLEAR>\nほらっ、<$80><$14>。\n\nあんまし、たかっちゃダメよー。\n\n\n<PAUSE>\nクセになるから<$80><$26>◆<$80><$20>\n<END>",
+   "en": "Huh.\n\n\n<PAUSE>\n<$80><$10>.\n\n\n<PAUSE>\nCut it out!\n<CLEAR>\n<$80><$14>.\n\nHmph.\n\n\n<PAUSE>\nCut it out!\n<END>"
+  },
+  {
+   "jp": "え。\n\nちょっと待ってよ！\n\n\n<PAUSE>\nなんで、ミツがなきゃなんないワケー？\n<CLEAR>\nま、いーわ。\n\nキミ、おもしろそーだしー。\n<END>",
+   "en": "Huh.\n\nCut it out!\n\n\n<PAUSE>\nWhat is that?\n<CLEAR>\nHmph.\n\nHmph.\n<END>"
+  },
+  {
+   "jp": "それよかさー。\n\n\n<PAUSE>\n<$80><$10>の話、聞いてよー。\n<END>",
+   "en": "Hmph.\n\n\n<PAUSE>\n<$80><$10>.\n<END>"
+  },
+  {
+   "jp": "ハナシー！？\n\n\n<PAUSE>\nあんまし、なれなれしくしないでー！！\n\n見えすいてんのよー、コンタンは！\n<CLEAR>\nま、いーわ。\n<END>",
+   "en": "What is that?\n\n\n<PAUSE>\nCut it out!\n\nCut it out!\n<CLEAR>\nHmph.\n<END>"
+  },
+  {
+   "jp": "タイド、でかいわねー！\n\nあんまし、なれなれしくしないでよ！！\n<END>",
+   "en": "Cut it out!\n\nCut it out!\n<END>"
+  },
+  {
+   "jp": "？\n\n\n<PAUSE>\nキミー、マジでイカレてんじゃないのー！？\n<CLEAR>\n話しかけたと思ったら、今度は\n\n「去れ」！？\n\n\n<PAUSE>\nいーわよ、サルわよ！！\n<END>",
+   "en": "?\n\n\n<PAUSE>\nWhat is that?\n<CLEAR>\nHmph.\n\nWhat is that?\n\n\n<PAUSE>\nCut it out!\n<END>"
+  },
+  {
+   "jp": "？\n\n\n<PAUSE>\nキミー、マジでイカレてんじゃないのー！？\n<CLEAR>\n話しかけたと思ったら、今度は\n\n「去れ」！？\n\n\n<PAUSE>\nナニサマなのよ！！\n<END>",
+   "en": "?\n\n\n<PAUSE>\nWhat is that?\n<CLEAR>\nHmph.\n\nWhat is that?\n\n\n<PAUSE>\nCut it out!\n<END>"
+  },
+  {
+   "jp": "イソガシそーねー。\n<END>",
+   "en": "Hmph.\n<END>"
+  },
+  {
+   "jp": "いったい、ナニやってるワケ？\n<END>",
+   "en": "What is that?\n<END>"
+  },
+  {
+   "jp": "ＭＡＰ作り\n<END>",
+   "en": "Making a map\n<END>"
+  },
+  {
+   "jp": "仲魔探し\n<END>",
+   "en": "Finding allies\n<END>"
+  },
+  {
+   "jp": "鍛練\n<END>",
+   "en": "Training\n<END>"
+  },
+  {
+   "jp": "悪魔退治\n<END>",
+   "en": "Demon hunting\n<END>"
+  },
+  {
+   "jp": "ブラブラしてるだけ\n<END>",
+   "en": "Hmph.\n<END>"
+  },
+  {
+   "jp": "へー。\n\n楽しそーじゃん。\n<CLEAR>\n<$80><$10>、ヒマしてんの。\n\n\n<PAUSE>\nキミしだいだけどー、\n\n手伝ったげてもいーのよ。\n<END>",
+   "en": "Really.\n\nHmph.\n<CLEAR>\n<$80><$10>.\n\n\n<PAUSE>\nHmph.\n\nHmph.\n<END>"
+  },
+  {
+   "jp": "へー。\n\n地図作って、どーすんのよー。\n<CLEAR>\nまー、いっけどねー。\n\nそーゆーの、キョーミないしー。\n<CLEAR>\nねー。\n<END>",
+   "en": "Really.\n\nHmph.\n<CLEAR>\nHmph.\n\nHmph.\n<CLEAR>\nHey.\n<END>"
+  },
+  {
+   "jp": "え。\n\nそれって…\n\n\n<PAUSE>\n<$80><$10>が欲しいってコト？\n<CLEAR>\nもーちょっと、キミのこと、\n\n知りたいんだケドー。\n<END>",
+   "en": "Huh.\n\nDoes that mean...\n\n\n<PAUSE>\n<$80><$10>.\n<CLEAR>\nHmph.\n\nHmph.\n<END>"
+  },
+  {
+   "jp": "へー。\n\nそいつは、タイヘンだー。\n\n\n<DPAUSE>\nいいコが見っかると、いーねー。\n<CLEAR>\nんじゃ、<$80><$10>はこれで。\n\n\n<PAUSE>\nこれからカレシとランデブーだからー。\n<END>",
+   "en": "Really.\n\nHmph.\n\n\n<DPAUSE>\nHmph.\n<CLEAR>\n<$80><$10>.\n\n\n<PAUSE>\nHmph.\n<END>"
+  },
+  {
+   "jp": "え。\n\nここでキタエてるってーことはー…\n\n\n<PAUSE>\nアクマ、\n<DPAUSE>\n殺しまくりー\n<DPAUSE>\nってワケー！？\n<CLEAR>\nムカつくー！\n\n\n<PAUSE>\nサイテー！！\n<END>",
+   "en": "Huh.\n\nHmph.\n\n\n<PAUSE>\ndemon,\n<DPAUSE>\nHmph.\n<DPAUSE>\nWhat is that?\n<CLEAR>\nticks me off-!\n\n\n<PAUSE>\nCut it out!\n<END>"
+  },
+  {
+   "jp": "タンメン？\n<CLEAR>\nこないだ、\n\n「<$80><$26>いちごタンメ〜ン<$80><$20>□」\n\nって、大さわぎしてる子がいたケド……\n<CLEAR>\nさては。\n\n\n<DPAUSE>\nキミでしょ、コドモにヘンなモノ教えたの！\n<CLEAR>\nそんなモノ食べて、\n\n\n<PAUSE>\nクセになったらどーすんのよ！\n<END>",
+   "en": "What is that?\n<CLEAR>\nHmph.\n\nCut it out!\n\nHmph.\n<CLEAR>\nHmph.\n\n\n<DPAUSE>\nCut it out!\n<CLEAR>\nHmph.\n\n\n<PAUSE>\nCut it out!\n<END>"
+  },
+  {
+   "jp": "へー。\n\n\n<PAUSE>\nキミに殺されちゃう、\n\nオマヌなアクマが、いるワケー？\n<CLEAR>\nキャハハハハ。\n\nカオ見てみたーい！\n<END>",
+   "en": "Really.\n\n\n<PAUSE>\nHmph.\n\nWhat is that?\n<CLEAR>\nAhahaha.\n\nCut it out!\n<END>"
+  },
+  {
+   "jp": "げ。\n\n\n<PAUSE>\nア・アンタ、\n<DPAUSE>\nウワサの\n<DPAUSE>\n<$80><$25>デビルバスター<$80><$20>！？\n\n\n<PAUSE>\nマジー！？\n<CLEAR>\n<$80><$25>デビルバスターバスターズ<$80><$20>に、\n\n言ーつけてやるー！！\n<END>",
+   "en": "Ugh.\n\n\n<PAUSE>\nHmph.\n<DPAUSE>\nHmph.\n<DPAUSE>\nWhat is that?\n\n\n<PAUSE>\nserious-!?\n<CLEAR>\n<$80><$25><$80><$20>\n\nCut it out!\n<END>"
+  },
+  {
+   "jp": "いートシこいてー…\n\n\n<PAUSE>\nオヤが見たら、泣くかもよー\n<END>",
+   "en": "Hmph.\n\n\n<PAUSE>\nHmph.\n<END>"
+  },
+  {
+   "jp": "いートシこいてー…\n\n\n<PAUSE>\nそろそろヨメサンもらって、\n\nおちついたらー？\n<END>",
+   "en": "Hmph.\n\n\n<PAUSE>\nHmph.\n\nWhat is that?\n<END>"
+  },
+  {
+   "jp": "なによー。\n\n今、いそがしーんだからー！\n\n\n<PAUSE>\n用あんならさー、早くすませてよねー。\n<END>",
+   "en": "What?\n\nCut it out!\n\n\n<PAUSE>\nHmph.\n<END>"
+  },
+  {
+   "jp": "なーに！？\n<END>",
+   "en": "What!?\n<END>"
+  },
+  {
+   "jp": "仲魔になれ\n<END>",
+   "en": "Join me\n<END>"
+  },
+  {
+   "jp": "なんかくれ\n<END>",
+   "en": "Give me something\n<END>"
+  },
+  {
+   "jp": "話がある\n<END>",
+   "en": "Let us talk\n<END>"
+  },
+  {
+   "jp": "去れ\n<END>",
+   "en": "Leave\n<END>"
+  },
+  {
+   "jp": "な？\n\nナカマ？　\n<PAUSE>\n<$80><$10>がー？\n<CLEAR>\nんー…\n\n欲しいモノ、あるんだけどなー。\n<END>",
+   "en": "What is that?\n\nally?\n<PAUSE>\n<$80><$10>.\n<CLEAR>\nHmm...\n\nHmph.\n<END>"
+  },
+  {
+   "jp": "は？\n\n\n<PAUSE>\nごめーん、\n<PAUSE>\n聞こえなかったわー。\n<CLEAR>\nあ、そーそー。\n\n\n<PAUSE>\nぜんぜん話かわるけどさー。\n<END>",
+   "en": "Huh?\n\n\n<PAUSE>\nHmph.\n<PAUSE>\nHmph.\n<CLEAR>\nOh, right.\n\n\n<PAUSE>\nHmph.\n<END>"
+  },
+  {
+   "jp": "は？\n\n\n<PAUSE>\nごめーん、\n<PAUSE>\n聞こえなかったわー。\n<CLEAR>\nあ、そーそー。\n\n\n<PAUSE>\nぜんぜん話かわるけどさー。\n<END>",
+   "en": "Huh?\n\n\n<PAUSE>\nHmph.\n<PAUSE>\nHmph.\n<CLEAR>\nOh, right.\n\n\n<PAUSE>\nHmph.\n<END>"
+  },
+  {
+   "jp": "は？\n\n\n<DPAUSE>\n却下よ、\n<DPAUSE>\nキ\n<DPAUSE>\nャ\n<DPAUSE>\nッ\n<DPAUSE>\nカ\n<DPAUSE>\n！\n<CLEAR>\nアンタになんて、\n\nビタイチモン、くれてやんなーい！\n<CLEAR>\nところで…\n<PAUSE>\nビタ・イチモンって、だれなの？\n\n\n<DPAUSE>\nま、いーか。そんなこと。\n<END>",
+   "en": "Huh?\n\n\n<DPAUSE>\nHmph.\n<DPAUSE>\nR\n<DPAUSE>\nE\n<DPAUSE>\nJ\n<DPAUSE>\nT\n<DPAUSE>\n!\n<CLEAR>\nHmph.\n\nCut it out!\n<CLEAR>\nHmph.\n<PAUSE>\nWhat is that?\n\n\n<DPAUSE>\nHmph.\n<END>"
+  },
+  {
+   "jp": "別に、いーけどー。\n<END>",
+   "en": "Hmph.\n<END>"
+  },
+  {
+   "jp": "すればー。\n\n\n<PAUSE>\nひとりでー。\n\n\n<PAUSE>\nあー、なんかおもしろいコト、ないワケー？\n<END>",
+   "en": "Hmph.\n\n\n<PAUSE>\nHmph.\n\n\n<PAUSE>\nWhat is that?\n<END>"
+  },
+  {
+   "jp": "るっさいわねー！\n\n\n<PAUSE>\nそんなふーに言わなくたって、\n\nいーじゃん！！\n<END>",
+   "en": "Cut it out!\n\n\n<PAUSE>\nHmph.\n\nCut it out!\n<END>"
+  },
+  {
+   "jp": "なんかー…\n\n\n<PAUSE>\nアンタのカオ見てると、\n\nリフジンにムカついてきたわー…\n<CLEAR>\n…\n<DPAUSE>\n…\n<DPAUSE>\nリ\n<DPAUSE>\nフジン…？\n\n\n<PAUSE>\nだれの奥さんだろ…\n\n\n<PAUSE>\nま、いーか。\n<END>",
+   "en": "Hmph.\n\n\n<PAUSE>\nHmph.\n\nHmph.\n<CLEAR>\n...\n<DPAUSE>\n...\n<DPAUSE>\nU\n<DPAUSE>\ndiculous...?\n\n\n<PAUSE>\nHmph.\n\n\n<PAUSE>\nHmph.\n<END>"
+  },
+  {
+   "jp": "ここは、キミみたいな\n\nボクチャンがいる場所とチガウのよー。\n<END>",
+   "en": "Hmph.\n\nHmph.\n<END>"
+  },
+  {
+   "jp": "こんなアブないトコで、ナニしてるワケー？\n<END>",
+   "en": "What is that?\n<END>"
+  },
+  {
+   "jp": "ＭＡＰ作り\n<END>",
+   "en": "Making a map\n<END>"
+  },
+  {
+   "jp": "仲魔探し\n<END>",
+   "en": "Finding allies\n<END>"
+  },
+  {
+   "jp": "鍛練\n<END>",
+   "en": "Training\n<END>"
+  },
+  {
+   "jp": "悪魔退治\n<END>",
+   "en": "Demon hunting\n<END>"
+  },
+  {
+   "jp": "ブラブラしてるだけ\n<END>",
+   "en": "Hmph.\n<END>"
+  },
+  {
+   "jp": "あー。\n\nヤッパ、まだオコチャマなのねー。\n<CLEAR>\nいーでちゅかー。\n\n\n<PAUSE>\nここは\n<DPAUSE>\nコワい\n<DPAUSE>\nコワい\n<DPAUSE>\nでちゅよー。\n\n\n<DPAUSE>\nキャハハハハ。\n<END>",
+   "en": "Ahh.\n\nHmph.\n<CLEAR>\nHmph.\n\n\n<PAUSE>\nHmph.\n<DPAUSE>\nHmph.\n<DPAUSE>\nHmph.\n<DPAUSE>\nHmph.\n\n\n<DPAUSE>\nAhahaha.\n<END>"
+  },
+  {
+   "jp": "じゃ、\n\nいーコト、教えてアゲよっかー！\n<CLEAR>\n北向いてー、\n<DPAUSE>\nおハシ持つ手の方がー、\n\n\n<DPAUSE>\n…\n<DPAUSE>\n…\n<DPAUSE>\nあれ！？\n\n\n<PAUSE>\n右\n<DPAUSE>\n…\n<DPAUSE>\nだっけ\n<DPAUSE>\n？\n<CLEAR>\nあーーーー！\n\nもーーーー！\n\n\n<PAUSE>\nムカつくーー！！\n<END>",
+   "en": "Then, Cut it out!\n<CLEAR>\nHmph.\n<DPAUSE>\nHmph.\n\n\n<DPAUSE>\n...\n<DPAUSE>\n...\n<DPAUSE>\nWhat is that?\n\n\n<PAUSE>\nright\n<DPAUSE>\n...\n<DPAUSE>\nwas it?\n<DPAUSE>\n?\n<CLEAR>\nCut it out!\n\nCut it out!\n\n\n<PAUSE>\nticks me off--!!\n<END>"
+  },
+  {
+   "jp": "んー…\n\n見たカンジ、あんましオカネ、\n\n持ってそーもないしなー…\n<CLEAR>\nカオもコワいしー。\n<CLEAR>\nねー。\n\nぜんぜん、話かわるケドさー。\n<END>",
+   "en": "Hmm...\n\nHmph.\n\nHmph.\n<CLEAR>\nHmph.\n<CLEAR>\nHey.\n\nHmph.\n<END>"
+  },
+  {
+   "jp": "へー。\n\nそれって、けっこームズかしくないー？\n\n\n<PAUSE>\nいーコト、教えてアゲよっかー。\n<CLEAR>\nいーい、アセっちゃダメなのよー。\n\n１回でナカマになってくれる、\n\nなんて思ったら、オーマチガーイ！\n<CLEAR>\n話してるうちに、\n\nだんだん親しくなってけば、いーのよ。\n\nワカッター？\n<END>",
+   "en": "Really.\n\nWhat is that?\n\n\n<PAUSE>\nHmph.\n<CLEAR>\nHmph.\n\nHmph.\n\nCut it out!\n<CLEAR>\nHmph.\n\nHmph.\n\nWhat is that?\n<END>"
+  },
+  {
+   "jp": "へー。\n\nイマドキ、感心じゃん。\n<END>",
+   "en": "Really.\n\nThat is admirable these days.\n<END>"
+  },
+  {
+   "jp": "え。\n\nここでキタエてるってーことはー…\n\n\n<PAUSE>\nアクマ、殺しまくりってワケー！？\n<CLEAR>\nアンタ、\n<DPAUSE>\nサイテー！！\n<END>",
+   "en": "Huh.\n\nHmph.\n\n\n<PAUSE>\nWhat is that?\n<CLEAR>\nyou,\n<DPAUSE>\nCut it out!\n<END>"
+  },
+  {
+   "jp": "へー、そー。\n\n\n<PAUSE>\nキミに殺されちゃうほど、\n\n<$80><$10>は、アマくないワヨー！！\n<END>",
+   "en": "Hmph.\n\n\n<PAUSE>\nHmph.\n\n<$80><$10>.\n<END>"
+  },
+  {
+   "jp": "へー、そー。\n\n\n<PAUSE>\nキミに殺されちゃうほど、\n\n<$80><$10>は、アマくないワヨー！！\n<END>",
+   "en": "Hmph.\n\n\n<PAUSE>\nHmph.\n\n<$80><$10>.\n<END>"
+  },
+  {
+   "jp": "ウソつきー！！\n<END>",
+   "en": "Liar!!\n<END>"
+  },
+  {
+   "jp": "ウソつきー！\n\n\n<PAUSE>\n好きで異界なんかウロつかないワヨ、\n\nニンゲンはー！！\n<CLEAR>\n<$80><$10>を、\n\n殺しに来たんでしょー！？\n<END>",
+   "en": "Cut it out!\n\n\n<PAUSE>\nHmph.\n\nCut it out!\n<CLEAR>\n<$80><$10>.\n\nWhat is that?\n<END>"
+  },
+  {
+   "jp": "気が合いそーじゃん、アタシたち！\n<END>",
+   "en": "Cut it out!\n<END>"
+  },
+  {
+   "jp": "もしかして…\n<END>",
+   "en": "Hmph.\n<END>"
+  },
+  {
+   "jp": "愛しあってる\n<END>",
+   "en": "We love each other\n<END>"
+  },
+  {
+   "jp": "嫌いあってる\n<END>",
+   "en": "We hate each other\n<END>"
+  },
+  {
+   "jp": "ま<$80><$26>◆<$80><$20>\n\n豪速球なヒト<$80><$26>◆<$80><$20>\n<END>",
+   "en": "Cut it out!\n\nCut it out!\n<END>"
+  },
+  {
+   "jp": "ま<$80><$26>◆<$80><$20>\n\n豪速球なヒト<$80><$26>◆<$80><$20>\n<END>",
+   "en": "Cut it out!\n\nCut it out!\n<END>"
+  },
+  {
+   "jp": "サイテー\n<DPAUSE>\n…\n<DPAUSE>\n…\n<END>",
+   "en": "Hmph.\n<DPAUSE>\n...\n<DPAUSE>\n...\n<END>"
+  },
+  {
+   "jp": "ヒドイ…\n\n\n<DPAUSE>\nキミのこと、\n<DPAUSE>\n好きだったのに…\n\n\n<PAUSE>\n刺してやる…\n<END>",
+   "en": "Hmph.\n\n\n<DPAUSE>\nHmph.\n<DPAUSE>\nHmph.\n\n\n<PAUSE>\nHmph.\n<END>"
+  },
+  {
+   "jp": "アクマのこと、どー思ってるー？\n<END>",
+   "en": "What is that?\n<END>"
+  },
+  {
+   "jp": "やっぱ、\n<DPAUSE>\nキラ\n<DPAUSE>\n…\n<DPAUSE>\nイ？\n<END>",
+   "en": "Hmph.\n<DPAUSE>\nHmph.\n<DPAUSE>\n...\n<DPAUSE>\nWhat is that?\n<END>"
+  },
+  {
+   "jp": "そんなことはない\n<END>",
+   "en": "Not really\n<END>"
+  },
+  {
+   "jp": "嫌い\n<END>",
+   "en": "I hate them\n<END>"
+  },
+  {
+   "jp": "よかった…\n\n\n<PAUSE>\nちょっと、アンシン。\n<END>",
+   "en": "Hmph.\n\n\n<PAUSE>\nHmph.\n<END>"
+  },
+  {
+   "jp": "ウソつきー！\n\n\n<PAUSE>\nじゃーどーして、\n\n武器持ってウロついてんのよー！！\n<END>",
+   "en": "Cut it out!\n\n\n<PAUSE>\nHmph.\n\nCut it out!\n<END>"
+  },
+  {
+   "jp": "あ。\n\nハッキリ言ってくれるじゃん！\n<CLEAR>\nスパッてモノが言えるヒトって、\n\n最近いないしー。\n\n\n<DPAUSE>\nキモチいーわー！\n<CLEAR>\n<$80><$14>\n<DPAUSE>\nア\n<DPAUSE>\nゲ\n<DPAUSE>\nル\n<DPAUSE>\n<$80><$26>◆<$80><$20>\n\n<$80><$10>のキモチよ<$80><$26>◆<$80><$20>\n<END>",
+   "en": "Ah.\n\nCut it out!\n<CLEAR>\nHmph.\n\nHmph.\n\n\n<DPAUSE>\nCut it out!\n<CLEAR>\n<$80><$14>\n<DPAUSE>\nG\n<DPAUSE>\nI\n<DPAUSE>\nV\n<DPAUSE>\n<$80><$26>!<$80><$20>\n\n<$80><$10>.\n<END>"
+  },
+  {
+   "jp": "あ。\n\nハッキリ言ってくれるじゃん！\n<CLEAR>\nスパッてモノが言えるヒトって、\n\n最近いないしー。\n\n\n<DPAUSE>\nキモチいーわー！\n<END>",
+   "en": "Ah.\n\nCut it out!\n<CLEAR>\nHmph.\n\nHmph.\n\n\n<DPAUSE>\nCut it out!\n<END>"
+  },
+  {
+   "jp": "あ。\n\nハッキリ言ってくれるじゃん！\n<CLEAR>\nキミさー、ここドコだと思ってるワケー！？\n\n\n<PAUSE>\n異界よ、<$80><$26>\n<DPAUSE>\nイ\n<DPAUSE>\nカ\n<DPAUSE>\nイ<$80><$20>！\n<CLEAR>\nアクマさんの、おうちなのよ、\n<DPAUSE>\nワカルー？\n\n\n<PAUSE>\nちょっとは、自分の立場カンガエたらー？\n<END>",
+   "en": "Ah.\n\nCut it out!\n<CLEAR>\nWhat is that?\n\n\n<PAUSE>\nThe Otherworld, <$80><$26>\n<DPAUSE>\nO\n<DPAUSE>\nT\n<DPAUSE>\nH<$80><$20>!\n<CLEAR>\nThis is a demon home,\n<DPAUSE>\nget it?\n\n\n<PAUSE>\nWhat is that?\n<END>"
+  },
+  {
+   "jp": "キミ、デビルサマナーでしょ？\n\n\n<DPAUSE>\nで。\n<END>",
+   "en": "What is that?\n\n\n<DPAUSE>\nHmph.\n<END>"
+  },
+  {
+   "jp": "それって、どーゆーシゴトなワケー？\n<END>",
+   "en": "What is that?\n<END>"
+  },
+  {
+   "jp": "悪魔召喚師\n<END>",
+   "en": "Demon summoner\n<END>"
+  },
+  {
+   "jp": "探偵\n<END>",
+   "en": "Detective\n<END>"
+  },
+  {
+   "jp": "悪魔退治屋\n<END>",
+   "en": "Demon hunter\n<END>"
+  },
+  {
+   "jp": "へー。\n\nなんかー、オモシロそーじゃん。\n\n\n<PAUSE>\n参加してあげても、いーわよ<$80><$26>◆<$80><$20>\n<END>",
+   "en": "Really.\n\nHmph.\n\n\n<PAUSE>\nCut it out!\n<END>"
+  },
+  {
+   "jp": "その\n<DPAUSE>\nまんまじゃーん！\n\n\n<PAUSE>\nだれが、和訳しろなんて言ったのよー！\n\nったく…\n<END>",
+   "en": "Hmph.\n<DPAUSE>\nCut it out!\n\n\n<PAUSE>\nCut it out!\n\nHmph.\n<END>"
+  },
+  {
+   "jp": "コキ使うワケー？　\n<DPAUSE>\nアクマをー？\n\n\n<DPAUSE>\nそんで、いらなくなったら\n<DPAUSE>\nガッタイ…？\n\n\n<PAUSE>\nいー商売してんじゃん。\n<CLEAR>\nアンタと同じ空気吸ってると思うと、\n\nムカついてきたわ！　\n<PAUSE>\nマジで。\n<END>",
+   "en": "What is that?\n<DPAUSE>\nWhat is that?\n\n\n<DPAUSE>\nHmph.\n<DPAUSE>\nfusion...?\n\n\n<PAUSE>\nHmph.\n<CLEAR>\nKnowing I breathe the same air as you\n\nis making me mad!\n<PAUSE>\nHmph.\n<END>"
+  },
+  {
+   "jp": "あ。\n\nわかった。\n\n<$80><$26>ウワキ<$80><$20>のチョーサに来たんでしょー<$80><$26>◆<$80><$20>\n<CLEAR>\nキャー、それってミリョクー！！\n<END>",
+   "en": "Ah.\n\nHmph.\n\nCut it out!\n<CLEAR>\nCut it out!\n<END>"
+  },
+  {
+   "jp": "タンテイ？\n\nんー…\n\nアヤシーなー。\n<CLEAR>\nなんで、探偵が武器持ってるワケー！？\n<END>",
+   "en": "detective?\n\nHmm...\n\nHmph.\n<CLEAR>\nWhat is that?\n<END>"
+  },
+  {
+   "jp": "マジー！？\n\n\n<PAUSE>\n<$80><$14>アゲルからさー。\n\n\n<PAUSE>\n見逃して<$80><$26>◆<$80><$20>　\n<DPAUSE>\nね<$80><$26>◆<$80><$20>　\n<DPAUSE>\nね<$80><$26>◆<$80><$20>\n<CLEAR>\nじゃ、そーゆーことで…\n<END>",
+   "en": "serious-!?\n\n\n<PAUSE>\n<$80><$14>.\n\n\n<PAUSE>\nCut it out!\n<DPAUSE>\nplease<$80><$26>!<$80><$20>\n<DPAUSE>\nplease<$80><$26>!<$80><$20>\n<CLEAR>\nHmph.\n<END>"
+  },
+  {
+   "jp": "ヤれるモンなら、ヤってみなさいよー！！\n<END>",
+   "en": "Cut it out!\n<END>"
+  },
+  {
+   "jp": "キミさー。\n<END>",
+   "en": "Hmph.\n<END>"
+  },
+  {
+   "jp": "アクマ殺しといて、ヘーキなワケー？\n<END>",
+   "en": "What is that?\n<END>"
+  },
+  {
+   "jp": "良心がとがめる\n<END>",
+   "en": "My conscience hurts\n<END>"
+  },
+  {
+   "jp": "平気\n<END>",
+   "en": "I am fine\n<END>"
+  },
+  {
+   "jp": "だったらー、どーして殺すワケー！？\n\n\n<PAUSE>\nま。\n\nキミも、ナヤんでるのよね…\n<END>",
+   "en": "What is that?\n\n\n<PAUSE>\nWell.\n\nHmph.\n<END>"
+  },
+  {
+   "jp": "両親はカンケーないの！！\n\n\n<PAUSE>\nパパやママに聞かないと、\n\nなーんにも決められないワケー？\n<CLEAR>\n最近のオトコは…\n\nったく…\n<END>",
+   "en": "Cut it out!\n\n\n<PAUSE>\nHmph.\n\nWhat is that?\n<CLEAR>\nHmph.\n\nHmph.\n<END>"
+  },
+  {
+   "jp": "アンタと同じ空気吸ってると思うと、\n\n死にたくなってくるわ…\n<DPAUSE>\nマジで。\n<CLEAR>\nま、いーわ。\n<END>",
+   "en": "Knowing I breathe the same air as you\n\nHmph.\n<DPAUSE>\nHmph.\n<CLEAR>\nHmph.\n<END>"
+  },
+  {
+   "jp": "<$80><$10>、最近カンガエてんのよ。\n\nたまにはアカデミックにー、みたいな。\n\n\n<PAUSE>\n核兵器って、あるじゃん。\n<CLEAR>\nあれって…\n\n\n<PAUSE>\n当たったら、痛ソーだよねー。\n<END>",
+   "en": "<$80><$10>.\n\nHmph.\n\n\n<PAUSE>\nHmph.\n<CLEAR>\nHmph.\n\n\n<PAUSE>\nHmph.\n<END>"
+  },
+  {
+   "jp": "キミ、核兵器どー思う？\n<END>",
+   "en": "What is that?\n<END>"
+  },
+  {
+   "jp": "許されない\n<END>",
+   "en": "Unforgivable\n<END>"
+  },
+  {
+   "jp": "持つだけならいい\n<END>",
+   "en": "Owning them is fine\n<END>"
+  },
+  {
+   "jp": "すばらしい\n<END>",
+   "en": "Wonderful\n<END>"
+  },
+  {
+   "jp": "痛そう\n<END>",
+   "en": "Looks painful\n<END>"
+  },
+  {
+   "jp": "気が合うじゃん！\n\n\n<PAUSE>\nキミしだいだけどー、\n\nついてったげても、いーわよ。\n<END>",
+   "en": "Cut it out!\n\n\n<PAUSE>\nHmph.\n\nHmph.\n<END>"
+  },
+  {
+   "jp": "そーよ！\n\nニンゲンって、許されないのよー！\n\n\n<PAUSE>\nいっつも、ジブンカッテでゴーマンで！！\n<CLEAR>\n他のイキモノのこと、\n\nぜーんぜん、カンガエてないんだから！\n<END>",
+   "en": "Cut it out!\n\nCut it out!\n\n\n<PAUSE>\nCut it out!\n<CLEAR>\nHmph.\n\nCut it out!\n<END>"
+  },
+  {
+   "jp": "どーしてー！？\n\n持ってたら、使いたくなっちゃうじゃん！\n\n\n<PAUSE>\nアブナイよ、やっぱ。\n<END>",
+   "en": "What is that?\n\nCut it out!\n\n\n<PAUSE>\nHmph.\n<END>"
+  },
+  {
+   "jp": "どーしてー！？\n\n持ってたら、使いたくなっちゃうじゃん！\n\n\n<PAUSE>\n特に…\n<CLEAR>\nキミなんか、使いそーなカオしてるしー。\n\n\n<PAUSE>\nこんなアブナそーなヤツのナカマなんて…\n\n\n<DPAUSE>\n死んだって、なんないわよー！\n<END>",
+   "en": "What is that?\n\nCut it out!\n\n\n<PAUSE>\nHmph.\n<CLEAR>\nHmph.\n\n\n<PAUSE>\nHmph.\n\n\n<DPAUSE>\nCut it out!\n<END>"
+  },
+  {
+   "jp": "そりゃー…\n\n\n<PAUSE>\nお湯もわかせるだろーしー、\n\n\n<PAUSE>\nそしたらー、\n<DPAUSE>\nラーメンも作れるケドー…\n<CLEAR>\nそんなに、いーモンかなー。\n<END>",
+   "en": "Hmph.\n\n\n<PAUSE>\nHmph.\n\n\n<PAUSE>\nHmph.\n<DPAUSE>\nHmph.\n<CLEAR>\nHmph.\n<END>"
+  },
+  {
+   "jp": "サイテー！\n\n\n<PAUSE>\nキミみたいのがいると、\n\nメーワクなのよー！！\n<END>",
+   "en": "You are the worst!\n\n\n<PAUSE>\nHmph.\n\nCut it out!\n<END>"
+  },
+  {
+   "jp": "でしょでしょー！\n\n\n<PAUSE>\nあんなモン作るニンゲンの、\n\n気がシレないわー！！\n<END>",
+   "en": "Cut it out!\n\n\n<PAUSE>\nHmph.\n\nCut it out!\n<END>"
+  },
+  {
+   "jp": "でしょでしょー！\n\n\n<PAUSE>\nやっぱー、イタイのは、イヤだよねー。\n<END>",
+   "en": "Cut it out!\n\n\n<PAUSE>\nHmph.\n<END>"
+  },
+  {
+   "jp": "もしさー、世界がホロビてさー。\n\n\n<PAUSE>\n<$80><$10>とキミ、\n\n\n<DPAUSE>\n２人だけが残ったとしたら…\n<END>",
+   "en": "Hmph.\n\n\n<PAUSE>\n<$80><$10>.\n\n\n<DPAUSE>\nHmph.\n<END>"
+  },
+  {
+   "jp": "どーするー？\n<END>",
+   "en": "What is that?\n<END>"
+  },
+  {
+   "jp": "愛に生きる\n<END>",
+   "en": "Live for love\n<END>"
+  },
+  {
+   "jp": "戦う\n<END>",
+   "en": "Fight\n<END>"
+  },
+  {
+   "jp": "仲魔にする\n<END>",
+   "en": "Make you my ally\n<END>"
+  },
+  {
+   "jp": "まー<$80><$26>◆<$80><$20>\n\n\n<PAUSE>\n信じて…\n<DPAUSE>\n信じていーのね<$80><$26>◆<$80><$20>\n<END>",
+   "en": "Cut it out!\n\n\n<PAUSE>\nHmph.\n<DPAUSE>\nCut it out!\n<END>"
+  },
+  {
+   "jp": "よくも、シャーシャーと。\n\nだれにでも、そんなコト言ってんでしょー！\n\n\n<PAUSE>\nオンナの敵ー！！\n<END>",
+   "en": "Hmph.\n\nCut it out!\n\n\n<PAUSE>\nCut it out!\n<END>"
+  },
+  {
+   "jp": "う。\n\n\n<PAUSE>\nわかりやすいコタエね。\n<CLEAR>\nいーコンジョーしてるわー。\n<END>",
+   "en": "Uh.\n\n\n<PAUSE>\nHmph.\n<CLEAR>\nHmph.\n<END>"
+  },
+  {
+   "jp": "う。\n\n\n<PAUSE>\nわかりやすいコタエ、どーもありがとー。\n\nよーく、わかったわー。\n<END>",
+   "en": "Uh.\n\n\n<PAUSE>\nHmph.\n\nHmph.\n<END>"
+  },
+  {
+   "jp": "しょせん、アクマとニンゲン\n<DPAUSE>\nってワケー？\n\n\n<PAUSE>\nココロのせまいオトコねー。\n<END>",
+   "en": "Hmph.\n<DPAUSE>\nWhat is that?\n\n\n<PAUSE>\nHmph.\n<END>"
+  },
+  {
+   "jp": "しょせん、アクマとニンゲン\n<DPAUSE>\nってワケー？\n<CLEAR>\nあ、そー。\n\n時間のムダだったみたい。\n\n\n<PAUSE>\nんじゃね！\n<END>",
+   "en": "Hmph.\n<DPAUSE>\nWhat is that?\n<CLEAR>\nHmph.\n\nHmph.\n\n\n<PAUSE>\nCut it out!\n<END>"
+  },
+  {
+   "jp": "キミー、有名人ー？\n<END>",
+   "en": "What is that?\n<END>"
+  },
+  {
+   "jp": "そうだ\n<END>",
+   "en": "Yes\n<END>"
+  },
+  {
+   "jp": "違う\n<END>",
+   "en": "No\n<END>"
+  },
+  {
+   "jp": "マジー！？\n\n\n<PAUSE>\nいっしょについてったらー、\n\n<$80><$10>も有名になれるかなー。\n<CLEAR>\nアタシをナンパしに来たの？\n<END>",
+   "en": "serious-!?\n\n\n<PAUSE>\nHmph.\n\n<$80><$10>.\n<CLEAR>\nWhat is that?\n<END>"
+  },
+  {
+   "jp": "やっぱりー！！\n<CLEAR>\nじゃー、キミが最近ウワサの…\n\n\n<PAUSE>\nアクマ殺しってワケー！？\n<END>",
+   "en": "Cut it out!\n<CLEAR>\nHmph.\n\n\n<PAUSE>\nWhat is that?\n<END>"
+  },
+  {
+   "jp": "なーんだー。\n\nドキドキして、ソンしちゃった。\n<END>",
+   "en": "Hmph.\n\nHmph.\n<END>"
+  },
+  {
+   "jp": "あ、そー。\n\nじゃー、用ナシね。\n<END>",
+   "en": "Hmph.\n\nHmph.\n<END>"
+  },
+  {
+   "jp": "キミ、血液型はー？\n<END>",
+   "en": "What is that?\n<END>"
+  },
+  {
+   "jp": "ＡＢ型\n<END>",
+   "en": "Type AB\n<END>"
+  },
+  {
+   "jp": "Ｏ型\n<END>",
+   "en": "Type O\n<END>"
+  },
+  {
+   "jp": "Ｂ型\n<END>",
+   "en": "Type B\n<END>"
+  },
+  {
+   "jp": "Ａ型\n<END>",
+   "en": "Type A\n<END>"
+  },
+  {
+   "jp": "えー！\n\nウッソー！！\n<CLEAR>\nそれって、<$80><$10>と\n\n相性バッチリじゃーん□\n<CLEAR>\nキミしだいだけどー、\n\nついてったげても、いーのよ。\n<END>",
+   "en": "Cut it out!\n\nCut it out!\n<CLEAR>\n<$80><$10>.\n\nCut it out!\n<CLEAR>\nHmph.\n\nHmph.\n<END>"
+  },
+  {
+   "jp": "えー！\n\nウッソー！！\n<CLEAR>\nじゃー、いくら血ー流してもー、\n\n\n<PAUSE>\n輸血されまくりで、オッケーじゃーん！！\n<END>",
+   "en": "Cut it out!\n\nCut it out!\n<CLEAR>\nHmph.\n\n\n<PAUSE>\nCut it out!\n<END>"
+  },
+  {
+   "jp": "えー！\n\nウッソー！！\n<CLEAR>\nそれって、<$80><$10>と\n\n相性バッチリじゃーん□\n<CLEAR>\nキミしだいだけどー、\n\nついてったげても、いーのよ。\n<END>",
+   "en": "Cut it out!\n\nCut it out!\n<CLEAR>\n<$80><$10>.\n\nCut it out!\n<CLEAR>\nHmph.\n\nHmph.\n<END>"
+  },
+  {
+   "jp": "Ｏ型のオトコって…\n\n\n<PAUSE>\nあんまし、いー思い出ないのよねー。\n<END>",
+   "en": "Hmph.\n\n\n<PAUSE>\nHmph.\n<END>"
+  },
+  {
+   "jp": "えー！\n\nウッソー！！\n<CLEAR>\nそれって、<$80><$10>と\n\n相性バッチリじゃーん□\n<CLEAR>\nキミしだいだけどー、\n\nついてったげても、いーのよ。\n<END>",
+   "en": "Cut it out!\n\nCut it out!\n<CLEAR>\n<$80><$10>.\n\nCut it out!\n<CLEAR>\nHmph.\n\nHmph.\n<END>"
+  },
+  {
+   "jp": "イーカゲンで、アキっぽいオトコって、\n\nサイテー！！\n<CLEAR>\nオンナの敵よー！！\n<END>",
+   "en": "Hmph.\n\nCut it out!\n<CLEAR>\nCut it out!\n<END>"
+  },
+  {
+   "jp": "えー！\n\nウッソー！！\n<CLEAR>\nそれって、<$80><$10>と\n\n相性バッチリじゃーん□\n<CLEAR>\nキミしだいだけどー、\n\nついてったげても、いーのよ。\n<END>",
+   "en": "Cut it out!\n\nCut it out!\n<CLEAR>\n<$80><$10>.\n\nCut it out!\n<CLEAR>\nHmph.\n\nHmph.\n<END>"
+  },
+  {
+   "jp": "シンケーシツなオトコって、\n\n疲れるのよねー。\n<END>",
+   "en": "Hmph.\n\nHmph.\n<END>"
+  },
+  {
+   "jp": "ちょっとさー！\n\n\n<PAUSE>\nその銃、さっきから気になるのよ！！\n<END>",
+   "en": "Cut it out!\n\n\n<PAUSE>\nCut it out!\n<END>"
+  },
+  {
+   "jp": "外してくんなーい？\n<END>",
+   "en": "What is that?\n<END>"
+  },
+  {
+   "jp": "外す\n<END>",
+   "en": "Remove it\n<END>"
+  },
+  {
+   "jp": "外さない\n<END>",
+   "en": "Do not remove it\n<END>"
+  },
+  {
+   "jp": "いーわー。\n\n\n<PAUSE>\nじゃ、本題に入りましょー<$80><$26>◆<$80><$20>\n<END>",
+   "en": "Hmph.\n\n\n<PAUSE>\nCut it out!\n<END>"
+  },
+  {
+   "jp": "いーわー。\n\nいーわよー<$80><$26>◆<$80><$20>\n<END>",
+   "en": "Hmph.\n\nCut it out!\n<END>"
+  },
+  {
+   "jp": "いーわー。\n\nいーわよー<$80><$26>◆<$80><$20>\n<END>",
+   "en": "Hmph.\n\nCut it out!\n<END>"
+  },
+  {
+   "jp": "あ、そー。\n\n\n<PAUSE>\nそーゆータイド、とっちゃうワケー。\n<END>",
+   "en": "Hmph.\n\n\n<PAUSE>\nHmph.\n<END>"
+  },
+  {
+   "jp": "あ、そー。\n\n\n<PAUSE>\n<$80><$10>と話す気、\n\nないってワケー。\n<CLEAR>\nま、いーわ。\n\nじゃ、そーゆーことで。\n<END>",
+   "en": "Hmph.\n\n\n<PAUSE>\n<$80><$10>.\n\nHmph.\n<CLEAR>\nHmph.\n\nHmph.\n<END>"
+  },
+  {
+   "jp": "あ、そー。\n\nそーゆータイド、とっちゃうワケー。\n\n\n<PAUSE>\nかかってきなさいよー！！\n<END>",
+   "en": "Hmph.\n\nHmph.\n\n\n<PAUSE>\nCut it out!\n<END>"
+  },
+  {
+   "jp": "アンタと同じ空気吸ってると思うと、\n\nムカついてきた！！\n\n\n<PAUSE>\nマジでー！\n<END>",
+   "en": "Knowing I breathe the same air as you\n\nCut it out!\n\n\n<PAUSE>\nCut it out!\n<END>"
+  },
+  {
+   "jp": "帰ってくんなーい？\n<END>",
+   "en": "What is that?\n<END>"
+  },
+  {
+   "jp": "立ち去る\n<END>",
+   "en": "Walk away\n<END>"
+  },
+  {
+   "jp": "無視する\n<END>",
+   "en": "Ignore her\n<END>"
+  },
+  {
+   "jp": "じゃ、そーゆーことで。\n\nおつかれー。\n<END>",
+   "en": "Hmph.\n\nHmph.\n<END>"
+  },
+  {
+   "jp": "もー２度と現われないで！！\n\nマジ、ムカつくから！\n<END>",
+   "en": "Cut it out!\n\nCut it out!\n<END>"
+  },
+  {
+   "jp": "次に生まれる時は、\n\nちゃーんと、モミアゲ切っとくのよー！！\n<END>",
+   "en": "Hmph.\n\nCut it out!\n<END>"
+  },
+  {
+   "jp": "ま、いーわ。\n\n言うだけ言ったら、\n\nちょっとスッキリしたしー。\n<END>",
+   "en": "Hmph.\n\nHmph.\n\nHmph.\n<END>"
+  },
+  {
+   "jp": "そのタイドが、気に喰わないのよー！\n<END>",
+   "en": "Cut it out!\n<END>"
+  },
+  {
+   "jp": "そのタイドが、気に喰わないのよー！\n<END>",
+   "en": "Cut it out!\n<END>"
+  },
+  {
+   "jp": "ねー、聞いてー。\n<CLEAR>\nもしもさー、<$80><$10>がさー。\n\n\n<PAUSE>\nナカマにして<$80><$26>◆<$80><$20>\n\nってオネガイしたら…\n<END>",
+   "en": "Hmph.\n<CLEAR>\n<$80><$10>.\n\n\n<PAUSE>\nCut it out!\n\nHmph.\n<END>"
+  },
+  {
+   "jp": "キミ、どーする？\n<END>",
+   "en": "What is that?\n<END>"
+  },
+  {
+   "jp": "仲魔にする\n<END>",
+   "en": "Make you my ally\n<END>"
+  },
+  {
+   "jp": "お断りだ\n<END>",
+   "en": "No thanks\n<END>"
+  },
+  {
+   "jp": "どうしようかな\n<END>",
+   "en": "Maybe\n<END>"
+  },
+  {
+   "jp": "マジー！？\n\n\n<PAUSE>\nウレシー<$80><$26>◆◆<$80><$20>\n<END>",
+   "en": "serious-!?\n\n\n<PAUSE>\nCut it out!\n<END>"
+  },
+  {
+   "jp": "マジー！？\n\nじゃー、カンガエとくわ<$80><$26>◆<$80><$20>\n\n\n<PAUSE>\nそのうち、\n<DPAUSE>\nね。\n<END>",
+   "en": "serious-!?\n\nCut it out!\n\n\n<PAUSE>\nHmph.\n<DPAUSE>\nHmph.\n<END>"
+  },
+  {
+   "jp": "サイテー！\n\n信じらんなーい！！\n\n\n<PAUSE>\nもっと、言い方ってもんがあるでしょー！？\n<END>",
+   "en": "You are the worst!\n\nCut it out!\n\n\n<PAUSE>\nWhat is that?\n<END>"
+  },
+  {
+   "jp": "サイテー！\n\n信じらんなーい！！\n<CLEAR>\nこの<$80><$10>ちゃんを、\n\nよくもコケにしてくれたわねー！\n\n\n<PAUSE>\nオボエてらっしゃーい！！\n<END>",
+   "en": "You are the worst!\n\nCut it out!\n<CLEAR>\n<$80><$10>.\n\nCut it out!\n\n\n<PAUSE>\nRemember this!!\n<END>"
+  },
+  {
+   "jp": "じらさないで<$80><$26>◆<$80><$20>\n\n\n<PAUSE>\nもー<$80><$26>◆<$80><$20>\n<END>",
+   "en": "Cut it out!\n\n\n<PAUSE>\nCut it out!\n<END>"
+  },
+  {
+   "jp": "んー…\n\n\n<PAUSE>\nじゃー、よくカンガエといてねー<$80><$26>◆<$80><$20>\n<CLEAR>\nサヨナラー。\n<END>",
+   "en": "Hmm...\n\n\n<PAUSE>\nCut it out!\n<CLEAR>\ngoodbye-.\n<END>"
+  },
+  {
+   "jp": "ねー。\n<END>",
+   "en": "Hey.\n<END>"
+  },
+  {
+   "jp": "<$80><$10>のコト、好き？\n<END>",
+   "en": "Do you like <$80><$10>?\n<END>"
+  },
+  {
+   "jp": "好き\n<END>",
+   "en": "I like you\n<END>"
+  },
+  {
+   "jp": "きらい\n<END>",
+   "en": "I hate you\n<END>"
+  },
+  {
+   "jp": "どうでもいい\n<END>",
+   "en": "I do not care\n<END>"
+  },
+  {
+   "jp": "マジー！？\n\nうれしー<$80><$26>◆<$80><$20>\n<END>",
+   "en": "serious-!?\n\nCut it out!\n<END>"
+  },
+  {
+   "jp": "マジー！？\n\nうれしー<$80><$26>◆<$80><$20>\n<END>",
+   "en": "serious-!?\n\nCut it out!\n<END>"
+  },
+  {
+   "jp": "サイテー！\n\n信じらんなーい！！\n<CLEAR>\nそーゆー時って、ウソでもいーから、\n\n\n<PAUSE>\n<$80><$26>スキ◆<$80><$20>　\n<DPAUSE>\nって言っとくもんよ！\n<CLEAR>\nムカつくー！\n\n<$80><$10>、帰るー！！\n<END>",
+   "en": "You are the worst!\n\nCut it out!\n<CLEAR>\nHmph.\n\n\n<PAUSE>\nCut it out!\n<DPAUSE>\nCut it out!\n<CLEAR>\nticks me off-!\n\n<$80><$10>.\n<END>"
+  },
+  {
+   "jp": "サイテー！\n\n信じらんなーい！！\n<CLEAR>\nそーゆー時って、ウソでもいーから、\n\n\n<PAUSE>\n<$80><$26>スキ◆<$80><$20>　\n<DPAUSE>\nって言って欲しいモンなのよ！\n<CLEAR>\nもー、なんにもワカっちゃいない…\n<END>",
+   "en": "You are the worst!\n\nCut it out!\n<CLEAR>\nHmph.\n\n\n<PAUSE>\nCut it out!\n<DPAUSE>\nCut it out!\n<CLEAR>\nHmph.\n<END>"
+  },
+  {
+   "jp": "そーゆータイド、とるワケー？\n\n<$80><$10>に、きらわれたいのー！？\n<END>",
+   "en": "What is that?\n\n<$80><$10>.\n<END>"
+  },
+  {
+   "jp": "そーゆータイド、とるワケー？\n\nロクな死に方しないわよ、アンタ！\n<CLEAR>\nオボエてらっしゃい！！\n<END>",
+   "en": "What is that?\n\nCut it out!\n<CLEAR>\nCut it out!\n<END>"
+  },
+  {
+   "jp": "…\n<DPAUSE>\n…\n<DPAUSE>\nねー。\n\n\n<DPAUSE>\nちょっとー。\n<END>",
+   "en": "...\n<DPAUSE>\n...\n<DPAUSE>\nHey.\n\n\n<DPAUSE>\nHmph.\n<END>"
+  },
+  {
+   "jp": "ダマってないで、なんか話してよー。\n<END>",
+   "en": "Hmph.\n<END>"
+  },
+  {
+   "jp": "愛を語る\n<END>",
+   "en": "Talk about love\n<END>"
+  },
+  {
+   "jp": "人生を語る\n<END>",
+   "en": "Talk about life\n<END>"
+  },
+  {
+   "jp": "料理を語る\n<END>",
+   "en": "Talk about cooking\n<END>"
+  },
+  {
+   "jp": "まんだんをする\n<END>",
+   "en": "Tell jokes\n<END>"
+  },
+  {
+   "jp": "政治を語る\n<END>",
+   "en": "Talk politics\n<END>"
+  },
+  {
+   "jp": "あ…\n\n\n<PAUSE>\nえ…<$80><$26>◆<$80><$20>\n\n\n<PAUSE>\nあ、\n<DPAUSE>\nそんな\n<DPAUSE>\n…\n<DPAUSE>\n…\n<DPAUSE>\n<$80><$26>◆<$80><$20>\n<CLEAR>\nそんなコト言ってくれんの、キミだけ<$80><$26>◆<$80><$20>\n\n\n<PAUSE>\nシアワセにしてくれる？\n\n\n<PAUSE>\nしてくれなきゃ、刺しちゃうワヨ<$80><$26>◆<$80><$20>\n<END>",
+   "en": "Hmph.\n\n\n<PAUSE>\nCut it out!\n\n\n<PAUSE>\nAh,\n<DPAUSE>\nHmph.\n<DPAUSE>\n...\n<DPAUSE>\n...\n<DPAUSE>\n<$80><$26>!<$80><$20>\n<CLEAR>\nCut it out!\n\n\n<PAUSE>\nWhat is that?\n\n\n<PAUSE>\nCut it out!\n<END>"
+  },
+  {
+   "jp": "あ…\n\n\n<PAUSE>\nえ…<$80><$26>◆<$80><$20>\n\n\n<PAUSE>\nあ、\n<DPAUSE>\nそんな\n<DPAUSE>\n…\n<DPAUSE>\n…\n<DPAUSE>\n<$80><$26>◆<$80><$20>\n<CLEAR>\nそんなコト言ってくれんの、キミだけよ<$80><$26>◆<$80><$20>\n\n\n<PAUSE>\n<$80><$14>、アゲちゃう<$80><$26>◆<$80><$20>\n<END>",
+   "en": "Hmph.\n\n\n<PAUSE>\nCut it out!\n\n\n<PAUSE>\nAh,\n<DPAUSE>\nHmph.\n<DPAUSE>\n...\n<DPAUSE>\n...\n<DPAUSE>\n<$80><$26>!<$80><$20>\n<CLEAR>\nCut it out!\n\n\n<PAUSE>\n<$80><$14>.\n<END>"
+  },
+  {
+   "jp": "へー。\n\nためになったカモ。\n\n\n<PAUSE>\nキミの話、オモシロイわー□\n<CLEAR>\n<$80><$14>、\n<DPAUSE>\nア\n<DPAUSE>\nゲ\n<DPAUSE>\nル\n<DPAUSE>\n<$80><$26>◆<$80><$20>\n<CLEAR>\nまた、聞かしてねー。\n<END>",
+   "en": "Really.\n\nHmph.\n\n\n<PAUSE>\nCut it out!\n<CLEAR>\n<$80><$14>,\n<DPAUSE>\nG\n<DPAUSE>\nI\n<DPAUSE>\nV\n<DPAUSE>\n<$80><$26>!<$80><$20>\n<CLEAR>\nHmph.\n<END>"
+  },
+  {
+   "jp": "…\n<DPAUSE>\n…\n<DPAUSE>\n…\n<DPAUSE>\nすやすや\n<DPAUSE>\n……\n<DPAUSE>\nぐぅ\n<DPAUSE>\n…\n<END>",
+   "en": "...\n<DPAUSE>\n...\n<DPAUSE>\n...\n<DPAUSE>\nHmph.\n<DPAUSE>\n......\n<DPAUSE>\nHmph.\n<DPAUSE>\n...\n<END>"
+  },
+  {
+   "jp": "へー！\n\n\n<PAUSE>\n<$80><$24>ケータイ固形食料<$80><$20>と<$80><$25>カレー<$80><$20>で、\n\n<$80><$26>まずいナラヅケ<$80><$20>の味ー！？\n<CLEAR>\n今度、ためしてみよー□\n<CLEAR>\nあ、そーそー。\n\n\n<PAUSE>\nぜんぜん話かわるケドー。\n<END>",
+   "en": "Cut it out!\n\n\n<PAUSE>\n<$80><$24><$80><$20><$80><$25><$80><$20>\n\nWhat is that?\n<CLEAR>\nCut it out!\n<CLEAR>\nOh, right.\n\n\n<PAUSE>\nHmph.\n<END>"
+  },
+  {
+   "jp": "うんちくタレるオトコって、\n\n吐き気がすんのよー！！\n<CLEAR>\nぜーん\n<DPAUSE>\nぜん\n<DPAUSE>\nツマンナイ！\n\n\n<PAUSE>\nんじゃね！　サヨナラ！！\n<END>",
+   "en": "Hmph.\n\nCut it out!\n<CLEAR>\nHmph.\n<DPAUSE>\nHmph.\n<DPAUSE>\nCut it out!\n\n\n<PAUSE>\nCut it out!\n<END>"
+  },
+  {
+   "jp": "…\n<DPAUSE>\n…\n<DPAUSE>\nキャハハハハ！！\n\n\n<DPAUSE>\nグーよ、グー。\n\nサイコー□\n<CLEAR>\n<$80><$14>、\n<DPAUSE>\nア\n<DPAUSE>\nゲ\n<DPAUSE>\nル\n<DPAUSE>\n<$80><$26>◆<$80><$20>\n<CLEAR>\nまた聞かしてねー。\n<END>",
+   "en": "...\n<DPAUSE>\n...\n<DPAUSE>\nAhahaha!!\n\n\n<DPAUSE>\nHmph.\n\nCut it out!\n<CLEAR>\n<$80><$14>,\n<DPAUSE>\nG\n<DPAUSE>\nI\n<DPAUSE>\nV\n<DPAUSE>\n<$80><$26>!<$80><$20>\n<CLEAR>\nHmph.\n<END>"
+  },
+  {
+   "jp": "…\n<DPAUSE>\n…\n<DPAUSE>\n死ぬがいーわ！！\n<END>",
+   "en": "...\n<DPAUSE>\n...\n<DPAUSE>\nCut it out!\n<END>"
+  },
+  {
+   "jp": "へー。\n\nわかったよーな、気がするー。\n\n\n<PAUSE>\nなんかー、\n<DPAUSE>\nアタマ良くなったよーなー。\n<CLEAR>\nでも、ケッコー疲れたわー。\n\n帰って、おフロ入って寝よ。\n<END>",
+   "en": "Really.\n\nHmph.\n\n\n<PAUSE>\nHmph.\n<DPAUSE>\nHmph.\n<CLEAR>\nHmph.\n\nHmph.\n<END>"
+  },
+  {
+   "jp": "？？\n\n\n<PAUSE>\nわっかんなーい！！\n<CLEAR>\nどーせー。\n\n<$80><$10>はアタマ悪いしー。\n\n\n<PAUSE>\nムカつくー！！\n<END>",
+   "en": "??\n\n\n<PAUSE>\nCut it out!\n<CLEAR>\nHmph.\n\n<$80><$10>.\n\n\n<PAUSE>\nticks me off-!!\n<END>"
+  },
+  {
+   "jp": "…\n<DPAUSE>\n…\n<DPAUSE>\nねー。\n\n\n<DPAUSE>\n<$80><$10>のためにさー。\n<END>",
+   "en": "...\n<DPAUSE>\n...\n<DPAUSE>\nHey.\n\n\n<DPAUSE>\n<$80><$10>.\n<END>"
+  },
+  {
+   "jp": "なんか歌ってー<$80><$26>◆<$80><$20>\n<END>",
+   "en": "Cut it out!\n<END>"
+  },
+  {
+   "jp": "バラード\n<END>",
+   "en": "Ballad\n<END>"
+  },
+  {
+   "jp": "演歌\n<END>",
+   "en": "Enka\n<END>"
+  },
+  {
+   "jp": "和歌\n<END>",
+   "en": "Waka poem\n<END>"
+  },
+  {
+   "jp": "ラジヲ体操第２\n<END>",
+   "en": "Radio Calisthenics 2\n<END>"
+  },
+  {
+   "jp": "…\n<DPAUSE>\n…\n<DPAUSE>\nそんなにも。\n\n\n<DPAUSE>\nそんなにも、\n<DPAUSE>\n<$80><$10>のこと\n<DPAUSE>\n…\n\n\n<PAUSE>\nいーわ<$80><$26>◆<$80><$20>\n<END>",
+   "en": "...\n<DPAUSE>\n...\n<DPAUSE>\nHmph.\n\n\n<DPAUSE>\nHmph.\n<DPAUSE>\n<$80><$10>.\n<DPAUSE>\n...\n\n\n<PAUSE>\nCut it out!\n<END>"
+  },
+  {
+   "jp": "…\n<DPAUSE>\n…\n<DPAUSE>\nかゆー。\n\n\n<DPAUSE>\nかゆ、\n<DPAUSE>\nかゆ、\n<DPAUSE>\nかゆ、\n<DPAUSE>\nかゆいー！\n\n\n<DPAUSE>\n体がー、\n<DPAUSE>\nあー、\n<DPAUSE>\nかー\n<DPAUSE>\nゆー\n<DPAUSE>\nいー！！\n<CLEAR>\nやめてー！\n\n\n<PAUSE>\nナカマになったげるからさー！！\n<CLEAR>\nフー…\n<END>",
+   "en": "...\n<DPAUSE>\n...\n<DPAUSE>\nHmph.\n\n\n<DPAUSE>\nHmph.\n<DPAUSE>\nHmph.\n<DPAUSE>\nHmph.\n<DPAUSE>\nCut it out!\n\n\n<DPAUSE>\nHmph.\n<DPAUSE>\nHmph.\n<DPAUSE>\nHmph.\n<DPAUSE>\nHmph.\n<DPAUSE>\nCut it out!\n<CLEAR>\nCut it out!\n\n\n<PAUSE>\nCut it out!\n<CLEAR>\nHmph.\n<END>"
+  },
+  {
+   "jp": "んー…\n\nタマシイ、入ってるってカンジー。\n\n\n<PAUSE>\nいろいろ、苦労してんのねー。\n<CLEAR>\n<$80><$14>、\n<DPAUSE>\nア\n<DPAUSE>\nゲ\n<DPAUSE>\nル\n<DPAUSE>\n<$80><$26>◆<$80><$20>\n\n\n<PAUSE>\n強く生きんのよー！\n<END>",
+   "en": "Hmm...\n\nHmph.\n\n\n<PAUSE>\nHmph.\n<CLEAR>\n<$80><$14>,\n<DPAUSE>\nG\n<DPAUSE>\nI\n<DPAUSE>\nV\n<DPAUSE>\n<$80><$26>!<$80><$20>\n\n\n<PAUSE>\nCut it out!\n<END>"
+  },
+  {
+   "jp": "んー…\n\nまだまだってカンジー。\n<CLEAR>\nいーい？\n\nお客サマはカミサマなのよ！\n\nでね、\n<PAUSE>\n<$80><$10>はお客サマなの。\n<CLEAR>\nつまり、アタシはカミサマなのよ！！\n\n\n<PAUSE>\nさー、カミサマにミツいでチョーダイ！！\n<END>",
+   "en": "Hmm...\n\nHmph.\n<CLEAR>\nWhat is that?\n\nCut it out!\n\nHmph.\n<PAUSE>\n<$80><$10>.\n<CLEAR>\nCut it out!\n\n\n<PAUSE>\nCut it out!\n<END>"
+  },
+  {
+   "jp": "あー。\n\n<$80><$10>、それ知ってるー。\n<CLEAR>\n昔のエライヒトが、\n\nプロポーズに使った歌でしょー。\n\n\n<PAUSE>\nってコトはー\n<DPAUSE>\n…\n<DPAUSE>\n…\n<CLEAR>\nまー<$80><$26>◆<$80><$20>\n\nどーしましょ<$80><$26>◆<$80><$20>\n<END>",
+   "en": "Ahh.\n\n<$80><$10>.\n<CLEAR>\nHmph.\n\nHmph.\n\n\n<PAUSE>\nHmph.\n<DPAUSE>\n...\n<DPAUSE>\n...\n<CLEAR>\nCut it out!\n\nCut it out!\n<END>"
+  },
+  {
+   "jp": "？\n<CLEAR>\nナニソレー？\n\n\n<PAUSE>\nカルタでも始める気？\n<END>",
+   "en": "?\n<CLEAR>\nWhat is that?\n\n\n<PAUSE>\nWhat is that?\n<END>"
+  },
+  {
+   "jp": "……！！\n\n\n<PAUSE>\nなぜラジヲたいそー\n<DPAUSE>\n…\n<DPAUSE>\n…\n<DPAUSE>\n…\n<PAUSE>\n第２！？\n<CLEAR>\nタダ者じゃないってカンジ！\n\n<$80><$10>も、いっしょに行くー！！\n<END>",
+   "en": "......!!\n\n\n<PAUSE>\nHmph.\n<DPAUSE>\n...\n<DPAUSE>\n...\n<DPAUSE>\n...\n<PAUSE>\nWhat is that?\n<CLEAR>\nCut it out!\n\n<$80><$10>.\n<END>"
+  },
+  {
+   "jp": "……！！\n\n\n<PAUSE>\nなぜラジヲたいそー\n<DPAUSE>\n…\n<DPAUSE>\n…\n<DPAUSE>\n…\n<PAUSE>\n第２！？\n<CLEAR>\nタダ者じゃないってカンジ！\n<END>",
+   "en": "......!!\n\n\n<PAUSE>\nHmph.\n<DPAUSE>\n...\n<DPAUSE>\n...\n<DPAUSE>\n...\n<PAUSE>\nWhat is that?\n<CLEAR>\nCut it out!\n<END>"
+  },
+  {
+   "jp": "あー。\n\n都会って、どーして\n\nこーゴミゴミしてるかなー！！\n<CLEAR>\nウサギ小屋みたいなトコ、住んでさー。\n\nバッカじゃないのー、みんなー。\n<END>",
+   "en": "Ahh.\n\nHmph.\n\nCut it out!\n<CLEAR>\nHmph.\n\nHmph.\n<END>"
+  },
+  {
+   "jp": "キミ、どーしてこんなマチ住んでんの？\n<END>",
+   "en": "What is that?\n<END>"
+  },
+  {
+   "jp": "この街が好きだから\n<END>",
+   "en": "Because I like this town\n<END>"
+  },
+  {
+   "jp": "都会は便利だから\n<END>",
+   "en": "Because the city is convenient\n<END>"
+  },
+  {
+   "jp": "よけいなお世話だ\n<END>",
+   "en": "None of your business\n<END>"
+  },
+  {
+   "jp": "そー、スキなんだー。\n<CLEAR>\nそれじゃー、\n\n\n<PAUSE>\nマチが壊れちゃったら、カナシーよね。\n\n\n<DPAUSE>\n…\n<DPAUSE>\n…\n<DPAUSE>\nそっかー。\n<CLEAR>\n<$80><$10>でよけりゃ、チカラになるよ。\n<END>",
+   "en": "Hmph.\n<CLEAR>\nHmph.\n\n\n<PAUSE>\nHmph.\n\n\n<DPAUSE>\n...\n<DPAUSE>\n...\n<DPAUSE>\nHmph.\n<CLEAR>\n<$80><$10>.\n<END>"
+  },
+  {
+   "jp": "それじゃー、このマチが壊れちゃっても…\n\nスキなまんまで、いられるかしらー□\n<CLEAR>\nキャハハハハ！\n<END>",
+   "en": "Hmph.\n\nCut it out!\n<CLEAR>\nAhahaha!\n<END>"
+  },
+  {
+   "jp": "でもさー。\n\nベンリなのは、いーんだけどさー。\n<CLEAR>\nかわりに、なくしてるモノも、\n\n多いんじゃー、ないのかなー。\n\n\n<PAUSE>\nま、いーけど。\n<END>",
+   "en": "Hmph.\n\nHmph.\n<CLEAR>\nHmph.\n\nHmph.\n\n\n<PAUSE>\nHmph.\n<END>"
+  },
+  {
+   "jp": "でもさー。\n\nそのベンリなモノに\n\nフリ回されちゃってるみたいなトコ、ない？\n<CLEAR>\nま、いーけどさー。\n\n\n<PAUSE>\nんじゃねー<$80><$26>◆<$80><$20>\n<END>",
+   "en": "Hmph.\n\nHmph.\n\nWhat is that?\n<CLEAR>\nHmph.\n\n\n<PAUSE>\nCut it out!\n<END>"
+  },
+  {
+   "jp": "じゃー、このマチどーなってもいーんだー。\n\nへー。\n\n\n<PAUSE>\nま、いーけど。\n<END>",
+   "en": "Hmph.\n\nReally.\n\n\n<PAUSE>\nHmph.\n<END>"
+  },
+  {
+   "jp": "じゃー、このマチどーなってもいーんだー。\n\nへー。\n\n\n<PAUSE>\nま、いーけど。\n<END>",
+   "en": "Hmph.\n\nReally.\n\n\n<PAUSE>\nHmph.\n<END>"
+  },
+  {
+   "jp": "キミ、アクマガッタイ、どー思う？\n\nアクマにだって、ココロはあんのよ！\n<END>",
+   "en": "What is that?\n\nCut it out!\n<END>"
+  },
+  {
+   "jp": "ちょっとは気がとがめたりしないワケー？\n<END>",
+   "en": "What is that?\n<END>"
+  },
+  {
+   "jp": "なんとも思わない\n<END>",
+   "en": "I feel nothing\n<END>"
+  },
+  {
+   "jp": "気がとがめる\n<END>",
+   "en": "It bothers me\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "ひっどーい！\n\nサイテー！！\n<END>",
+   "en": "Cut it out!\n\nCut it out!\n<END>"
+  },
+  {
+   "jp": "サイテー！\n\n\n<DPAUSE>\nアクマのよーなヤツね、アンタ！！\n<END>",
+   "en": "You are the worst!\n\n\n<DPAUSE>\nCut it out!\n<END>"
+  },
+  {
+   "jp": "んー…\n\n\n<PAUSE>\nいーわ。\n\n信じたげる。\n<END>",
+   "en": "Hmm...\n\n\n<PAUSE>\nFine.\n\nHmph.\n<END>"
+  },
+  {
+   "jp": "んー…\n\n\n<DPAUSE>\nんー…\n\n\n<DPAUSE>\nんー…\n<CLEAR>\n本心、見えないなー。\n\n\n<PAUSE>\n日頃のオコナイが、オコナイだけにー。\n<END>",
+   "en": "Hmm...\n\n\n<DPAUSE>\nHmm...\n\n\n<DPAUSE>\nHmm...\n<CLEAR>\nHmph.\n\n\n<PAUSE>\nHmph.\n<END>"
+  },
+  {
+   "jp": "<NNAME>ＢＡＲ<$80><$20>には行ってみたー？\n<END>",
+   "en": "What is that?\n<END>"
+  },
+  {
+   "jp": "行った\n<END>",
+   "en": "I went\n<END>"
+  },
+  {
+   "jp": "行ってない\n<END>",
+   "en": "I have not\n<END>"
+  },
+  {
+   "jp": "<$80><$25>ナチュラルハイ<$80><$20>、もー飲んだー？\n\nあのショウチュウ、いーわよー。\n<CLEAR>\n目の前がねー、\n<DPAUSE>\nぶわー\n<DPAUSE>\nってハジケルのー□\n\n\n<PAUSE>\nぶわー\n<DPAUSE>\nって。\n<CLEAR>\n…\n<DPAUSE>\n…\n<DPAUSE>\nなんかアタシ、\n\n\n<DPAUSE>\nアタマ悪そーな話してるわね。\n\n\n<PAUSE>\n本題に入りましょーか。\n<END>",
+   "en": "What is that?\n\nHmph.\n<CLEAR>\nHmph.\n<DPAUSE>\nHmph.\n<DPAUSE>\nCut it out!\n\n\n<PAUSE>\nHmph.\n<DPAUSE>\nHmph.\n<CLEAR>\n...\n<DPAUSE>\n...\n<DPAUSE>\nHmph.\n\n\n<DPAUSE>\nHmph.\n\n\n<PAUSE>\nHmph.\n<END>"
+  },
+  {
+   "jp": "<$80><$25>ガムシロップ<$80><$20>、いーわよー、あまくてー<$80><$26>◆<$80><$20>\n\nあれって、だれでもカンタンに作れるのー。\n<CLEAR>\nでも、あんまし飲むと、ふとりそーで…\n<END>",
+   "en": "Cut it out!\n\nHmph.\n<CLEAR>\nHmph.\n<END>"
+  },
+  {
+   "jp": "<NNAME>ノーザンエチル<$80><$20>って、知ってるー？\n\nあれって、めちゃくちゃキッツイわよねー。\n\nいかにも、カラダに悪そうな名前だしー。\n<CLEAR>\nでも、すっごくチカラ出るのよ。\n<END>",
+   "en": "What is that?\n\nHmph.\n\nHmph.\n<CLEAR>\nHmph.\n<END>"
+  },
+  {
+   "jp": "えー、行ったことないのー？\n\nいっぺん、行ってみー。\n\n楽しーから。\n<CLEAR>\nあ、それと。\n\n\n<PAUSE>\n<$80><$25>メグスリビア<$80><$20>、おんなのコに飲ませて、\n\nヘンなコトしちゃダメよ<$80><$26>◆<$80><$20>\n<END>",
+   "en": "What is that?\n\nHmph.\n\nHmph.\n<CLEAR>\nHmph.\n\n\n<PAUSE>\n<$80><$25><$80><$20>\n\nCut it out!\n<END>"
+  },
+  {
+   "jp": "いっぺん、行ってみー。\n\n楽しーお酒、けっこーあるからー。\n<END>",
+   "en": "Hmph.\n\nHmph.\n<END>"
+  },
+  {
+   "jp": "<$80><$10>ね、欲しいモノがあるの<$80><$26>◆<$80><$20>\n<END>",
+   "en": "<$80><$10>.\n<END>"
+  },
+  {
+   "jp": "<$80><$13>ちょーだーい<$80><$26>◆<$80><$20>\n<END>",
+   "en": "Give me <$80><$13><$80><$26>!<$80><$20>\n<END>"
+  },
+  {
+   "jp": "渡す\n<END>",
+   "en": "Hand it over\n<END>"
+  },
+  {
+   "jp": "渡さない\n<END>",
+   "en": "Do not hand it over\n<END>"
+  },
+  {
+   "jp": "まー<$80><$26>◆<$80><$20>\n\nステキー。\n<CLEAR>\nウットリー。\n<END>",
+   "en": "Cut it out!\n\nwonderful-.\n<CLEAR>\ndreamy-.\n<END>"
+  },
+  {
+   "jp": "まー<$80><$26>◆<$80><$20>\n\nステキー。\n<CLEAR>\nウットリー。\n\n\n<PAUSE>\n…\n<DPAUSE>\n…\n<DPAUSE>\nまだ、\n<DPAUSE>\n持ってんじゃないのー？\n<END>",
+   "en": "Cut it out!\n\nwonderful-.\n<CLEAR>\ndreamy-.\n\n\n<PAUSE>\n...\n<DPAUSE>\n...\n<DPAUSE>\nHmph.\n<DPAUSE>\nWhat is that?\n<END>"
+  },
+  {
+   "jp": "ないのー？\n\nんー…\n\n\n<PAUSE>\nま、いーわ。\n<CLEAR>\nじゃー、他のをちょーだい<$80><$26>◆<$80><$20>\n<END>",
+   "en": "What is that?\n\nHmm...\n\n\n<PAUSE>\nHmph.\n<CLEAR>\nCut it out!\n<END>"
+  },
+  {
+   "jp": "ないのー？\n\nんー…\n\n\n<PAUSE>\nま、いーわ。\n<END>",
+   "en": "What is that?\n\nHmm...\n\n\n<PAUSE>\nHmph.\n<END>"
+  },
+  {
+   "jp": "ないのー？\n\nんー…\n\n\n<PAUSE>\nじゃー、\n<DPAUSE>\nキミをちょーだーい<$80><$26>◆<$80><$20>\n<END>",
+   "en": "What is that?\n\nHmm...\n\n\n<PAUSE>\nHmph.\n<DPAUSE>\nCut it out!\n<END>"
+  },
+  {
+   "jp": "そー言えば…\n\n\n<PAUSE>\nキミ、礼儀を知らないオトコねー！\n<END>",
+   "en": "Hmph.\n\n\n<PAUSE>\nCut it out!\n<END>"
+  },
+  {
+   "jp": "ＳＷＯＲＤくらい、外しなさいよー！\n<END>",
+   "en": "Cut it out!\n<END>"
+  },
+  {
+   "jp": "外す\n<END>",
+   "en": "Remove it\n<END>"
+  },
+  {
+   "jp": "外さない\n<END>",
+   "en": "Do not remove it\n<END>"
+  },
+  {
+   "jp": "いーわー。\n\nじゃ、本題に入りましょー<$80><$26>◆<$80><$20>\n<END>",
+   "en": "Hmph.\n\nCut it out!\n<END>"
+  },
+  {
+   "jp": "いーわー。\n\nそのチョーシよー<$80><$26>◆<$80><$20>\n<END>",
+   "en": "Hmph.\n\nCut it out!\n<END>"
+  },
+  {
+   "jp": "いーわー。\n\nたーっぷり、カワイがったげる<$80><$26>◆<$80><$20>\n<END>",
+   "en": "Hmph.\n\nCut it out!\n<END>"
+  },
+  {
+   "jp": "あ、そー。\n\n<$80><$10>と話す気、\n\nぜーんぜんないってワケー。\n<CLEAR>\nま、いーわ。\n\nじゃ、そーゆーことで。\n<END>",
+   "en": "Hmph.\n\n<$80><$10>.\n\nHmph.\n<CLEAR>\nHmph.\n\nHmph.\n<END>"
+  },
+  {
+   "jp": "あ、そー。\n\nそーゆータイド、とっちゃうワケー。\n<CLEAR>\nかかってきなさいよー！！\n<END>",
+   "en": "Hmph.\n\nHmph.\n<CLEAR>\nCut it out!\n<END>"
+  },
+  {
+   "jp": "あ、そー。\n\nそーゆータイド、とっちゃうワケー\n<DPAUSE>\n…\n<DPAUSE>\n…\n<CLEAR>\n今日のところは、これでユルしたげるわ。\n\nオボエてらっしゃーい！！\n<END>",
+   "en": "Hmph.\n\nHmph.\n<DPAUSE>\n...\n<DPAUSE>\n...\n<CLEAR>\nHmph.\n\nRemember this!!\n<END>"
+  },
+  {
+   "jp": "刺してやる…\n<END>",
+   "en": "Hmph.\n<END>"
+  },
+  {
+   "jp": "なだめる\n<END>",
+   "en": "Calm her down\n<END>"
+  },
+  {
+   "jp": "逃げる\n<END>",
+   "en": "Run\n<END>"
+  },
+  {
+   "jp": "戦う\n<END>",
+   "en": "Fight\n<END>"
+  },
+  {
+   "jp": "…\n<DPAUSE>\nわかったわよ。\n\n\n<PAUSE>\n話だけは、聞いたげようじゃない！\n<END>",
+   "en": "...\n<DPAUSE>\nHmph.\n\n\n<PAUSE>\nCut it out!\n<END>"
+  },
+  {
+   "jp": "…\n<DPAUSE>\nホンキで怒らせる気ー！！\n<END>",
+   "en": "...\n<DPAUSE>\nCut it out!\n<END>"
+  },
+  {
+   "jp": "キーーーッ！\n\n待ちなさいよー！！\n<END>",
+   "en": "Cut it out!\n\nCut it out!\n<END>"
+  },
+  {
+   "jp": "キャハハハハ！！\n\nカワイがったげるわー<$80><$26>◆<$80><$20>\n<END>",
+   "en": "Ahahaha!!\n\nCut it out!\n<END>"
+  },
+  {
+   "jp": "この先に行くワケー？\n\n\n<PAUSE>\nやめなよー。\n\n死んじゃうカモよ！\n<END>",
+   "en": "What is that?\n\n\n<PAUSE>\nHmph.\n\nCut it out!\n<END>"
+  },
+  {
+   "jp": "帰って、ＴＶ見てたほーが、楽しいってー！\n<END>",
+   "en": "Cut it out!\n<END>"
+  },
+  {
+   "jp": "助力を求める\n<END>",
+   "en": "Ask for help\n<END>"
+  },
+  {
+   "jp": "助言を求める\n<END>",
+   "en": "Ask for advice\n<END>"
+  },
+  {
+   "jp": "去る\n<END>",
+   "en": "Leave\n<END>"
+  },
+  {
+   "jp": "んー…\n\nしょーがないなー。\n\n\n<PAUSE>\nこんなアタシでも、いないよりマシかー。\n<END>",
+   "en": "Hmm...\n\nHmph.\n\n\n<PAUSE>\nHmph.\n<END>"
+  },
+  {
+   "jp": "んー…\n\nキミしだいカナー。\n\n\n<PAUSE>\nたくさん、ハズんでくれたらね<$80><$26>◆<$80><$20>\n<END>",
+   "en": "Hmm...\n\nHmph.\n\n\n<PAUSE>\nCut it out!\n<END>"
+  },
+  {
+   "jp": "んー…\n\nじゃー、<$80><$14>。\n\nなんかのタシにしてー。\n<CLEAR>\nんじゃ、そーゆーコトで。\n<END>",
+   "en": "Hmm...\n\n<$80><$14>.\n\nHmph.\n<CLEAR>\nHmph.\n<END>"
+  },
+  {
+   "jp": "んー…\n\n\n<PAUSE>\nこの<$80><$10>をさー。\n\nナカマにすると、いーかもよ<$80><$26>◆<$80><$20>\n<CLEAR>\nワカルー？\n<END>",
+   "en": "Hmm...\n\n\n<PAUSE>\n<$80><$10>.\n\nCut it out!\n<CLEAR>\nget it?\n<END>"
+  },
+  {
+   "jp": "んー…\n\nこまめに回復しろってことカナー？\n\n\n<PAUSE>\nこーんなふーにネ<$80><$26>◆<$80><$20>\n<END>",
+   "en": "Hmm...\n\nWhat is that?\n\n\n<PAUSE>\nCut it out!\n<END>"
+  },
+  {
+   "jp": "ほら。\n\n\n<DPAUSE>\nゲンキにやんのよー<$80><$26>◆<$80><$20>\n<END>",
+   "en": "Hmph.\n\n\n<DPAUSE>\nCut it out!\n<END>"
+  },
+  {
+   "jp": "んー…\n\n\n<PAUSE>\n早く、カタギな商売につきなさい！\n\n\n<DPAUSE>\nってコトかなー？\n<CLEAR>\nもちろん。\n\n\n<PAUSE>\n生きて帰れたらの話だけどー。\n<CLEAR>\nんじゃねー<$80><$26>◆<$80><$20>\n<END>",
+   "en": "Hmm...\n\n\n<PAUSE>\nCut it out!\n\n\n<DPAUSE>\nWhat is that?\n<CLEAR>\nHmph.\n\n\n<PAUSE>\nHmph.\n<CLEAR>\nCut it out!\n<END>"
+  },
+  {
+   "jp": "まってー！\n\n\n<PAUSE>\n<$80><$14>、\n<DPAUSE>\nア\n<DPAUSE>\nゲ\n<DPAUSE>\nル\n<DPAUSE>\n<$80><$26>◆<$80><$20>\n\n\n<DPAUSE>\nほんのキモチよ。\n<END>",
+   "en": "Cut it out!\n\n\n<PAUSE>\n<$80><$14>,\n<DPAUSE>\nG\n<DPAUSE>\nI\n<DPAUSE>\nV\n<DPAUSE>\n<$80><$26>!<$80><$20>\n\n\n<DPAUSE>\nHmph.\n<END>"
+  },
+  {
+   "jp": "ムリしないのよー！\n<END>",
+   "en": "Cut it out!\n<END>"
+  },
+  {
+   "jp": "キミ。\n\nさいしょに思ったホド、\n\n悪いヒトじゃなさそーだしー。\n<END>",
+   "en": "you.\n\nHmph.\n\nHmph.\n<END>"
+  },
+  {
+   "jp": "スカウトされても、\n<DPAUSE>\nいっかなー、\n<DPAUSE>\nなんてー。\n<END>",
+   "en": "Hmph.\n<DPAUSE>\nHmph.\n<DPAUSE>\nHmph.\n<END>"
+  },
+  {
+   "jp": "交渉してみる\n<END>",
+   "en": "Try negotiating\n<END>"
+  },
+  {
+   "jp": "ことわる\n<END>",
+   "en": "Refuse\n<END>"
+  },
+  {
+   "jp": "話、ハヤいじゃん！\n<END>",
+   "en": "Cut it out!\n<END>"
+  },
+  {
+   "jp": "話、ハヤいじゃん！\n<END>",
+   "en": "Cut it out!\n<END>"
+  },
+  {
+   "jp": "話、ハヤいじゃん！\n<END>",
+   "en": "Cut it out!\n<END>"
+  },
+  {
+   "jp": "そー…\n<CLEAR>\nキタイはしてなかったケドさー。\n\n\n<DPAUSE>\nそースッパリ言われると…\n\n\n<DPAUSE>\nチョッピリさみしーなー。\n<CLEAR>\nはい、<$80><$14>。\n\nせめて、これくらいしてアゲたいの。\n<CLEAR>\n…\n<DPAUSE>\n…\n<DPAUSE>\nサヨナラ！\n<END>",
+   "en": "Hmph.\n<CLEAR>\nHmph.\n\n\n<DPAUSE>\nHmph.\n\n\n<DPAUSE>\nHmph.\n<CLEAR>\n<$80><$14>.\n\nHmph.\n<CLEAR>\n...\n<DPAUSE>\n...\n<DPAUSE>\ngoodbye!\n<END>"
+  },
+  {
+   "jp": "そー…\n\n\n<PAUSE>\n<$80><$10>なんて、\n\n\n<PAUSE>\n必要ない、\n<DPAUSE>\nか…\n<END>",
+   "en": "Hmph.\n\n\n<PAUSE>\n<$80><$10>.\n\n\n<PAUSE>\nHmph.\n<DPAUSE>\nHmph.\n<END>"
+  },
+  {
+   "jp": "スキよ<$80><$26>◆<$80><$20>\n\nアタシを見て…\n<END>",
+   "en": "Cut it out!\n\nHmph.\n<END>"
+  },
+  {
+   "jp": "<$80><$10>の目、もっとよく見て<$80><$26>◆<$80><$20>\n<END>",
+   "en": "<$80><$10>.\n<END>"
+  },
+  {
+   "jp": "目を見る\n<END>",
+   "en": "Look into her eyes\n<END>"
+  },
+  {
+   "jp": "目をそらす\n<END>",
+   "en": "Look away\n<END>"
+  },
+  {
+   "jp": "…\n<DPAUSE>\nあ。\n\n\n<PAUSE>\nあぁ\n<DPAUSE>\n…、\n<DPAUSE>\nヘンになりそ。\n<END>",
+   "en": "...\n<DPAUSE>\nAh.\n\n\n<PAUSE>\nHmph.\n<DPAUSE>\n...,\n<DPAUSE>\nHmph.\n<END>"
+  },
+  {
+   "jp": "…\n<DPAUSE>\nキャハハハハ。\n\nかかったわねー！\n\n\n<PAUSE>\nもーキミは、<$80><$10>の\n<DPAUSE>\nト\n<DPAUSE>\nリ\n<DPAUSE>\nコ<$80><$26>◆<$80><$20>\n<END>",
+   "en": "...\n<DPAUSE>\nAhahaha.\n\nCut it out!\n\n\n<PAUSE>\n<$80><$10>.\n<DPAUSE>\nC\n<DPAUSE>\nU\n<DPAUSE>\nP<$80><$26>!<$80><$20>\n<END>"
+  },
+  {
+   "jp": "サイテー！\n\nもー、ムードブチ壊しー！！\n\n\n<PAUSE>\nま、\n<DPAUSE>\nいーわ。\n<CLEAR>\nその分、高くつくわよ！\n<END>",
+   "en": "You are the worst!\n\nCut it out!\n\n\n<PAUSE>\nWell,\n<DPAUSE>\nFine.\n<CLEAR>\nCut it out!\n<END>"
+  },
+  {
+   "jp": "サイテー！\n\nもー、ムードブチ壊しー！\n\n\n<PAUSE>\n<$80><$10>、帰るー！！\n<END>",
+   "en": "You are the worst!\n\nCut it out!\n\n\n<PAUSE>\n<$80><$10>.\n<END>"
+  },
+  {
+   "jp": "サイテー！\n\nもー、ムードブチ壊しー！\n\n\n<PAUSE>\nムカつくのよ、アンター！！\n<END>",
+   "en": "You are the worst!\n\nCut it out!\n\n\n<PAUSE>\nCut it out!\n<END>"
+  },
+  {
+   "jp": "そろそろ、交渉に入ろっか。\n<END>",
+   "en": "Hmph.\n<END>"
+  },
+  {
+   "jp": "まずキミ、ＧＵＮ外してくんなーい？\n<END>",
+   "en": "What is that?\n<END>"
+  },
+  {
+   "jp": "外す\n<END>",
+   "en": "Remove it\n<END>"
+  },
+  {
+   "jp": "外さない\n<END>",
+   "en": "Do not remove it\n<END>"
+  },
+  {
+   "jp": "話、ハヤいじゃん！\n<END>",
+   "en": "Cut it out!\n<END>"
+  },
+  {
+   "jp": "話、ハヤいじゃん！\n<END>",
+   "en": "Cut it out!\n<END>"
+  },
+  {
+   "jp": "話、ハヤいじゃん！\n<END>",
+   "en": "Cut it out!\n<END>"
+  },
+  {
+   "jp": "キャハハハハ！\n\n<$80><$10>が、コワイってワケー？\n\n\n<PAUSE>\nカーワイー<$80><$26>◆<$80><$20>\n<CLEAR>\nキミしだいだけどー、\n\n手伝ってもいーわよ<$80><$26>◆<$80><$20>\n<END>",
+   "en": "Ahahaha!\n\n<$80><$10>.\n\n\n<PAUSE>\nCut it out!\n<CLEAR>\nHmph.\n\nCut it out!\n<END>"
+  },
+  {
+   "jp": "あ、そー。\n\n用はナイってワケ？\n\n\n<PAUSE>\nじゃ、帰るわ。\n<CLEAR>\nおつかれー。\n<END>",
+   "en": "Hmph.\n\nWhat is that?\n\n\n<PAUSE>\nHmph.\n<CLEAR>\nHmph.\n<END>"
+  },
+  {
+   "jp": "キャハハハハ！\n\n<$80><$10>が、コワイってワケー？\n\n\n<PAUSE>\nカーワイー<$80><$26>◆<$80><$20>\n<CLEAR>\nタベちゃいたい<$80><$26>◆◆<$80><$20>\n<END>",
+   "en": "Ahahaha!\n\n<$80><$10>.\n\n\n<PAUSE>\nCut it out!\n<CLEAR>\nCut it out!\n<END>"
+  },
+  {
+   "jp": "あら？\n\n気づかなかったケド。\n\n\n<PAUSE>\nかわいい子ね。\n<CLEAR>\nほら、\n<DPAUSE>\nキミの左肩んとこにいる子よ。\n<END>",
+   "en": "What is that?\n\nHmph.\n\n\n<PAUSE>\nHmph.\n<CLEAR>\nHmph.\n<DPAUSE>\nHmph.\n<END>"
+  },
+  {
+   "jp": "こんにちわー□\n<END>",
+   "en": "Cut it out!\n<END>"
+  },
+  {
+   "jp": "うろたえる\n<END>",
+   "en": "Hmph.\n<END>"
+  },
+  {
+   "jp": "そんなはずはない\n<END>",
+   "en": "Hmph.\n<END>"
+  },
+  {
+   "jp": "子供を探す\n<END>",
+   "en": "Hmph.\n<END>"
+  },
+  {
+   "jp": "キャハハハ。\n\nなにアセッてんのよ。\n\n\n<PAUSE>\nカーワイー<$80><$26>◆<$80><$20>\n<CLEAR>\n黙っといてアゲよっか？\n<END>",
+   "en": "Ahahaha.\n\nHmph.\n\n\n<PAUSE>\nCut it out!\n<CLEAR>\nWhat is that?\n<END>"
+  },
+  {
+   "jp": "キャハハハ。\n\nなに、ムキになってんのー。\n\n\n<PAUSE>\nジョーダンよ、ジョーダン□\n<END>",
+   "en": "Ahahaha.\n\nHmph.\n\n\n<PAUSE>\nCut it out!\n<END>"
+  },
+  {
+   "jp": "なに、ムキになってんのー。\n\n\n<PAUSE>\nカーワイー<$80><$26>◆<$80><$20>\n<CLEAR>\nいっしょにいてあげたくなっちゃう<$80><$26>◆<$80><$20>\n<END>",
+   "en": "Hmph.\n\n\n<PAUSE>\nCut it out!\n<CLEAR>\nCut it out!\n<END>"
+  },
+  {
+   "jp": "ウッソー！\n\n\n<PAUSE>\nだって、目元なんてキミにそっくりよ。\n<CLEAR>\nじゃーねー、おじょうちゃん□\n<END>",
+   "en": "Cut it out!\n\n\n<PAUSE>\nHmph.\n<CLEAR>\nCut it out!\n<END>"
+  },
+  {
+   "jp": "なにキョロキョロしてんのよ。\n\n\n<PAUSE>\nあ、\n<DPAUSE>\nさては。\n<CLEAR>\nごめーん。\n\n<$80><$14>、カンパしたげるわ。\n<END>",
+   "en": "Hmph.\n\n\n<PAUSE>\nAh,\n<DPAUSE>\nHmph.\n<CLEAR>\nSorry.\n\n<$80><$14>.\n<END>"
+  },
+  {
+   "jp": "なに？\n\n見えないって？\n\n\n<PAUSE>\n目元なんてキミにそっくりよ。\n<CLEAR>\nじゃーねー、おじょうちゃん□\n<END>",
+   "en": "What?\n\nWhat is that?\n\n\n<PAUSE>\nHmph.\n<CLEAR>\nCut it out!\n<END>"
+  },
+  {
+   "jp": "これ…、\n<DPAUSE>\n受け取ってもらえる…？\n\n\n<PAUSE>\n<$80><$14>。\n<END>",
+   "en": "Hmph.\n<DPAUSE>\nWhat is that?\n\n\n<PAUSE>\n<$80><$14>.\n<END>"
+  },
+  {
+   "jp": "<$80><$10>の\n<DPAUSE>\nキ\n<DPAUSE>\nモ\n<DPAUSE>\nチ\n<DPAUSE>\n<$80><$26>◆<$80><$20>\n<END>",
+   "en": "<$80><$10>.\n<DPAUSE>\nR\n<DPAUSE>\nE\n<DPAUSE>\nL\n<DPAUSE>\n<$80><$26>!<$80><$20>\n<END>"
+  },
+  {
+   "jp": "受け取る\n<END>",
+   "en": "Accept it\n<END>"
+  },
+  {
+   "jp": "ことわる\n<END>",
+   "en": "Refuse\n<END>"
+  },
+  {
+   "jp": "たまには、ミツがれるのもいーでしょ？\n<CLEAR>\nじゃ、せーぜーガンバってねー<$80><$26>◆<$80><$20>\n\nまた、声かけてー<$80><$26>◆<$80><$20>\n<END>",
+   "en": "What is that?\n<CLEAR>\nCut it out!\n\nCut it out!\n<END>"
+  },
+  {
+   "jp": "手切れ金よ！\n\n\n<PAUSE>\nもー２度と、\n\n<$80><$10>につきまとわないで！！\n<END>",
+   "en": "Cut it out!\n\n\n<PAUSE>\nHmph.\n\n<$80><$10>.\n<END>"
+  },
+  {
+   "jp": "オカネより、<$80><$10>がいーってワケー？\n\n\n<PAUSE>\nまー<$80><$26>◆<$80><$20>\n\n豪速球なヒト<$80><$26>◆◆<$80><$20>\n<END>",
+   "en": "<$80><$10>.\n\n\n<PAUSE>\nCut it out!\n\nCut it out!\n<END>"
+  },
+  {
+   "jp": "<$80><$10>のキモチが、\n\n受け取れないってワケー！？\n\n\n<PAUSE>\nなによー、そのタイドー！！\n<END>",
+   "en": "<$80><$10>.\n\nWhat is that?\n\n\n<PAUSE>\nCut it out!\n<END>"
+  },
+  {
+   "jp": "<$80><$10>のキモチが、\n\n受け取れないってワケー！？\n\n\n<PAUSE>\nなによー、そのタイドー！！\n<END>",
+   "en": "<$80><$10>.\n\nWhat is that?\n\n\n<PAUSE>\nCut it out!\n<END>"
+  },
+  {
+   "jp": "ありのままのキミが、\n<DPAUSE>\n見\n<DPAUSE>\nた\n<DPAUSE>\nい\n<DPAUSE>\nナー\n<DPAUSE>\n<$80><$26>◆<$80><$20>\n\n\n<PAUSE>\n服、\n<DPAUSE>\n脱いでよ……<$80><$26>◆<$80><$20>\n<END>",
+   "en": "Hmph.\n<DPAUSE>\nS\n<DPAUSE>\nE\n<DPAUSE>\nn\n<DPAUSE>\nE\n<DPAUSE>\n<$80><$26>!<$80><$20>\n\n\n<PAUSE>\nHmph.\n<DPAUSE>\nCut it out!\n<END>"
+  },
+  {
+   "jp": "このイミ、わかるでしょ<$80><$26>◆◆<$80><$20>\n<END>",
+   "en": "Cut it out!\n<END>"
+  },
+  {
+   "jp": "脱ぐ\n<END>",
+   "en": "Take them off\n<END>"
+  },
+  {
+   "jp": "脱がない\n<END>",
+   "en": "Do not undress\n<END>"
+  },
+  {
+   "jp": "まー、スッゴーイ<$80><$26>◆<$80><$20>\n\n\n<PAUSE>\nいーわ。\n\n<$80><$10>は、キミのモノよ<$80><$26>◆<$80><$20>\n<END>",
+   "en": "Cut it out!\n\n\n<PAUSE>\nFine.\n\n<$80><$10>.\n<END>"
+  },
+  {
+   "jp": "まー、スッゴーイ<$80><$26>◆<$80><$20>\n\nまだよ、アセッちゃダーメー<$80><$26>◆<$80><$20>\n<END>",
+   "en": "Cut it out!\n\nCut it out!\n<END>"
+  },
+  {
+   "jp": "まー、スッゴーイ<$80><$26>◆<$80><$20>\n\n\n<PAUSE>\nじゃ、ハジメましょーか<$80><$26>◆◆<$80><$20>\n<END>",
+   "en": "Cut it out!\n\n\n<PAUSE>\nCut it out!\n<END>"
+  },
+  {
+   "jp": "もー！\n\nドンカーン！\n\nトリケラトプ男ー！！\n<CLEAR>\nとぷおのバカー！\n\n知らないっ！！\n<END>",
+   "en": "Cut it out!\n\nCut it out!\n\nCut it out!\n<CLEAR>\nCut it out!\n\nCut it out!\n<END>"
+  },
+  {
+   "jp": "もー！\n\nドンカーン！\n\nトリケラトプ男ー！！\n<CLEAR>\nとぷおのバカー！\n\n知らないっ！！\n<END>",
+   "en": "Cut it out!\n\nCut it out!\n\nCut it out!\n<CLEAR>\nCut it out!\n\nCut it out!\n<END>"
+  },
+  {
+   "jp": "あ、そー。\n\nそーゆータイド、とっちゃうワケー？\n<CLEAR>\nいーわよ、キミがその気なら…！！\n<END>",
+   "en": "Hmph.\n\nWhat is that?\n<CLEAR>\nCut it out!\n<END>"
+  },
+  {
+   "jp": "キミ、よく見るとさー。\n\nケッコー、カッコイーじゃん<$80><$26>◆<$80><$20>\n<END>",
+   "en": "Hmph.\n\nCut it out!\n<END>"
+  },
+  {
+   "jp": "こっち来て、もっとよくカオ見してよー<$80><$26>◆<$80><$20>\n<END>",
+   "en": "Cut it out!\n<END>"
+  },
+  {
+   "jp": "近づく\n<END>",
+   "en": "Step closer\n<END>"
+  },
+  {
+   "jp": "その手は喰わない\n<END>",
+   "en": "I am not falling for that\n<END>"
+  },
+  {
+   "jp": "へー。\n\nユーキもあるじゃん□\n\n\n<PAUSE>\nカーッコイー<$80><$26>◆<$80><$20>\n<CLEAR>\nアタシ、ナンパされちゃおっかナー□\n<END>",
+   "en": "Really.\n\nCut it out!\n\n\n<PAUSE>\nCut it out!\n<CLEAR>\nCut it out!\n<END>"
+  },
+  {
+   "jp": "へー。\n\nユーキもあるじゃん□\n\n\n<PAUSE>\n殺すには、オシイわー。\n<CLEAR>\nアタシ、ナンパされちゃおっかナー□\n<END>",
+   "en": "Really.\n\nCut it out!\n\n\n<PAUSE>\nHmph.\n<CLEAR>\nCut it out!\n<END>"
+  },
+  {
+   "jp": "へー。\n\nユーキもあるじゃん□\n\n\n<PAUSE>\n殺すには、オシかったかもー。\n<END>",
+   "en": "Really.\n\nCut it out!\n\n\n<PAUSE>\nHmph.\n<END>"
+  },
+  {
+   "jp": "なによー、コンジョーなしー！\n\n\n<PAUSE>\nカッコだけじゃ、\n\nおんなのコはついて来ないわよー！\n<END>",
+   "en": "Cut it out!\n\n\n<PAUSE>\nHmph.\n\nCut it out!\n<END>"
+  },
+  {
+   "jp": "<$80><$10>がコワイってワケー？\n\nキャハハハハ！\n\nカーワイー！！\n<CLEAR>\nタベちゃいたい<$80><$26>◆<$80><$20>\n<END>",
+   "en": "<$80><$10>.\n\nAhahaha!\n\nCut it out!\n<CLEAR>\nCut it out!\n<END>"
+  },
+  {
+   "jp": "このオンナ、だれー？\n<END>",
+   "en": "What is that?\n<END>"
+  },
+  {
+   "jp": "キミのカノジョー？\n<END>",
+   "en": "What is that?\n<END>"
+  },
+  {
+   "jp": "そうだ\n<END>",
+   "en": "Yes\n<END>"
+  },
+  {
+   "jp": "誤解だ\n<END>",
+   "en": "You misunderstand\n<END>"
+  },
+  {
+   "jp": "誰がこんな女\n<END>",
+   "en": "As if I would pick her\n<END>"
+  },
+  {
+   "jp": "<$80><$17>：ちょ、\n<DPAUSE>\nちょっと！\n\n\n<DPAUSE>\nいつから、そうなったのよ！\n\n\n<PAUSE>\n勘違いしないで！！\n<CLEAR>\nあーはいはい。\n\nゴチソーさま。\n<CLEAR>\nアタシが入って、\n\nサンカクカンケーってのも、タノシそーね<$80><$26>◆<$80><$20>\n\nキャハハ。\n<END>",
+   "en": "<$80><$17>\n<DPAUSE>\nCut it out!\n\n\n<DPAUSE>\nCut it out!\n\n\n<PAUSE>\nCut it out!\n<CLEAR>\nHmph.\n\nHmph.\n<CLEAR>\nHmph.\n\nCut it out!\n\nHmph.\n<END>"
+  },
+  {
+   "jp": "<$80><$17>：ちょ、\n<DPAUSE>\nちょっと！\n\n\n<DPAUSE>\nいつから、そうなったのよ！\n\n\n<PAUSE>\n勘違いしないで！！\n<CLEAR>\n<$80><$25>ビターーーーン！！<$80><$20>\n<CLEAR>\nキャハハハ。\n\nビンタくらってやんのー。\n\n\n<PAUSE>\nしっかり、シリにひかれてるわね。\n<CLEAR>\nそんなヘナヘナオトコ、\n\n頼りなくってついて行けないってカンジー。\n\n\n<PAUSE>\nんじゃ、\n<DPAUSE>\n一生そーやってなさい。\n<END>",
+   "en": "<$80><$17>\n<DPAUSE>\nCut it out!\n\n\n<DPAUSE>\nCut it out!\n\n\n<PAUSE>\nCut it out!\n<CLEAR>\nCut it out!\n<CLEAR>\nAhahaha.\n\nHmph.\n\n\n<PAUSE>\nHmph.\n<CLEAR>\nHmph.\n\nHmph.\n\n\n<PAUSE>\nHmph.\n<DPAUSE>\nHmph.\n<END>"
+  },
+  {
+   "jp": "マジー？\n\nなーんだ、カンガエすぎかー。\n<CLEAR>\nじゃ、いーわ。\n\nおシゴトの話、しましょっか。\n<END>",
+   "en": "Seriously?\n\nHmph.\n<CLEAR>\nHmph.\n\nHmph.\n<END>"
+  },
+  {
+   "jp": "ウソつきー！　\n<DPAUSE>\nオンナの敵ー！！\n\n\n<PAUSE>\nカノジョの前で、\n\n別のオンナ、ナンパするなんて…\n<END>",
+   "en": "Cut it out!\n<DPAUSE>\nCut it out!\n\n\n<PAUSE>\nHmph.\n\nHmph.\n<END>"
+  },
+  {
+   "jp": "<$80><$17>：ちょっと待ちなさいよ。\n\n\n<PAUSE>\nあたしのこと、そういう目で見てたわけ？\n\n\n<PAUSE>\nいくらあんたでも、\n<DPAUSE>\n許さないわよ！\n<CLEAR>\nなーに、イチャイチャやってんのよー！\n\n\n<PAUSE>\nムカつくわねー！！\n<END>",
+   "en": "<$80><$17>\n\n\n<PAUSE>\nWhat is that?\n\n\n<PAUSE>\nHmph.\n<DPAUSE>\nCut it out!\n<CLEAR>\nCut it out!\n\n\n<PAUSE>\nCut it out!\n<END>"
+  },
+  {
+   "jp": "<$80><$17>：ちょっと待ちなさいよ。\n\n\n<PAUSE>\nあたしのこと、そういう目で見てたわけ？\n\n\n<PAUSE>\nいくらあんたでも、\n<DPAUSE>\n許さないわよ！\n<CLEAR>\nキャハハハ。\n\nナカマ割れー！？\n\n\n<PAUSE>\n手伝ったげよーねー□\n<END>",
+   "en": "<$80><$17>\n\n\n<PAUSE>\nWhat is that?\n\n\n<PAUSE>\nHmph.\n<DPAUSE>\nCut it out!\n<CLEAR>\nAhahaha.\n\nWhat is that?\n\n\n<PAUSE>\nCut it out!\n<END>"
+  },
+  {
+   "jp": "あのさー。\n\n\n<PAUSE>\n<$80><$10>とキミってー、\n\nどっか似てんのよねー。\n<CLEAR>\nなんかー、他人とは思えないワケよー。\n<END>",
+   "en": "Hmph.\n\n\n<PAUSE>\n<$80><$10>.\n\nHmph.\n<CLEAR>\nHmph.\n<END>"
+  },
+  {
+   "jp": "ドコが似てんのカナー？\n<END>",
+   "en": "What is that?\n<END>"
+  },
+  {
+   "jp": "アニメ好き\n<END>",
+   "en": "Anime fan\n<END>"
+  },
+  {
+   "jp": "ロンリーなハート\n<END>",
+   "en": "Lonely heart\n<END>"
+  },
+  {
+   "jp": "社会への不満\n<END>",
+   "en": "Anger at society\n<END>"
+  },
+  {
+   "jp": "満たされない愛情\n<END>",
+   "en": "Unfulfilled love\n<END>"
+  },
+  {
+   "jp": "ビームが出せない目\n<END>",
+   "en": "Eyes that cannot shoot beams\n<END>"
+  },
+  {
+   "jp": "し、\n<DPAUSE>\nしまった！！\n\n\n<PAUSE>\nど、\n<DPAUSE>\nどーしてキミが知ってんのよ！？\n\n\n<PAUSE>\n<$80><$14>アゲルからさー。\n<CLEAR>\nだれにも言わないでー<$80><$26>◆<$80><$20>\n\nオネガーイ！！\n<END>",
+   "en": "Hmph.\n<DPAUSE>\nCut it out!\n\n\n<PAUSE>\nHmph.\n<DPAUSE>\nWhat is that?\n\n\n<PAUSE>\n<$80><$14>.\n<CLEAR>\nCut it out!\n\nCut it out!\n<END>"
+  },
+  {
+   "jp": "な、なんのことよー！\n\n\n<PAUSE>\nバ、\n<DPAUSE>\nバカなこと、言わないでー！\n\n\n<PAUSE>\nあ。\n<CLEAR>\n急用が…\n<END>",
+   "en": "Cut it out!\n\n\n<PAUSE>\nHmph.\n<DPAUSE>\nCut it out!\n\n\n<PAUSE>\nAh.\n<CLEAR>\nHmph.\n<END>"
+  },
+  {
+   "jp": "し、\n<DPAUSE>\nしまった！！\n\n\n<PAUSE>\nカレシも知らないヒミツを…\n\n\n<PAUSE>\n生きて帰れると、\n<DPAUSE>\n思ってるワケー？\n<END>",
+   "en": "Hmph.\n<DPAUSE>\nCut it out!\n\n\n<PAUSE>\nHmph.\n\n\n<PAUSE>\nHmph.\n<DPAUSE>\nWhat is that?\n<END>"
+  },
+  {
+   "jp": "そー。\n\n\n<PAUSE>\nロンリーハートはブロークン。\n\n愛を探すさアイニージュー、\n<DPAUSE>\nってカンジ？\n<END>",
+   "en": "Right.\n\n\n<PAUSE>\nHmph.\n\nHmph.\n<DPAUSE>\nWhat is that?\n<END>"
+  },
+  {
+   "jp": "そー。\n\n\n<PAUSE>\nロンリーハートはブロークン。\n\nキミを待ってるホーミータイ、\n<DPAUSE>\nってカンジ？\n<CLEAR>\n…\n<DPAUSE>\n…\n<DPAUSE>\nで？\n<END>",
+   "en": "Right.\n\n\n<PAUSE>\nHmph.\n\nHmph.\n<DPAUSE>\nWhat is that?\n<CLEAR>\n...\n<DPAUSE>\n...\n<DPAUSE>\nWhat is that?\n<END>"
+  },
+  {
+   "jp": "そー。\n\n\n<PAUSE>\nロンリーハートはブロークン。\n\nキミを待ってるホーミータイ、\n<DPAUSE>\nってカンジ？\n<CLEAR>\n…\n<DPAUSE>\n…\n<DPAUSE>\n刺すわよ。\n<END>",
+   "en": "Right.\n\n\n<PAUSE>\nHmph.\n\nHmph.\n<DPAUSE>\nWhat is that?\n<CLEAR>\n...\n<DPAUSE>\n...\n<DPAUSE>\nHmph.\n<END>"
+  },
+  {
+   "jp": "キミも不満があるワケー？\n\n<$80><$10>もさー…\n<CLEAR>\n刺してやりたいヤツ、死ぬほどいるワケー□\n\n\n<PAUSE>\n２人で、ナニもかも壊してやろーよ！！\n<END>",
+   "en": "What is that?\n\n<$80><$10>.\n<CLEAR>\nCut it out!\n\n\n<PAUSE>\nCut it out!\n<END>"
+  },
+  {
+   "jp": "キミも不満があるワケー？\n\n<$80><$10>もさー…\n<CLEAR>\n刺してやりたいヤツ、死ぬほどいるワケー□\n\n\n<PAUSE>\nアンタとか、\n<PAUSE>\nアンタとか、\n\n\n<PAUSE>\nアンタとかー！！\n<END>",
+   "en": "What is that?\n\n<$80><$10>.\n<CLEAR>\nCut it out!\n\n\n<PAUSE>\nHmph.\n<PAUSE>\nHmph.\n\n\n<PAUSE>\nCut it out!\n<END>"
+  },
+  {
+   "jp": "かわいそーに…\n<PAUSE>\nアタマでも打ったの？\n<CLEAR>\nここに<$80><$14>だけあるから。\n\nこれ持って、ビョウイン行っといで。\n\n\n<PAUSE>\nおだいじにー。\n<END>",
+   "en": "Hmph.\n<PAUSE>\nWhat is that?\n<CLEAR>\n<$80><$14>.\n\nHmph.\n\n\n<PAUSE>\nHmph.\n<END>"
+  },
+  {
+   "jp": "はーん？\n\n\n<PAUSE>\nごめーん、聞こえなかったー。\n\n\n<DPAUSE>\n…\n<DPAUSE>\nあ、\n<DPAUSE>\nそーだ。\n<CLEAR>\nカレシと待ち合わせしてたんだっけ。\n\n\n<PAUSE>\nじゃ、そーゆーことで。\n<END>",
+   "en": "What is that?\n\n\n<PAUSE>\nHmph.\n\n\n<DPAUSE>\n...\n<DPAUSE>\nAh,\n<DPAUSE>\nHmph.\n<CLEAR>\nHmph.\n\n\n<PAUSE>\nHmph.\n<END>"
+  },
+  {
+   "jp": "しまった！\n\nそんなトコにも、共通点が…\n<CLEAR>\n…って、\n<DPAUSE>\nそんなコトどーでもいーのよ！\n\n\n<PAUSE>\nもーいー！\n\n<$80><$10>、帰るー！！\n<END>",
+   "en": "Cut it out!\n\nHmph.\n<CLEAR>\nAnd,\n<DPAUSE>\nCut it out!\n\n\n<PAUSE>\nCut it out!\n\n<$80><$10>.\n<END>"
+  },
+  {
+   "jp": "フザケないでよー！\n\nどーして、そーやってチャカすワケー！？\n\n\n<PAUSE>\n刺すわよ…\n<END>",
+   "en": "Cut it out!\n\nWhat is that?\n\n\n<PAUSE>\nHmph.\n<END>"
+  },
+  {
+   "jp": "刺すわよ…\n<END>",
+   "en": "Hmph.\n<END>"
+  },
+  {
+   "jp": "んー…\n\nどーしょっかなー<$80><$26>◆<$80><$20>\n\n\n<DPAUSE>\nとりあえずー。\n<END>",
+   "en": "Hmm...\n\nCut it out!\n\n\n<DPAUSE>\nHmph.\n<END>"
+  },
+  {
+   "jp": "<$80><$13>、ちょーだい<$80><$26>◆<$80><$20>\n<END>",
+   "en": "Give me <$80><$13><$80><$26>!<$80><$20>\n<END>"
+  },
+  {
+   "jp": "なによー！！\n\n持ってないじゃんかー！\n\n\n<PAUSE>\nこの、ビンボーオヤヂー！！\n<END>",
+   "en": "Cut it out!\n\nCut it out!\n\n\n<PAUSE>\nCut it out!\n<END>"
+  },
+  {
+   "jp": "話になんないって、カンジー。\n\n帰るわ。\n<END>",
+   "en": "Hmph.\n\nHmph.\n<END>"
+  },
+  {
+   "jp": "んー…\n\n\n<DPAUSE>\nつー\n<DPAUSE>\nぎー\n<DPAUSE>\nはー\n<DPAUSE>\n<$80><$26>◆<$80><$20>\n<END>",
+   "en": "Hmm...\n\n\n<DPAUSE>\nN\n<DPAUSE>\nE\n<DPAUSE>\nX\n<DPAUSE>\n<$80><$26>!<$80><$20>\n<END>"
+  },
+  {
+   "jp": "んー…\n\nじゃーあー<$80><$26>◆<$80><$20>\n<END>",
+   "en": "Hmm...\n\nCut it out!\n<END>"
+  },
+  {
+   "jp": "ナメんなってカンジ！\n\n\n<PAUSE>\n刺すわよ。\n<END>",
+   "en": "Cut it out!\n\n\n<PAUSE>\nHmph.\n<END>"
+  },
+  {
+   "jp": "キミの誠意は、どれくらいなの？\n<END>",
+   "en": "What is that?\n<END>"
+  },
+  {
+   "jp": "なによー！！\n\nなーんにも、持ってないワケー！？\n<CLEAR>\nサイテー。\n\nこのビンボーオヤヂー、使えなーい！！\n<END>",
+   "en": "Cut it out!\n\nWhat is that?\n<CLEAR>\nHmph.\n\nCut it out!\n<END>"
+  },
+  {
+   "jp": "んー…\n<CLEAR>\n誠意が見えない、ってカンジー。\n<END>",
+   "en": "Hmm...\n<CLEAR>\nHmph.\n<END>"
+  },
+  {
+   "jp": "あーあ。\n\n期待したアタシが、バカだったわ。\n<END>",
+   "en": "Aww.\n\nHmph.\n<END>"
+  },
+  {
+   "jp": "アンタと同じ空気吸ってると思うと、\n\nムカつくのよ！！\n\n刺してやる…\n<END>",
+   "en": "Knowing I breathe the same air as you\n\nCut it out!\n\nHmph.\n<END>"
+  },
+  {
+   "jp": "ま。\n\nこのへんで、ユルしてやっか。\n<CLEAR>\nアタシー、\n\n<$80><$12>、<$80><$10>。\n\n\n<DPAUSE>\nよろしくね、サマナーさん<$80><$26>◆<$80><$20>\n<END>",
+   "en": "Well.\n\nHmph.\n<CLEAR>\nI-,\n\n<$80><$12>,<$80><$10>.\n\n\n<DPAUSE>\nCut it out!\n<END>"
+  },
+  {
+   "jp": "ねー。\n\n\n<PAUSE>\nアタシの入るスキマ、ないみたーい。\n<CLEAR>\n<$80><$10>のかわりにさー。\n\nだれかクビにしてー<$80><$26>◆<$80><$20>\n\nそれまで、ヒマつぶしてるわー。\n\nんじゃねー<$80><$26>◆<$80><$20>\n<END>",
+   "en": "Hey.\n\n\n<PAUSE>\nHmph.\n<CLEAR>\n<$80><$10>.\n\nCut it out!\n\nHmph.\n\nCut it out!\n<END>"
+  },
+  {
+   "jp": "ま。\n\nこのへんで、ユルしてやっか。\n\n\n<PAUSE>\nじゃー、これとコーカンね<$80><$26>◆<$80><$20>\n<CLEAR>\nほら、<$80><$14>。\n\nアタシだと思って、大切にシテ<$80><$26>◆<$80><$20>\n<END>",
+   "en": "Well.\n\nHmph.\n\n\n<PAUSE>\nCut it out!\n<CLEAR>\n<$80><$14>.\n\nCut it out!\n<END>"
+  },
+  {
+   "jp": "ま。\n\nこのへんで、ユルしてやっか。\n\n\n<PAUSE>\nじゃ、そーゆーことで。\n<CLEAR>\nおつかれー。\n<END>",
+   "en": "Well.\n\nHmph.\n\n\n<PAUSE>\nHmph.\n<CLEAR>\nHmph.\n<END>"
+  },
+  {
+   "jp": "んー。\n\n\n<PAUSE>\nコマメにカツアゲんの、めんどいなー。\n<CLEAR>\nまとめて、もらったげるわ<$80><$26>◆<$80><$20>\n<END>",
+   "en": "Hmph.\n\n\n<PAUSE>\nHmph.\n<CLEAR>\nCut it out!\n<END>"
+  },
+  {
+   "jp": "これ以上話してても、イミないみたい。\n\n帰るわ。\n<PAUSE>\nおつかれー。\n<END>",
+   "en": "Hmph.\n\nHmph.\n<PAUSE>\nHmph.\n<END>"
+  },
+  {
+   "jp": "刺してやる。\n<END>",
+   "en": "I will stab you.\n<END>"
+  },
+  {
+   "jp": "刺してやる。\n<END>",
+   "en": "I will stab you.\n<END>"
+  },
+  {
+   "jp": "アンタと同じ空気吸ってると思うと、\n\nムカつくのよ！！\n<CLEAR>\n今度現われたら…、\n<PAUSE>\n刺すわよ。\n<END>",
+   "en": "Knowing I breathe the same air as you\n\nCut it out!\n<CLEAR>\nHmph.\n<PAUSE>\nHmph.\n<END>"
+  },
+  {
+   "jp": "渡す\n<END>",
+   "en": "Hand it over\n<END>"
+  },
+  {
+   "jp": "ことわる\n<END>",
+   "en": "Refuse\n<END>"
+  },
+  {
+   "jp": "ねー。\n\n\n<PAUSE>\nアタシの入るスキマ、ないみたーい。\n<CLEAR>\n<$80><$10>のかわりにさー。\n\nだれか、\n<DPAUSE>\nクビにしてー<$80><$26>◆<$80><$20>\n\nそれまで、ヒマつぶしてるわー。\n<CLEAR>\nんじゃねー<$80><$26>◆<$80><$20>\n<END>",
+   "en": "Hey.\n\n\n<PAUSE>\nHmph.\n<CLEAR>\n<$80><$10>.\n\nHmph.\n<DPAUSE>\nCut it out!\n\nHmph.\n<CLEAR>\nCut it out!\n<END>"
+  },
+  {
+   "jp": "アタシー、\n\n<$80><$12>、<$80><$10>。\n\n\n<DPAUSE>\nよろしくね、サマナーさん<$80><$26>◆<$80><$20>\n<END>",
+   "en": "I-,\n\n<$80><$12>,<$80><$10>.\n\n\n<DPAUSE>\nCut it out!\n<END>"
+  },
+  {
+   "jp": "あ、\n<DPAUSE>\nやっぱー。\n\n\n<PAUSE>\n<$80><$10>、\n\nナカマになるの、やめとくわ…\n<CLEAR>\n生理的にダメなのよ、\n\n\n<DPAUSE>\nニンゲンのオトコって。\n<CLEAR>\nかわりにさー、これ\n<DPAUSE>\n受け取って<$80><$26>◆<$80><$20>\n\n\n<PAUSE>\n<$80><$14>なんだケド。\n\n<$80><$10>の、ダイジなモノなの<$80><$26>◆<$80><$20>\n<CLEAR>\nゴメンねー。\n<END>",
+   "en": "Ah,\n<DPAUSE>\nHmph.\n\n\n<PAUSE>\n<$80><$10>, Hmph.\n<CLEAR>\nHmph.\n\n\n<DPAUSE>\nHmph.\n<CLEAR>\nHmph.\n<DPAUSE>\nCut it out!\n\n\n<PAUSE>\n<$80><$14>.\n\n<$80><$10>.\n<CLEAR>\nHmph.\n<END>"
+  },
+  {
+   "jp": "あ、\n<DPAUSE>\nやっぱー。\n\n\n<PAUSE>\n<$80><$10>、\n\nナカマになるの、やめとくわ…\n<CLEAR>\n生理的にダメなのよ、\n\n\n<DPAUSE>\nニンゲンのオトコって。\n\n\n<PAUSE>\nゴメンね、\n<DPAUSE>\nあきらめて<$80><$26>◆<$80><$20>\n<END>",
+   "en": "Ah,\n<DPAUSE>\nHmph.\n\n\n<PAUSE>\n<$80><$10>, Hmph.\n<CLEAR>\nHmph.\n\n\n<DPAUSE>\nHmph.\n\n\n<PAUSE>\nHmph.\n<DPAUSE>\nCut it out!\n<END>"
+  },
+  {
+   "jp": "キモチイー夜ねー。\n\n\n<PAUSE>\nあー、\n<DPAUSE>\nもー、\n<DPAUSE>\n生きてるってシアワセー□\n<CLEAR>\n今なら\n<DPAUSE>\nト\n<DPAUSE>\nク\n<DPAUSE>\nベ\n<DPAUSE>\nツ\n<DPAUSE>\nに、\n<END>",
+   "en": "Hmph.\n\n\n<PAUSE>\nHmph.\n<DPAUSE>\nHmph.\n<DPAUSE>\nCut it out!\n<CLEAR>\nHmph.\n<DPAUSE>\nC\n<DPAUSE>\nE\n<DPAUSE>\nC\n<DPAUSE>\nI\n<DPAUSE>\nHmph.\n<END>"
+  },
+  {
+   "jp": "なんでもゆーこと聞いてアゲちゃう<$80><$26>◆<$80><$20>\n<END>",
+   "en": "Cut it out!\n<END>"
+  },
+  {
+   "jp": "仲魔になれ\n<END>",
+   "en": "Join me\n<END>"
+  },
+  {
+   "jp": "なんかくれ\n<END>",
+   "en": "Give me something\n<END>"
+  },
+  {
+   "jp": "消えてくれ\n<END>",
+   "en": "Disappear\n<END>"
+  },
+  {
+   "jp": "なーんだ、\n<DPAUSE>\nそんなコトか。\n<END>",
+   "en": "Hmph.\n<DPAUSE>\nHmph.\n<END>"
+  },
+  {
+   "jp": "なーんだ、\n<DPAUSE>\nそんなコトか。\n<END>",
+   "en": "Hmph.\n<DPAUSE>\nHmph.\n<END>"
+  },
+  {
+   "jp": "ヘー。\n\n\n<PAUSE>\nそーなんだー。\n\n\n<PAUSE>\nスゴイじゃーん。\n<CLEAR>\nはい。\n\nいちおー、聞くだけ聞いてアゲたわよ。\n\n\n<PAUSE>\nアイヅチつきで。\n<CLEAR>\nんじゃねー<$80><$26>◆<$80><$20>\n<END>",
+   "en": "Hmph.\n\n\n<PAUSE>\nHmph.\n\n\n<PAUSE>\nHmph.\n<CLEAR>\nHmph.\n\nHmph.\n\n\n<PAUSE>\nHmph.\n<CLEAR>\nCut it out!\n<END>"
+  },
+  {
+   "jp": "え。\n\n\n<PAUSE>\n<$80><$10>がー？　キミにー？？\n\nったく、モー<$80><$26>◆<$80><$20>\n<CLEAR>\n必要なモノくらい、自分で買えないワケ？\n\n\n<PAUSE>\n<$80><$14>でいーい？\n\n…って、\n<DPAUSE>\nモンクは言わせないわよっ！\n<CLEAR>\nんじゃねー、ビンボーさん<$80><$26>◆<$80><$20>\n<END>",
+   "en": "Huh.\n\n\n<PAUSE>\n<$80><$10>? With you??\n\nHonestly<$80><$26>!<$80><$20>\n<CLEAR>\nCan you not buy what you need yourself?\n\n\n<PAUSE>\nWill <$80><$14> do?\n\nAnd,\n<DPAUSE>\nI will not hear complaints!\n<CLEAR>\nSee you, poor boy<$80><$26>!<$80><$20>\n<END>"
+  },
+  {
+   "jp": "え。\n\n\n<PAUSE>\n<$80><$10>が？　キミにー！？\n\n\n<PAUSE>\nったく、モー！\n<CLEAR>\nほらっ、<$80><$14>。\n\nあんまし、たかっちゃダメよー。\n\n\n<PAUSE>\nクセになるから<$80><$26>◆<$80><$20>\n<END>",
+   "en": "Huh.\n\n\n<PAUSE>\n<$80><$10>.\n\n\n<PAUSE>\nCut it out!\n<CLEAR>\n<$80><$14>.\n\nHmph.\n\n\n<PAUSE>\nCut it out!\n<END>"
+  },
+  {
+   "jp": "じゃー、\n<DPAUSE>\nアタシを\n<DPAUSE>\nア\n<DPAUSE>\nゲ\n<DPAUSE>\nル\n<DPAUSE>\n<$80><$26>◆<$80><$20>\n<CLEAR>\nなーんて。\n<CLEAR>\nナニ言わせんのよ。\n\nカオが、火ー吹いちゃうじゃない！\n<END>",
+   "en": "Hmph.\n<DPAUSE>\nHmph.\n<DPAUSE>\nG\n<DPAUSE>\nI\n<DPAUSE>\nV\n<DPAUSE>\n<$80><$26>!<$80><$20>\n<CLEAR>\nHmph.\n<CLEAR>\nHmph.\n\nCut it out!\n<END>"
+  },
+  {
+   "jp": "ヒドイ\n<DPAUSE>\n…\n<DPAUSE>\n…\n\n\n<PAUSE>\nヒドスギル\n<DPAUSE>\n…\n<DPAUSE>\n…\n<CLEAR>\nせめて、\n<DPAUSE>\nこれだけでも受け取って。\n\n<$80><$14>よ。\n<CLEAR>\nこれ、\n<DPAUSE>\nアタシだと思って、そばに置いて\n<DPAUSE>\nね。\n<END>",
+   "en": "Hmph.\n<DPAUSE>\n...\n<DPAUSE>\n...\n\n\n<PAUSE>\nHmph.\n<DPAUSE>\n...\n<DPAUSE>\n...\n<CLEAR>\nHmph.\n<DPAUSE>\nHmph.\n\n<$80><$14>.\n<CLEAR>\nHmph.\n<DPAUSE>\nHmph.\n<DPAUSE>\nHmph.\n<END>"
+  },
+  {
+   "jp": "ヒドイ\n<DPAUSE>\n…\n<DPAUSE>\n…\n\n\n<PAUSE>\nヒドスギル\n<DPAUSE>\n…\n<DPAUSE>\n…\n<END>",
+   "en": "Hmph.\n<DPAUSE>\n...\n<DPAUSE>\n...\n\n\n<PAUSE>\nHmph.\n<DPAUSE>\n...\n<DPAUSE>\n...\n<END>"
+  },
+  {
+   "jp": "ヘー。\n\n\n<PAUSE>\nそーなんだー。\n\n\n<PAUSE>\nスゴイじゃーん。\n<CLEAR>\nはい。\n\nいちおー、聞くだけ聞いてアゲたわよ。\n\n\n<PAUSE>\nアイヅチつきで。\n<END>",
+   "en": "Hmph.\n\n\n<PAUSE>\nHmph.\n\n\n<PAUSE>\nHmph.\n<CLEAR>\nHmph.\n\nHmph.\n\n\n<PAUSE>\nHmph.\n<END>"
+  },
+  {
+   "jp": "月に１度は、ゴキゲンナナメなのよ！\n\n\n<PAUSE>\n話しかけないでチョーダイ！！\n\nそれとも\n<DPAUSE>\nナニ？\n<END>",
+   "en": "Cut it out!\n\n\n<PAUSE>\nCut it out!\n\nHmph.\n<DPAUSE>\nWhat is that?\n<END>"
+  },
+  {
+   "jp": "<$80><$10>に、頼みがあるってワケ？\n<END>",
+   "en": "<$80><$10>.\n<END>"
+  },
+  {
+   "jp": "仲魔になれ\n<END>",
+   "en": "Join me\n<END>"
+  },
+  {
+   "jp": "なんかくれ\n<END>",
+   "en": "Give me something\n<END>"
+  },
+  {
+   "jp": "消えてくれ\n<END>",
+   "en": "Disappear\n<END>"
+  },
+  {
+   "jp": "頼みはない\n<END>",
+   "en": "No request\n<END>"
+  },
+  {
+   "jp": "え。\n\n<$80><$10>をー！？\n\n\n<PAUSE>\nんー…\n<END>",
+   "en": "Huh.\n\nYou want <$80><$10>!?\n\n\n<PAUSE>\nHmm...\n<END>"
+  },
+  {
+   "jp": "んー…\n\n\n<PAUSE>\nちょっとカンガエさしてー。\n\n\n<PAUSE>\nいきなり、そんなコト言われてもさー。\n<END>",
+   "en": "Hmm...\n\n\n<PAUSE>\nLet me think a bit.\n\n\n<PAUSE>\nYou cannot just spring that on me.\n<END>"
+  },
+  {
+   "jp": "え。\n\nちょっと待ってよ！\n\n\n<PAUSE>\nなんで、ミツがなきゃなんないワケー？\n<CLEAR>\nま、いーわ。キミ、おもしろそーだしー。\n<CLEAR>\n<$80><$14>でいーい？\n\n…って、\n<DPAUSE>\nモンクは言わせないわよっ！\n\n\n<PAUSE>\nんじゃねー、ビンボーさん<$80><$26>◆<$80><$20>\n<END>",
+   "en": "Huh.\n\nCut it out!\n\n\n<PAUSE>\nWhat is that?\n<CLEAR>\nHmph.\n<CLEAR>\nWill <$80><$14> do?\n\nAnd,\n<DPAUSE>\nI will not hear complaints!\n\n\n<PAUSE>\nSee you, poor boy<$80><$26>!<$80><$20>\n<END>"
+  },
+  {
+   "jp": "え。\n\n\n<PAUSE>\nキミ、他人にモノたかるクセさー。\n\n直したほーがいーよ！\n<CLEAR>\nったく。\n\nビンボーオトコは、オンナの敵よー！！\n<END>",
+   "en": "Huh.\n\n\n<PAUSE>\nYou have a habit of begging from\npeople. You should fix that!\n<CLEAR>\nHonestly. Cut it out!\n<END>"
+  },
+  {
+   "jp": "モチロンよっ！！\n<END>",
+   "en": "Cut it out!\n<END>"
+  },
+  {
+   "jp": "その前に、やり残したコトがあるの。\n<END>",
+   "en": "Hmph.\n<END>"
+  },
+  {
+   "jp": "あ、\n<DPAUSE>\nそ。\n\n\n<PAUSE>\nんじゃね。\n<END>",
+   "en": "Ah,\n<DPAUSE>\nHmph.\n\n\n<PAUSE>\nHmph.\n<END>"
+  },
+  {
+   "jp": "じゃー。\n\n<$80><$10>のオネガイ、\n<DPAUSE>\n聞\n<DPAUSE>\nい\n<DPAUSE>\nて<$80><$26>◆<$80><$20>\n<CLEAR>\nアタシ、血が見たい気分でさー。\n\n\n<PAUSE>\nワカルでしょ？\n<END>",
+   "en": "Then...\n\n<$80><$10>.\n<DPAUSE>\nL\n<DPAUSE>\nn\n<DPAUSE>\nisten<$80><$26>!<$80><$20>\n<CLEAR>\nHmph.\n\n\n<PAUSE>\nWhat is that?\n<END>"
+  },
+  {
+   "jp": "キャーーーーーーーッ！！\n\n\n<DPAUSE>\n出たーーーーーっ！！\n\n\n<PAUSE>\n…\n<DPAUSE>\n…\n<DPAUSE>\nなによ、\n<DPAUSE>\nニンゲンじゃない。\n<CLEAR>\nびっくりさせないでよ。\n\n\n<PAUSE>\nったくどーして、そーゆーヒドイ顔面で、\n\n人前に出ようとか思えるワケー？\n<CLEAR>\nショックで死んじゃったら、\n<END>",
+   "en": "Cut it out!\n\n\n<DPAUSE>\nCut it out!\n\n\n<PAUSE>\n...\n<DPAUSE>\n...\n<DPAUSE>\nHmph.\n<DPAUSE>\nHmph.\n<CLEAR>\nHmph.\n\n\n<PAUSE>\nHmph.\n\nWhat is that?\n<CLEAR>\nHmph.\n<END>"
+  },
+  {
+   "jp": "どー、セキニン取ってくれんのよー！！\n<END>",
+   "en": "Cut it out!\n<END>"
+  },
+  {
+   "jp": "出家する\n<END>",
+   "en": "Become a monk\n<END>"
+  },
+  {
+   "jp": "遺族に金を送る\n<END>",
+   "en": "Send money to my family\n<END>"
+  },
+  {
+   "jp": "そう言われても\n<END>",
+   "en": "What can I say?\n<END>"
+  },
+  {
+   "jp": "失礼な！！\n<END>",
+   "en": "How rude!!\n<END>"
+  },
+  {
+   "jp": "それって、スキンヘッドにするってコト？\n\n\n<PAUSE>\nクールじゃん。\n\n\n<PAUSE>\nあ、\n<DPAUSE>\nすずしそう\n<DPAUSE>\nってイミじゃないわよ。\n<END>",
+   "en": "What is that?\n\n\n<PAUSE>\nHmph.\n\n\n<PAUSE>\nAh,\n<DPAUSE>\ncool-looking\n<DPAUSE>\nHmph.\n<END>"
+  },
+  {
+   "jp": "あの世に行ってまで、\n\nアンタの声なんか聞きたくないわよ！\n<END>",
+   "en": "Hmph.\n\nCut it out!\n<END>"
+  },
+  {
+   "jp": "浮ばれないアタシに、\n\n追い打ちかけよーっての？\n\n\n<PAUSE>\nもう２度と、この世に現れないよーに？\n<CLEAR>\nサイテー！！\n<END>",
+   "en": "Hmph.\n\nWhat is that?\n\n\n<PAUSE>\nWhat is that?\n<CLEAR>\nCut it out!\n<END>"
+  },
+  {
+   "jp": "死んでからオカネもらったって、\n\n使えっこないじゃんか！\n\n\n<PAUSE>\nそれくらいのコトも、わかんないワケ？\n<CLEAR>\n死ぬ前に、なんかもらったげるわ。\n<END>",
+   "en": "Hmph.\n\nCut it out!\n\n\n<PAUSE>\nWhat is that?\n<CLEAR>\nHmph.\n<END>"
+  },
+  {
+   "jp": "なんでもオカネで解決しよーっての？\n\nそのコンジョー、叩き直してやりたいわ！\n\n\n<PAUSE>\n刺すわよ。\n<END>",
+   "en": "What is that?\n\nCut it out!\n\n\n<PAUSE>\nHmph.\n<END>"
+  },
+  {
+   "jp": "まー、\n<DPAUSE>\nカオは生まれつきだしー。\n\nキミのセキニンじゃないわね。\n<CLEAR>\nそれじゃー、帰ったら両親に言っといて。\n\n\n<PAUSE>\n刺すって。\n<END>",
+   "en": "Hmph.\n<DPAUSE>\nHmph.\n\nHmph.\n<CLEAR>\nHmph.\n\n\n<PAUSE>\nHmph.\n<END>"
+  },
+  {
+   "jp": "セキニン取ってよー！\n\n\n<PAUSE>\n刺すわよ！！\n<END>",
+   "en": "Cut it out!\n\n\n<PAUSE>\nCut it out!\n<END>"
+  },
+  {
+   "jp": "キャーーーーーーーッ！！\n\n\n<PAUSE>\nごめーん。\n\n怒ったー？\n<CLEAR>\nマジんなるコト、ないじゃん。\n\n\n<PAUSE>\n<$80><$14>アゲルから、\n\n\n<DPAUSE>\nユルして、\n<DPAUSE>\nオネガーイ<$80><$26>◆<$80><$20>\n<END>",
+   "en": "Cut it out!\n\n\n<PAUSE>\nSorry.\n\nWhat is that?\n<CLEAR>\nHmph.\n\n\n<PAUSE>\n<$80><$14>.\n\n\n<DPAUSE>\nforgive me,\n<DPAUSE>\nCut it out!\n<END>"
+  },
+  {
+   "jp": "キャーーーーーーーッ！！\n<END>",
+   "en": "Cut it out!\n<END>"
+  },
+  {
+   "jp": "どーして、<$80><$10>と同じ空気、\n\n吸ってんのよー！\n\n\n<PAUSE>\nシゲンのムダよ！！\n<END>",
+   "en": "<$80><$10>.\n\nCut it out!\n\n\n<PAUSE>\nCut it out!\n<END>"
+  },
+  {
+   "jp": "サンケツで倒れたら、どーしてくれんの！？\n<END>",
+   "en": "What is that?\n<END>"
+  },
+  {
+   "jp": "あやまる\n<END>",
+   "en": "Apologize\n<END>"
+  },
+  {
+   "jp": "そう言われても\n<END>",
+   "en": "What can I say?\n<END>"
+  },
+  {
+   "jp": "誰に言ってるんだ\n<END>",
+   "en": "Who are you talking to?\n<END>"
+  },
+  {
+   "jp": "やっと、自分の罪に気づいたのね。\n\nいー心がけだわ。\n<CLEAR>\nこのさい、\n\n\n<PAUSE>\nアクマタイジごっこも、やめちゃいなさい！\n<END>",
+   "en": "Hmph.\n\nHmph.\n<CLEAR>\nHmph.\n\n\n<PAUSE>\nCut it out!\n<END>"
+  },
+  {
+   "jp": "あやまって済むなら、\n\nケーサツはいらないのよ！！\n<END>",
+   "en": "Hmph.\n\nCut it out!\n<END>"
+  },
+  {
+   "jp": "セキニン取ってよー！\n<END>",
+   "en": "Cut it out!\n<END>"
+  },
+  {
+   "jp": "セキニン取ってよー！\n\n\n<PAUSE>\n刺すわよ！！\n<END>",
+   "en": "Cut it out!\n\n\n<PAUSE>\nCut it out!\n<END>"
+  },
+  {
+   "jp": "キャーーーーーーーッ！！\n\n\n<PAUSE>\nごめーん。\n\n怒ったー？\n<CLEAR>\nマジんなるコト、ないじゃん。\n\n\n<PAUSE>\n<$80><$14>アゲルから、\n\n\n<DPAUSE>\nユルして、\n<DPAUSE>\nオネガーイ<$80><$26>◆<$80><$20>\n<END>",
+   "en": "Cut it out!\n\n\n<PAUSE>\nSorry.\n\nWhat is that?\n<CLEAR>\nHmph.\n\n\n<PAUSE>\n<$80><$14>.\n\n\n<DPAUSE>\nforgive me,\n<DPAUSE>\nCut it out!\n<END>"
+  },
+  {
+   "jp": "アンタよ\n<DPAUSE>\nアンタ！\n\n\n<DPAUSE>\nアンタなのよー！！\n<END>",
+   "en": "Hmph.\n<DPAUSE>\nyou!\n\n\n<DPAUSE>\nCut it out!\n<END>"
+  },
+  {
+   "jp": "あ、\n<DPAUSE>\nやっぱー。\n\n\n<PAUSE>\n<$80><$10>、\n\nナカマになるの、やめとくわ…\n<CLEAR>\nキミのナカマの中に、\n\nムカつくヤツがいるのよ。\n\n\n<PAUSE>\nホントだったら、刺してやりたいトコだわ。\n<CLEAR>\nかわりにさー、これ\n<DPAUSE>\n受け取って<$80><$26>◆<$80><$20>\n\n\n<PAUSE>\n<$80><$14>なんだケド。\n\n<$80><$10>の、ダイジなモノなの<$80><$26>◆<$80><$20>\n<CLEAR>\nゴメンねー。\n<END>",
+   "en": "Ah,\n<DPAUSE>\nHmph.\n\n\n<PAUSE>\n<$80><$10>, Hmph.\n<CLEAR>\nHmph.\n\nHmph.\n\n\n<PAUSE>\nHmph.\n<CLEAR>\nHmph.\n<DPAUSE>\nCut it out!\n\n\n<PAUSE>\n<$80><$14>.\n\n<$80><$10>.\n<CLEAR>\nHmph.\n<END>"
+  },
+  {
+   "jp": "あ、\n<DPAUSE>\nやっぱー。\n\n\n<PAUSE>\n<$80><$10>、\n\nナカマになるの、やめとくわ…\n<CLEAR>\nキミのナカマの中に、\n\nムカつくヤツがいるのよ。\n\n\n<PAUSE>\nホントだったら、刺してやりたいトコだわ。\n<CLEAR>\nジブンカッテで、ゴメンね。\n\nアタシのコトは、あきらめて<$80><$26>◆<$80><$20>\n<END>",
+   "en": "Ah,\n<DPAUSE>\nHmph.\n\n\n<PAUSE>\n<$80><$10>, Hmph.\n<CLEAR>\nHmph.\n\nHmph.\n\n\n<PAUSE>\nHmph.\n<CLEAR>\nHmph.\n\nCut it out!\n<END>"
+  },
+  {
+   "jp": "あ、\n<DPAUSE>\nやっぱー。\n\n\n<PAUSE>\n<$80><$10>、\n\nナカマになるの、やめとくわ…\n<CLEAR>\nだってー…\n\n\n<DPAUSE>\nキミ、頼りなさそーなんだもん。\n<CLEAR>\nかわりにさー、これ\n<DPAUSE>\n受け取って<$80><$26>◆<$80><$20>\n\n\n<PAUSE>\n<$80><$14>なんだケド。\n\n<$80><$10>の、ダイジなモノなの<$80><$26>◆<$80><$20>\n<CLEAR>\nもっとタクマシくなってから、誘って<$80><$26>◆<$80><$20>\n<END>",
+   "en": "Ah,\n<DPAUSE>\nHmph.\n\n\n<PAUSE>\n<$80><$10>, Hmph.\n<CLEAR>\nHmph.\n\n\n<DPAUSE>\nHmph.\n<CLEAR>\nHmph.\n<DPAUSE>\nCut it out!\n\n\n<PAUSE>\n<$80><$14>.\n\n<$80><$10>.\n<CLEAR>\nCut it out!\n<END>"
+  },
+  {
+   "jp": "あ、\n<DPAUSE>\nやっぱー。\n\n\n<PAUSE>\n<$80><$10>、\n\nナカマになるの、やめとくわ…\n<CLEAR>\nだってー…\n\n\n<DPAUSE>\nキミ、頼りなさそーなんだもん。\n\n\n<PAUSE>\nもっとタクマシくなってから、誘って<$80><$26>◆<$80><$20>\n<END>",
+   "en": "Ah,\n<DPAUSE>\nHmph.\n\n\n<PAUSE>\n<$80><$10>, Hmph.\n<CLEAR>\nHmph.\n\n\n<DPAUSE>\nHmph.\n\n\n<PAUSE>\nCut it out!\n<END>"
+  },
+  {
+   "jp": "月に１度は　ゴキゲンナナメよ！\n<END>",
+   "en": "Cut it out!\n<END>"
+  },
+  {
+   "jp": "ねー。\n\n<$80><$10>とも、話してよ。\n<END>",
+   "en": "Hey.\n\n<$80><$10>.\n<END>"
+  },
+  {
+   "jp": "キャーーーーッ！！\n\n\n<PAUSE>\nゴメンなさい、\n<DPAUSE>\nゴメンなさい…\n\n\n<DPAUSE>\nユルして<$80><$26>◆<$80><$20>\n<CLEAR>\n<$80><$14>、アゲルから…\n\n\n<PAUSE>\nね<$80><$26>◆<$80><$20>\n<DPAUSE>\nね<$80><$26>◆<$80><$20>\n<END>",
+   "en": "Eeeek!!\n\n\n<PAUSE>\nI am sorry,\n<DPAUSE>\nI am sorry...\n\n\n<DPAUSE>\nForgive me<$80><$26>!<$80><$20>\n<CLEAR>\n<$80><$14>.\n\n\n<PAUSE>\nplease<$80><$26>!<$80><$20>\n<DPAUSE>\nplease<$80><$26>!<$80><$20>\n<END>"
+  }
+ ]
+}

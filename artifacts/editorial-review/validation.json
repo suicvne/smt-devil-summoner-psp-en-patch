@@ -1,0 +1,160 @@
+{
+  "changed_entries": 250,
+  "changed_banks": 19,
+  "layout_only": 143,
+  "wording_and_layout": 107,
+  "entries_encoded": 10204,
+  "japanese_and_metadata": "unchanged",
+  "control_sequences": "unchanged",
+  "edited_entries_wide_name_stress": "pass",
+  "bank_capacity": "pass",
+  "banks": [
+    {
+      "file": "loc_0000.json",
+      "entries": 472,
+      "encoded_bytes": 41630,
+      "capacity": 45112,
+      "round_trip": "pass"
+    },
+    {
+      "file": "loc_0001.json",
+      "entries": 816,
+      "encoded_bytes": 18248,
+      "capacity": 31134,
+      "round_trip": "pass"
+    },
+    {
+      "file": "loc_0002.json",
+      "entries": 329,
+      "encoded_bytes": 38816,
+      "capacity": 40194,
+      "round_trip": "pass"
+    },
+    {
+      "file": "loc_0003.json",
+      "entries": 240,
+      "encoded_bytes": 38922,
+      "capacity": 40184,
+      "round_trip": "pass"
+    },
+    {
+      "file": "loc_0004.json",
+      "entries": 90,
+      "encoded_bytes": 9570,
+      "capacity": 9880,
+      "round_trip": "pass"
+    },
+    {
+      "file": "loc_0005.json",
+      "entries": 581,
+      "encoded_bytes": 23874,
+      "capacity": 25976,
+      "round_trip": "pass"
+    },
+    {
+      "file": "loc_0006.json",
+      "entries": 543,
+      "encoded_bytes": 28648,
+      "capacity": 29934,
+      "round_trip": "pass"
+    },
+    {
+      "file": "loc_0007.json",
+      "entries": 552,
+      "encoded_bytes": 22878,
+      "capacity": 25180,
+      "round_trip": "pass"
+    },
+    {
+      "file": "loc_0008.json",
+      "entries": 524,
+      "encoded_bytes": 20052,
+      "capacity": 35216,
+      "round_trip": "pass"
+    },
+    {
+      "file": "loc_0009.json",
+      "entries": 579,
+      "encoded_bytes": 21048,
+      "capacity": 33046,
+      "round_trip": "pass"
+    },
+    {
+      "file": "loc_0010.json",
+      "entries": 600,
+      "encoded_bytes": 20002,
+      "capacity": 31522,
+      "round_trip": "pass"
+    },
+    {
+      "file": "loc_0011.json",
+      "entries": 554,
+      "encoded_bytes": 21606,
+      "capacity": 33844,
+      "round_trip": "pass"
+    },
+    {
+      "file": "loc_0012.json",
+      "entries": 559,
+      "encoded_bytes": 15776,
+      "capacity": 28636,
+      "round_trip": "pass"
+    },
+    {
+      "file": "loc_0013.json",
+      "entries": 540,
+      "encoded_bytes": 15044,
+      "capacity": 30212,
+      "round_trip": "pass"
+    },
+    {
+      "file": "loc_0014.json",
+      "entries": 595,
+      "encoded_bytes": 26606,
+      "capacity": 28910,
+      "round_trip": "pass"
+    },
+    {
+      "file": "loc_0015.json",
+      "entries": 569,
+      "encoded_bytes": 29862,
+      "capacity": 34360,
+      "round_trip": "pass"
+    },
+    {
+      "file": "loc_0016.json",
+      "entries": 543,
+      "encoded_bytes": 30860,
+      "capacity": 33382,
+      "round_trip": "pass"
+    },
+    {
+      "file": "loc_0017.json",
+      "entries": 553,
+      "encoded_bytes": 32620,
+      "capacity": 34366,
+      "round_trip": "pass"
+    },
+    {
+      "file": "loc_0018.json",
+      "entries": 565,
+      "encoded_bytes": 27842,
+      "capacity": 30528,
+      "round_trip": "pass"
+    },
+    {
+      "file": "loc_0019.json",
+      "entries": 384,
+      "encoded_bytes": 16438,
+      "capacity": 19496,
+      "round_trip": "pass"
+    },
+    {
+      "file": "loc_0020.json",
+      "entries": 16,
+      "encoded_bytes": 664,
+      "capacity": 730,
+      "round_trip": "pass"
+    }
+  ]
+}

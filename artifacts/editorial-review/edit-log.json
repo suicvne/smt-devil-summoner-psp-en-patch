@@ -1,0 +1,1752 @@
+[
+  {
+    "file": "loc_0001.json",
+    "entry": 276,
+    "before": "Victor: Ah, you finally obtained it.\n<PAUSE>\n\n<CLEAR>\nThis is Dolly Kadmon, the first human \nform, in clay, breathed into life.\n<PAUSE>\n\n<CLEAR>\nWith my fusion art, I may breathe life \ninto it again.\n<PAUSE>\n\n<CLEAR>\nBut who made such a thing, \ndefying divine taboo..?\n<PAUSE>\n\n<END>",
+    "after": "Victor: Ah, you finally obtained it.\n<PAUSE>\n\n<CLEAR>\nThis is Dolly Kadmon, the first human \nform, in clay, breathed into life.\n<PAUSE>\n\n<CLEAR>\nWith my fusion art, I may breathe life \ninto it again.\n<PAUSE>\n\n<CLEAR>\nBut who made such a thing, \ndefying divine taboo...?\n<PAUSE>\n\n<END>",
+    "kind": "wording and layout"
+  },
+  {
+    "file": "loc_0002.json",
+    "entry": 105,
+    "before": "You are Kyouji Kuzunoha?\nI am impressed you made it this far.\n<PAUSE>\n\n<CLEAR>\n...I never thought I would be thrown \nin a cell.\n<PAUSE>\n\n<CLEAR>\nI followed these monster cases because\nmy gut told me something was wrong.\n<PAUSE>\n\n<CLEAR>\nSomeone is pulling strings behind this..\nNot one person, a large organization.\n<PAUSE>\n\n<CLEAR>\nThe details are part of the\ninvestigation.\n<PAUSE>\n\n<CLEAR>\nWhen I pushed further, the chief \nordered me to stop. \nNaturally, I refused.\n<PAUSE>\n\n<CLEAR>\nThen I landed here. \nLooks like the chief is mixed up in the \nmonster trouble too.\n<PAUSE>\n\n<CLEAR>\nEnough talk, I'm leaving this station\nfull of monsters.\n<PAUSE>\n\n<CLEAR>\nIf someone takes out the chief, the\nmonsters might vanish too.\n<PAUSE>\n\n<END>",
+    "after": "You are Kyouji Kuzunoha?\nI am impressed you made it this far.\n<PAUSE>\n\n<CLEAR>\n...I never thought I would be thrown \nin a cell.\n<PAUSE>\n\n<CLEAR>\nI followed these monster cases because\nmy gut told me something was wrong.\n<PAUSE>\n\n<CLEAR>\nSomeone is pulling the strings here...\nNot one person. A large organization.\n<PAUSE>\n\n<CLEAR>\nThe details are part of the\ninvestigation.\n<PAUSE>\n\n<CLEAR>\nWhen I pushed further, the chief \nordered me to stop. \nNaturally, I refused.\n<PAUSE>\n\n<CLEAR>\nThen I landed here. \nLooks like the chief is mixed up in the \nmonster trouble too.\n<PAUSE>\n\n<CLEAR>\nEnough talk, I'm leaving this station\nfull of monsters.\n<PAUSE>\n\n<CLEAR>\nIf someone takes out the chief, the\nmonsters might vanish too.\n<PAUSE>\n\n<END>",
+    "kind": "wording and layout"
+  },
+  {
+    "file": "loc_0002.json",
+    "entry": 234,
+    "before": "Sid: ...A-as expected from someone who\nmade it this far... You have grown\nstrong, Kuzunoha... no, <FNAME>...\n<PAUSE>\n\n<CLEAR>\n...But that strength is wasted...\nBefore the revived Princess Inaruna's\nvengeful spirit... it means nothing...\n<PAUSE>\n\n<END>",
+    "after": "Sid: ...A-as expected from someone\n\nwho made it this far... You have grown\n\nstrong, Kuzunoha... no, <FNAME>...\n<PAUSE>\n\n<CLEAR>\n...But that strength is wasted...\n\nBefore the revived Princess Inaruna's\n\nvengeful spirit... it means nothing...\n<PAUSE>\n\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0003.json",
+    "entry": 1,
+    "before": "Woman: What's with that woman!\n\nShe says not to enter the Yatoh Building\nbecause it's dangerous.\n\nWhat's so dangerous about it!\n<PAUSE>\n\n<CLEAR>\nNow I can't trade in my ticket.\n\nThis makes no sense at all.\n<PAUSE>\n\n<END>",
+    "after": "Woman: She says the Yatoh Building\n\nis too dangerous to enter!\n\nWhat's so dangerous about it?!\n<PAUSE>\n\n<CLEAR>\nNow I can't trade in my ticket.\n\nThis makes no sense at all.\n<PAUSE>\n\n<END>\n",
+    "kind": "wording and layout"
+  },
+  {
+    "file": "loc_0003.json",
+    "entry": 2,
+    "before": "Woman: Come on, how long are they\n\ngoing to investigate the Yatoh Building?\n\nWhere am I supposed to trade my ticket?\n<PAUSE>\n\n<CLEAR>\nIt's Moloch's reunion concert!\n\nEven without Mikiya, it's going to be\n\na huge event. I just know it!\n<PAUSE>\n\n<END>",
+    "after": "Woman: How long will this Yatoh\n\nBuilding investigation take?\n\nWhere do I exchange my ticket?\n<PAUSE>\n\n<CLEAR>\nIt's Moloch's reunion concert!\n\nEven without Mikiya, it's going to\n\nbe a huge event. I just know it!\n<PAUSE>\n\n<END>\n",
+    "kind": "wording and layout"
+  },
+  {
+    "file": "loc_0003.json",
+    "entry": 11,
+    "before": "Left: China town's Kantei Temple\n\nis dedicated to Guan Yu from the\nRomance of the Three Kingdoms.\n<PAUSE>\n\n<CLEAR>\nRight: Guan Yu was a great man.\n\nHe really deserves to be called a Taoist\ngod.\n<PAUSE>\n\n<END>",
+    "after": "Left: China town's Kantei Temple\n\nis dedicated to Guan Yu from the\n\nRomance of the Three Kingdoms.\n<PAUSE>\n\n<CLEAR>\nRight: Guan Yu was a great man.\n\nHe really deserves to\n\nbe called a Taoist god.\n<PAUSE>\n\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0003.json",
+    "entry": 15,
+    "before": "Gal: Huh? Is Mr. Yusaku taking the day\noff? The location shoot should be next\nweek.\n<PAUSE>\n\n<CLEAR>\nI hope he didn't catch a cold. Or maybe\nsomething happened inside the TV\nstation.\n<PAUSE>\n\n<END>",
+    "after": "Gal: Huh? Is Mr. Yusaku taking\n\nthe day off? The location\n\nshoot should be next week.\n<PAUSE>\n\n<CLEAR>\nI hope he didn't catch a cold.\n\nOr maybe something happened\n\ninside the TV station.\n<PAUSE>\n\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0003.json",
+    "entry": 19,
+    "before": "Old: The Hatano family is an old house.\n<PAUSE>\n\n<CLEAR>\nOld Lady: Young Miss Kumiko has\nbecome a splendid lady, truly worthy of\nbeing called a proper young miss.\n<PAUSE>\n\n<CLEAR>\nOld: Hm, quite so. I look forward to\nseeing what sort of gentleman she will\nmarry.\n<PAUSE>\n\n<END>",
+    "after": "Old: The Hatano family is an old house.\n<PAUSE>\n\n<CLEAR>\nOld Lady: Young Miss Kumiko has\n\nbecome a splendid lady, truly worthy\n\nof being called a proper young miss.\n<PAUSE>\n\n<CLEAR>\nOld: Hm, quite so.\n\nI look forward to seeing what\n\nsort of gentleman she will marry.\n<PAUSE>\n\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0003.json",
+    "entry": 20,
+    "before": "Old: It seems noisy\n\naround the Hatano house.\n\nHm. Did something happen?\n<PAUSE>\n\n<CLEAR>\nOld Lady: There's no need to worry.\n\nEven if something has happened,\n\nthe calm Mrs. Hatano is there.\nEverything will be fine.\n<PAUSE>\n\n<CLEAR>\nOld: Hm.\n\nIf so, good...\n\nEven so, it does concern me. Hm.\n<PAUSE>\n\n<END>",
+    "after": "Old: It seems noisy around the Hatano\n\nhouse. Hm. Did something happen?\n<PAUSE>\n\n<CLEAR>\nOld Lady: Don't worry.\n\nWhatever happens, Mrs. Hatano will\n\nkeep a cool head. It'll be fine.\n<PAUSE>\n\n<CLEAR>\nOld: Hm. If so, good...\n\nEven so, it does concern me. Hm.\n<PAUSE>\n\n<END>\n",
+    "kind": "wording and layout"
+  },
+  {
+    "file": "loc_0003.json",
+    "entry": 21,
+    "before": "Old: The Hatano family is an old house.\n<PAUSE>\n\n<CLEAR>\nOld Lady: Young Miss Kumiko has\nbecome a splendid lady, truly worthy of\nbeing called a proper young miss.\n<PAUSE>\n\n<CLEAR>\nOld: Hm, quite so. I look forward to\nseeing what sort of gentleman she will\nmarry.\n<PAUSE>\n\n<END>",
+    "after": "Old: The Hatano family is an old house.\n<PAUSE>\n\n<CLEAR>\nOld Lady: Young Miss Kumiko has\n\nbecome a splendid lady, truly worthy\n\nof being called a proper young miss.\n<PAUSE>\n\n<CLEAR>\nOld: Hm, quite so.\n\nI look forward to seeing what\n\nsort of gentleman she will marry.\n<PAUSE>\n\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0003.json",
+    "entry": 23,
+    "before": "Gent: Now, now, Skylark. You need not\nbark so much. You will bother the\nneighbors.\n<PAUSE>\n\n<CLEAR>\nGoodness, whenever we come in front\nof the Tendo Group, he always barks.\nDogs must know good from evil.\n<PAUSE>\n\n<END>",
+    "after": "Gent: Now, now, Skylark.\n\nYou need not bark so much.\n\nYou will bother the neighbors.\n<PAUSE>\n\n<CLEAR>\nGoodness, whenever we come in front\n\nof the Tendo Group, he always barks.\n\nDogs must know good from evil.\n<PAUSE>\n\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0003.json",
+    "entry": 28,
+    "before": "Friend: <LNAME>? ...No, you're\nnot. Sorry. I could not have been more\nwrong.\n<PAUSE>\n\n<END>",
+    "after": "Friend: <LNAME>?\n\n...No, you're not. Sorry.\n\nI could not have been more wrong.\n<PAUSE>\n\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0003.json",
+    "entry": 68,
+    "before": "Jr: <FNAME>! It's fine to wander\naround, but come see your old junior\nsometimes.\n<PAUSE>\n\n<END>",
+    "after": "Jr: <FNAME>! It's fine to wander\n\naround, but come see your\n\nold junior sometimes.\n<PAUSE>\n\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0003.json",
+    "entry": 88,
+    "before": "Rdr: Why do people read books?\n\nBecause books are there... and here,\n\nthere are more books than I could read\nin a lifetime.\n<PAUSE>\n\n<END>",
+    "after": "Rdr: Why read books? Because\n\nthey're there... More books here\n\nthan I could read in a lifetime.\n<PAUSE>\n\n<END>\n",
+    "kind": "wording and layout"
+  },
+  {
+    "file": "loc_0003.json",
+    "entry": 99,
+    "before": "Rdr: My little cat\n\ncan talk with me. Amazing, right?\n<PAUSE>\n\n<CLEAR>\nWhen she wants food, she meows.\n\nWhen she wants to play, she meows.\n\nWhen she wants fleas removed, she meows.\n<PAUSE>\n\n<CLEAR>\nSee? They're subtly different.\n\nI'll borrow a fun cat conversation\n\ntextbook and study more.\n<PAUSE>\n\n<END>",
+    "after": "Rdr: My little cat can talk\n\nwith me. Amazing, right?\n<PAUSE>\n\n<CLEAR>\nHungry? She meows.\n\nWants to play? She meows.\n\nWants her fleas picked off? She meows.\n<PAUSE>\n\n<CLEAR>\nSee? They're subtly different.\n\nI'll borrow a fun cat conversation\n\ntextbook and study more.\n<PAUSE>\n\n<END>\n",
+    "kind": "wording and layout"
+  },
+  {
+    "file": "loc_0003.json",
+    "entry": 104,
+    "before": "Rdr: This is just a rumor, but they say\nsomeone was murdered here. Just a\nrumor.\n<PAUSE>\n\n<CLEAR>\nBut they say where there's smoke,\nthere's fire...\n<PAUSE>\n\n<END>",
+    "after": "Rdr: This is just a rumor,\n\nbut they say someone was\n\nmurdered here. Just a rumor.\n<PAUSE>\n\n<CLEAR>\nBut they say where there's\n\nsmoke, there's fire...\n<PAUSE>\n\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0003.json",
+    "entry": 105,
+    "before": "Rdr: Libraries lend videos now, not just\nbooks.\n<PAUSE>\n\n<CLEAR>\nI watched \"Final Guard\" recently. They\nuse its namesake amulet to flee\nvampires.\n<PAUSE>\n\n<CLEAR>\nThe SFX were amazing. The life\ndraining scene looked so real. It was\ndouble chills.\n<PAUSE>\n\n<END>",
+    "after": "Rdr: Libraries lend videos\n\nnow, not just books.\n<PAUSE>\n\n<CLEAR>\nI watched \"Final Guard\" recently.\n\nThey use its namesake\n\namulet to flee vampires.\n<PAUSE>\n\n<CLEAR>\nThe SFX were amazing.\n\nThe life draining scene looked\n\nso real. It was double chills.\n<PAUSE>\n\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0003.json",
+    "entry": 113,
+    "before": "Man: The museum seems to have been\nvandalized pretty badly.\n<PAUSE>\n\n<CLEAR>\nWoman: The interior and everything\nwere dirtied terribly. I suppose the one\nrelief is that nothing was stolen.\n<PAUSE>\n\n<CLEAR>\nMan: True. But it wasn't just a normal\nthief. If it was harassment, that's\nawful.\n<PAUSE>\n\n<END>",
+    "after": "Man: The museum seems to have\n\nbeen vandalized pretty badly.\n<PAUSE>\n\n<CLEAR>\nWoman: The interior and everything\n\nwere dirtied terribly. I suppose the\n\none relief is that nothing was stolen.\n<PAUSE>\n\n<CLEAR>\nMan: True. But it wasn't\n\njust a normal thief.\n\nIf it was harassment, that's awful.\n<PAUSE>\n\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0003.json",
+    "entry": 121,
+    "before": "Suspect: What's going on? Do the police\nhold costume parties now?\n<PAUSE>\n\n<CLEAR>\nThings that look like demons are\ncrawling around, screaming their heads\noff.\n<PAUSE>\n\n<CLEAR>\nI've done plenty of bad things, but I've\nnever seen faces as evil as the masks\nthey wear.\n<PAUSE>\n\n<END>",
+    "after": "Suspect: What's going on? Do the\n\npolice hold costume parties now?\n<PAUSE>\n\n<CLEAR>\nThings that look like\n\ndemons are crawling around,\n\nscreaming their heads off.\n<PAUSE>\n\n<CLEAR>\nI've done plenty of bad things,\n\nbut I've never seen faces as\n\nevil as the masks they wear.\n<PAUSE>\n\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0003.json",
+    "entry": 131,
+    "before": "Stu: I messed up.\n\nI skipped school for a while,\n\nand now I missed all the news!\n<PAUSE>\n\n<CLEAR>\nHey, what exactly happened at school?\n\nDid they find the prof?\nUgh, this is so frustrating.\n\nI need to gather intel from my friends.\n<PAUSE>\n\n<END>",
+    "after": "Stu: I messed up. I skipped school for\n\na while, and now I missed all the news!\n<PAUSE>\n\n<CLEAR>\nWhat happened at school?\n\nDid they find the prof? Ugh! I need\n\nto get the scoop from my friends.\n<PAUSE>\n\n<END>\n",
+    "kind": "wording and layout"
+  },
+  {
+    "file": "loc_0003.json",
+    "entry": 138,
+    "before": "Lab: Why did the police seal off the\nschool?\n<PAUSE>\n\n<CLEAR>\nRumor says Azuma's research is key, but\nwhat mystery is hidden in \"Ancient\nJapanese Civilization Theory\"...?\n<PAUSE>\n\n<CLEAR>\nThe lab still has data, and he was\nobsessed with <CITY>, so he can't have\ngone far...\n<PAUSE>\n\n<CLEAR>\nWe won't know the truth unless we ask\nhim.\n<PAUSE>\n\n<CLEAR>\nIf the prof is still alive...\n<PAUSE>\n\n<END>",
+    "after": "Lab: Why did the police\n\nseal off the school?\n<PAUSE>\n\n<CLEAR>\nRumor says Azuma's research is key,\n\nbut what mystery is hidden in \"Ancient\n\nJapanese Civilization Theory\"...?\n<PAUSE>\n\n<CLEAR>\nThe lab still has data, and\n\nhe was obsessed with <CITY>, so\n\nhe can't have gone far...\n<PAUSE>\n\n<CLEAR>\nWe won't know the truth\n\nunless we ask him.\n<PAUSE>\n\n<CLEAR>\nIf the prof is still alive...\n<PAUSE>\n\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0003.json",
+    "entry": 144,
+    "before": "Man: The other day, I was walking my\ndog when a woman's ghost appeared in\nthat vacant lot!\n<PAUSE>\n\n<CLEAR>\nI didn't imagine it. The moon was full,\nso the moonlight was enough to see\nclearly.\n<PAUSE>\n\n<CLEAR>\nBut because I saw it so clearly, maybe\nit wasn't a ghost...\n<PAUSE>\n\n<END>",
+    "after": "Man: The other day, I was walking\n\nmy dog when a woman's ghost\n\nappeared in that vacant lot!\n<PAUSE>\n\n<CLEAR>\nI didn't imagine it.\n\nThe moon was full, so the moonlight\n\nwas enough to see clearly.\n<PAUSE>\n\n<CLEAR>\nBut because I saw it so clearly,\n\nmaybe it wasn't a ghost...\n<PAUSE>\n\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0003.json",
+    "entry": 151,
+    "before": "Man: It seems\n\nsomeone has been using the mountain hut\n\nwithout permission.\n<PAUSE>\n\n<CLEAR>\nThat sort of thing causes trouble.\n\nI'm the one managing it,\nso I get yelled at later.\n\nWell, no point complaining to you.\n<PAUSE>\n\n<END>",
+    "after": "Man: It seems someone has been using\n\nthe mountain hut without permission.\n<PAUSE>\n\n<CLEAR>\nI'm the caretaker, so I get\n\nyelled at for things like that.\n\nNo use complaining to you, though.\n<PAUSE>\n\n<END>\n",
+    "kind": "wording and layout"
+  },
+  {
+    "file": "loc_0003.json",
+    "entry": 163,
+    "before": "Woman on Right: Running and running\nuntil you become the wind is the best!\n<PAUSE>\n\n<CLEAR>\nWoman on Left: If I could ask for\nmore, I wish I could use skating at\nwork.\n<PAUSE>\n\n<END>",
+    "after": "Woman on Right: Running and running\n\nuntil you become the wind is the best!\n<PAUSE>\n\n<CLEAR>\nWoman on Left: If I could\n\nask for more, I wish I\n\ncould use skating at work.\n<PAUSE>\n\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0003.json",
+    "entry": 176,
+    "before": "H: Outside town there are few people,\nbut this place still has its usual\nenergy. That's Ginza for you.\n<PAUSE>\n\n<CLEAR>\nW: I want our life to be stable too.\nWhen will we be able to shop without\nworrying about prices?\n<PAUSE>\n\n<CLEAR>\nH: ............ You're still looking\nhigher...?\n<PAUSE>\n\n<END>",
+    "after": "H: Outside town there are few\n\npeople, but this place still has its\n\nusual energy. That's Ginza for you.\n<PAUSE>\n\n<CLEAR>\nW: I want our life to be stable too.\n\nWhen will we be able to shop\n\nwithout worrying about prices?\n<PAUSE>\n\n<CLEAR>\nH: ............\n\nYou're still looking higher...?\n<PAUSE>\n\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0003.json",
+    "entry": 178,
+    "before": "Seller: From the museum in Rinkai Park\n\nto the new city hall in the government\ndistrict, I've covered all of <CITY>\n\nexcept the gang boss's mansion.\n<PAUSE>\n\n<CLEAR>\nIf I can finish my quota here\n\nat Yarai Ward's TV station,\n\nI may be done. Sales is rough.\n<PAUSE>\n\n<END>",
+    "after": "Seller: I've covered all of <CITY>,\n\nfrom the park museum to city hall.\n\nOnly the gang boss's mansion left.\n<PAUSE>\n\n<CLEAR>\nIf I can finish my quota here\n\nat Yarai Ward's TV station, I\n\nmay be done. Sales is rough.\n<PAUSE>\n\n<END>\n",
+    "kind": "wording and layout"
+  },
+  {
+    "file": "loc_0003.json",
+    "entry": 192,
+    "before": "Woman: Three rooms, living, dining,\nkitchen, third floor or higher,\n\nsouth facing, hardwood,\nunder three years.\nThat would satisfy me.\n<PAUSE>\n\n<CLEAR>\nMan: No, that's naive.\nThe key is who lives next door.\n<PAUSE>\n\n<CLEAR>\nWoman: True. But the biggest point\nis the price...\n<PAUSE>\n\n<END>",
+    "after": "Woman: 3 beds, living/dining/kitchen,\n\nsouth-facing, above 3F, wood\n\nfloors, under 3 years old.\n<PAUSE>\n\n<CLEAR>\nMan: No, that's naive.\n\nThe key is who lives next door.\n<PAUSE>\n\n<CLEAR>\nWoman: True. But the biggest\n\npoint is the price...\n<PAUSE>\n\n<END>\n",
+    "kind": "wording and layout"
+  },
+  {
+    "file": "loc_0003.json",
+    "entry": 197,
+    "before": "Girl: Marie's fortunes\n\nreally do come true. Have you gone yet?\n<PAUSE>\n\n<CLEAR>\nThe most popular fortune course now\n\nis \"If you love, don't get drained.\n\nPrevent it early with Dore Dore\nTetraja Fortune.\"\n<PAUSE>\n\n<END>",
+    "after": "Girl: Marie's fortunes really\n\ndo come true. Have you gone yet?\n<PAUSE>\n\n<CLEAR>\nThe top reading is \"Love without\n\nthe drain! Dore Dore Tetraja\n\nFortune: prevention is key!\"\n<PAUSE>\n\n<END>\n",
+    "kind": "wording and layout"
+  },
+  {
+    "file": "loc_0003.json",
+    "entry": 202,
+    "before": "Song: In the hotel, woman and man\nzing! They howl like beasts and ascend\ntogether!\n<PAUSE>\n\n<CLEAR>\nEven God can't complain. You made\nthem, after all! Whoo!\n<PAUSE>\n\n<CLEAR>\nDo as you like, with anyone, even\nthree. If you like it, zing!\n<PAUSE>\n\n<CLEAR>\nYeah yeah yeah, song of creation!\nTHANK YOU!\n<PAUSE>\n\n<END>",
+    "after": "Song: In the hotel, woman\n\nand man zing! They howl like\n\nbeasts and ascend together!\n<PAUSE>\n\n<CLEAR>\nEven God can't complain.\n\nYou made them, after all! Whoo!\n<PAUSE>\n\n<CLEAR>\nDo as you like, with anyone,\n\neven three. If you like it, zing!\n<PAUSE>\n\n<CLEAR>\nYeah yeah yeah, song\n\nof creation! THANK YOU!\n<PAUSE>\n\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0003.json",
+    "entry": 222,
+    "before": "Enchantress: How was it? Madam is a\ngood person, right? Because she is\nMadam.\n<PAUSE>\n\n<CLEAR>\nSomeone like her isn't worth making\ninto an enemy. Do you understand?\nEven the mayor respects her.\n<PAUSE>\n\n<END>",
+    "after": "Enchantress: How was it?\n\nMadam is a good person, right?\n\nBecause she is Madam.\n<PAUSE>\n\n<CLEAR>\nSomeone like her isn't worth making\n\ninto an enemy. Do you understand?\n\nEven the mayor respects her.\n<PAUSE>\n\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0003.json",
+    "entry": 228,
+    "before": "Stu: I saw a priest in black enter the\nprof's room. It looked like he was\nsearching for something.\n<PAUSE>\n\n<CLEAR>\n...This is no time to be calm! If you\ndon't run, the monsters will eat you,\nahyahaha!\n<PAUSE>\n\n<END>",
+    "after": "Stu: I saw a priest in black enter\n\nthe prof's room. It looked like\n\nhe was searching for something.\n<PAUSE>\n\n<CLEAR>\n...This is no time to be calm!\n\nIf you don't run, the monsters\n\nwill eat you, ahyahaha!\n<PAUSE>\n\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0003.json",
+    "entry": 235,
+    "before": "Asst Prof: Where did Prof Azuma go?\n\nThere's a report coming up.\n\nDoes he expect me to handle all\nthe seminar students alone...?\n<PAUSE>\n\n<CLEAR>\nHe really is a selfish man.\n\nWell, if you call that scholarly,\n\nthen I suppose it's scholarly.\n<PAUSE>\n\n<END>",
+    "after": "Asst Prof: Where's Prof Azuma?\n\nWith presentations coming up, am\n\nI to handle his students alone?\n<PAUSE>\n\n<CLEAR>\nHe really is a selfish man.\n\nWell, if you call that scholarly,\n\nthen I suppose it's scholarly.\n<PAUSE>\n\n<END>\n",
+    "kind": "wording and layout"
+  },
+  {
+    "file": "loc_0004.json",
+    "entry": 0,
+    "before": "Shady Prof: Keh keh keh. My Zoma\n\nis complete, and it's mighty strong.\nPerfect, I tell you.\n\nI really am a genius. Keh keh keh.\n<PAUSE>\n\n<END>",
+    "after": "Shady Prof: Keh keh keh.\n\nMy Zoma's done! Strong! Perfect!\n\nI'm a genius, I tell you. Keh keh keh.\n<PAUSE>\n\n<END>\n",
+    "kind": "wording and layout"
+  },
+  {
+    "file": "loc_0004.json",
+    "entry": 28,
+    "before": "Hm? Who's there? This is the lab of the\ngenius Doctor Thrill. No barging in\nwithout permission.\n<PAUSE>\n\n<CLEAR>\nMy Zoma Gargantua 8 will punch any\ntrespassing brat into the floor.\n<PAUSE>\n\n<CLEAR>\nGargantua 8 is a special remix modeled\non a super strong legendary martial\nartist.\n<PAUSE>\n\n<CLEAR>\nNow go! Demon of the flesh! Gargantua\n8!\n<PAUSE>\n\n<END>",
+    "after": "Hm? Who's there? This is the\n\nlab of the genius Doctor Thrill.\n\nNo barging in without permission.\n<PAUSE>\n\n<CLEAR>\nMy Zoma Gargantua 8 will punch any\n\ntrespassing brat into the floor.\n<PAUSE>\n\n<CLEAR>\nGargantua 8 is a special remix\n\nmodeled on a super strong\n\nlegendary martial artist.\n<PAUSE>\n\n<CLEAR>\nNow go! Demon of the flesh!\n\nGargantua 8!\n<PAUSE>\n\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0004.json",
+    "entry": 30,
+    "before": "You came. This is where you die.\n<PAUSE>\n\n<CLEAR>\nMy Gargantua 8 will beat you black and\nblue until you can't stand.\n<PAUSE>\n\n<CLEAR>\nAfter all, Gargantua 8 is a special\nremix modeled on a super strong\nlegendary martial artist.\n<PAUSE>\n\n<CLEAR>\nNow go! Demon of the flesh! Gargantua\n8!\n<PAUSE>\n\n<END>",
+    "after": "You came. This is where you die.\n<PAUSE>\n\n<CLEAR>\nMy Gargantua 8 will beat you black\n\nand blue until you can't stand.\n<PAUSE>\n\n<CLEAR>\nAfter all, Gargantua 8 is a\n\nspecial remix modeled on a super\n\nstrong legendary martial artist.\n<PAUSE>\n\n<CLEAR>\nNow go! Demon of the flesh!\n\nGargantua 8!\n<PAUSE>\n\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0005.json",
+    "entry": 117,
+    "before": "There's nothing to question.\n<DPAUSE>\nIt's just\nthat you're too bound by a sense of duty\nIs it not?\n<END>",
+    "after": "No need to be modest.\n<DPAUSE>\n\n\nBut are you not too bound by duty?\n<END>\n",
+    "kind": "wording and layout"
+  },
+  {
+    "file": "loc_0005.json",
+    "entry": 132,
+    "before": "Is that so\nEven so, you look quite impressive.\n<DPAUSE>\nMaybe since you command demons.\n<END>",
+    "after": "Is that so? You look impressive.\n<DPAUSE>\n\n\nPerhaps because you command demons...\n<END>\n",
+    "kind": "wording and layout"
+  },
+  {
+    "file": "loc_0005.json",
+    "entry": 150,
+    "before": "Human.\n<DPAUSE>\nYou should say thank you sincerely\n<END>",
+    "after": "Human... \n<DPAUSE>\n Say thank you graciously.\n<END>\n",
+    "kind": "wording and layout"
+  },
+  {
+    "file": "loc_0005.json",
+    "entry": 195,
+    "before": "No. is that so?\n<DPAUSE>\nA deep connection with us\nMight exist, might it not?\n<END>",
+    "after": "No... Are you sure? \n<DPAUSE>\nPerhaps\n\nyou have a deep bond with us?\n<END>\n",
+    "kind": "wording and layout"
+  },
+  {
+    "file": "loc_0005.json",
+    "entry": 448,
+    "before": "No.\n<DPAUSE>\n.\n<DPAUSE>\nThen die!!!\n<END>",
+    "after": "You refuse... \n<DPAUSE>\n do you? \n<DPAUSE>\n Then die!!!\n<END>\n",
+    "kind": "wording and layout"
+  },
+  {
+    "file": "loc_0005.json",
+    "entry": 458,
+    "before": "..\n<PAUSE>\nIf I thought about why you were silent\nYou have nothing.\n<END>",
+    "after": "...\n<PAUSE>\n So that's why you're silent.\n\nYou have nothing...\n<END>\n",
+    "kind": "wording and layout"
+  },
+  {
+    "file": "loc_0005.json",
+    "entry": 460,
+    "before": "..Fine You're unreliable\n<DPAUSE>\n.\n<END>",
+    "after": "...Fine. I cannot rely on you\n<DPAUSE>\n.\n<END>\n",
+    "kind": "wording and layout"
+  },
+  {
+    "file": "loc_0005.json",
+    "entry": 507,
+    "before": "Don't you get yet!\n<PAUSE>\nYou must wake up here.\nYour death is!!\n<END>",
+    "after": "Do you still not understand?!\n\n\n<PAUSE>\nIt happens here... Your death!!\n<END>\n",
+    "kind": "wording and layout"
+  },
+  {
+    "file": "loc_0005.json",
+    "entry": 576,
+    "before": ".It's a shame, but.\n<DPAUSE>\nIf you're to act with me\nIt seems you still have\nmuch training to do.\n<END>",
+    "after": "...A pity, but...\n\n\n<DPAUSE>\nYou need far more training\n\nbefore you can travel with me...\n<END>\n",
+    "kind": "wording and layout"
+  },
+  {
+    "file": "loc_0006.json",
+    "entry": 0,
+    "before": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nI wonder if I have brothers?\n\n<PAUSE>\nTake care of them.\n<END>",
+    "after": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n. \n<DPAUSE>\nI wonder if I have brothers?\n\n\n<PAUSE>\n Take care of them.\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0006.json",
+    "entry": 3,
+    "before": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nDo I have brothers?\n<CLEAR>\nWell then I will wager with you!\n<CLEAR>\nAwooooo...\n\n\n<DPAUSE>\nAwooo-woooo...!\n\n\n\n<DPAUSE>\nAaa-wooo-wooo...!!\n<END>",
+    "after": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n. \n<DPAUSE>\nDo I have brothers?\n<CLEAR>\nWell then I will wager with you!\n<CLEAR>\nAwooooo... \n<DPAUSE>\nAwooo-woooo...!\n\n\n<DPAUSE>\n Aaa-wooo-wooo...!!\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0006.json",
+    "entry": 35,
+    "before": "Would you not like to become my\nfriend?\n<END>",
+    "after": "Would you not like\n\nto become my friend?\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0006.json",
+    "entry": 73,
+    "before": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nAnd so\n\n<PAUSE>\nYou called out to me.\n<END>",
+    "after": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n. \n<DPAUSE>\nAnd so \n<PAUSE>\n You called out to me.\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0006.json",
+    "entry": 74,
+    "before": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nAnd so\n\n<PAUSE>\nYou called out to me.\n<CLEAR>\nWhat should I do...\n<END>",
+    "after": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n. \n<DPAUSE>\nAnd so \n<PAUSE>\n You called out to me.\n<CLEAR>\nWhat should I do...\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0006.json",
+    "entry": 113,
+    "before": "What is it, human?\n<CLEAR>\nI am in a bad mood\n\n\n<PAUSE>\nI am hungry.\n<END>",
+    "after": "What is it, human?\n<CLEAR>\nI am in a bad mood \n<PAUSE>\nI am hungry.\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0006.json",
+    "entry": 214,
+    "before": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n<CLEAR>\nWhat does it mean\n\nfor you to have been born?\n\n\n<PAUSE>\nDo you understand...?\n<END>",
+    "after": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n\n<CLEAR>\nWhat does it mean for you to have\n\nbeen born? \n<PAUSE>\nDo you understand...?\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0006.json",
+    "entry": 281,
+    "before": "...zzz\n\n\n<PAUSE>\nYou are so young...\n<CLEAR>\nI have reconsidered you.\n<END>",
+    "after": "...zzz \n<PAUSE>\nYou are so young...\n<CLEAR>\nI have reconsidered you.\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0006.json",
+    "entry": 285,
+    "before": "..woof....woof\n\n\n<PAUSE>\nI am not just anybody.\n<CLEAR>\nI will be your friend.\n<END>",
+    "after": "..woof....woof \n<PAUSE>\n I know how that feels.\n<CLEAR>\nI will be your friend.\n<END>\n",
+    "kind": "wording and layout"
+  },
+  {
+    "file": "loc_0006.json",
+    "entry": 292,
+    "before": "...woof\n\n\n<PAUSE>\nYou are making light of life!\n<CLEAR>\nYou are an interesting person!!\n<END>",
+    "after": "...woof \n<PAUSE>\nYou are making light of life!\n<CLEAR>\nYou are an interesting person!!\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0006.json",
+    "entry": 294,
+    "before": "...woof\n\n\n<PAUSE>\nYou are making light of life!\n<CLEAR>\nJust die!!\n<END>",
+    "after": "...woof \n<PAUSE>\nYou are making light of life!\n<CLEAR>\nJust die!!\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0006.json",
+    "entry": 295,
+    "before": "...woof\n\n\n<PAUSE>\nYou have a nice voice.\n<CLEAR>\nI am pleased.\n\n\n<PAUSE>\nI will reward you.\n<END>",
+    "after": "...woof \n<PAUSE>\nYou have a nice voice.\n<CLEAR>\nI am pleased. \n<PAUSE>\nI will reward you.\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0006.json",
+    "entry": 297,
+    "before": "...woof\n\n\n<PAUSE>\nYou are making light of life!\n<CLEAR>\nJust die!!\n<END>",
+    "after": "...woof \n<PAUSE>\nYou are making light of life!\n<CLEAR>\nJust die!!\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0006.json",
+    "entry": 300,
+    "before": "...woof\n\n\n<PAUSE>\nYou are making light of life!\n<CLEAR>\nJust die!!\n<END>",
+    "after": "...woof \n<PAUSE>\nYou are making light of life!\n<CLEAR>\nJust die!!\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0006.json",
+    "entry": 522,
+    "before": "Well then\n\n\n<PAUSE>\nGet out of my territory!!\n<END>",
+    "after": "Well then \n<PAUSE>\nGet out of my territory!!\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0007.json",
+    "entry": 3,
+    "before": "I get high on full moon nights\n\n(borrowed)\n<END>",
+    "after": "I get high on full\n\nmoon nights (borrowed)\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0007.json",
+    "entry": 101,
+    "before": "My, my\n\n<DPAUSE>\ninteresting\n\n<DPAUSE>\n\nYou say amusing things...\n<END>",
+    "after": "My, my \n<DPAUSE>\n interesting \n<DPAUSE>\n You\n\nsay amusing things...\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0007.json",
+    "entry": 114,
+    "before": "Ha ha.\n\nTraining?\n\n<PAUSE>\nYou amuse me.\n\nA thousand years too soon...\n<END>",
+    "after": "Ha ha. Training? \n<PAUSE>\n You amuse me.\n\nA thousand years too soon...\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0007.json",
+    "entry": 116,
+    "before": "Work\n\n<PAUSE>\nyour livelihood.\n\nYour actions are incomprehensible.\n<END>",
+    "after": "Work \n<PAUSE>\n your livelihood.\n\nYour actions are incomprehensible.\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0007.json",
+    "entry": 117,
+    "before": "Peace...\n\n<DPAUSE>\nWhat a nostalgic sound.\n\n<PAUSE>\n\nBut what about yourself?\n<END>",
+    "after": "Peace... \n<DPAUSE>\n What a nostalgic sound.\n\n\n<PAUSE>\n But what about yourself?\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0007.json",
+    "entry": 121,
+    "before": "For the people?\n\n<PAUSE>\n\nSo that's how it's.\n\nStill, you're just human.\n<END>",
+    "after": "For the people? \n<PAUSE>\n So that's how it is.\n\nStill, you're just human.\n<END>\n",
+    "kind": "wording and layout"
+  },
+  {
+    "file": "loc_0007.json",
+    "entry": 127,
+    "before": "How absurd...\n\n<PAUSE>\n\nWe are \"demons.\"\n\nDo you realize what you say?\n<END>",
+    "after": "How absurd... \n<PAUSE>\n We are \"demons.\"\n\nDo you realize what you say?\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0007.json",
+    "entry": 154,
+    "before": "A story\n\n<DPAUSE>\nfor us?\n\n<PAUSE>\n\nProbably trivial.\n<END>",
+    "after": "A story \n<DPAUSE>\n for us? \n<PAUSE>\n Probably trivial.\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0007.json",
+    "entry": 162,
+    "before": "Work, you say?\n\n<PAUSE>\n\nIs that not just an excuse?\n\nIn the end, you're after money.\n<END>",
+    "after": "Work, you say? \n<PAUSE>\n Is that not just an\n\nexcuse? In the end, you're after money.\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0007.json",
+    "entry": 170,
+    "before": "........\n\n<PAUSE>\n\nYou can't tell the truth?\n\nWell, we can talk without names.\n<END>",
+    "after": "........ \n<PAUSE>\n You can't tell the truth?\n\nWell, we can talk without names.\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0007.json",
+    "entry": 246,
+    "before": "Unlike you, we demons can't fall so low.\n\n<DPAUSE>\nMight I ask something?\n<END>",
+    "after": "Unlike you, we demons can't fall\n\nso low. \n<DPAUSE>\n Might I ask something?\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0007.json",
+    "entry": 252,
+    "before": "To say that with conviction...\n\nCould it be...\n\n<DPAUSE>\nyou're truly great...\n<END>",
+    "after": "To say that with conviction...\n\nCould it be... \n<DPAUSE>\n you're truly great...\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0007.json",
+    "entry": 260,
+    "before": "As I thought.\n\n<PAUSE>\n\nWe must deal with it ourselves.\n\n<DPAUSE>\nLet's start with you.\n<END>",
+    "after": "As I thought. \n<PAUSE>\n We must deal with it\n\nourselves. \n<DPAUSE>\n Let's start with you.\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0007.json",
+    "entry": 273,
+    "before": "My\n\n<DPAUSE>\nnot bad at all.\n\n...Hmph, willpower, is it...\n<END>",
+    "after": "My \n<DPAUSE>\n not bad at all.\n\n...Hmph, willpower, is it...\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0007.json",
+    "entry": 275,
+    "before": "Hmph\n\n<DPAUSE>\nI can't believe I'm pushed back.\n\n...Hmph, willpower, is it...\n<END>",
+    "after": "Hmph \n<DPAUSE>\n I can't believe I'm pushed back.\n\n...Hmph, willpower, is it...\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0007.json",
+    "entry": 281,
+    "before": "Fine, close your eyes.\n\n<PAUSE>\n\nCalm down...\n\n<PAUSE>\n\nWhat? Did you fall asleep?\n<END>",
+    "after": "Fine, close your eyes. \n<PAUSE>\n Calm down...\n\n\n<PAUSE>\n What? Did you fall asleep?\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0007.json",
+    "entry": 282,
+    "before": "Fine, close your eyes.\n\n<PAUSE>\n\nCalm down...\n\n<PAUSE>\n\nNow!\n<END>",
+    "after": "Fine, close your eyes.\n\n\n<PAUSE>\n Calm down... \n<PAUSE>\n Now!\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0007.json",
+    "entry": 294,
+    "before": "What's with that tone?\n\n<DPAUSE>\n\nThose who don't cherish\nfamily die young.\n<END>",
+    "after": "What's with that tone? \n<DPAUSE>\n Those who\n\ndon't cherish family die young.\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0007.json",
+    "entry": 316,
+    "before": "How dare you use strange techniques.\n\nEnough!\n\n<DPAUSE>\nI'll deal with you.\n<END>",
+    "after": "How dare you use strange techniques.\n\nEnough! \n<DPAUSE>\n I'll deal with you.\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0007.json",
+    "entry": 332,
+    "before": "That's not how it looks.\n\nDo your best.\n\n<DPAUSE>\n\nBe careful.\n\n<PAUSE>\n...Farewell.\n<END>",
+    "after": "That's not how it looks. Do your best.\n\n\n<DPAUSE>\n Be careful. \n<PAUSE>\n ...Farewell.\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0007.json",
+    "entry": 353,
+    "before": "Yes, fine.\n\nThen, raise your cup.\n\n<PAUSE>\n\nHeh heh heh...\n\n<DPAUSE>\nYou've drunk it all.\n<END>",
+    "after": "Yes, fine. Then, raise your cup.\n\n\n<PAUSE>\n Heh heh heh... \n<DPAUSE>\n You've drunk it all.\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0007.json",
+    "entry": 355,
+    "before": "You would take such an attitude?\n\n<PAUSE>\n\nI've changed my mind.\n\nForget what I said.\n<END>",
+    "after": "You would take such an attitude? \n<PAUSE>\n I've\n\nchanged my mind. Forget what I said.\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0007.json",
+    "entry": 356,
+    "before": "Fine, I'll say no more.\n\nWe shall have a fair battle.\n\n<DPAUSE>\n\nCome at me.\n<END>",
+    "after": "Fine, I'll say no more. We shall\n\nhave a fair battle. \n<DPAUSE>\n Come at me.\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0007.json",
+    "entry": 375,
+    "before": "Oh my Oh my\n\n<DPAUSE>\nI was not mocking you...\n\n<DPAUSE>\nPlease forgive me.\n<END>",
+    "after": "Oh my Oh my \n<DPAUSE>\n I was not mocking\n\nyou... \n<DPAUSE>\n Please forgive me.\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0007.json",
+    "entry": 384,
+    "before": "Oh my\n\n<DPAUSE>\n\nI was the one getting carried away.\n\nPlease forgive me.\n<END>",
+    "after": "Oh my \n<DPAUSE>\n I was the one getting\n\ncarried away. Please forgive me.\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0007.json",
+    "entry": 388,
+    "before": "If you wish to deal with me,\n\nbe more careful.\n\n<PAUSE>\n\nRemember this.\n<END>",
+    "after": "If you wish to deal with me, be\n\nmore careful. \n<PAUSE>\n Remember this.\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0007.json",
+    "entry": 389,
+    "before": "I see, so that's how it's...\n\n<DPAUSE>\n\nLet's settle this here.\n\n<PAUSE>\n\nGo on your way.\n<END>",
+    "after": "I see, so that's how it is... \n<DPAUSE>\n Let's\n\nsettle this here. \n<PAUSE>\n Go on your way.\n<END>\n",
+    "kind": "wording and layout"
+  },
+  {
+    "file": "loc_0007.json",
+    "entry": 391,
+    "before": "What is it?\n\n<DPAUSE>\nCan't answer?\n\nThat's because you've no will.\n<END>",
+    "after": "What is it? \n<DPAUSE>\n Can't answer?\n\nThat's because you've no will.\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0007.json",
+    "entry": 392,
+    "before": "What is it?\n\n<DPAUSE>\nAnswer quickly.\n\n<PAUSE>\n\nHmph, enough.\n<END>",
+    "after": "What is it? \n<DPAUSE>\n Answer quickly.\n\n\n<PAUSE>\n Hmph, enough.\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0007.json",
+    "entry": 396,
+    "before": "Oh my\n\n<DPAUSE>\n\nWhat are you saying?\n\n<PAUSE>\nNo, you're right.\n\nPlease spare me.\n<END>",
+    "after": "Oh my \n<DPAUSE>\n What are you saying?\n\n\n<PAUSE>\n No, you're right. Please spare me.\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0007.json",
+    "entry": 399,
+    "before": "You may not.\n\n<PAUSE>\nIf you say that...\n\nwhat were you planning?\n\nYour thinking is too naive.\n<END>",
+    "after": "You may not. \n<PAUSE>\n If I said that...\n\nwhat were you planning?\n\nYour thinking is too naive.\n<END>\n",
+    "kind": "wording and layout"
+  },
+  {
+    "file": "loc_0007.json",
+    "entry": 429,
+    "before": "........\n\n<PAUSE>\n\nI thought you had something,\n\nbut you've nothing at all...\n<END>",
+    "after": "........ \n<PAUSE>\n So that's why you're silent.\n\nYou've nothing at all...\n<END>\n",
+    "kind": "wording and layout"
+  },
+  {
+    "file": "loc_0007.json",
+    "entry": 432,
+    "before": "Are you making fun of me?\n\nWe've no choice but to fight.\n\n<PAUSE>\n\nHere I come.\n<END>",
+    "after": "Are you making fun of me? We've no\n\nchoice but to fight. \n<PAUSE>\n Here I come.\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0007.json",
+    "entry": 434,
+    "before": "Hmm, fine.\n\nI look forward to next time.\n\n<PAUSE>\n\nFarewell.\n<END>",
+    "after": "Hmm, fine. I look forward\n\nto next time. \n<PAUSE>\n Farewell.\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0007.json",
+    "entry": 461,
+    "before": "Hmph...\n\n<DPAUSE>\n\nTo be saved by you...\n\nI must repay the debt.\n<END>",
+    "after": "Hmph... \n<DPAUSE>\n To be saved by you...\n\nI must repay the debt.\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0007.json",
+    "entry": 462,
+    "before": "Ha ha.\n\nHow naive.\n\n<DPAUSE>\nYou're naive to the core.\n\n<PAUSE>\n\nDie here.\n<END>",
+    "after": "Ha ha. How naive. \n<DPAUSE>\n You're\n\nnaive to the core. \n<PAUSE>\n Die here.\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0007.json",
+    "entry": 463,
+    "before": "Oh my\n\n<DPAUSE>\nI don't want your life...\n\n<PAUSE>\n\nI'll grant your request.\n<END>",
+    "after": "Oh my \n<DPAUSE>\n Y-you needn't take my life...\n\n\n<PAUSE>\n I'll agree. Please reconsider!\n<END>\n",
+    "kind": "wording and layout"
+  },
+  {
+    "file": "loc_0007.json",
+    "entry": 465,
+    "before": "Hmph...\n\n<DPAUSE>\nIs this the end...\n\n<PAUSE>\n\nNo.\n\n<DPAUSE>\nI would rather die in battle.\n<END>",
+    "after": "Hmph... \n<DPAUSE>\n Is this the end... \n<PAUSE>\n No.\n\n\n<DPAUSE>\n I would rather die in battle.\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0007.json",
+    "entry": 466,
+    "before": "Oh\n\n<DPAUSE>\nA Devil Summoner?\n\n<PAUSE>\n\nYou train hard.\n\n<PAUSE>\n\nThen I'll heal you.\n<END>",
+    "after": "Oh \n<DPAUSE>\n A Devil Summoner?\n\n\n<PAUSE>\n You train hard. \n<PAUSE>\n Then I'll heal you.\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0007.json",
+    "entry": 469,
+    "before": "Oh\n\n<DPAUSE>\nyou're a Devil Summoner.\n\n<PAUSE>\n\nMy kin is with you.\n\n<DPAUSE>\n\nBe careful.\n<END>",
+    "after": "Oh \n<DPAUSE>\n you're a Devil Summoner.\n\n\n<PAUSE>\n My kin is with you. \n<DPAUSE>\n Be careful.\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0007.json",
+    "entry": 476,
+    "before": "Hmm... don't get it?\n\n<PAUSE>\n\nBut\n\n<DPAUSE>\nyou will understand soon enough.\n<END>",
+    "after": "Hmm... don't get it? \n<PAUSE>\n But \n<DPAUSE>\n you'll\n\nunderstand soon. You're about to die!\n<END>\n",
+    "kind": "wording and layout"
+  },
+  {
+    "file": "loc_0007.json",
+    "entry": 487,
+    "before": "Hmph\n\n<DPAUSE>\nYou don't get it?\n\n<DPAUSE>\n\nYou'll get it soon.\n\n<PAUSE>\n\nI'll\n\n<DPAUSE>\ncut you down.\n<END>",
+    "after": "Hmph \n<DPAUSE>\n You don't get it? \n<DPAUSE>\n You'll\n\nget it soon. \n<PAUSE>\n I'll \n<DPAUSE>\n cut you down.\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0007.json",
+    "entry": 489,
+    "before": "Hmph\n\n<DPAUSE>\nCan you stay calm?\n\n<PAUSE>\n\nBlood under moonlight is beautiful.\n\n<PAUSE>\n\nPrepare.\n<END>",
+    "after": "Hmph \n<DPAUSE>\n Can you stay calm? \n<PAUSE>\n Blood\n\nunder moonlight is beautiful. \n<PAUSE>\n Prepare.\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0007.json",
+    "entry": 491,
+    "before": "Yes\n\n<DPAUSE>\nI won't hold back.\n\n<DPAUSE>\n\nPrepare yourself.\n<END>",
+    "after": "Yes \n<DPAUSE>\n I won't hold back.\n\n\n<DPAUSE>\n Prepare yourself.\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0007.json",
+    "entry": 498,
+    "before": "Ha ha\n\n<DPAUSE>\nI see.\n\n<PAUSE>\n\nGood, drink.\n\n<PAUSE>\n\nWhy are you asleep?\n<END>",
+    "after": "Ha ha \n<DPAUSE>\n I see. \n<PAUSE>\n Good, drink.\n\n\n<PAUSE>\n Why are you asleep?\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0007.json",
+    "entry": 499,
+    "before": "Ha ha\n\n<DPAUSE>\nI see.\n\n<PAUSE>\n\nGood, drink.\n\n<PAUSE>\n\nYes\n\n<DPAUSE>\nI've become sleepy...\n<END>",
+    "after": "Ha ha \n<DPAUSE>\n I see. \n<PAUSE>\n Good, drink.\n\n\n<PAUSE>\n Yes \n<DPAUSE>\n I've become sleepy...\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0007.json",
+    "entry": 500,
+    "before": "Ha ha\n\n<DPAUSE>\nI see.\n\n<PAUSE>\n\nGood, drink.\n\n<PAUSE>\nOnce drunk...\n\n<DPAUSE>\n\nI'll cut you.\n<END>",
+    "after": "Ha ha \n<DPAUSE>\n I see. \n<PAUSE>\n Good, drink.\n\n\n<PAUSE>\n Once drunk... \n<DPAUSE>\n I'll cut you.\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0007.json",
+    "entry": 522,
+    "before": "Oh\n\n<DPAUSE>\nwe've met before.\n\n<DPAUSE>\n\nI have high hopes.\n<END>",
+    "after": "Oh \n<DPAUSE>\n we've met before.\n\n\n<DPAUSE>\n I have high hopes.\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0007.json",
+    "entry": 523,
+    "before": "Yes...\n\n<DPAUSE>\nyou're... somewhere...\n\n<DPAUSE>\n\nI remember.\n<END>",
+    "after": "Yes... \n<DPAUSE>\n I've seen you somewhere...\n\n\n<DPAUSE>\n I remember! You humiliated me!\n<END>\n",
+    "kind": "wording and layout"
+  },
+  {
+    "file": "loc_0007.json",
+    "entry": 529,
+    "before": "Sigh\n\n<DPAUSE>\nIt can't be helped...\n\n<PAUSE>\n\nI don't like killing. Go.\n<END>",
+    "after": "Sigh \n<DPAUSE>\n It can't be helped...\n\n\n<PAUSE>\n I don't like killing. Go.\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0007.json",
+    "entry": 545,
+    "before": "Hmph... a mistake.\n\n<PAUSE>\n\nTo see it now...\n\n<PAUSE>\n\nI can't be your friend.\n<END>",
+    "after": "Hmph... a mistake. \n<PAUSE>\n To see it now...\n\n\n<PAUSE>\n I can't be your friend.\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0007.json",
+    "entry": 546,
+    "before": "Hmph... a mistake.\n\n<PAUSE>\n\nTo see it now...\n\n<PAUSE>\n\nYour ally is incompatible with me.\n<END>",
+    "after": "Hmph... a mistake. \n<PAUSE>\n To see it now...\n\n\n<PAUSE>\n Your ally is incompatible with me.\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0007.json",
+    "entry": 547,
+    "before": "Hmph... a mistake.\n\n<PAUSE>\n\nTo see it now...\n\n<PAUSE>\n\nYou still need training.\n<END>",
+    "after": "Hmph... a mistake. \n<PAUSE>\n To see it now...\n\n\n<PAUSE>\n You still need training.\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0007.json",
+    "entry": 551,
+    "before": "Wait.\n\n<PAUSE>\n\n...Oh, as I thought.\n\n<DPAUSE>\nMy kin is with you.\n\n<DPAUSE>\n\nBe careful.\n<END>",
+    "after": "Wait. \n<PAUSE>\n ...Oh, as I thought.\n\n\n<DPAUSE>\n My kin is with you. \n<DPAUSE>\n Be careful.\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0009.json",
+    "entry": 224,
+    "before": "I see.\n\nAs for me...\n<PAUSE>\n\n\nExcuse me.\n<DPAUSE>\nAs for me...\n<END>",
+    "after": "That sounds fun! Oh, I'd love to try!\n\n\n<PAUSE>\n ...Oh, pardon me. \n<DPAUSE>\n How unlike me...\n<END>\n",
+    "kind": "wording and layout"
+  },
+  {
+    "file": "loc_0009.json",
+    "entry": 263,
+    "before": "You are quite interesting.\n\nAs for me...\n<PAUSE>\n\n\nAs for me...\n<END>",
+    "after": "Say... I have a favor to ask.\n\n\n<PAUSE>\n You see, I've never cried...\n<END>\n",
+    "kind": "wording and layout"
+  },
+  {
+    "file": "loc_0009.json",
+    "entry": 426,
+    "before": "I see.\n<DPAUSE>\nAs for me...\n<DPAUSE>\n\n\nYou are quite interesting.\n<PAUSE>\n\n\nAs for me...\n<END>",
+    "after": "Ugh... \n<DPAUSE>\n I can't do it...\n\n\n<DPAUSE>\n I can't kill you...\n\n\n<PAUSE>\n Never show your face to me again!\n<END>\n",
+    "kind": "wording and layout"
+  },
+  {
+    "file": "loc_0009.json",
+    "entry": 557,
+    "before": "That is what you say?\n\nThat is what you say?\n<PAUSE>\n\n\nYou are quite interesting.\n<DPAUSE>\nI see.\n<DPAUSE>\nHo ho ho!\n<END>",
+    "after": "What are you saying?\n\nThat won't help you. \n<PAUSE>\n You... \n<DPAUSE>\n This\n\nis what happens to you! \n<DPAUSE>\n Ho ho ho!\n<END>\n",
+    "kind": "wording and layout"
+  },
+  {
+    "file": "loc_0010.json",
+    "entry": 265,
+    "before": "human human\n<END>",
+    "after": "Humans get to have things\n\nlike that... Lucky you.\n<END>\n",
+    "kind": "wording and layout"
+  },
+  {
+    "file": "loc_0010.json",
+    "entry": 428,
+    "before": "That is enough.\n<DPAUSE>\n\n\nCome on.\n<DPAUSE>\nThat is enough.\n<DPAUSE>\nYou get it, right?\n<DPAUSE>\nCome on.\n<DPAUSE>\nThat is enough.\n<PAUSE>\n\n\nCome on.\n<END>",
+    "after": "\"It can't be helped\"?!\n\n\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<PAUSE>\n Just hurry up already!\n<END>\n",
+    "kind": "wording and layout"
+  },
+  {
+    "file": "loc_0010.json",
+    "entry": 449,
+    "before": "Well then.\n\nfusion\n<PAUSE>\n\n\nWell then.\n<END>",
+    "after": "Well then. fusion\n<PAUSE>\n Well then.\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0010.json",
+    "entry": 472,
+    "before": "Fine.\n<PAUSE>\n\n\nThat is enough.\n<DPAUSE>\nYou get it, right?\n<DPAUSE>\nCome on.\n<DPAUSE>\nThat is enough.\n<DPAUSE>\nYou get it, right?\n<DPAUSE>\n\n\nOh!\n<DPAUSE>\nLet us go.\n<END>",
+    "after": "Sure, go ahead.\n<PAUSE>\n .\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n\n\nH-\n<DPAUSE>\nHey! Don't actually leave!\n<END>\n",
+    "kind": "wording and layout"
+  },
+  {
+    "file": "loc_0010.json",
+    "entry": 473,
+    "before": "Fine.\n<PAUSE>\n\n\nI do not like this.\n<DPAUSE>\nDo not mess with me.\n<DPAUSE>\nListen up.\n<DPAUSE>\nI do not like this.\n<DPAUSE>\nDo not mess with me.\n<DPAUSE>\n\n\nYou.\n<END>",
+    "after": "Sure, go ahead.\n<PAUSE>\n .\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n\n\nHow did you trip over yourself?!\n<END>\n",
+    "kind": "wording and layout"
+  },
+  {
+    "file": "loc_0010.json",
+    "entry": 550,
+    "before": "What is this?\n<DPAUSE>\n\n\nThat is enough.\n<DPAUSE>\n\n\nNo forgiveness.\n<DPAUSE>\nYou are dead!\n<DPAUSE>\nYou get it, right?\n<END>",
+    "after": "What? \n<DPAUSE>\n You're no fun. \n<DPAUSE>\n I can't\n\nstand you. \n<DPAUSE>\n Wanna die here? \n<DPAUSE>\n Huh?!\n<END>\n",
+    "kind": "wording and layout"
+  },
+  {
+    "file": "loc_0010.json",
+    "entry": 599,
+    "before": "Wait.\n<PAUSE>\n\n\nI do not like this.\n<DPAUSE>\nWhat is this?\n<DPAUSE>\nA friend, huh.\n\nCome on.\n<END>",
+    "after": "Hey, wait! \n<PAUSE>\n ...Huh? \n<DPAUSE>\n Oh, \n<DPAUSE>\n my friend's\n\nwith you. Good luck out there!\n<END>\n",
+    "kind": "wording and layout"
+  },
+  {
+    "file": "loc_0011.json",
+    "entry": 61,
+    "before": "Again,\n<DPAUSE>\nyou are going to ask something boring.\n\n\n<PAUSE>\nYour stories are\n\n\n<DPAUSE>\njust long and bor\n<DPAUSE>\ni\n<DPAUSE>\nn\n<DPAUSE>\ng!\n<END>",
+    "after": "Again, \n<DPAUSE>\n another dull question?\n\n\n<PAUSE>\n Your stories \n<DPAUSE>\n are long and bor\n<DPAUSE>\ni\n<DPAUSE>\nn\n<DPAUSE>\ng!\n<END>\n",
+    "kind": "wording and layout"
+  },
+  {
+    "file": "loc_0012.json",
+    "entry": 162,
+    "before": "...\n\ngo\n<PAUSE>\n\n\nYeah...!\n<END>",
+    "after": "... go\n<PAUSE>\n Yeah...!\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0012.json",
+    "entry": 204,
+    "before": "I-\n<PAUSE>\n\n\nno- I am not as smart as you...\n<END>",
+    "after": "I-\n<PAUSE>\n no- I am not as smart as you...\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0012.json",
+    "entry": 209,
+    "before": "question\"11-?\"\n<END>",
+    "after": "Question: \"What is one plus one?\"\n<END>\n",
+    "kind": "wording and layout"
+  },
+  {
+    "file": "loc_0012.json",
+    "entry": 210,
+    "before": "!! correct!\n<DPAUSE>\n\n\nwhere riddle?\n<DPAUSE>\n\n\n...\n<END>",
+    "after": "Ding ding! Correct! \n<DPAUSE>\n How's that a\n\nriddle, you ask? \n<DPAUSE>\n Don't say that!\n<END>\n",
+    "kind": "wording and layout"
+  },
+  {
+    "file": "loc_0012.json",
+    "entry": 212,
+    "before": "!! correct!\n<DPAUSE>\n\n\n...\n\n!!\n<END>",
+    "after": "Ding ding! Correct! \n<DPAUSE>\n You figured it out!\n\nGrown-ups sure are smart!\n<END>\n",
+    "kind": "wording and layout"
+  },
+  {
+    "file": "loc_0012.json",
+    "entry": 216,
+    "before": "Well okay You hate me, Mister. riddle !\n<PAUSE>\n\n\nokay? Here I go!\n<END>",
+    "after": "Oh well. Let's play riddles,\n\nMister! \n<PAUSE>\n Ready? Here goes!\n<END>\n",
+    "kind": "wording and layout"
+  },
+  {
+    "file": "loc_0012.json",
+    "entry": 243,
+    "before": "Yeah \"\"!\n<END>",
+    "after": "You really are a ladies' man!\n<END>\n",
+    "kind": "wording and layout"
+  },
+  {
+    "file": "loc_0012.json",
+    "entry": 287,
+    "before": "fun !\n<DPAUSE>\n\n\nI came came came!\n<PAUSE>\n\n\n... no...\n<END>",
+    "after": "It IS fun! \n<DPAUSE>\n I wanna go, wanna go,\n\nwanna go! \n<PAUSE>\n ...But I guess I can't...\n<END>\n",
+    "kind": "wording and layout"
+  },
+  {
+    "file": "loc_0012.json",
+    "entry": 289,
+    "before": "Mister!\n\nI play\n<PAUSE>\n\n\nThen Hey...\n<END>",
+    "after": "Mister! I play\n<PAUSE>\n Then Hey...\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0012.json",
+    "entry": 322,
+    "before": "really\n<PAUSE>\n\n\nplease!\n<PAUSE>\n\n\n...\n<PAUSE>\n...\n<END>",
+    "after": "really\n<PAUSE>\n please!\n<PAUSE>\n ...\n<PAUSE>\n...\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0012.json",
+    "entry": 341,
+    "before": "I am not as smart as you...\n<DPAUSE>\n\n\none and one is not two\n<DPAUSE>\none and two is not three\n<DPAUSE>\none and three is not\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n\n\n...\n<DPAUSE>\n...\n<DPAUSE>\n5\n<DPAUSE>\n...\n<DPAUSE>\nHuh??\n<END>",
+    "after": "Not as smart as me... \n<DPAUSE>\n 1 plus 1 isn't 2.\n\n\n<DPAUSE>\n 1 plus 2 isn't 3. \n<DPAUSE>\n 1 plus 3 isn't \n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n\n\nUm... \n<DPAUSE>\n er... \n<DPAUSE>\n 5 \n<DPAUSE>\n maybe? \n<DPAUSE>\n Huh??\n<END>\n",
+    "kind": "wording and layout"
+  },
+  {
+    "file": "loc_0012.json",
+    "entry": 439,
+    "before": "no\n<PAUSE>\n\n\nget\n<END>",
+    "after": "no\n<PAUSE>\n get\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0012.json",
+    "entry": 455,
+    "before": "mean mean!!\n<PAUSE>\n\n\nAh!\n\nbeat !\n<END>",
+    "after": "You're mean! So mean!!\n\n\n<PAUSE>\n Next time we meet, I'll beat you up!\n<END>\n",
+    "kind": "wording and layout"
+  },
+  {
+    "file": "loc_0012.json",
+    "entry": 471,
+    "before": "!-\n<PAUSE>\n\n\n!!\n<END>",
+    "after": "!-\n<PAUSE>\n !!\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0013.json",
+    "entry": 185,
+    "before": "Hmm.\n\n\n<PAUSE>\nTell me a story.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n\n\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\nzzz\n<DPAUSE>\n..\n<DPAUSE>\nzz\n<END>",
+    "after": "Hmm... \n<PAUSE>\n Old folks have such\n\nuseful stories. \n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\nzzz\n<DPAUSE>\n..\n<DPAUSE>\nzz\n<END>\n",
+    "kind": "wording and layout"
+  },
+  {
+    "file": "loc_0013.json",
+    "entry": 425,
+    "before": "...\n<DPAUSE>\n...\n<DPAUSE>\n...\n<DPAUSE>\n...\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nzzz\n<DPAUSE>\n...\n<DPAUSE>\nzz..\n<END>",
+    "after": "3\n<DPAUSE>\n 2\n<DPAUSE>\n 1\n<DPAUSE>\n Go!\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\nzzz\n<DPAUSE>\n...\n<DPAUSE>\nzz..\n<END>\n",
+    "kind": "wording and layout"
+  },
+  {
+    "file": "loc_0013.json",
+    "entry": 469,
+    "before": "Mister.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n\n\n...\n<DPAUSE>\nzzz\n<DPAUSE>\n..\n<DPAUSE>\nzz\n<DPAUSE>\n..\n<END>",
+    "after": "Your back is so big,\n\nMister... \n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n...\n<DPAUSE>\nzzz\n<DPAUSE>\n..\n<DPAUSE>\nzz\n<DPAUSE>\n..\n<END>\n",
+    "kind": "wording and layout"
+  },
+  {
+    "file": "loc_0014.json",
+    "entry": 3,
+    "before": "I get high on full moon nights\n\n(borrowed)\n<END>",
+    "after": "I get high on full\n\nmoon nights (borrowed)\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0014.json",
+    "entry": 119,
+    "before": "Fufufu\n<PAUSE>\n\n\nYou're cute...\n<END>",
+    "after": "Fufufu\n<PAUSE>\n You're cute...\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0014.json",
+    "entry": 123,
+    "before": "Fufufu\n<PAUSE>\n\n\nDon't push yourself...\n<END>",
+    "after": "Fufufu\n<PAUSE>\n Don't push yourself...\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0014.json",
+    "entry": 140,
+    "before": "Good... you seem well\n<PAUSE>\n\n\nThat smile...\n<END>",
+    "after": "Good... you seem well\n<PAUSE>\n That smile...\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0014.json",
+    "entry": 164,
+    "before": "Fufufu\n<PAUSE>\n\n\nNot a good man...\n<PAUSE>\n\n\nStop that face\n<END>",
+    "after": "Fufufu\n<PAUSE>\n Not a good man...\n<PAUSE>\n Stop that face\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0014.json",
+    "entry": 169,
+    "before": "Fufufu\n<PAUSE>\n\n\nYou're nervous\n<END>",
+    "after": "Fufufu\n<PAUSE>\n You're nervous\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0014.json",
+    "entry": 187,
+    "before": "Fufufu\n<PAUSE>\n\n\nYou're easy to flatter...\n<END>",
+    "after": "Fufufu\n<PAUSE>\n You're easy to flatter...\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0014.json",
+    "entry": 189,
+    "before": "Fufufu\n<PAUSE>\n\n\nI was just saying\n<END>",
+    "after": "Fufufu\n<PAUSE>\n I was just saying\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0014.json",
+    "entry": 196,
+    "before": "Fufufu\n<PAUSE>\n\n\nIt's written all over your face\n<END>",
+    "after": "Fufufu\n<PAUSE>\n It's written all over your face\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0014.json",
+    "entry": 198,
+    "before": "Fufufu\n<PAUSE>\n\n\nYou're being modest again...\n<END>",
+    "after": "Fufufu\n<PAUSE>\n You're being modest again...\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0014.json",
+    "entry": 212,
+    "before": "Of course\n<PAUSE>\n\n\nYou doubt me...\n<END>",
+    "after": "Of course\n<PAUSE>\n You doubt me...\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0014.json",
+    "entry": 213,
+    "before": "Of course\n<PAUSE>\n\n\nWhy won't you understand...\n<END>",
+    "after": "Of course\n<PAUSE>\n Why won't you understand...\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0014.json",
+    "entry": 214,
+    "before": "Thank you\n<PAUSE>\n\n\nI thought you'd say that...\n<END>",
+    "after": "Thank you\n<PAUSE>\n I thought you'd say that...\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0014.json",
+    "entry": 215,
+    "before": "Thank you\n<PAUSE>\n\n\nThen listen to my request\n<END>",
+    "after": "Thank you\n<PAUSE>\n Then listen to my request\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0014.json",
+    "entry": 226,
+    "before": "Good\n<DPAUSE>\nThen that's fine\n\nI'll look for it myself...\n<PAUSE>\n\n\nGo somewhere else before you step on it!\n<END>",
+    "after": "All right. \n<DPAUSE>\nI'll find it myself...\n<PAUSE>\n\n\nGo away before you step on it!\n<END>\n",
+    "kind": "wording and layout"
+  },
+  {
+    "file": "loc_0014.json",
+    "entry": 234,
+    "before": "She's a very important friend to me\n<PAUSE>\n\n\nDon't you have someone important to you?\n<DPAUSE>\n\n\nYou really don't understand...\n<END>",
+    "after": "She's a dear friend.\n\n\n<PAUSE>\n Don't you care about anyone?\n\n\n<DPAUSE>\n You just don't understand...\n<END>\n",
+    "kind": "wording and layout"
+  },
+  {
+    "file": "loc_0014.json",
+    "entry": 241,
+    "before": "Fufufu\n<PAUSE>\nSilly\n\nBeing honest always\n\nisn't good\n<END>",
+    "after": "Fufufu\n<PAUSE>\nSilly Being\n\nhonest always isn't good\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0014.json",
+    "entry": 242,
+    "before": "Good boy\n<PAUSE>\n\n\nYou listen so well...\n<END>",
+    "after": "Good boy\n<PAUSE>\n You listen so well...\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0014.json",
+    "entry": 252,
+    "before": "Talk isn't enough!\n\nA man has to take action!!\n<PAUSE>\n\n\nEven though you have no\nintention of doing so...\n<END>",
+    "after": "Talk isn't enough! A man has to take\n\naction!!\n<PAUSE>\n Not that you intend to...\n<END>\n",
+    "kind": "wording and layout"
+  },
+  {
+    "file": "loc_0014.json",
+    "entry": 266,
+    "before": "Good...\n<DPAUSE>\n\n\nThat you're the person\nI thought you were\n<PAUSE>\n\n\nI believe that can't be true...\n<END>",
+    "after": "I'm glad... \n<DPAUSE>\n You're who I thought you\n\nwere. \n<PAUSE>\n I knew it couldn't be true...\n<END>\n",
+    "kind": "wording and layout"
+  },
+  {
+    "file": "loc_0014.json",
+    "entry": 293,
+    "before": "Fufufufu\n<PAUSE>\n\n\nYou're mine...\n\nI won't let you go...\n<END>",
+    "after": "Fufufufu\n<PAUSE>\n You're mine...\n\nI won't let you go...\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0014.json",
+    "entry": 295,
+    "before": "What's with that tone\n<PAUSE>\n\n\nThen forget it!\n<END>",
+    "after": "What's with that tone\n<PAUSE>\n Then forget it!\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0014.json",
+    "entry": 326,
+    "before": "Thank you\n<PAUSE>\n\n\nI'll always think of you...\n<END>",
+    "after": "Thank you\n<PAUSE>\n I'll always think of you...\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0014.json",
+    "entry": 333,
+    "before": "Fufufu\n<PAUSE>\n\n\nYou'll take it off for me...\n<PAUSE>\n\n\nThat's fine...\n<END>",
+    "after": "Fufufu\n<PAUSE>\n You'll take it off\n\nfor me...\n<PAUSE>\n That's fine...\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0014.json",
+    "entry": 348,
+    "before": "Fine, here I go!\n<PAUSE>\n\n\n<PAUSE>\n\n\nSmack!\n<END>",
+    "after": "Fine, here I go! \n<PAUSE>\n Hyah! \n<PAUSE>\n Smack!\n<END>\n",
+    "kind": "wording and layout"
+  },
+  {
+    "file": "loc_0014.json",
+    "entry": 390,
+    "before": "Yes...\n<DPAUSE>\n\n\nI understand your feelings w\n<DPAUSE>\ne\n<DPAUSE>\nll!\n<PAUSE>\n\n\nSee you! You really don't\nunderstand people's feelings\n<END>",
+    "after": "Yes... \n<DPAUSE>\n I understand you ve\n<DPAUSE>\nr\n<DPAUSE>\ny well!\n\n\n<PAUSE>\n Goodbye! You don't care how I feel!\n<END>\n",
+    "kind": "wording and layout"
+  },
+  {
+    "file": "loc_0014.json",
+    "entry": 419,
+    "before": "Is that so? That's not how it looks...\n<PAUSE>\n\n\nYou look nothing like what you are\ninside\n<END>",
+    "after": "Is that so? That's not how\n\nit looks...\n<PAUSE>\n You look nothing\n\nlike what you are inside\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0014.json",
+    "entry": 424,
+    "before": "You understand but\nyou're still like that?\n<PAUSE>\n\n\nI guess I have no choice but to fix you\n<PAUSE>\n\n\nIt'll hurt, but hang in there!\n<END>",
+    "after": "You know, yet you act like that?\n\n\n<PAUSE>\n I'll have to straighten you out.\n\n\n<PAUSE>\n It'll hurt. Bear with me!\n<END>\n",
+    "kind": "wording and layout"
+  },
+  {
+    "file": "loc_0014.json",
+    "entry": 429,
+    "before": "If you say that much,\nI'll think about it!\n<DPAUSE>\n\n\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<PAUSE>\n\n\nFine, I'll forgive you\n<DPAUSE>\nJust this once...\n<END>",
+    "after": "If you say that much, I'll\n\nthink about it!\n<DPAUSE>\n .\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<PAUSE>\n Fine, I'll\n\nforgive you\n<DPAUSE>\n Just this once...\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0014.json",
+    "entry": 436,
+    "before": "Too bad!\n<DPAUSE>\nDidn't you notice?\n<DPAUSE>\n\n\nYou're not in any condition\nto do that anymore!\n<DPAUSE>\n\n\nFufufu\n<END>",
+    "after": "Too bad!\n<DPAUSE>\n Didn't you notice?\n<DPAUSE>\n\n\nYou're not in any condition\n\nto do that anymore!\n<DPAUSE>\n Fufufu\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0014.json",
+    "entry": 441,
+    "before": "......... Well, that's fine\n<PAUSE>\n\n\nGoodbye, I don't want to see your face\nanymore!\n<END>",
+    "after": "......... Well, that's fine\n<PAUSE>\n Goodbye,\n\nI don't want to see your face anymore!\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0014.json",
+    "entry": 454,
+    "before": "Try it!\n<PAUSE>\n\n\nAre you okay with making me\nangry and losing your life?\n<PAUSE>\n\n\n...Hmph!\n<DPAUSE>\nThat's enough, goodbye...\n<END>",
+    "after": "Try it!\n<PAUSE>\n Are you okay with making\n\nme angry and losing your life?\n<PAUSE>\n\n\n...Hmph!\n<DPAUSE>\n That's enough, goodbye...\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0014.json",
+    "entry": 530,
+    "before": "Oh...\n<DPAUSE>\nYou're not the one I was looking for...\n<DPAUSE>\n\n\nWhat a shame...\n<PAUSE>\n\n\nThen I guess you'll have to die...\n<DPAUSE>\nFufufu...\n<END>",
+    "after": "Oh...\n<DPAUSE>\n It wasn't you... \n<DPAUSE>\n What a shame...\n<PAUSE>\n\n\nThen you'll have to die... \n<DPAUSE>\nFufufu...\n<END>\n",
+    "kind": "wording and layout"
+  },
+  {
+    "file": "loc_0014.json",
+    "entry": 532,
+    "before": "Oh...\n<DPAUSE>\nYou don't think so...\n<DPAUSE>\n\n\nWhat a shame...\n<PAUSE>\n\n\nThen I guess you'll have to die...\n<DPAUSE>\nFufufu...\n<END>",
+    "after": "Oh...\n<DPAUSE>\n You don't think so...\n<DPAUSE>\n\n\nWhat a shame...\n<PAUSE>\n Then I guess\n\nyou'll have to die...\n<DPAUSE>\n Fufufu...\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0014.json",
+    "entry": 534,
+    "before": "Are you saying I'm\njust imagining things?\n<PAUSE>\n\n\nFufufu...\n<DPAUSE>\n\n\nYou'll have to die!\n<DPAUSE>\nFufufu...\n<END>",
+    "after": "Are you saying I'm just\n\nimagining things?\n<PAUSE>\n Fufufu...\n<DPAUSE>\n\n\nYou'll have to die!\n<DPAUSE>\n Fufufu...\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0015.json",
+    "entry": 3,
+    "before": "I get high on full moon nights\n\n(borrowed)\n<END>",
+    "after": "I get high on full\n\nmoon nights (borrowed)\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0015.json",
+    "entry": 119,
+    "before": "Heh, keh keh, kekekekihi You...\n<DPAUSE>\nHey, you\n\nYou've got quite a mouth on you\n<END>",
+    "after": "Heh, keh keh, kekekekihi. You...\n\n\n<DPAUSE>\n You can't speak, can you...?\n<END>\n",
+    "kind": "wording and layout"
+  },
+  {
+    "file": "loc_0015.json",
+    "entry": 155,
+    "before": "Kekeke, kihi\n<PAUSE>\n\n\nSo that's how it is...\n<END>",
+    "after": "Kekeke, kihi\n<PAUSE>\n So that's how it is...\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0015.json",
+    "entry": 158,
+    "before": "So you were born in March...\n\nSame as me\n<PAUSE>\n\n\nI'm so happy!!\n<END>",
+    "after": "So you were born in March...\n\nSame as me\n<PAUSE>\n I'm so happy!!\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0015.json",
+    "entry": 176,
+    "before": "So that's it...\n<DPAUSE>\n\n\nYou want to see...\n<DPAUSE>\n\n\nYou want to see...\n<DPAUSE>\n\n\nYou want to see, don't you...\n<DPAUSE>\nFufufu, heheh!!\n<END>",
+    "after": "So that's it...\n<DPAUSE>\n You want to see...\n<DPAUSE>\n\n\nYou want to see...\n<DPAUSE>\n You want to\n\nsee, don't you...\n<DPAUSE>\n Fufufu, heheh!!\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0015.json",
+    "entry": 191,
+    "before": "What do you mean, whatever?\n\n<DPAUSE>\nWhat are you talking about!\n\nYou were the one who said\n\nyou wanted to see!!\n<END>",
+    "after": "What d'you mean, whatever?! \n<DPAUSE>\n You\n\nwere the one who wanted to see!!\n<END>\n",
+    "kind": "wording and layout"
+  },
+  {
+    "file": "loc_0015.json",
+    "entry": 192,
+    "before": "Whatever?\n<DPAUSE>\n\n\nI'm the one talking\nand you say whatever?\n<PAUSE>\n\n\nAre you saying you're better than me!!\n<END>",
+    "after": "Whatever?\n<DPAUSE>\n I'm the one\n\ntalking and you say whatever?\n<PAUSE>\n\n\nAre you saying you're better than me!!\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0015.json",
+    "entry": 197,
+    "before": "Huh?\n<DPAUSE>\n\n\n\"Shall I do it\" you say...?\n<PAUSE>\n\n\nWho do you think you're\ntalking to, you old fool!!\n<END>",
+    "after": "Huh?\n<DPAUSE>\n \"Shall I do it,\" you say...? \n<PAUSE>\n Who\n\nd'you think you're talking to, fool?!!\n<END>\n",
+    "kind": "wording and layout"
+  },
+  {
+    "file": "loc_0015.json",
+    "entry": 215,
+    "before": "You're a pig?\n<DPAUSE>\n\n\nNo, looking at you, you're\ndefinitely a monkey!!\n<PAUSE>\n\n\nYou're a monkey!!\n<END>",
+    "after": "You're a pig?\n<DPAUSE>\n No, looking at you, you're\n\ndefinitely a monkey!!\n<PAUSE>\n You're a monkey!!\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0015.json",
+    "entry": 222,
+    "before": "This, this This is it\n<PAUSE>\n\n\nOuch! \n<DPAUSE>\nOuch... ouch...\n<END>",
+    "after": "This! This is it! \n<PAUSE>\n Ouch!\n\n\n<DPAUSE>\n Owww... It hurts...\n<END>\n",
+    "kind": "wording and layout"
+  },
+  {
+    "file": "loc_0015.json",
+    "entry": 225,
+    "before": "Hey, tell me What am I supposed to do\n\nDo something!!\n<END>",
+    "after": "Hey, tell me! What am I\n\nsupposed to do? Do something!!\n<END>\n",
+    "kind": "wording and layout"
+  },
+  {
+    "file": "loc_0015.json",
+    "entry": 237,
+    "before": "Then you do it\n<PAUSE>\n\n\nIt'll hurt, won't it...\n<PAUSE>\n\n\nThere'll be so much blood...\n<END>",
+    "after": "Then you do it. \n<PAUSE>\n It'll hurt, won't it...\n\n\n<PAUSE>\n There'll be so much blood...\n<END>\n",
+    "kind": "wording and layout"
+  },
+  {
+    "file": "loc_0015.json",
+    "entry": 403,
+    "before": "What are you saying?\n<DPAUSE>\n\n\nIt's the truth\n<DPAUSE>\nIt's the truth!!\n\nDon't you get it? \n<DPAUSE>\nYou should go crazy too!\n<END>",
+    "after": "What are you saying?\n<DPAUSE>\n It's the truth\n<DPAUSE>\n\n\nIt's the truth!! Don't you get it?\n\n\n<DPAUSE>\nYou should go crazy too!\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0015.json",
+    "entry": 413,
+    "before": "You don't want to??\n<DPAUSE>\n\n\nThen I'll just have to do this!\n\nGufufufu, kihihihihihihiii!!\n<DPAUSE>\n\n\n<END>",
+    "after": "You don't want to??\n<DPAUSE>\n Then I'll just have\n\nto do this! Gufufufu, kihihihihihihiii!!\n<DPAUSE>\n\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0015.json",
+    "entry": 418,
+    "before": "It's fine, just waiting...\n<PAUSE>\n\n\nBut\n<DPAUSE>\nKuh\n<DPAUSE>\nAnyway\n<DPAUSE>\nKuh\n\n\nYou're gonna die!!\n<DPAUSE>\nFufufufuhihih!!\n<END>",
+    "after": "It's fine, just waiting...\n<PAUSE>\n\n\nBut\n<DPAUSE>\n Kuh\n<DPAUSE>\n Anyway\n<DPAUSE>\n Kuh You're\n\ngonna die!!\n<DPAUSE>\n Fufufufuhihih!!\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0015.json",
+    "entry": 432,
+    "before": "Huh? \n<DPAUSE>\nWhat did you just say?\n<DPAUSE>\n\n\nI couldn't hear you well?\n<PAUSE>\n\n\nI'm pretty sure you\nsaid \"I want to die\"!!\n<END>",
+    "after": "Huh? \n<DPAUSE>\nWhat did you just say?\n<DPAUSE>\n\n\nI can't hear you!\n\n\n<PAUSE>\n Sounded like \"I want to die\"!!\n<END>\n",
+    "kind": "wording and layout"
+  },
+  {
+    "file": "loc_0015.json",
+    "entry": 439,
+    "before": "You're not just saying\nthat for now, right?\n<DPAUSE>\n\n\nIf you are, I'll kill you!!\n<DPAUSE>\n\n\nKuh... \n<DPAUSE>\nSee ya!!\n<END>",
+    "after": "You'd better mean that!\n\n\n<DPAUSE>\n Or I'll kill you!! \n<DPAUSE>\n Kuh... \n<DPAUSE>\nSee ya!!\n<END>\n",
+    "kind": "wording and layout"
+  },
+  {
+    "file": "loc_0015.json",
+    "entry": 482,
+    "before": "Gufufu, guhehehehe, eehehehheh!\n<DPAUSE>\n\n\nI won't let you kill me!!\n\nYou're the one\n<DPAUSE>\nYou're the one who's gonna die!\n<END>",
+    "after": "Gufufu, guhehehehe, eehehehheh!\n<DPAUSE>\n\n\nYou won't kill me!!\n\nYou're the one\n<DPAUSE>\n You're gonna die!\n<END>\n",
+    "kind": "wording and layout"
+  },
+  {
+    "file": "loc_0015.json",
+    "entry": 508,
+    "before": "Huh? \n<DPAUSE>\nWho do you think you're talking to!\n<PAUSE>\n\n\nLooks like you want to die...\n<DPAUSE>\nHuh?\n<END>",
+    "after": "Huh? \n<DPAUSE>\nWho do you think you're talking\n\nto!\n<PAUSE>\n Looks like you want to die...\n<DPAUSE>\n Huh?\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0015.json",
+    "entry": 515,
+    "before": "Gufufu, guhehehehe, giihiiiihii!!\n<DPAUSE>\n\n\nWhat is it...\n<DPAUSE>\nSo that's how it is... you don't know\n<PAUSE>\n\n\n...Then die!!\n<END>",
+    "after": "Gufufu, guhehehehe, giihiiiihii!!\n<DPAUSE>\n Oh...\n\n\n<DPAUSE>\nSo you don't know... \n<PAUSE>\n ...Then die!!\n<END>\n",
+    "kind": "wording and layout"
+  },
+  {
+    "file": "loc_0015.json",
+    "entry": 517,
+    "before": "Gufufu, guhehehehe, giihiiiihii!!\n<DPAUSE>\n\n\nWhat is it...\n<DPAUSE>\nSo that's how it is... you don't know\n<PAUSE>\n\n\n...Then die!!\n<END>",
+    "after": "Gufufu, guhehehehe, giihiiiihii!!\n<DPAUSE>\n Oh...\n\n\n<DPAUSE>\nSo you don't know... \n<PAUSE>\n ...Then die!!\n<END>\n",
+    "kind": "wording and layout"
+  },
+  {
+    "file": "loc_0016.json",
+    "entry": 29,
+    "before": "What's the matter? I\nbrought it all this way.\n\n\n<PAUSE>\nIt's a fine sword, too.\n\n\n<PAUSE>\nYou've been wasteful.\n<CLEAR>\nWell then,\n<DPAUSE>\nfarewell.\n\n\n<DPAUSE>\nHeh heh heh.\n<END>",
+    "after": "What's the matter? I brought it all\n\nthis way. \n<PAUSE>\nIt's a fine sword, too.\n\n\n<PAUSE>\nYou've been wasteful.\n<CLEAR>\nWell then,\n<DPAUSE>\n farewell. \n<DPAUSE>\nHeh heh heh.\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0016.json",
+    "entry": 152,
+    "before": "You go around killing demons\n\n\n<DPAUSE>\nand yet you still\n\n\n<DPAUSE>\ncasually\n\n\n<DPAUSE>\nwander about?\n<END>",
+    "after": "You go around killing demons \n<DPAUSE>\nand\n\nyet you still \n<DPAUSE>\ncasually \n<DPAUSE>\nwander about?\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0016.json",
+    "entry": 156,
+    "before": "Oh,\n<DPAUSE>\noh.\n\n\n<DPAUSE>\nSo that's how you feel.\n\n\n<PAUSE>\nYou've got your own\nstruggles, don't you.\n<END>",
+    "after": "Oh,\n<DPAUSE>\n oh. \n<DPAUSE>\nSo that's how you feel. \n<PAUSE>\nYou've\n\ngot your own struggles, don't you.\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0016.json",
+    "entry": 157,
+    "before": "Well now, I wonder if that's true.\n\n\n<PAUSE>\nIf you think you can\neasily fool an old man,\n\n\n<DPAUSE>\nyou're sorely mistaken!!\n<END>",
+    "after": "Now, do you mean that? \n<PAUSE>\nIf you think\n\nan old man's easy to fool, \n<DPAUSE>\nthink again!!\n<END>\n",
+    "kind": "wording and layout"
+  },
+  {
+    "file": "loc_0016.json",
+    "entry": 189,
+    "before": "Hard of hearing, are you.\n\n\n<PAUSE>\nTo\n<DPAUSE>\nday\n<DPAUSE>\nis\n<DPAUSE>\na\n<DPAUSE>\nbeau\n<DPAUSE>\ntiful\n<DPAUSE>\nday\n<DPAUSE>\n\n<DPAUSE>\n,\n\n<DPAUSE>\nthat's what I said.\n<END>",
+    "after": "Hard of hearing, are you? \n<PAUSE>\n To\n<DPAUSE>\nday \n<DPAUSE>\nis\n\n\n<DPAUSE>\na \n<DPAUSE>\nbeau\n<DPAUSE>\ntiful \n<DPAUSE>\nday\n<DPAUSE>\n\n<DPAUSE>\n, \n<DPAUSE>\nthat's what I said.\n<END>\n",
+    "kind": "wording and layout"
+  },
+  {
+    "file": "loc_0016.json",
+    "entry": 190,
+    "before": "Hard of hearing, are you.\n\n\n<PAUSE>\nTo\n<DPAUSE>\nday\n<DPAUSE>\nis\n<DPAUSE>\na\n<DPAUSE>\nbeau\n<DPAUSE>\ntiful\n<DPAUSE>\nday\n<DPAUSE>\n\n<DPAUSE>\n,\n\n<DPAUSE>\nthat's what I said.\n<END>",
+    "after": "Hard of hearing, are you? \n<PAUSE>\n To\n<DPAUSE>\nday \n<DPAUSE>\nis\n\n\n<DPAUSE>\na \n<DPAUSE>\nbeau\n<DPAUSE>\ntiful \n<DPAUSE>\nday\n<DPAUSE>\n\n<DPAUSE>\n, \n<DPAUSE>\nthat's what I said.\n<END>\n",
+    "kind": "wording and layout"
+  },
+  {
+    "file": "loc_0016.json",
+    "entry": 198,
+    "before": "What's this.\n\nYou've got energy but no direction.\n\n\n<PAUSE>\nLooks like you don't know\nhow to use your power.\n<CLEAR>\nI'll teach you to fight.\n<END>",
+    "after": "What's this. You've got energy\n\nbut no direction. \n<PAUSE>\nLooks like you\n\ndon't know how to use your power.\n<CLEAR>\nI'll teach you to fight.\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0016.json",
+    "entry": 199,
+    "before": "What's this.\n\nYou've got energy but no direction.\n\n\n<PAUSE>\nLooks like you don't know\nhow to use your power.\n<CLEAR>\nWell then.\n\n\n<PAUSE>\nShall I teach you a lesson?\n<END>",
+    "after": "What's this. You've got energy\n\nbut no direction. \n<PAUSE>\nLooks like you\n\ndon't know how to use your power.\n<CLEAR>\nWell then. \n<PAUSE>\nShall I teach you a lesson?\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0016.json",
+    "entry": 216,
+    "before": "Well now.\n\nIs that so.\n<CLEAR>\nI seem to remember you saying\n\nyou'd give me something...\n\n\n<DPAUSE>\nor was that just me.\n\n\n<PAUSE>\nSomething about joining me or not.\n<END>",
+    "after": "Well now. Is that so.\n<CLEAR>\nYou said you'd give me something...\n\n\n<DPAUSE>\nor did I imagine that?\n\n\n<PAUSE>\nSomething about joining you...\n<END>\n",
+    "kind": "wording and layout"
+  },
+  {
+    "file": "loc_0016.json",
+    "entry": 300,
+    "before": "Wh\n<DPAUSE>\nWhat are you.\n\n\n<PAUSE>\nIs it so wrong to ask about\n\nsomething you don't know?\n\n\n<PAUSE>\nHow rude.\n<END>",
+    "after": "Wh\n<DPAUSE>\n What nerve! \n<PAUSE>\nIs it so\n\nwrong to ask about something\n\nyou don't know? \n<PAUSE>\nHow rude.\n<END>\n",
+    "kind": "wording and layout"
+  },
+  {
+    "file": "loc_0016.json",
+    "entry": 419,
+    "before": "Oh,\n<DPAUSE>\noh.\nI see, I see.\n<CLEAR>\nNo wonder.\n\nYou've got a look in your eyes.\n\n\n<PAUSE>\nJust like me back then.\n\n<CLEAR>\nIf you need my strength,\n\nI won't say no.\n<END>",
+    "after": "Oh,\n<DPAUSE>\n oh. I see, I see.\n<CLEAR>\nNo wonder. You've got a look in\n\nyour eyes. \n<PAUSE>\nJust like me back then.\n<CLEAR>\nIf you need my strength,\n\nI won't say no.\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0016.json",
+    "entry": 428,
+    "before": "Oh,\n<DPAUSE>\noh.\nI see, I see.\n<CLEAR>\nNo wonder.\n\nYou've got a look in your eyes.\n\n\n<PAUSE>\nJust like me back then.\n\n<CLEAR>\nIf you need my strength,\n\nI won't say no.\n<END>",
+    "after": "Oh,\n<DPAUSE>\n oh. I see, I see.\n<CLEAR>\nNo wonder. You've got a look in\n\nyour eyes. \n<PAUSE>\nJust like me back then.\n<CLEAR>\nIf you need my strength,\n\nI won't say no.\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0016.json",
+    "entry": 447,
+    "before": "Oh,\n<DPAUSE>\noh.\n<CLEAR>\nWh\n<DPAUSE>\nat is\n<DPAUSE>\nthat attitude...\n\n\n<PAUSE>\nI was\n<DPAUSE>\njust kidding...\n\n\n<PAUSE>\n<DPAUSE>\n...\n<DPAUSE>\n...\n<DPAUSE>\nDon't underestimate me!\n<PAUSE>\nYou mustn't.\n<CLEAR>\n...\n<DPAUSE>\n...\n<DPAUSE>\nYou want me to join you,\n<PAUSE>\nyou say.\n\n\n<PAUSE>\nWhe\n<DPAUSE>\nll, I'd be delighted.\n<END>",
+    "after": "Oh, \n<DPAUSE>\n oh.\n<CLEAR>\nWh-\n<DPAUSE>\nwhat's \n<DPAUSE>\nthat attitude?\n\n\n<PAUSE>\n D-\n<DPAUSE>\ndon't think an old man...\n\n\n<PAUSE>\n can be \n<DPAUSE>\n...\n<DPAUSE>\n...\n<DPAUSE>\n underestimated! \n<PAUSE>\n Please.\n<CLEAR>\n...\n<DPAUSE>\n...\n<DPAUSE>\nYou want me to join you,\n\n\n<PAUSE>\n you say? \n<PAUSE>\n W-\n<DPAUSE>\nwith pleasure.\n<END>\n",
+    "kind": "wording and layout"
+  },
+  {
+    "file": "loc_0017.json",
+    "entry": 30,
+    "before": "If I had to state my opinion,\n\n\n<PAUSE>\nI am so bored I could die,\n<DPAUSE>\nis what I would say.\n\n\n<PAUSE>\nIn other words.\n<CLEAR>\nLet me talk too.\n<END>",
+    "after": "If I had to state my opinion, \n<PAUSE>\nI\n\nam so bored I could die,\n<DPAUSE>\n is what\n\nI would say. \n<PAUSE>\nIn other words.\n<CLEAR>\nLet me talk too.\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0017.json",
+    "entry": 162,
+    "before": "I see.\n\n\n<PAUSE>\nWell then,\n\n\n<DPAUSE>\nShall we peek into the forbidden garden?\n<END>",
+    "after": "I see. \n<PAUSE>\nWell then, \n<DPAUSE>\nShall we\n\npeek into the forbidden garden?\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0017.json",
+    "entry": 166,
+    "before": "A Maeda low kick. Classic.\n<CLEAR>\nOh no.\n\n\n<PAUSE>\nI cannot believe\n<DPAUSE>\nI made an old man joke.\n<END>",
+    "after": "A Maeda low kick. Classic.\n<CLEAR>\nOh no. \n<PAUSE>\nI cannot believe\n<DPAUSE>\n\n\nI made an old man joke.\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0017.json",
+    "entry": 296,
+    "before": "N\n<DPAUSE>\nNo way.\n\n\n<PAUSE>\nIf you took it quietly,\nnobody would know.\n\n\n<PAUSE>\nVery,\n<DPAUSE>\nPainfully honest.\n<CLEAR>\nI might join you.\n\n\n<PAUSE>\nGive me something.\n<END>",
+    "after": "N-\n<DPAUSE>\nNo way. \n<PAUSE>\n Take it quietly\n\nand nobody would know.\n\n\n<PAUSE>\n You're so... \n<DPAUSE>\n painfully honest.\n<CLEAR>\nI might join you. \n<PAUSE>\n Give me something.\n<END>\n",
+    "kind": "wording and layout"
+  },
+  {
+    "file": "loc_0017.json",
+    "entry": 297,
+    "before": "N\n<DPAUSE>\nNo way.\n\n\n<PAUSE>\nIf you took it quietly,\nnobody would know.\n\n\n<PAUSE>\nVery,\n<DPAUSE>\nPainfully honest.\n<CLEAR>\nYou can die.\n<END>",
+    "after": "N-\n<DPAUSE>\nNo way. \n<PAUSE>\n Take it quietly\n\nand nobody would know.\n\n\n<PAUSE>\n You're so... \n<DPAUSE>\n painfully honest.\n<CLEAR>\nYou can die.\n<END>\n",
+    "kind": "wording and layout"
+  },
+  {
+    "file": "loc_0017.json",
+    "entry": 344,
+    "before": "Breaking a promise from ten seconds ago.\n\n\n<PAUSE>\nAre you a chicken?\n\n\n<PAUSE>\nAnd wrong too.\n<CLEAR>\nVery,\n<DPAUSE>\nI cannot understand you.\n<END>",
+    "after": "Broke your word in ten seconds?\n\n\n<PAUSE>\nAre you a chicken? \n<PAUSE>\nAnd wrong too.\n<CLEAR>\nVery,\n<DPAUSE>\n I cannot understand you.\n<END>\n",
+    "kind": "wording and layout"
+  },
+  {
+    "file": "loc_0017.json",
+    "entry": 345,
+    "before": "Breaking a promise from ten seconds ago.\n\n\n<PAUSE>\nAre you a chicken?\n\n\n<PAUSE>\nAnd wrong too.\n<CLEAR>\nVery,\n<DPAUSE>\nI cannot understand you.\n\n\n<PAUSE>\nYou can die.\n<END>",
+    "after": "Broke your word in ten seconds?\n\n\n<PAUSE>\nAre you a chicken? \n<PAUSE>\nAnd wrong too.\n<CLEAR>\nVery,\n<DPAUSE>\n I cannot understand you.\n\n\n<PAUSE>\nYou can die.\n<END>\n",
+    "kind": "wording and layout"
+  },
+  {
+    "file": "loc_0017.json",
+    "entry": 385,
+    "before": "Do you know this saying?\n\n\n<PAUSE>\nWhat is yours\n<DPAUSE>\nis mine,\n<DPAUSE>\nwhat is mine\n<DPAUSE>\nis yours.\n\n\n<PAUSE>\nIn other words.\n<CLEAR>\nWe are one body and soul.\n<END>",
+    "after": "Know this saying? \n<PAUSE>\nWhat's yours \n<DPAUSE>\nis mine,\n\n\n<DPAUSE>\nwhat's mine \n<DPAUSE>\nis yours. \n<PAUSE>\nIn other words...\n<CLEAR>\nWe are one body and soul.\n<END>\n",
+    "kind": "wording and layout"
+  },
+  {
+    "file": "loc_0017.json",
+    "entry": 386,
+    "before": "Do you know this saying?\n\n\n<PAUSE>\nWhat is yours\n<DPAUSE>\nis mine,\n<DPAUSE>\nwhat is mine\n<DPAUSE>\nis mine.\n\n\n<PAUSE>\nIn other words.\n<CLEAR>\nThank you.\n\nAnd then.\n\n\n<PAUSE>\nGoodbye.\n<END>",
+    "after": "Know this saying? \n<PAUSE>\nWhat's yours \n<DPAUSE>\nis mine,\n\n\n<DPAUSE>\nwhat's mine \n<DPAUSE>\nis mine. \n<PAUSE>\nIn other words...\n<CLEAR>\nThank you. And then. \n<PAUSE>\nGoodbye.\n<END>\n",
+    "kind": "wording and layout"
+  },
+  {
+    "file": "loc_0017.json",
+    "entry": 393,
+    "before": "Do you know this saying?\n\n\n<PAUSE>\nWhat is yours\n<DPAUSE>\nis mine,\n<DPAUSE>\nwhat is mine\n<DPAUSE>\nis yours.\n\n\n<PAUSE>\nIn other words.\n<CLEAR>\nWe are one body and soul.\n<END>",
+    "after": "Know this saying? \n<PAUSE>\nWhat's yours \n<DPAUSE>\nis mine,\n\n\n<DPAUSE>\nwhat's mine \n<DPAUSE>\nis yours. \n<PAUSE>\nIn other words...\n<CLEAR>\nWe are one body and soul.\n<END>\n",
+    "kind": "wording and layout"
+  },
+  {
+    "file": "loc_0017.json",
+    "entry": 394,
+    "before": "Do you know this saying?\n\n\n<PAUSE>\nWhat is yours\n<DPAUSE>\nis mine,\n<DPAUSE>\nwhat is mine\n<DPAUSE>\nis mine.\n\n\n<PAUSE>\nIn other words.\n<CLEAR>\nThank you.\n\nAnd then.\n\n\n<PAUSE>\nGoodbye.\n<END>",
+    "after": "Know this saying? \n<PAUSE>\nWhat's yours \n<DPAUSE>\nis mine,\n\n\n<DPAUSE>\nwhat's mine \n<DPAUSE>\nis mine. \n<PAUSE>\nIn other words...\n<CLEAR>\nThank you. And then. \n<PAUSE>\nGoodbye.\n<END>\n",
+    "kind": "wording and layout"
+  },
+  {
+    "file": "loc_0017.json",
+    "entry": 525,
+    "before": "Idiot. Forgetting something?\n\n\n<PAUSE>\nI went to the trouble of picking a\nfight.\n<CLEAR>\nSo buy it.\n\n\n<PAUSE>\nSeriously.\n<END>",
+    "after": "Idiot. Forgetting something? \n<PAUSE>\nI went\n\nto the trouble of picking a fight.\n<CLEAR>\nSo buy it. \n<PAUSE>\nSeriously.\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0017.json",
+    "entry": 526,
+    "before": "Idiot. Forgetting something?\n\n\n<PAUSE>\nI went to the trouble of picking a\nfight.\n<CLEAR>\nSo buy it.\n\n\n<PAUSE>\nSeriously.\n<END>",
+    "after": "Idiot. Forgetting something? \n<PAUSE>\nI went\n\nto the trouble of picking a fight.\n<CLEAR>\nSo buy it. \n<PAUSE>\nSeriously.\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0017.json",
+    "entry": 527,
+    "before": "Idiot. Forgetting something?\n\n\n<PAUSE>\nI went to the trouble of picking a\nfight.\n<CLEAR>\nSo buy it.\n\n\n<PAUSE>\nSeriously.\n<END>",
+    "after": "Idiot. Forgetting something? \n<PAUSE>\nI went\n\nto the trouble of picking a fight.\n<CLEAR>\nSo buy it. \n<PAUSE>\nSeriously.\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0018.json",
+    "entry": 242,
+    "before": ".\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<PAUSE>\n\n\nWhat? A toy?\n<DPAUSE>\n\n\nI do not need something\nthat will not sell!\n<END>",
+    "after": ".\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<PAUSE>\n What? A toy?\n<DPAUSE>\n I do not need\n\nsomething that will not sell!\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0018.json",
+    "entry": 328,
+    "before": "Are you really sure?\n<DPAUSE>\n\n\nI almost feel bad...\n<PAUSE>\n\n\nIt does not have to be\nmoney. What should I take?\n<END>",
+    "after": "Are you really sure?\n<DPAUSE>\n\n\nI almost feel bad...\n<PAUSE>\n It does not\n\nhave to be money. What should I take?\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0018.json",
+    "entry": 329,
+    "before": "R\n<DPAUSE>\nReally? You will loan it?\n\nI do not know when I can repay you.\n<PAUSE>\n\n\nIt does not have to be\nmoney. What should I take?\n<END>",
+    "after": "R\n<DPAUSE>\n Really? A loan?\n\nWho knows when I'll repay it.\n\n\n<PAUSE>\n Needn't be cash. What should I take?\n<END>\n",
+    "kind": "wording and layout"
+  },
+  {
+    "file": "loc_0018.json",
+    "entry": 330,
+    "before": "Hand it over\n<DPAUSE>\n\n<DPAUSE>\nwith a bang!\n<DPAUSE>\n\n<DPAUSE>\nA bang!\n<DPAUSE>\n\n\nYou are so poor!\n<PAUSE>\n\n\n...Forget it. I will\nmooch off someone else!\n<END>",
+    "after": "Hand it over\n<DPAUSE>\n\n<DPAUSE>\nwith a bang!\n<DPAUSE>\n\n<DPAUSE>\nA bang!\n<DPAUSE>\n\n\nYou are so poor!\n<PAUSE>\n ...Forget it.\n\nI will mooch off someone else!\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0018.json",
+    "entry": 335,
+    "before": "I will lend you all the money you\nwant!\n<END>",
+    "after": "I will lend you all\n\nthe money you want!\n<END>\n",
+    "kind": "layout only"
+  },
+  {
+    "file": "loc_0018.json",
+    "entry": 340,
+    "before": "I see.\n<DPAUSE>\nIf that is fine...\n\nWhat a waste...\n\nAnd at an ultra-low 43\npercent annual rate.\n<END>",
+    "after": "I see.\n<DPAUSE>\n Suit yourself...\n\nWhat a waste. Only 43 percent\n\ninterest a year. A bargain!\n<END>\n",
+    "kind": "wording and layout"
+  },
+  {
+    "file": "loc_0018.json",
+    "entry": 403,
+    "before": "Who would teach someone\nwith that attitude!\n<PAUSE>\n\n\nI will beat that spirit out of you!\n<DPAUSE>\n\n\nHere I come!\n<END>",
+    "after": "Who'd teach you with that attitude?!\n\n\n<PAUSE>\n I'll beat some sense\n\ninto you! \n<DPAUSE>\n Here I come!\n<END>\n",
+    "kind": "wording and layout"
+  },
+  {
+    "file": "loc_0018.json",
+    "entry": 500,
+    "before": "That is harsh!\n<DPAUSE>\n\n\nDo you hate being my partner that much!\n<DPAUSE>\n\n\nEnough.\n<DPAUSE>\nThen die!\n<END>",
+    "after": "That is harsh!\n<DPAUSE>\n You hate being my\n\npartner that much?! \n<DPAUSE>\n Enough.\n<DPAUSE>\n Then die!\n<END>\n",
+    "kind": "wording and layout"
+  },
+  {
+    "file": "loc_0018.json",
+    "entry": 502,
+    "before": "That is impossible!\n\nNo good.\n<DPAUSE>\nHolding back is making me mad.\n<PAUSE>\n\n\nHey, you!\n<DPAUSE>\nI will smash you!\n<END>",
+    "after": "That is impossible! No good.\n<DPAUSE>\n\n\nHolding back's making me mad!\n\n\n<PAUSE>\n Hey, you!\n<DPAUSE>\n I will smash you!\n<END>\n",
+    "kind": "wording and layout"
+  },
+  {
+    "file": "loc_0019.json",
+    "entry": 12,
+    "before": "me me me\n<DPAUSE>\nI ugly ugly\n<DPAUSE>\nbecause I am ugly!?\n<CLEAR>\nAaaaaa!!\n<END>",
+    "after": "I-I-I... \n<DPAUSE>\n Is it because...\n\n\n<DPAUSE>\n because I'm ugly?!\n<CLEAR>\nAaaaaa!!\n<END>\n",
+    "kind": "wording and layout"
+  },
+  {
+    "file": "loc_0019.json",
+    "entry": 13,
+    "before": "me me me\n<DPAUSE>\nI ugly ugly\n<DPAUSE>\nbecause I am ugly!\n<CLEAR>\nAaaaaa!!\n<END>",
+    "after": "I-I-I... \n<DPAUSE>\n Is it because...\n\n\n<DPAUSE>\n because I'm ugly!\n<CLEAR>\nAaaaaa!!\n<END>\n",
+    "kind": "wording and layout"
+  },
+  {
+    "file": "loc_0019.json",
+    "entry": 29,
+    "before": "me me me\n<DPAUSE>\nI\n\nugly ugly\n<DPAUSE>\nbecause I am ugly!\n<CLEAR>\nugly ugly\n<DPAUSE>\nugly one\n\ngift\n<DPAUSE>\nwhat\n\ncannot accept\n<DPAUSE>\ncannot accept it!!\n<CLEAR>\nAaaaaa!!\n<END>",
+    "after": "I-I-I... \n<DPAUSE>\n Is it because...\n\n\n<DPAUSE>\n because I'm ugly!\n<CLEAR>\nUg-ug-ug... \n<DPAUSE>\n Too ugly for you\n\nto take my gift... \n<DPAUSE>\n my gift...\n\nYou can't... \n<DPAUSE>\n can't take it?!!\n<CLEAR>\nAaaaaa!!\n<END>\n",
+    "kind": "wording and layout"
+  },
+  {
+    "file": "loc_0019.json",
+    "entry": 88,
+    "before": "Grrr\n<DPAUSE>\nit hurts\n\nto you understand?\n<DPAUSE>\ncan yoHuh?\n\nthis pain pain pain\n<DPAUSE>\npain\n<END>",
+    "after": "Grrr... \n<DPAUSE>\n It hurts...\n\nDo you understand... \n<DPAUSE>\n do you?!\n\nThis pain, pain, pain... \n<DPAUSE>\n pain...\n<END>\n",
+    "kind": "wording and layout"
+  },
+  {
+    "file": "loc_0019.json",
+    "entry": 90,
+    "before": "what are you doing\n<DPAUSE>\nwhat are you doing\n<DPAUSE>\nhere\n<END>",
+    "after": "What... \n<DPAUSE>\n what are you... \n<DPAUSE>\n doooing?\n<END>\n",
+    "kind": "wording and layout"
+  },
+  {
+    "file": "loc_0019.json",
+    "entry": 118,
+    "before": "what are you doing\n<DPAUSE>\nwhat are you doing\n<DPAUSE>\nhere\n<END>",
+    "after": "What... \n<DPAUSE>\n what are you... \n<DPAUSE>\n doooing?\n<END>\n",
+    "kind": "wording and layout"
+  },
+  {
+    "file": "loc_0019.json",
+    "entry": 139,
+    "before": "oooo\n<DPAUSE>\nyoumoo\n\nsame pain pain pain\n<DPAUSE>\npain\n\ntaste it\n<DPAUSE>\nfine\n<END>",
+    "after": "Y-y-y... \n<DPAUSE>\n You too... Feel this pain,\n\npain, pain... \n<DPAUSE>\n pain! \n<DPAUSE>\n Feeeel it!\n<END>\n",
+    "kind": "wording and layout"
+  },
+  {
+    "file": "loc_0019.json",
+    "entry": 142,
+    "before": "you\n<DPAUSE>\neeeewhat look at demon dodododo\n<DPAUSE>\nwhat do you think?\n<END>",
+    "after": "You... \n<DPAUSE>\n eeeeh... Demons... Wh-wh-wh...\n\n\n<DPAUSE>\n what do you think of them?\n<END>\n",
+    "kind": "wording and layout"
+  },
+  {
+    "file": "loc_0019.json",
+    "entry": 181,
+    "before": "do not understand\n<DPAUSE>\nyou do not understand?\n<CLEAR>\nGrrrgh\n\n\n<PAUSE>\njigada\n<DPAUSE>\njigadanone\n<END>",
+    "after": "Don't understand...\n\n\n<DPAUSE>\n You don't understand?!\n<CLEAR>\nGrrrgh... \n<PAUSE>\n Can't... \n<DPAUSE>\n can't be helped...\n<END>\n",
+    "kind": "wording and layout"
+  },
+  {
+    "file": "loc_0019.json",
+    "entry": 278,
+    "before": "Grrrgh\n\n\n<PAUSE>\nbobobobo\n<DPAUSE>\nreally?\n\nmake me beautiful soon nari\n<DPAUSE>\nnarinariwant to be\n<END>",
+    "after": "Grrrgh \n<PAUSE>\nbobobobo\n<DPAUSE>\n really? I wanna be\n\nbeautiful... w-wanna\n<DPAUSE>\n wanna be beautiful!\n<END>\n",
+    "kind": "wording and layout"
+  },
+  {
+    "file": "loc_0019.json",
+    "entry": 288,
+    "before": "Left Right Right\n<DPAUSE>\nP and K, P P P K P P P\n<DPAUSE>\nRight K\n\n\n<PAUSE>\nUp Up Down Down Left Right\nLeft Right\n<DPAUSE>\nfine\n<DPAUSE>\neeeee\n<END>",
+    "after": "L R R \n<DPAUSE>\n P and K, P P P K, P P P \n<DPAUSE>\n R\n\nK \n<PAUSE>\n U U D D L R L R \n<DPAUSE>\n Iiii \n<DPAUSE>\n eeeee!\n<END>\n",
+    "kind": "wording and layout"
+  },
+  {
+    "file": "loc_0019.json",
+    "entry": 290,
+    "before": "Left Right Right\n<DPAUSE>\nP and K, P P P K P P P\n<DPAUSE>\nRight K\n\n\n<PAUSE>\nUp Up Down Down Left Right\nLeft Right\n<DPAUSE>\nfine\n<DPAUSE>\neeeee\n<END>",
+    "after": "L R R \n<DPAUSE>\n P and K, P P P K, P P P \n<DPAUSE>\n R\n\nK \n<PAUSE>\n U U D D L R L R \n<DPAUSE>\n Iiii \n<DPAUSE>\n eeeee!\n<END>\n",
+    "kind": "wording and layout"
+  },
+  {
+    "file": "loc_0019.json",
+    "entry": 292,
+    "before": "Left Left G\n<CLEAR>\naaaaaa dameno good\n<END>",
+    "after": "Left Left G\n<CLEAR>\nAaaaaa! No, no, no gooood!\n<END>\n",
+    "kind": "wording and layout"
+  },
+  {
+    "file": "loc_0019.json",
+    "entry": 348,
+    "before": "a\n\naa\n\n\n<PAUSE>\naaaaaaaaaaaeaeaaaa\n<CLEAR>\nlight\n<DPAUSE>\nthe light!\n\n\n<PAUSE>\nwhat\n<DPAUSE>\nit hurts\n<CLEAR>\nally\n<DPAUSE>\nwant to be ally\n\nbeside you\n<DPAUSE>\nnininii\n\ngo\n<DPAUSE>\ncannot go\n<CLEAR>\nwhat did you do to me\n<DPAUSE>\nwhat did you do\n\nscary\n<DPAUSE>\nscary\n<END>",
+    "after": "A... Aa... \n<PAUSE>\n Aaaaaaaaaaaeaeaaaa!\n<CLEAR>\nThe light... \n<DPAUSE>\n the light!\n\n\n<PAUSE>\n It... \n<DPAUSE>\n it huuurts!\n<CLEAR>\nJoin... \n<DPAUSE>\n wanna join you... Be by your\n\nside... \n<DPAUSE>\n s-side... C-can... \n<DPAUSE>\n can't go!\n<CLEAR>\nWhat did you... \n<DPAUSE>\n what did you\n\ndo to me?! So sc-sc... \n<DPAUSE>\n scary!\n<END>\n",
+    "kind": "wording and layout"
+  },
+  {
+    "file": "loc_0019.json",
+    "entry": 350,
+    "before": "dodo\n<DPAUSE>\nsee, it reads downward too\n<DPAUSE>\ndadadarouu\n<END>",
+    "after": "dodo\n<DPAUSE>\n see, it reads downward\n\ntoo\n<DPAUSE>\n d-don't you see?\n<END>\n",
+    "kind": "wording and layout"
+  },
+  {
+    "file": "loc_0020.json",
+    "entry": 11,
+    "before": "If you want to talk that\nbadly, let us talk.\n<DPAUSE>\n\n\nHeh heh heh heh heh.\n<DPAUSE>\n\n\nHello! Good morning!\n<END>",
+    "after": "You want to talk? Let's talk. \n<DPAUSE>\n Heh\n\nheh heh heh heh.\n<DPAUSE>\n Hello! Good morning!\n<END>\n",
+    "kind": "wording and layout"
+  }
+]

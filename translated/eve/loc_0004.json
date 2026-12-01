@@ -1,0 +1,367 @@
+{
+ "schema": "eve-dialogue/1",
+ "source": "flwdat/eve_files.bin",
+ "location": 4,
+ "entries": [
+  {
+   "jp": "怪しい教授：ケケケ、ワテの造魔は、\n\nごっつ強うなって完成や。カンペキやで。\n\nワテって、つくづく天才やね。ケケケケケ。\n<PAUSE>\n\n<END>",
+   "en": "Shady Prof: Keh keh keh.\n\nMy Zoma's done! Strong! Perfect!\n\nI'm a genius, I tell you. Keh keh keh.\n<PAUSE>\n\n<END>\n"
+  },
+  {
+   "jp": "ン？誰や？\n\nここは、天才ドクター・スリル様の研究室や\n\n勝手に入りこんだらアカンでぇ。\n<PAUSE>\n\n<CLEAR>\nそや、ワテのかわいい造魔ガルガンチュアの\n\n完成テストしたろ。\n\nおまえ実験台にしたるでぇ。\n<PAUSE>\n\n<CLEAR>\nほな、行けや！！ガルガンチュア！！\n<PAUSE>\n\n<END>",
+   "en": "Hm? Who's there? This is the lab of the\ngenius Doctor Thrill. No barging in\nwithout permission.\n<PAUSE>\n\n<CLEAR>\nRight, I'll use you as the test subject\nfor my dear Zoma, Gargantua. Its final\ntest begins now.\n<PAUSE>\n\n<CLEAR>\nNow go! Gargantua!\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ドクター・スリル：プロト・ガルガンチュア\n\nは、ワヤにされてもうたが、今度は完成体の\n\nガルガンチュアや。\n<PAUSE>\n\n<CLEAR>\nごっつ強いでぇ、ケケケケケ。\n<PAUSE>\n\n<END>",
+   "en": "Doctor Thrill: Proto Gargantua\n\nwas ruined, but this time\n\nit's the complete Gargantua.\n<PAUSE>\n\n<CLEAR>\nIt's mighty strong. Keh keh keh.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ン？誰や？\n\nああっ！おまえは、ワテのプロト造魔くんを\n\nワヤにしよってからに！！\n<PAUSE>\n\n<CLEAR>\nちょうどええわ。完成したガルガンチュアが\n\nいてもうたるでぇ！！\n<PAUSE>\n\n<CLEAR>\nほな、行けや！！ガルガンチュア！！\n\nプロト造魔くんのカタキ取ったれや！！\n<PAUSE>\n\n<END>",
+   "en": "Hm? Who's there?\n\nAh! You're the one\n\nwho wrecked my dear Proto Zoma!\n<PAUSE>\n\n<CLEAR>\nPerfect. My finished Gargantua\n\nwill crush you!\n<PAUSE>\n\n<CLEAR>\nNow go! Gargantua!\n\nAvenge my dear Proto Zoma!\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ガルガンチュア：はっ、ドクター・スリル様\n\nこいつを倒します。\n<PAUSE>\n\n<END>",
+   "en": "Gargantua: Yes, Doctor Thrill.\n\nI will defeat this one.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ドクター・スリル：かっ、完成体が！\n\n完成体のガルガンチュアがやられよった！！\n<PAUSE>\n\n<CLEAR>\nなんてことしよるんや！\n\nこのオトシマエは、いつかキッチリつけたる\n\nさかい、覚えときや！！\n<PAUSE>\n\n<END>",
+   "en": "Doctor Thrill: M-my completed form!\n\nThe completed Gargantua was defeated!\n<PAUSE>\n\n<CLEAR>\nWhat have you done!\n\nSomeday I'll make you pay\n\nfor this properly! Remember that!\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "＞倒した造魔の中から、何か出てきた。\n<PAUSE>\n\n<CLEAR>\n謎の人形を手に入れた。\n<PAUSE>\n\n<END>",
+   "en": "> Something came out\nof the defeated Zoma.\n<PAUSE>\n\n<CLEAR>\nObtained Mysterious Doll.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "＞倒した造魔の中から、何か出てきた。\n<PAUSE>\n\n<CLEAR>\nドリー・カドモンを手に入れた。\n<PAUSE>\n\n<END>",
+   "en": "> Something came out\nof the defeated Zoma.\n<PAUSE>\n\n<CLEAR>\nObtained Dolly Kadmon.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "＞誰もいない……。\n<PAUSE>\n\n<END>",
+   "en": "> No one is here...\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "怪しい教授：ケケケ、ワテの造魔は、\n\n改良に成功して、ごっつごっつ強うなった\n\nワテって、ほんま天才やね。ケケケケケ。\n<PAUSE>\n\n<END>",
+   "en": "Shady Prof: Keh keh keh. I improved\n\nmy Zoma, and now it's super strong.\n\nI really am a genius. Keh keh keh.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ン？誰や？\n\nここは、天才ドクター・スリル様の研究室や\n\n勝手に入りこんだらアカンでぇ。\n<PAUSE>\n\n<CLEAR>\nそや、ワテのかわいいかわいい\n\nガルガンチュアＱの改良完成テストしたる。\n\nおまえが実験台やでぇ。\n<PAUSE>\n\n<CLEAR>\nランパート・スーツ着せたったさかい、\n\nおまえが、いくらどついても、\n\nきかへんのや、ボケぇ。\n<PAUSE>\n\n<CLEAR>\nほな、いてまえ！！ガルガンチュアＱ！！\n<PAUSE>\n\n<END>",
+   "en": "Hm? Who's there? This is the lab of the\ngenius Doctor Thrill. No barging in\nwithout permission.\n<PAUSE>\n\n<CLEAR>\nRight, I'll use you to test my dear,\ndear improved Gargantua Q. You're the\ntest subject.\n<PAUSE>\n\n<CLEAR>\nI put it in a Rampart Suit, so no matter\nhow hard you hit it, it won't feel a\nthing, fool.\n<PAUSE>\n\n<CLEAR>\nNow smash him! Gargantua Q!\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ドクター・スリル：天才は、決してくじけん\n\nもんや。そやさかい、できたでぇ。\n\nケケケケケ。\n<PAUSE>\n\n<END>",
+   "en": "Doctor Thrill: A genius never gives up.\n\nThat's why I finished it.\n\nKeh keh keh.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ン？誰や？\n\nああっ！おまえは、ワテの造魔くんを\n\nワヤにしよってからに！！\n<PAUSE>\n\n<CLEAR>\nだが、今度はちゃうでぇ。ガルガンチュアＱ\n\nがおまえの息の根止めたるでぇ！！\n<PAUSE>\n\n<CLEAR>\nランパート・スーツ着せたったさかい、\n\nおまえが、いくらどついても、\n\nきかへんのや、ボケぇ。\n<PAUSE>\n\n<CLEAR>\nほな、行けや！！ガルガンチュアＱ！！\n\n手加減無用やでぇ！！\n<PAUSE>\n\n<END>",
+   "en": "Hm? Who's there?\n\nAh! You're the one\n\nwho wrecked my dear Zoma!\n<PAUSE>\n\n<CLEAR>\nBut this time is different.\nGargantua Q will stop you breathing!\n<PAUSE>\n\n<CLEAR>\nI put it in a Rampart Suit,\n\nso no matter how hard you hit it,\n\nit won't feel a thing, fool.\n<PAUSE>\n\n<CLEAR>\nNow go! Gargantua Q!\n\nNo mercy!\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ガルガンチュアＱ：ホホホホゥ。\n\n了解した、ドクター・スリル。\n\nこいつをブチのめす！\n<PAUSE>\n\n<END>",
+   "en": "Gargantua Q: Ho ho ho ho.\n\nUnderstood, Doctor Thrill.\n\nI will beat this one down!\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ドクター・スリル：なっ、なんで！\n\nガルガンチュアＱが負けなあかんのや！！\n<PAUSE>\n\n<CLEAR>\nワテは、絶対このままでは終わらんでぇ！\n\n覚えときや！！\n<PAUSE>\n\n<END>",
+   "en": "Doctor Thrill: W-why!\n\nHow could Gargantua Q lose!\n<PAUSE>\n\n<CLEAR>\nThis is not over! Not by a long shot!\n\nRemember that!\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "＞倒した造魔の中から、何か出てきた。\n<PAUSE>\n\n<CLEAR>\n謎の人形を手に入れた。\n<PAUSE>\n\n<END>",
+   "en": "> Something came out\nof the defeated Zoma.\n<PAUSE>\n\n<CLEAR>\nObtained Mysterious Doll.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "＞倒した造魔の中から、何か出てきた。\n<PAUSE>\n\n<CLEAR>\nドリー・カドモンを手に入れた。\n<PAUSE>\n\n<END>",
+   "en": "> Something came out\nof the defeated Zoma.\n<PAUSE>\n\n<CLEAR>\nObtained Dolly Kadmon.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "＞誰もいない……。\n<PAUSE>\n\n<END>",
+   "en": "> No one is here...\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "怪しい教授：ケケケ、ワテの造魔は、\n\nごっつ強うなって、もう無敵や。ケケケケケ\n\nワテ、自分の才能がつくづく恐ろしいで。\n<PAUSE>\n\n<END>",
+   "en": "Shady Prof: Keh keh keh. My Zoma is\nso strong that it's invincible now. Keh\nkeh keh. Even I fear my own talent.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ン？誰や？\n\nここは、天才ドクター・スリル様の研究室や\n\n勝手に入りこんだらアカンでぇ。\n<PAUSE>\n\n<CLEAR>\nそういう、あかんたれには、おしおきや。\n\nワテの究極の造魔ガルガンチュアＸが\n\nおまえを、おしおきしたるでぇ。\n<PAUSE>\n\n<CLEAR>\nほな、いてまえ！！ガルガンチュアＸ！！\n<PAUSE>\n\n<END>",
+   "en": "Hm? Who's there? This is the lab of the\ngenius Doctor Thrill. No barging in\nwithout permission.\n<PAUSE>\n\n<CLEAR>\nBad children like you need punishment.\nMy ultimate Zoma, Gargantua X, will\npunish you good.\n<PAUSE>\n\n<CLEAR>\nNow smash him! Gargantua X!\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ドクター・スリル：前の造魔はやられたが\n\n今度こそ、負けへんでぇ。\n<PAUSE>\n\n<CLEAR>\nついにできたでぇ、究極の造魔、\n\nガルガンチュアＸや。もうこれ以上のもんは\n\nでけへんで。究極や！無敵や！\n<PAUSE>\n\n<END>",
+   "en": "Doctor Thrill: My last Zoma fell,\n\nbut this time I won't lose.\n<PAUSE>\n\n<CLEAR>\nAt last, my ultimate Zoma is complete.\n\nGargantua X! Nothing better\n\ncan ever be made. Ultimate! Invincible!\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ン？誰や？\n\nおおっ、ちょうどええ時に来よったな。\n<PAUSE>\n\n<CLEAR>\nワテのガルガンチュアＸが、\n\nおまえをあの世に送ったるでぇ！！\n\nワヤにされた造魔のうらみもはらしたる！\n<PAUSE>\n\n<CLEAR>\nほな、いてこましたらんかい！！\n\nガルガンチュアＸ！！\n<PAUSE>\n\n<END>",
+   "en": "Hm? Who's there?\n\nOh, you came at the perfect time.\n<PAUSE>\n\n<CLEAR>\nMy Gargantua X will send you\n\nto the next world!\n\nIt will avenge my ruined Zoma!\n<PAUSE>\n\n<CLEAR>\nNow take him down!\n\nGargantua X!\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ガルガンチュアＸ：わかった、スリル。\n\nこいつを殺せばいいのだな。\n<PAUSE>\n\n<END>",
+   "en": "Gargantua X: Understood, Thrill.\n\nI need only kill this one.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ドクター・スリル：あっ、ああっ！\n\nガルガンチュアＸがやられてもうた！！\n<PAUSE>\n\n<CLEAR>\nワテは、どないしたらええんや……。\n<PAUSE>\n\n<END>",
+   "en": "Doctor Thrill: Ah, aaah!\n\nGargantua X was defeated!\n<PAUSE>\n\n<CLEAR>\nWhat am I supposed to do now...\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "＞倒した造魔の中から、何か出てきた。\n<PAUSE>\n\n<CLEAR>\n謎の人形を手に入れた。\n<PAUSE>\n\n<END>",
+   "en": "> Something came out\nof the defeated Zoma.\n<PAUSE>\n\n<CLEAR>\nObtained Mysterious Doll.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "＞倒した造魔の中から、何か出てきた。\n<PAUSE>\n\n<CLEAR>\nドリー・カドモンを手に入れた。\n<PAUSE>\n\n<END>",
+   "en": "> Something came out\nof the defeated Zoma.\n<PAUSE>\n\n<CLEAR>\nObtained Dolly Kadmon.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "＞誰もいない……。\n<PAUSE>\n\n<END>",
+   "en": "> No one is here...\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "怪しい教授：うーん、ワテの造魔は、\n\nどこまで強うなってくんやろ、もうワテにも\n\n止められまへんなぁ、ケケケケケ。\n<PAUSE>\n\n<END>",
+   "en": "Shady Prof: Hmm. How strong\n\nwill my Zoma become?\n\nEven I can't stop it now. Keh keh keh.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ン？誰や？\n\nここは、天才ドクター・スリル様の研究室や\n\n勝手に入りこんだらアカンでぇ。\n<PAUSE>\n\n<CLEAR>\n不法侵入しよるクソガキは、ワテの造魔\n\nガルガンチュア８が、ドつきまわしたるわ。\n<PAUSE>\n\n<CLEAR>\nガルガンチュア８は、超強ーぃ伝説の拳法家\n\nをモデルにしたスペシャル・リミックス\n\nバージョンや。\n<PAUSE>\n\n<CLEAR>\nほな、いったれ！！肉体の悪魔！！\n\nガルガンチュア８！！\n<PAUSE>\n\n<END>",
+   "en": "Hm? Who's there? This is the\n\nlab of the genius Doctor Thrill.\n\nNo barging in without permission.\n<PAUSE>\n\n<CLEAR>\nMy Zoma Gargantua 8 will punch any\n\ntrespassing brat into the floor.\n<PAUSE>\n\n<CLEAR>\nGargantua 8 is a special remix\n\nmodeled on a super strong\n\nlegendary martial artist.\n<PAUSE>\n\n<CLEAR>\nNow go! Demon of the flesh!\n\nGargantua 8!\n<PAUSE>\n\n<END>\n"
+  },
+  {
+   "jp": "ドクター・スリル：ワテの全てを注ぎこんだ\n\n造魔が、ついに完成や。\n<PAUSE>\n\n<CLEAR>\n今度は、肉体そのものが武器になる格闘戦用\n\n造魔やでぇ、ケケケケケ。\n<PAUSE>\n\n<END>",
+   "en": "Doctor Thrill: At last, the Zoma\n\nI poured everything into is complete.\n<PAUSE>\n\n<CLEAR>\nThis one is built for melee,\n\nwhere the body itself is the weapon.\nKeh keh keh.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "来たな。\n\nここが、おまえの最期の場所や。\n<PAUSE>\n\n<CLEAR>\nワテのガルガンチュア８が、\n\nおまえを、ギッタンギッタンに\n\nドつきまわしたるでぇ。\n<PAUSE>\n\n<CLEAR>\nなんちゅーたかて、ガルガンチュア８は\n\n超強ーぃ伝説の拳法家をモデルにした\n\nスペシャル・リミックス・バージョンや。\n<PAUSE>\n\n<CLEAR>\nほな、いったれ！！肉体の悪魔！！\n\nガルガンチュア８！！\n<PAUSE>\n\n<END>",
+   "en": "You came. This is where you die.\n<PAUSE>\n\n<CLEAR>\nMy Gargantua 8 will beat you black\n\nand blue until you can't stand.\n<PAUSE>\n\n<CLEAR>\nAfter all, Gargantua 8 is a\n\nspecial remix modeled on a super\n\nstrong legendary martial artist.\n<PAUSE>\n\n<CLEAR>\nNow go! Demon of the flesh!\n\nGargantua 8!\n<PAUSE>\n\n<END>\n"
+  },
+  {
+   "jp": "ガルガンチュア８：オラオラオラァ！！\n<PAUSE>\n\n<END>",
+   "en": "Gargantua 8: Ora ora oraaa!\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ドクター・スリル：……ま、負けた……。\n\nワテのガルガンチュア８が、負けよった。\n<PAUSE>\n\n<CLEAR>\nガルガンチュア８まで、負けてもうた。\n\nワテ、造魔くん造りたおすの、ヤメるで。\n\nもう、さっぱワヤや。\n<PAUSE>\n\n<CLEAR>\nほな、サイナラ……。\n<PAUSE>\n\n<END>",
+   "en": "Doctor Thrill: ...I-I lost...\n\nMy Gargantua 8 lost.\n<PAUSE>\n\n<CLEAR>\nEven Gargantua 8 lost.\n\nI'm done building Zoma.\n\nIt's all ruined.\n<PAUSE>\n\n<CLEAR>\nWell then, goodbye...\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "＞倒した造魔の中から、何か出てきた。\n<PAUSE>\n\n<CLEAR>\n謎の人形を手に入れた。\n<PAUSE>\n\n<END>",
+   "en": "> Something came out\nof the defeated Zoma.\n<PAUSE>\n\n<CLEAR>\nObtained Mysterious Doll.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "＞倒した造魔の中から、何か出てきた。\n<PAUSE>\n\n<CLEAR>\nドリー・カドモンを手に入れた。\n<PAUSE>\n\n<END>",
+   "en": "> Something came out\nof the defeated Zoma.\n<PAUSE>\n\n<CLEAR>\nObtained Dolly Kadmon.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "＞誰もいない……。\n<PAUSE>\n\n<END>",
+   "en": "> No one is here...\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ランタン：ヒーホー！\n<PAUSE>\n\n<CLEAR>\nフロスト：ヒーホー！\n<PAUSE>\n\n<CLEAR>\nランタン：アクマをいじめる、\n\nワルいニンゲン、デビルバスターを\n\nやっつける！\n<PAUSE>\n\n<CLEAR>\nフロスト：やっつけるー！\n<PAUSE>\n\n<CLEAR>\nランタン：オレたち、\n\nデビルバスター・バスターズ！\n<PAUSE>\n\n<CLEAR>\nフロスト：バスターズ！\n<PAUSE>\n\n<END>",
+   "en": "Lantern: Hee-ho!\n<PAUSE>\n\n<CLEAR>\nFrost: Hee-ho!\n<PAUSE>\n\n<CLEAR>\nLantern: We're gonna beat\n\nbad humans, Devil Busters\n\nwho bully demons!\n<PAUSE>\n\n<CLEAR>\nFrost: Beat them-ho!\n<PAUSE>\n\n<CLEAR>\nLantern: We're the Devil Buster Busters!\n<PAUSE>\n\n<CLEAR>\nFrost: Busters-ho!\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ランタン：おまえ、ニンゲンだろ？\n<PAUSE>\n\n<CLEAR>\nフロスト：だろー？\n<PAUSE>\n\n<CLEAR>\nランタン：おまえデビルバスターだろ？\n<PAUSE>\n\n<CLEAR>\nフロスト：だろー？\n<END>",
+   "en": "Lantern: You're human, right?\n<PAUSE>\n\n<CLEAR>\nFrost: Right-ho?\n<PAUSE>\n\n<CLEAR>\nLantern: You're a Devil Buster, right?\n<PAUSE>\n\n<CLEAR>\nFrost: Right-ho?\n<END>"
+  },
+  {
+   "jp": "ランタン：だったら、すぐやっつけてやる！\n<PAUSE>\n\n<CLEAR>\nフロスト：やるー！\n<PAUSE>\n\n<END>",
+   "en": "Lantern: Then we'll beat you right now!\n<PAUSE>\n\n<CLEAR>\nFrost: Beat you-ho!\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ランタン：ちがうのか？\n\nじゃあ、デビルサマナーだな！\n<PAUSE>\n\n<CLEAR>\nフロスト：だなー！\n<PAUSE>\n\n<END>",
+   "en": "Lantern: You're not?\n\nThen you're a Devil Summoner!\n<PAUSE>\n\n<CLEAR>\nFrost: Summoner-ho!\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "＞どうしますか？\n<END>",
+   "en": "> What will you do?\n<END>"
+  },
+  {
+   "jp": "戦う\n<END>",
+   "en": "Fight\n<END>"
+  },
+  {
+   "jp": "相手にしない\n<END>",
+   "en": "Ignore them\n<END>"
+  },
+  {
+   "jp": "ランタン：ヒーホー！\n\nおれたちに、はむかうなんて\n\nイイどきょうだな！\n<PAUSE>\n\n<CLEAR>\nフロスト：だなー！\n<PAUSE>\n\n<CLEAR>\nランタン：ようし、やっつけてやる！\n<PAUSE>\n\n<CLEAR>\nフロスト：やるー！\n<PAUSE>\n\n<END>",
+   "en": "Lantern: Hee-ho!\n\nYou've got guts to stand up to us!\n<PAUSE>\n\n<CLEAR>\nFrost: Guts-ho!\n<PAUSE>\n\n<CLEAR>\nLantern: All right, we'll beat you!\n<PAUSE>\n\n<CLEAR>\nFrost: Beat you-ho!\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ランタン：ようし、かわいそうだから、\n\nきょうは、このへんにしといてやる。\n\nじゃあな！ヒーホー！ヒーホー！\n<PAUSE>\n\n<CLEAR>\nフロスト：ヒーホー！\n<PAUSE>\n\n<END>",
+   "en": "Lantern: Fine. We feel sorry for you,\n\nso we'll let you off today.\n\nSee ya! Hee-ho! Hee-ho!\n<PAUSE>\n\n<CLEAR>\nFrost: Hee-ho!\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ランタン：ややっ、ヒキョウなニンゲンめ！\n\nシッポをまいてにげるのか！？\n<PAUSE>\n\n<CLEAR>\nフロスト：のかー！\n<PAUSE>\n\n<CLEAR>\nランタン：やあい、ヒキョウもの！\n\nヒーホー！\n<PAUSE>\n\n<CLEAR>\nフロスト：ヒーホー！\n<PAUSE>\n\n<END>",
+   "en": "Lantern: Hey, cowardly human!\n\nRunning away with your tail tucked!?\n<PAUSE>\n\n<CLEAR>\nFrost: Tucked-ho!\n<PAUSE>\n\n<CLEAR>\nLantern: Coward! Coward!\n\nHee-ho!\n<PAUSE>\n\n<CLEAR>\nFrost: Hee-ho!\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ランタン：また、あらわれたな！\n\nジャアクな、ニンゲンめ！\n<PAUSE>\n\n<CLEAR>\nオレたち、デビルバスター・バスターズが、\n\nタイジしてやるぞ！\n<PAUSE>\n\n<CLEAR>\nフロスト：やるぞー！\n<PAUSE>\n\n<CLEAR>\nランタン：いのちがおしくば、もうにどと\n\nアクマをいじめないと、ちかえ！\n<PAUSE>\n\n<CLEAR>\nフロスト：ちかえー！\n<PAUSE>\n\n<CLEAR>\n＞ちかいますか？\n<END>",
+   "en": "Lantern: You showed up again!\n\nWicked human!\n<PAUSE>\n\n<CLEAR>\nWe, the Devil Buster Busters,\n\nwill punish you!\n<PAUSE>\n\n<CLEAR>\nFrost: Punish-ho!\n<PAUSE>\n\n<CLEAR>\nLantern: If you value your life,\n\nswear you'll never bully demons again!\n<PAUSE>\n\n<CLEAR>\nFrost: Swear-ho!\n<PAUSE>\n\n<CLEAR>\n> Will you swear?\n<END>"
+  },
+  {
+   "jp": "ランタン：ヒーホー！そうか、そうか！\n\nやったー、ジャアクなデビルバスターを\n\nこらしめたぞ！\n<PAUSE>\n\n<CLEAR>\nフロスト：しめたぞー！\n<PAUSE>\n\n<CLEAR>\nランタン：ヒーホー！ヒーホー！おれたち、\n\nむてきのデビルバスター・バスターズ！\n\nヒーホー！ヒーホー！\n<PAUSE>\n\n<CLEAR>\nフロスト：ヒーホー！\n<PAUSE>\n\n<END>",
+   "en": "Lantern: Hee-ho! Good, good! We\npunished the wicked Devil Buster!\n<PAUSE>\n\n<CLEAR>\nFrost: Punished-ho!\n<PAUSE>\n\n<CLEAR>\nLantern: Hee-ho! Hee-ho! We're the\ninvincible Devil Buster Busters! Hee-ho!\nHee-ho!\n<PAUSE>\n\n<CLEAR>\nFrost: Hee-ho!\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ランタン：ヒーホー！\n\nおれたちに、はむかうなんて\n\nイイどきょうだな！\n<PAUSE>\n\n<CLEAR>\nフロスト：だなー！\n<PAUSE>\n\n<CLEAR>\nランタン：ようし、やっつけてやる！\n<PAUSE>\n\n<CLEAR>\nフロスト：やるー！\n<PAUSE>\n\n<END>",
+   "en": "Lantern: Hee-ho!\n\nYou've got guts to stand up to us!\n<PAUSE>\n\n<CLEAR>\nFrost: Guts-ho!\n<PAUSE>\n\n<CLEAR>\nLantern: All right, we'll beat you!\n<PAUSE>\n\n<CLEAR>\nFrost: Beat you-ho!\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ランタン：ようし、かわいそうだから、\n\nきょうは、このへんにしといてやる。\n\nじゃあな！ヒーホー！ヒーホー！\n<PAUSE>\n\n<END>",
+   "en": "Lantern: Fine. We feel sorry for you,\n\nso we'll let you off today.\n\nSee ya! Hee-ho! Hee-ho!\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "タカシ：よお、なんとか戦ってるようだな。\n<PAUSE>\n\n<END>",
+   "en": "Takashi: Hey, looks like you're\nmanaging to fight.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "だが、見られた戦いぶりじゃねぇ。\n\n１ついいことを教えてやろう。\n\n事務所に戻って、奥の部屋に入ってみな。\n<PAUSE>\n\n<CLEAR>\n魔法を１つ覚えられるぜ。\n\nといっても、おまえは魔法が使えねぇから、\n\nレイに覚えてもらうんだな。\n<PAUSE>\n\n<CLEAR>\nあばよ。\n<PAUSE>\n\n<END>",
+   "en": "But it's nothing worth watching. I'll\ntell you something useful. Go back to\nthe office and enter the back room.\n<PAUSE>\n\n<CLEAR>\nYou can learn one spell. Well, you can't\nuse magic, so have Rei learn it.\n<PAUSE>\n\n<CLEAR>\nSee ya.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "右の悪魔：よくぞ来られた。\n\n汝、葛葉キョウジの身体を借りる魂、\n\n<FNAME><LNAME>よ。\n<PAUSE>\n\n<CLEAR>\n我はホクトセイクン。\n\n七星の下に、人間どもの死を司っておる。\n<PAUSE>\n\n<CLEAR>\n左の悪魔：わしはナントセイクン。\n\n人間たちの、生の面倒をみておる。\n<PAUSE>\n\n<CLEAR>\nホクトセイクン：この奥は、\n\n悪魔どもの太極たる場所。\n\n最強の悪魔どもが巣食うておる。\n<PAUSE>\n\n<CLEAR>\nナントセイクン：それでも汝が\n\nこの先に進まんとするならば、\n\nこの道を開けてやらんでもない。\n<PAUSE>\n\n<CLEAR>\nホクトセイクン：だがそれは、\n\n我らが汝の力を、認めたならばの話。\n<PAUSE>\n\n<CLEAR>\nナントセイクン：満ちたる月が\n\n絶え入る前に、わしらを倒すことが\n\n出来るならばな。\n<PAUSE>\n\n<CLEAR>\nナントセイクン：さあ、いかが致す。\n\n悪魔召喚師殿。\n<PAUSE>\n\n<CLEAR>\n＞戦いますか？\n<END>",
+   "en": "Right Demon: You have come far.\n\nYou soul who borrows the body\n\nof Kyoji Kuzunoha, <FNAME><LNAME>.\n<PAUSE>\n\n<CLEAR>\nI am Hokuto Seikun.\n\nUnder the seven stars,\nI govern the deaths of humans.\n<PAUSE>\n\n<CLEAR>\nLeft Demon: I am Nanto Seikun.\n\nI tend to the lives of humans.\n<PAUSE>\n\n<CLEAR>\nHokuto Seikun: Beyond here lies\n\nthe demons' place of taiji.\n\nThe strongest demons dwell there.\n<PAUSE>\n\n<CLEAR>\nNanto Seikun: If you still\n\nwish to proceed,\n\nwe may open this path.\n<PAUSE>\n\n<CLEAR>\nHokuto Seikun: But only\n\nif we acknowledge your strength.\n<PAUSE>\n\n<CLEAR>\nNanto Seikun: If you can defeat us\n\nbefore the full moon fades away,\n\nthat is.\n<PAUSE>\n\n<CLEAR>\nNanto Seikun: Now, what will you do,\n\nDevil Summoner?\n<PAUSE>\n\n<CLEAR>\n> Will you fight?\n<END>"
+  },
+  {
+   "jp": "ナントセイクン：またも来られたか、\n\n悪魔召喚師殿。\n\n我らと戦うのか？\n<PAUSE>\n\n<CLEAR>\n＞戦いますか？\n<END>",
+   "en": "Nanto Seikun: You have come again,\n\nDevil Summoner.\n\nWill you fight us?\n<PAUSE>\n\n<CLEAR>\n> Will you fight?\n<END>"
+  },
+  {
+   "jp": "ホクトセイクン：では参られい。\n\n汝、流転する魂、<FNAME><LNAME>よ。\n<PAUSE>\n\n<END>",
+   "en": "Hokuto Seikun: Then come.\n\nYou wandering soul, <FNAME><LNAME>.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ホクトセイクン：御見事であった。\n\n汝の器量であれば、この先を進むことも\n\n可能であろう。\n<PAUSE>\n\n<CLEAR>\nナントセイクン：では行かれるがよい。\n\nくれぐれも達者でな。\n<PAUSE>\n\n<CLEAR>\n……そうそう、これも持って行け。\n\n今日の戦いの証だ。ではな。\n<PAUSE>\n\n<CLEAR>\n＞「<$80><$18>」を手に入れた。\n<PAUSE>\n\n<END>",
+   "en": "Hokuto Seikun: Splendid.\n\nWith your power,\n\nyou may proceed beyond this point.\n<PAUSE>\n\n<CLEAR>\nNanto Seikun: Then go.\n\nTake good care of yourself.\n<PAUSE>\n\n<CLEAR>\n...Oh, yes. Take this as well.\n\nIt proves today's battle. Farewell.\n<PAUSE>\n\n<CLEAR>\n> Obtained \"<$80><$18>\".\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ホクトセイクン：……残念だが、\n\nこのくらいの力量では\n\nここを通すわけにはいかぬな。\n<PAUSE>\n\n<CLEAR>\nナントセイクン：まあ、今日のところは\n\nわしらの攻めに果てなかったことを\n\nよしとするがよい。\n<PAUSE>\n\n<CLEAR>\nホクトセイクン：では、戻られい。\n\n己を鍛え直したなら、また来られよ。\n<PAUSE>\n\n<END>",
+   "en": "Hokuto Seikun: ...Regrettably,\n\nwith only that much strength,\n\nwe cannot let you pass.\n<PAUSE>\n\n<CLEAR>\nNanto Seikun: For today, be satisfied\n\nthat our assault did not end you.\n<PAUSE>\n\n<CLEAR>\nHokuto Seikun: Now return.\n\nTrain yourself and come again.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ナントセイクン：うむ、それもよかろう。\n\n何も急ぐ事は無いわ。\n<PAUSE>\n\n<END>",
+   "en": "Nanto Seikun: Hm. That is fine too.\n\nThere is no need to hurry.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "＞向こうへ行きますか？\n<END>",
+   "en": "> Go beyond?\n<END>"
+  },
+  {
+   "jp": "ナントセイクン：ここから出るのかな？\n\n<FNAME>殿。\n<PAUSE>\n\n<CLEAR>\n＞ここから出ますか？\n<END>",
+   "en": "Nanto Seikun: Are you leaving\n\nthis place, <FNAME>?\n<PAUSE>\n\n<CLEAR>\n> Leave this place?\n<END>"
+  },
+  {
+   "jp": "ホクトセイクン：では、さらばだ。\n<PAUSE>\n\n<END>",
+   "en": "Hokuto Seikun: Then farewell.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ホクトセイクン：そうか。\n\nでは、戻るがよい。\n<PAUSE>\n\n<END>",
+   "en": "Hokuto Seikun: I see.\n\nThen return.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ホームレスの男：よお、あんた葛葉キョウジ\n\nだけど、ホントは<FNAME><LNAME>だろ。\n<PAUSE>\n\n<CLEAR>\nなんだか、地下もさわがしくなってきてよお\n\nかなわんぜ。\n<PAUSE>\n\n<CLEAR>\nこうやって、かなアミがあって通れねぇ\n\nとこがイッパイあっけどよお、\n\nそのうち、通れるようになるぜ。\n<PAUSE>\n\n<END>",
+   "en": "Homeless Man: Hey.\nYou're Kyoji Kuzunoha, but really you're\n<FNAME><LNAME>, right?\n<PAUSE>\n\n<CLEAR>\nThings are getting noisy\n\nunderground too. I can't stand it.\n<PAUSE>\n\n<CLEAR>\nThere are lots of places\n\nyou can't pass now because of fencing,\n\nbut eventually they'll open up.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "まあ、がんばってくれや。\n<PAUSE>\n\n<END>",
+   "en": "Well, do your best.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "よおし、そろそろ、いいだろう。\n\nこの奥に行ってみな。\n<PAUSE>\n\n<END>",
+   "en": "All right, it should be time.\n\nTry going farther in.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "キョウジ：まて、おれの装備を取っていく。\n\nこっちだ。\n<PAUSE>\n\n<END>",
+   "en": "Kyoji: Wait. I'll take my equipment.\n\nThis way.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "キョウジ：ここには、おれの武器や防具を\n\n集めておいた。おれは、これを装備して戦う\n<PAUSE>\n\n<END>",
+   "en": "Kyoji: I gathered my weapons\n\nand armor here. I'll\nequip these to fight.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "キョウジ：まだ、残っている武器防具を\n\n取るぞ。\n<PAUSE>\n\n<END>",
+   "en": "Kyoji: I'll take the weapons and armor\n\nthat are still left.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "おれの武器防具は、全て取った。\n\n装備させてくれ。それから、シドを追って\n\n行こう。\n<PAUSE>\n\n<END>",
+   "en": "I took all my weapons and armor.\n\nLet me equip them. Then let's\n\ngo after Sid.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "物を持ち過ぎだ。おれの武器防具がまったく\n\n取れなかった。\n<PAUSE>\n\n<END>",
+   "en": "You're carrying too much.\n\nI couldn't take any of my gear.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "物を持ち過ぎだ。おれの装備が\n\nまだ残っている。\n<PAUSE>\n\n<END>",
+   "en": "You're carrying too much.\n\nSome of my gear is still here.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "キョウジ：ここには、おれの武器防具は\n\nもう残っていない。\n<PAUSE>\n\n<END>",
+   "en": "Kyoji: None of my weapons\n\nor armor are left here.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "<$80><$18>を手に入れた。\n<PAUSE>\n\n<END>",
+   "en": "Obtained <$80><$18>.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "＞誰もいないが妖気を感じる……\n<PAUSE>\n\n<END>",
+   "en": "> No one is here, but\nyou sense demon aura...\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "＞悪魔を倒したが\n\nまだ妖気が残っている……\n<PAUSE>\n\n<END>",
+   "en": "> You defeated the demon,\n\nbut the aura still remains...\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "悪魔：…時ノ潮ニ導カレ、我ハ来タリ。\n\nオマエノ魂ヲ質スタメ。\n<PAUSE>\n\n<CLEAR>\n我ガ造リ主ガ、\n\n我ニ付ケシ名ハ「ダビデ」。\n\nコノ名ニカケテ、相手イタソウ。\n<PAUSE>\n\n<END>",
+   "en": "Demon: ...Led by the tide of time,\nI have come.\n\nI will judge your soul.\n<PAUSE>\n\n<CLEAR>\nMy creator gave me the name \"David.\"\n\nBy this name, I shall face you.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "悪魔：…時ノ潮ニ導カレ、我ハ来タリ。\n\nオマエノ魂ヲ質スタメ。\n<PAUSE>\n\n<CLEAR>\n我ガ造リ主ガ、\n\n我ニ付ケシ名ハ「エノク」。\n\nコノ名ニカケテ、相手イタソウ。\n<PAUSE>\n\n<END>",
+   "en": "Demon: ...Led by the tide of time,\nI have come.\n\nI will judge your soul.\n<PAUSE>\n\n<CLEAR>\nMy creator gave me the name \"Enoch.\"\n\nBy this name, I shall face you.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "悪魔：…時ノ潮ニ導カレ、我ハ来タリ。\n\nオマエノ魂ヲ質スタメ。\n<PAUSE>\n\n<CLEAR>\n我ガ造リ主ガ、\n\n我ニ付ケシ名ハ「レヴィアサン」。\n\nコノ名ニカケテ、相手イタソウ。\n<PAUSE>\n\n<END>",
+   "en": "Demon: ...Led by the tide of time,\nI have come.\n\nI will judge your soul.\n<PAUSE>\n\n<CLEAR>\nMy creator\n\ngave me the name \"Leviathan.\"\n\nBy this name, I shall face you.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "悪魔：…時ノ潮ニ導カレ、我ハ来タリ。\n\nオマエノ魂ヲ質スタメ。\n<PAUSE>\n\n<CLEAR>\n我ガ造リ主ガ、\n\n我ニ付ケシ名ハ「スコール」。\n\nコノ名ニカケテ、相手イタソウ。\n<PAUSE>\n\n<END>",
+   "en": "Demon: ...Led by the tide of time,\nI have come.\n\nI will judge your soul.\n<PAUSE>\n\n<CLEAR>\nMy creator gave me the name \"Skoll.\"\n\nBy this name, I shall face you.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "悪魔：…恐ルベキカナ、ソノチカラ。\n\n汝ノ内ニ宿リシ、霊ト、魂ト。\n<PAUSE>\n\n<CLEAR>\nナラバ我ラ、\n\n群レヲ成シテ挑マン。\n<PAUSE>\n\n<END>",
+   "en": "Demon: ...How fearsome, that power.\n\nThe spirit and soul dwelling within you.\n<PAUSE>\n\n<CLEAR>\nThen we shall challenge you as a host.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "他界の割符を手に入れた。\n<PAUSE>\n\n<END>",
+   "en": "Obtained Otherworld Token.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ソーマを手に入れた。\n<PAUSE>\n\n<END>",
+   "en": "Obtained Soma.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "予備\n<PAUSE>\n\n<END>",
+   "en": "Spare\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "予備\n<PAUSE>\n\n<END>",
+   "en": "Spare\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "予備\n<PAUSE>\n\n<END>",
+   "en": "Spare\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "予備\n<PAUSE>\n\n<END>",
+   "en": "Spare\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "予備\n<PAUSE>\n\n<END>",
+   "en": "Spare\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "予備\n<PAUSE>\n\n<END>",
+   "en": "Spare\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "予備\n<PAUSE>\n\n<END>",
+   "en": "Spare\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "予備\n<PAUSE>\n\n<END>",
+   "en": "Spare\n<PAUSE>\n\n<END>"
+  }
+ ]
+}

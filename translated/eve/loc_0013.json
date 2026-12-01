@@ -1,0 +1,2167 @@
+{
+ "schema": "eve-dialogue/1",
+ "source": "flwdat/eve_files.bin",
+ "location": 13,
+ "entries": [
+  {
+   "jp": "こんにちわぁ　おじちゃん\n\n\n<PAUSE>\nあたしのお友達に\n\nへんなコトしちゃ　いやよぉ□\n<CLEAR>\nばいばぁ〜い□\n<END>",
+   "en": "Hi, mister.\n\n\n<PAUSE>\nDo not mess with my friends, okay?\n<CLEAR>\nBye bye.\n<END>"
+  },
+  {
+   "jp": "こんにちわぁ　おじちゃん\n\n\n<PAUSE>\nあたしのお友達に\n\nへんなコトしちゃ　いやよぉ□\n<CLEAR>\nあ　\n<DPAUSE>\nそれからね　\n<DPAUSE>\nそれからね\n\n\n<DPAUSE>\n<$80><$14>　あげるぅ□\n\n\n<PAUSE>\nばいばぁ〜い□\n<END>",
+   "en": "Hi, mister.\n\n\n<PAUSE>\nDo not mess with my friends, okay?\n<CLEAR>\nOh.\n<DPAUSE>\nAnd then.\n<DPAUSE>\nAnd then.\n\n\n<DPAUSE>\nHere is <$80><$14>.\n\n\n<PAUSE>\nBye bye.\n<END>"
+  },
+  {
+   "jp": "こんにちわぁ　おじちゃん\n\n\n<PAUSE>\nあたしのお友達に\n\nへんなコトしちゃ　いやよぉ□\n<CLEAR>\nあ　\n<DPAUSE>\nそれからね　\n<DPAUSE>\nそれからね\n\n\n<DPAUSE>\n<$80><$14>　あげるぅ□\n\n\n<PAUSE>\nばいばぁ〜い□\n<END>",
+   "en": "Hi, mister.\n\n\n<PAUSE>\nDo not mess with my friends, okay?\n<CLEAR>\nOh.\n<DPAUSE>\nAnd then.\n<DPAUSE>\nAnd then.\n\n\n<DPAUSE>\nHere is <$80><$14>.\n\n\n<PAUSE>\nBye bye.\n<END>"
+  },
+  {
+   "jp": "こんにちわぁ　おじちゃん\n\n\n<PAUSE>\nあたしのお友達に\n\nへんなコトしちゃ　いやよぉ□\n<CLEAR>\nあ　\n<DPAUSE>\nそれからね　\n<DPAUSE>\nそれからね\n\n\n<DPAUSE>\n<NNAME>ほうぎょく<$80><$20>　使ってあげるぅ□\n<END>",
+   "en": "Hi, mister.\n\n\n<PAUSE>\nDo not mess with my friends, okay?\n<CLEAR>\nOh.\n<DPAUSE>\nAnd then.\n<DPAUSE>\nAnd then.\n\n\n<DPAUSE>\nI will use <NNAME> bead<$80><$20>.\n<END>"
+  },
+  {
+   "jp": "まったねぇ〜\n\n\n<PAUSE>\nばいばぁ〜い□\n<END>",
+   "en": "See you.\n\n\n<PAUSE>\nBye bye.\n<END>"
+  },
+  {
+   "jp": "どぉ？　げんきぃ？\n\nむりしちゃ　だめだよぉ\n<CLEAR>\nあたし　これから　<$80><$24>じゅく<$80><$20>なの\n\n\n<PAUSE>\nばいばい　おじちゃん□\n<END>",
+   "en": "I have <$80><$24>cram school<$80><$20> now.\n\n...\n<CLEAR>\n...\n\n\n<PAUSE>\nBye, mister.\n<END>"
+  },
+  {
+   "jp": "ねぇねぇ　ねぇってば\n\n\n<PAUSE>\nあたしも　ぱそこんの中\n\n入れるよぉに　なったぁ？\n<END>",
+   "en": "Hey, listen.\n\n\n<PAUSE>\nLet me into the computer.\n\n...\n<END>"
+  },
+  {
+   "jp": "ねぇってばぁ□\n<END>",
+   "en": "Hey, listen.\n<END>"
+  },
+  {
+   "jp": "もちろん\n<END>",
+   "en": "Of course\n<END>"
+  },
+  {
+   "jp": "入る場所はない\n<END>",
+   "en": "No room\n<END>"
+  },
+  {
+   "jp": "やったぁ〜□\n\n\n<PAUSE>\nこれで　おともだちにも　じまんできるぅ□\n<END>",
+   "en": "Yay!\n\n\n<PAUSE>\nNow I can brag to my friends.\n<END>"
+  },
+  {
+   "jp": "やったぁ〜□\n\n\n<PAUSE>\nこれで　おともだちにも　じまんできるぅ□\n<END>",
+   "en": "Yay!\n\n\n<PAUSE>\nNow I can brag to my friends.\n<END>"
+  },
+  {
+   "jp": "えぇ〜\n\nそぉなのぉ〜\n<CLEAR>\nちぇ〜っ\n\nつまんなぁ〜い\n\n\n<PAUSE>\nあたし　かえるぅ〜\n<END>",
+   "en": "...\n\n...\n<CLEAR>\n...\n\nBoring.\n\n\n<PAUSE>\nI am going home.\n<END>"
+  },
+  {
+   "jp": "えぇ〜\n\nじゃぁさ　じゃぁさ\n\n\n<PAUSE>\nぱそこん　あたしにちょぉだ〜い□\n<END>",
+   "en": "...\n\n...\n\n\n<PAUSE>\nLet me into the computer.\n<END>"
+  },
+  {
+   "jp": "あぁ〜！\n\n\n<PAUSE>\nこないだの　あぶないおじちゃんだぁ〜！！\n<END>",
+   "en": "...\n\n\n<PAUSE>\n<$80><$24>Mister<$80><$20>.\n<END>"
+  },
+  {
+   "jp": "死刑ぇ〜！！\n<END>",
+   "en": "Death sentence!\n<END>"
+  },
+  {
+   "jp": "死ぬのはおまえだ\n<END>",
+   "en": "You are the one dying\n<END>"
+  },
+  {
+   "jp": "人違いだ\n<END>",
+   "en": "Wrong person\n<END>"
+  },
+  {
+   "jp": "いやあぁぁぁ！\n\nごめんなさぁ〜い！！\n<CLEAR>\nおそわないでぇ〜！！\n<END>",
+   "en": "...\n\nSorry.\n<CLEAR>\n...\n<END>"
+  },
+  {
+   "jp": "ちがうもんっ！\n\n\n<PAUSE>\nおじちゃんだもんっ！！\n<END>",
+   "en": "...\n\n\n<PAUSE>\nMister.\n<END>"
+  },
+  {
+   "jp": "あれぇ？\n\n\n<DPAUSE>\nそぉだっけぇ？\n\n\n<DPAUSE>\nあたし　まちがっちゃった？\n<CLEAR>\nいやあぁぁぁ！\n\n\n<PAUSE>\nはずかしぃ〜□\n<END>",
+   "en": "...\n\n\n<DPAUSE>\n...\n\n\n<DPAUSE>\n...\n<CLEAR>\n...\n\n\n<PAUSE>\n...\n<END>"
+  },
+  {
+   "jp": "ちがわないもんっ！\n\n\n<PAUSE>\nおじちゃんだもんっ！！\n<END>",
+   "en": "...\n\n\n<PAUSE>\nMister.\n<END>"
+  },
+  {
+   "jp": "じゃぁ〜ん□\n\n\n<PAUSE>\n逃がしてくれた　おれいに来たよぉ〜\n<END>",
+   "en": "...\n\n\n<PAUSE>\n...\n<END>"
+  },
+  {
+   "jp": "おじちゃん　なに欲しい〜？\n<END>",
+   "en": "What do you want, mister?\n<END>"
+  },
+  {
+   "jp": "<$80><$10>\n<END>",
+   "en": "<$80><$10>\n<END>"
+  },
+  {
+   "jp": "他の物\n<END>",
+   "en": "Something else\n<END>"
+  },
+  {
+   "jp": "えぇ〜！？\n\nそれってば　\n<DPAUSE>\nそれってば\n\n\n<PAUSE>\nあたしのことぉ〜？\n<CLEAR>\nそぉかぁ\n\n\n<PAUSE>\nじゃぁ　そ〜しよぉ□\n<END>",
+   "en": "...\n\n...\n<DPAUSE>\n...\n\n\n<PAUSE>\n...\n<CLEAR>\n...\n\n\n<PAUSE>\n...\n<END>"
+  },
+  {
+   "jp": "えぇ〜！？\n\nそれってば　\n<DPAUSE>\nそれってば\n\n\n<PAUSE>\nあたしのことぉ〜？\n<CLEAR>\nそぉかぁ\n\n\n<PAUSE>\nじゃぁ　そ〜しよぉ□\n<END>",
+   "en": "...\n\n...\n<DPAUSE>\n...\n\n\n<PAUSE>\n...\n<CLEAR>\n...\n\n\n<PAUSE>\n...\n<END>"
+  },
+  {
+   "jp": "じゃぁね\n\nんっとね　\n<DPAUSE>\nんっとね\n\n\n<PAUSE>\n<$80><$14>　あげるぅ〜□\n<CLEAR>\nばいばい　おじちゃ〜ん\n\n\n<DPAUSE>\nまた　あそんでねぇ〜\n<END>",
+   "en": "...\n\n...\n<DPAUSE>\n...\n\n\n<PAUSE>\nHere is <$80><$14>.\n<CLEAR>\nBye, mister.\n\n\n<DPAUSE>\n...\n<END>"
+  },
+  {
+   "jp": "じゃぁね\n\nんっとね　\n<DPAUSE>\nんっとね\n\n\n<PAUSE>\n<$80><$14>　あげるぅ〜□\n<CLEAR>\nばいばい　おじちゃ〜ん\n\n\n<DPAUSE>\nまた　あそんでねぇ〜\n<END>",
+   "en": "...\n\n...\n<DPAUSE>\n...\n\n\n<PAUSE>\nHere is <$80><$14>.\n<CLEAR>\nBye, mister.\n\n\n<DPAUSE>\n...\n<END>"
+  },
+  {
+   "jp": "あっそび〜ましょっ□\n<END>",
+   "en": "Come play with me.\n<END>"
+  },
+  {
+   "jp": "ねぇねぇ　ねぇってば\n\n\n<PAUSE>\nあたしも\n<DPAUSE>\nあたしもぉ\n\n\n<DPAUSE>\nあたしも　お話したいよぉ□\n<END>",
+   "en": "Hey, listen.\n\n\n<PAUSE>\n...\n<DPAUSE>\n...\n\n\n<DPAUSE>\nTell me a story.\n<END>"
+  },
+  {
+   "jp": "やっ\n<DPAUSE>\nほ〜□\n<END>",
+   "en": "Ya\n<DPAUSE>\nhoo!\n<END>"
+  },
+  {
+   "jp": "ねぇねぇ　ねぇってば\n\n\n<PAUSE>\n聞いて　聞いてぇ〜□\n<END>",
+   "en": "Hey, listen.\n\n\n<PAUSE>\nListen, listen.\n<END>"
+  },
+  {
+   "jp": "うぅ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\nうぇ〜ん\n\n\n<PAUSE>\nこわいよぉ〜\n<CLEAR>\n殺さないでぇ〜\n<END>",
+   "en": "...\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n...\n\n\n<PAUSE>\nScary.\n<CLEAR>\nDeath is scary.\n<END>"
+  },
+  {
+   "jp": "助けてよぉ〜　\n<DPAUSE>\nおじちゃ〜ん\n<END>",
+   "en": "Help me,\n<DPAUSE>\nmister.\n<END>"
+  },
+  {
+   "jp": "いいだろう\n<END>",
+   "en": "Fine\n<END>"
+  },
+  {
+   "jp": "断る\n<END>",
+   "en": "No\n<END>"
+  },
+  {
+   "jp": "ほんとぉ？\n\n\n<PAUSE>\nわぁ〜い　\n<DPAUSE>\nわぁ〜い□\n\n\n<DPAUSE>\nおじちゃん　だいすきぃ□\n<CLEAR>\nなかまに　なったげるぅ□\n<END>",
+   "en": "Really?\n\n\n<PAUSE>\nYay!\n<DPAUSE>\nYay!\n\n\n<DPAUSE>\nI love you, mister.\n<CLEAR>\nI will join you.\n<END>"
+  },
+  {
+   "jp": "ほんとぉ？\n\n\n<PAUSE>\nわぁ〜い　\n<DPAUSE>\nわぁ〜い□\n\n\n<DPAUSE>\nおじちゃん　だいすきぃ□\n<CLEAR>\nなかまに　なったげるぅ□\n<END>",
+   "en": "Really?\n\n\n<PAUSE>\nYay!\n<DPAUSE>\nYay!\n\n\n<DPAUSE>\nI love you, mister.\n<CLEAR>\nI will join you.\n<END>"
+  },
+  {
+   "jp": "ほんとぉ？\n\n\n<PAUSE>\n甘いなぁ〜　おじちゃんは\n<END>",
+   "en": "Really?\n\n\n<PAUSE>\nYou are too soft, mister.\n<END>"
+  },
+  {
+   "jp": "うぇ〜ん\n\n\n<PAUSE>\nあたし　まだ　コドモなのよぉ\n<CLEAR>\nおじちゃんとちがって、\n\n未来があるのにぃ〜！！\n<CLEAR>\nなかまにでも　なんでも　なるからさぁ\n\n\n<PAUSE>\nちょっぴり　おまけしたげるよぉ□\n<END>",
+   "en": "...\n\n\n<PAUSE>\n...\n<CLEAR>\nUnlike you, mister,\n\nI still have a future!\n<CLEAR>\nI will join you.\n\n\n<PAUSE>\n...\n<END>"
+  },
+  {
+   "jp": "あたしはね\n<CLEAR>\nおじちゃんとちがって、\n\n未来があるのよぉ〜！！\n<END>",
+   "en": "Me?\n<CLEAR>\nUnlike you, mister, I have a future!\n<END>"
+  },
+  {
+   "jp": "うぇ〜ん\n\n\n<PAUSE>\nあたし　まだ　コドモなのよぉ\n<CLEAR>\nゆにせふに　言いつけてやるぅ〜！！\n<END>",
+   "en": "...\n\n\n<PAUSE>\n...\n<CLEAR>\nI will tell UNICEF!\n<END>"
+  },
+  {
+   "jp": "<$80><$14>を、手に入れた。\n<END>",
+   "en": "Got <$80><$14>.\n<END>"
+  },
+  {
+   "jp": "なぁ〜んだぁ\n\nたくさん　持ってるんだぁ□\n\n\n<PAUSE>\nじゃぁ　もういらないね\n<CLEAR>\n持って帰っちゃお〜っと\n\nばいばぁ〜い□\n<END>",
+   "en": "...\n\nYou have it.\n\n\n<PAUSE>\n...\n<CLEAR>\nYou have it.\n\nBye bye.\n<END>"
+  },
+  {
+   "jp": "あぁ〜！　\n<DPAUSE>\nないない\n<DPAUSE>\n持ってない〜\n\n\n<PAUSE>\nおじちゃん　うそつきぃ〜\n<END>",
+   "en": "...\n<DPAUSE>\n...\n<DPAUSE>\nYou do not have it.\n\n\n<PAUSE>\nMister.\n<END>"
+  },
+  {
+   "jp": "おじちゃんの　ばかぁ〜！\n\n\n<PAUSE>\nゼッコウしてやるぅ〜！\n<END>",
+   "en": "You dummy!\n\n\n<PAUSE>\n...\n<END>"
+  },
+  {
+   "jp": "うそつきは　じごくに落ちろぉ〜！！\n<END>",
+   "en": "Liars can go to hell!\n<END>"
+  },
+  {
+   "jp": "こんにちわぁ\n\nあたし　<$80><$10>\n<END>",
+   "en": "Hi there.\n\nI am <$80><$10>.\n<END>"
+  },
+  {
+   "jp": "なにか　ご用なのぉ？\n<END>",
+   "en": "Need something?\n<END>"
+  },
+  {
+   "jp": "仲魔になれ\n<END>",
+   "en": "Join me\n<END>"
+  },
+  {
+   "jp": "なんかくれ\n<END>",
+   "en": "Give me something\n<END>"
+  },
+  {
+   "jp": "話がある\n<END>",
+   "en": "Let us talk\n<END>"
+  },
+  {
+   "jp": "去れ\n<END>",
+   "en": "Go away\n<END>"
+  },
+  {
+   "jp": "あたしがいないと　さびしいのぉ〜？\n\nいいよぉ\n<CLEAR>\nでもね　でもね\n\n\n<PAUSE>\n<$80><$10>のおねがい\n\n聞いてくれたら・・・ね□\n<END>",
+   "en": "<$80><$17>: ...\n\n...\n<CLEAR>\n...\n\n\n<PAUSE>\nDo my favor, <$80><$10> asks.\n\nTell me a story.\n<END>"
+  },
+  {
+   "jp": "う〜ん・・・でもなぁ〜\n\n\n<PAUSE>\nもうちょびっと　おはなししてから\n\n決めさせてよぉ□\n<END>",
+   "en": "...\n\n\n<PAUSE>\n...\n\n<$80><$17>: ...\n<END>"
+  },
+  {
+   "jp": "う〜ん\n\nじゃ〜ね　\n<DPAUSE>\nんっとね　\n<DPAUSE>\nんっとね\n\n<$80><$14>　でい〜い？\n<END>",
+   "en": "...\n\n...\n<DPAUSE>\n...\n<DPAUSE>\n...\n\nIs <$80><$14> okay?\n<END>"
+  },
+  {
+   "jp": "たのしい　おはなし\n\n聞かせてくれたら・・・ね□\n<END>",
+   "en": "Sounds fun.\n\nTell me a story.\n<END>"
+  },
+  {
+   "jp": "わぁ〜い□\n\nおはなし　おはなしぃ〜\n<END>",
+   "en": "Yay!\n\n...\n<END>"
+  },
+  {
+   "jp": "うん□\n\nあたしね　あたしね\n\nおじちゃんに　聞きたいことがあるのぉ\n<END>",
+   "en": "...\n\n...\n\nMister.\n<END>"
+  },
+  {
+   "jp": "えぇ〜・・・\n\nおじちゃんのおはなしでしょぉ〜\n<CLEAR>\nいやぁ〜\n\n\n<PAUSE>\nつまんなさそぉ〜\n\n\n<PAUSE>\nばいばぁ〜い\n<END>",
+   "en": "...\n\nMister.\n<CLEAR>\n...\n\n\n<PAUSE>\nBoring.\n\n\n<PAUSE>\nBye bye.\n<END>"
+  },
+  {
+   "jp": "うぅ〜　ひっどぉ〜い！\n<CLEAR>\nあたしがコドモだから\n\nキョォミがないのぉ？\n<CLEAR>\nあたしだって　\n<DPAUSE>\nあたしだって\n\n\n<DPAUSE>\n役に立つんだからぁ\n<END>",
+   "en": "...\n<CLEAR>\n...\n\n...\n<CLEAR>\n...\n<DPAUSE>\n...\n\n\n<DPAUSE>\n...\n<END>"
+  },
+  {
+   "jp": "うぅ・・・\n<DPAUSE>\nせっかく\n\n\n<PAUSE>\nせっかく　お友だちになれると思ったのにぃ\n\nにんげんのお友だち　欲しかったのにぃ\n<END>",
+   "en": "...\n<DPAUSE>\n...\n\n\n<PAUSE>\n...\n\n...\n<END>"
+  },
+  {
+   "jp": "むっかぁ〜！\n\nどぉしてぇ？\n<CLEAR>\nあたし　なぁんにも\n\n悪いことしてないのにぃ〜　\n<PAUSE>\nまだ\n<END>",
+   "en": "...\n\n...\n<CLEAR>\n...\n\n...\n<PAUSE>\n...\n<END>"
+  },
+  {
+   "jp": "こんにちわぁ\n\n\n<DPAUSE>\nねぇねぇ　おじちゃん\n<END>",
+   "en": "Hi there.\n\n\n<DPAUSE>\nMister.\n<END>"
+  },
+  {
+   "jp": "なにしに来たのぉ？\n<END>",
+   "en": "Why are you here?\n<END>"
+  },
+  {
+   "jp": "君に会うため\n<END>",
+   "en": "To see you\n<END>"
+  },
+  {
+   "jp": "仕事をしに\n<END>",
+   "en": "For work\n<END>"
+  },
+  {
+   "jp": "自己鍛練のため\n<END>",
+   "en": "For training\n<END>"
+  },
+  {
+   "jp": "悪魔退治のため\n<END>",
+   "en": "To hunt demons\n<END>"
+  },
+  {
+   "jp": "道に迷ってるだけ\n<END>",
+   "en": "I am lost\n<END>"
+  },
+  {
+   "jp": "えぇ〜？　あたしにぃ〜？\n\nあたしって　もてるんだぁ\n\n\n<PAUSE>\nおじちゃんは　なにをみついでくれるのぉ？\n<END>",
+   "en": "...\n\n...\n\n\n<PAUSE>\nMister.\n<END>"
+  },
+  {
+   "jp": "えぇ〜？　あたしにぃ〜？\n\nあたしって　もてるんだぁ\n<END>",
+   "en": "...\n\n...\n<END>"
+  },
+  {
+   "jp": "ふぅ〜ん\n\nお仕事中なんだぁ\n<END>",
+   "en": "Hmm.\n\nSo you are working.\n<END>"
+  },
+  {
+   "jp": "ふぅ〜ん\n\nお仕事のじゃましちゃ　悪いよねぇ\n\n\n<PAUSE>\nばいばぁ〜い　今度あそんでねぇ\n<END>",
+   "en": "Hmm.\n\n...\n\n\n<PAUSE>\nBye. Play next time.\n<END>"
+  },
+  {
+   "jp": "<$80><$26>いちごタンメン〜<$80><$20>！？\n\n\n<PAUSE>\nおいしそぉ〜□\n\nたべに　つれてってくれるのぉ〜！？\n<CLEAR>\nなるなる　なかまになるぅ〜□\n<END>",
+   "en": "<$80><$26>strawberry tanmen<$80><$20>!?\n\n\n<PAUSE>\n...\n\n...\n<CLEAR>\nI will join you.\n<END>"
+  },
+  {
+   "jp": "ふぅ〜ん\n\nえらいねぇ　おじちゃん\n\n\n<PAUSE>\nそれにくらべて　あたしったら・・・\n<CLEAR>\nこんなところであそんでる場合じゃ\n\nないよねぇ\n\n\n<PAUSE>\n見ならわなきゃぁ\n<END>",
+   "en": "Hmm.\n\nMister.\n\n\n<PAUSE>\n...\n<CLEAR>\n...\n\n...\n\n\n<PAUSE>\nI should learn from you.\n<END>"
+  },
+  {
+   "jp": "まぁ　\n<DPAUSE>\nこわい\n<DPAUSE>\nこわい□\n\n\n<DPAUSE>\nそんなこと　わすれて\n\nあたしと　あそびましょ□\n<END>",
+   "en": "...\n<DPAUSE>\nScary.\n<DPAUSE>\nScary.\n\n\n<DPAUSE>\n...\n\n...\n<END>"
+  },
+  {
+   "jp": "えぇ〜　こわい〜\n\nじゃあさ　\n<DPAUSE>\nじゃあさ　\n<DPAUSE>\nもしかしてさ\n<CLEAR>\nあたしも　殺されちゃうんだぁ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<PAUSE>\nいやあぁぁぁぁ〜！！\n<END>",
+   "en": "Scary.\n\n...\n<DPAUSE>\n...\n<DPAUSE>\n...\n<CLEAR>\nDeath is scary.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<PAUSE>\n...\n<END>"
+  },
+  {
+   "jp": "えぇ〜！！\n\nじつはね　\n<PAUSE>\nあたしもまいごなのぉ〜□\n\n\n<PAUSE>\n気があうねぇ\n<CLEAR>\nまいごどぉし　たすけあおうよぉ□\n<END>",
+   "en": "...\n\n...\n<PAUSE>\nI am lost too.\n\n\n<PAUSE>\nWe match.\n<CLEAR>\nLost kids should help each other.\n<END>"
+  },
+  {
+   "jp": "ふぅ〜ん\n\nオートマップ　使ってるぅ？\n\nあれね　\n<DPAUSE>\nあれね　\n<DPAUSE>\nべんりなんだってぇ\n<END>",
+   "en": "Hmm.\n\nDo you use automap?\n\n...\n<DPAUSE>\n...\n<DPAUSE>\nI hear it is handy.\n<END>"
+  },
+  {
+   "jp": "なぁに　なぁに？\n<END>",
+   "en": "What is it?\n<END>"
+  },
+  {
+   "jp": "あたしに　なにかご用なんでしょぉ〜？\n<END>",
+   "en": "You need something from me, right?\n<END>"
+  },
+  {
+   "jp": "仲魔になれ\n<END>",
+   "en": "Join me\n<END>"
+  },
+  {
+   "jp": "なんかくれ\n<END>",
+   "en": "Give me something\n<END>"
+  },
+  {
+   "jp": "話がある\n<END>",
+   "en": "Let us talk\n<END>"
+  },
+  {
+   "jp": "去れ\n<END>",
+   "en": "Go away\n<END>"
+  },
+  {
+   "jp": "うぅ〜ん・・・\n<DPAUSE>\nじゃあね　\n<DPAUSE>\nじゃあね\n\n\n<DPAUSE>\nあたしのおねがい　聞いてくれたら\n\nい〜よぉ□\n<END>",
+   "en": "...\n<DPAUSE>\n...\n<DPAUSE>\n...\n\n\n<DPAUSE>\nPlease do my favor.\n\n...\n<END>"
+  },
+  {
+   "jp": "うぅ〜ん・・・\n\n\n<PAUSE>\nおじちゃんのこと　まだよく知らないしなぁ\n\nもっと　おはなししてから・・・ね□\n<END>",
+   "en": "...\n\n\n<PAUSE>\nMister.\n\n...\n<END>"
+  },
+  {
+   "jp": "知らないおじちゃんに　ついてっちゃ\n\nだめなんだよぉ\n<CLEAR>\nうふふ・・・\n<DPAUSE>\nまたねぇ　おじちゃん□\n<END>",
+   "en": "I must not follow strangers.\n\nThat is bad.\n<CLEAR>\nHee hee...\n<DPAUSE>\nSee you, mister.\n<END>"
+  },
+  {
+   "jp": "えぇ〜？\n\nじゃあね　\n<DPAUSE>\nんっとね　\n<DPAUSE>\nんっとね\n<CLEAR>\n\n<DPAUSE>\nはい　<NNAME>ほうぎょく<$80><$20>□\n\n<$80><$20>使ったげるね□\n<END>",
+   "en": "...\n\n...\n<DPAUSE>\n...\n<DPAUSE>\n...\n<CLEAR>\n\n<DPAUSE>\nI will use <NNAME> bead<$80><$20>.\n\n<$80><$20>I will use it.\n<END>"
+  },
+  {
+   "jp": "元気でねぇ〜　\n<DPAUSE>\nばいばぁい\n<END>",
+   "en": "Take care.\n<DPAUSE>\nBye bye.\n<END>"
+  },
+  {
+   "jp": "うぅ〜ん・・・\n\n\n<PAUSE>\nもうちょっと　考えさしてぇ□\n<END>",
+   "en": "...\n\n\n<PAUSE>\n...\n<END>"
+  },
+  {
+   "jp": "うん□\n\n\n<PAUSE>\nあたしね\n\nおじちゃんに　聞きたいことがあるのぉ\n<END>",
+   "en": "...\n\n\n<PAUSE>\n...\n\nWhy not go <$80><$24>wandering<$80><$20> too?\n<END>"
+  },
+  {
+   "jp": "うん・・・\n\nい〜けどぉ・・・\n<END>",
+   "en": "<$80><$17>: Hey, wait!\n\n<$80><$17>: No, that is wrong...\n<END>"
+  },
+  {
+   "jp": "うぅ・・・\n<DPAUSE>\nせっかく・・・\n\n\n<DPAUSE>\nせっかく　お友だちになれると思ったのにぃ\n\nひっどぉ〜い\n<END>",
+   "en": "bam<$80><$20>\n<DPAUSE>\n...\n\n\n<DPAUSE>\n...\n\n...\n<END>"
+  },
+  {
+   "jp": "いやっ！！\n\nまだ　帰りたくなぁ〜い！\n<END>",
+   "en": "...\n\nI am going home.\n<END>"
+  },
+  {
+   "jp": "ねぇねぇ\n\nどして　こんなところ\n<END>",
+   "en": "Hey.\n\n...\n<END>"
+  },
+  {
+   "jp": "うろうろしてんのぉ？\n<END>",
+   "en": "...\n<END>"
+  },
+  {
+   "jp": "君に会うため\n<END>",
+   "en": "To see you\n<END>"
+  },
+  {
+   "jp": "仕事をしに\n<END>",
+   "en": "For work\n<END>"
+  },
+  {
+   "jp": "自己鍛練のため\n<END>",
+   "en": "For training\n<END>"
+  },
+  {
+   "jp": "悪魔退治のため\n<END>",
+   "en": "To hunt demons\n<END>"
+  },
+  {
+   "jp": "道に迷ってるだけ\n<END>",
+   "en": "I am lost\n<END>"
+  },
+  {
+   "jp": "えぇ〜？　あたしにぃ〜？\n\nうそでも　うれしぃ〜□\n<END>",
+   "en": "...\n\nLiar.\n<END>"
+  },
+  {
+   "jp": "えぇ〜？　あたしにぃ〜？\n\nうそでも　うれしぃ〜□\n<END>",
+   "en": "...\n\nLiar.\n<END>"
+  },
+  {
+   "jp": "ふぅ〜ん\n\nオトナはいっつも　いそがしいのねぇ〜\n\nつまんないなぁ\n<END>",
+   "en": "Hmm.\n\n...\n\nBoring.\n<END>"
+  },
+  {
+   "jp": "ふぅ〜ん\n\nオトナはいっつも　いそがしいのねぇ〜\n\nたまには　やすんだらぁ？\n<CLEAR>\nそぉだ！！\n\n\n<PAUSE>\nやすまして　あげるぅ□\n<END>",
+   "en": "Hmm.\n\n...\n\n...\n<CLEAR>\n...\n\n\n<PAUSE>\n...\n<END>"
+  },
+  {
+   "jp": "<$80><$26>いちごタンメン〜<$80><$20>！？\n\n\n<PAUSE>\nおいしそぉ〜□\n\nたべに　つれてってくれるのぉ〜！？\n<CLEAR>\nなるなる　なかまになるぅ〜□\n<END>",
+   "en": "<$80><$26>strawberry tanmen<$80><$20>!?\n\n\n<PAUSE>\n...\n\n...\n<CLEAR>\nI will join you.\n<END>"
+  },
+  {
+   "jp": "<$80><$26>いちごタンメン〜<$80><$20>！？\n\n\n<PAUSE>\nおいしそぉ〜□\n\nそんなのが　ここにあるんだぁ\n<CLEAR>\n探してみるねぇ\n<END>",
+   "en": "<$80><$26>strawberry tanmen<$80><$20>!?\n\n\n<PAUSE>\n...\n\n...\n<CLEAR>\n...\n<END>"
+  },
+  {
+   "jp": "そんなこと言ったって　だまされないからぁ\n\n\n<PAUSE>\nそれって　あくまを殺すことでしょぉ！！\n<END>",
+   "en": "...\n\n\n<PAUSE>\nDo not hurt demons.\n<END>"
+  },
+  {
+   "jp": "ほんとぉ〜？\n\nじゃあさ　じゃあさ\n\n\n<PAUSE>\nあたしも　\n<DPAUSE>\n殺されちゃうんだぁ・・・\n<END>",
+   "en": "Really?\n\n...\n\n\n<PAUSE>\n...\n<DPAUSE>\nDeath is scary.\n<END>"
+  },
+  {
+   "jp": "ふぅ〜ん\n\n\n<PAUSE>\nそりゃあ　タイヘンだぁ〜□\n<END>",
+   "en": "Hmm.\n\n\n<PAUSE>\n...\n<END>"
+  },
+  {
+   "jp": "えぇ〜！！\n\nじつはね　\n<PAUSE>\nあたしもまいごなのぉ〜□\n\n\n<PAUSE>\n気があうねぇ\n<CLEAR>\nまいごどぉし　たすけあおうよぉ□\n<END>",
+   "en": "...\n\n...\n<PAUSE>\nI am lost too.\n\n\n<PAUSE>\nWe match.\n<CLEAR>\nLost kids should help each other.\n<END>"
+  },
+  {
+   "jp": "ふぅ〜ん\n\n\n<PAUSE>\n右のかべに手をついて歩くと\n\nいいってよぉ\n<END>",
+   "en": "Hmm.\n\n\n<PAUSE>\nKeep your hand on the right wall.\n\n...\n<END>"
+  },
+  {
+   "jp": "ふぅ〜ん\n\n\n<PAUSE>\n左のかべに手をついて歩くと\n\nいいってよぉ\n<END>",
+   "en": "Hmm.\n\n\n<PAUSE>\nKeep your hand on the left wall.\n\n...\n<END>"
+  },
+  {
+   "jp": "なぁに？\n\n今　いそいでるのぉ\n<END>",
+   "en": "...\n\n...\n<END>"
+  },
+  {
+   "jp": "はやくぅ\n<END>",
+   "en": "Hurry.\n<END>"
+  },
+  {
+   "jp": "仲魔になれ\n<END>",
+   "en": "Join me\n<END>"
+  },
+  {
+   "jp": "なんかくれ\n<END>",
+   "en": "Give me something\n<END>"
+  },
+  {
+   "jp": "話がある\n<END>",
+   "en": "Let us talk\n<END>"
+  },
+  {
+   "jp": "去れ\n<END>",
+   "en": "Go away\n<END>"
+  },
+  {
+   "jp": "うぅ〜ん・・・\n\n\n<PAUSE>\nご用があるからなぁ\n<CLEAR>\nでもい〜やぁ　おねがい聞いてくれたら\n\nおじちゃんに　ついてくぅ\n<END>",
+   "en": "...\n\n\n<PAUSE>\nNeed something?\n<CLEAR>\nPlease do my favor.\n\nYou are going to <$80><$26>grope<$80><$20>, right?\n<END>"
+  },
+  {
+   "jp": "うぅ〜ん・・・\n\n\n<PAUSE>\nおじちゃんのこと　よく知らないからなぁ\n\n\n<PAUSE>\nやめとくぅ\n<END>",
+   "en": "...\n\n\n<PAUSE>\nMister.\n\n\n<PAUSE>\n...\n<END>"
+  },
+  {
+   "jp": "いやあぁぁぁぁ！\n\nへんな　おじちゃんがぁぁぁ！！\n<END>",
+   "en": "...\n\nMister.\n<END>"
+  },
+  {
+   "jp": "えぇ〜？\n\nじゃあね　\n<DPAUSE>\nんっとね　\n<DPAUSE>\nんっとね\n\n\n<DPAUSE>\n<$80><$14>　あげよぉ\n<CLEAR>\n買い食いしちゃ　だめよぉ\n<END>",
+   "en": "...\n\n...\n<DPAUSE>\n...\n<DPAUSE>\n...\n\n\n<DPAUSE>\nHere is <$80><$14>.\n<CLEAR>\n...\n<END>"
+  },
+  {
+   "jp": "おじちゃん　好みじゃないから\n\n\n<PAUSE>\nい\n<DPAUSE>\nやあぁぁぁぁ！\n<END>",
+   "en": "Mister.\n\n\n<PAUSE>\n...\n<DPAUSE>\n...\n<END>"
+  },
+  {
+   "jp": "いそいでるんだってばぁ\n\n\n<PAUSE>\nちょっとだけよぉ\n<END>",
+   "en": "...\n\n\n<PAUSE>\n...\n<END>"
+  },
+  {
+   "jp": "いそいでるんだってばぁ\n\n\n<PAUSE>\nちょっとだけよぉ\n<END>",
+   "en": "...\n\n\n<PAUSE>\n...\n<END>"
+  },
+  {
+   "jp": "はなすことなんて　ないよぉ〜だ\n<END>",
+   "en": "...\n<END>"
+  },
+  {
+   "jp": "おんなのこを　そんなふうにあつかってると\n\nいつか　刺されちゃうわよぉ□\n<END>",
+   "en": "...\n\n...\n<END>"
+  },
+  {
+   "jp": "むっかぁ〜！\n\nおじちゃんなんか　\n<PAUSE>\n死んじゃえ！！\n<END>",
+   "en": "...\n\nMister.\n<PAUSE>\nDeath is scary.\n<END>"
+  },
+  {
+   "jp": "ねぇねぇ\n\nどして　こんなところ\n<END>",
+   "en": "Hey.\n\n...\n<END>"
+  },
+  {
+   "jp": "うろうろしてんのぉ？\n<END>",
+   "en": "...\n<END>"
+  },
+  {
+   "jp": "君に会うため\n<END>",
+   "en": "To see you\n<END>"
+  },
+  {
+   "jp": "仕事をしに\n<END>",
+   "en": "For work\n<END>"
+  },
+  {
+   "jp": "自己鍛練のため\n<END>",
+   "en": "For training\n<END>"
+  },
+  {
+   "jp": "悪魔退治のため\n<END>",
+   "en": "To hunt demons\n<END>"
+  },
+  {
+   "jp": "道に迷ってるだけ\n<END>",
+   "en": "I am lost\n<END>"
+  },
+  {
+   "jp": "えぇ〜？\n\nなぁんか　うそくさぁ〜い□\n\nでも　い〜や\n<END>",
+   "en": "...\n\nLiar.\n\n...\n<END>"
+  },
+  {
+   "jp": "えぇ〜？\n\n\n<PAUSE>\nおんなのこなら　だれにだって\n\nおんなじこと　言ってるんでしょぉ〜\n<END>",
+   "en": "...\n\n\n<PAUSE>\n...\n\n...\n<END>"
+  },
+  {
+   "jp": "ふぅ〜ん\n\n\n<PAUSE>\nもうかってそぉだねぇ〜□\n<END>",
+   "en": "Hmm.\n\n\n<PAUSE>\n...\n<END>"
+  },
+  {
+   "jp": "ふぅ〜ん\n\nこんなところでぇ？\n<CLEAR>\nそれってば　ヤのつくお仕事ぉ？\n<END>",
+   "en": "Hmm.\n\n...\n<CLEAR>\n...\n<END>"
+  },
+  {
+   "jp": "<$80><$26>いちごタンメン〜<$80><$20>！？\n\n\n<PAUSE>\nうげろぉ〜\n<CLEAR>\nそんなの　見つけなくてい〜よぉ\n<END>",
+   "en": "<$80><$26>strawberry tanmen<$80><$20>!?\n\n\n<PAUSE>\n...\n<CLEAR>\n...\n<END>"
+  },
+  {
+   "jp": "むつかしいこと言っても　だまされないっ！\n\nそれってば　あくまを殺すことでしょぉ！！\n<END>",
+   "en": "...\n\nDo not hurt demons.\n<END>"
+  },
+  {
+   "jp": "ふぅ〜ん\n\nじゃあさ　じゃあさ\n\n\n<PAUSE>\nあたしも　殺されちゃうんだ・・・\n<CLEAR>\nいやあぁぁぁぁ！！\n<END>",
+   "en": "Hmm.\n\n...\n\n\n<PAUSE>\nDeath is scary.\n<CLEAR>\n...\n<END>"
+  },
+  {
+   "jp": "たたた　助けてぇ〜！！\n\n\n<PAUSE>\n命だけはぁ・・・\n<CLEAR>\nほんと・・・\n<PAUSE>\nおねがい・・・\n<END>",
+   "en": "Help me.\n\n\n<PAUSE>\n...\n<CLEAR>\nReally?\n<PAUSE>\nPlease do my favor.\n<END>"
+  },
+  {
+   "jp": "攻撃する\n<END>",
+   "en": "Attack\n<END>"
+  },
+  {
+   "jp": "逃がす\n<END>",
+   "en": "Let her go\n<END>"
+  },
+  {
+   "jp": "いやあぁぁぁぁ！！\n<END>",
+   "en": "...\n<END>"
+  },
+  {
+   "jp": "ふうぅぅぅぅ\n\n\n<PAUSE>\nありがとぉ\n\nこのおれいは　いつかするねぇ\n<END>",
+   "en": "...\n\n\n<PAUSE>\n...\n\n...\n<END>"
+  },
+  {
+   "jp": "すめばみやこ　って言うし\n\n\n<PAUSE>\nおじちゃんも　<$80><$24>はいかい<$80><$20>すればぁ？\n<END>",
+   "en": "...\n\n\n<PAUSE>\n<$80><$24>Mister<$80><$20>.\n<END>"
+  },
+  {
+   "jp": "ふぅ〜ん　まよってるんだぁ\n\nいいこと　聞いちゃったぁ\n<END>",
+   "en": "...\n\nTell me a story.\n<END>"
+  },
+  {
+   "jp": "そぉだ　ねぇねぇ\n<CLEAR>\nそこのおばちゃんは\n\nおじちゃんと　どぉいうカンケイなのぉ？\n<END>",
+   "en": "...\n<CLEAR>\n...\n\nMister.\n<END>"
+  },
+  {
+   "jp": "ねぇねぇ\n<END>",
+   "en": "Hey.\n<END>"
+  },
+  {
+   "jp": "仕事のパートナー\n<END>",
+   "en": "Work partner\n<END>"
+  },
+  {
+   "jp": "彼女\n<END>",
+   "en": "Girlfriend\n<END>"
+  },
+  {
+   "jp": "ヒ・ミ・ツ\n<END>",
+   "en": "Secret\n<END>"
+  },
+  {
+   "jp": "なぁ〜んだぁ\n\n上司とＯＬかぁ\n<CLEAR>\n同僚の目をぬすんで　２人っきりで\n\nお昼のアバンチュ〜ルぅ？\n\n\n<PAUSE>\nごはんの後に　バトミントンしちゃったり？\n<END>",
+   "en": "...\n\n...\n<CLEAR>\n...\n\n...\n\n\n<PAUSE>\n...\n<END>"
+  },
+  {
+   "jp": "ふぅ〜ん\n\n真昼のアバンチュ〜ルなんだぁ\n\nいいなぁ　オトナはぁ〜\n<END>",
+   "en": "Hmm.\n\n...\n\n...\n<END>"
+  },
+  {
+   "jp": "わぁ　\n<PAUSE>\nアイビキしてるんでしょぉ\n\nい〜なぁ　アイビキ　\n<DPAUSE>\nい〜なぁ\n\n\n<PAUSE>\nあたしも　まぜてぇ\n<END>",
+   "en": "...\n<PAUSE>\n...\n\n...\n<DPAUSE>\n...\n\n\n<PAUSE>\n...\n<END>"
+  },
+  {
+   "jp": "<$80><$17>：ちょ、ちょっと！\n\nいつから、そうなったのよぉ！\n<CLEAR>\nあたし、おじゃましちゃったぁ？\n\nごめんねぇ　いいのよ　アイビキ続けてぇ\n<CLEAR>\n<$80><$17>：だから、違うって……\n<CLEAR>\nごちそぉさまぁ□\n<END>",
+   "en": "...\n\n...\n<CLEAR>\n...\n\nSorry.\n<CLEAR>\n<$80><$17>: ...\n<CLEAR>\n<$80><$17>: ...\n<END>"
+  },
+  {
+   "jp": "えぇ〜\n\nずるい　ずるい〜\n<END>",
+   "en": "...\n\n...\n<END>"
+  },
+  {
+   "jp": "えぇ〜\n\nずるい　ずるい〜\n<END>",
+   "en": "...\n\n...\n<END>"
+  },
+  {
+   "jp": "ねぇねぇ　ねぇってば\n<END>",
+   "en": "Hey, listen.\n<END>"
+  },
+  {
+   "jp": "おじちゃんは　あくまのコト　好きぃ？\n<END>",
+   "en": "I like you, mister.\n<END>"
+  },
+  {
+   "jp": "好き\n<END>",
+   "en": "Like them\n<END>"
+  },
+  {
+   "jp": "嫌い\n<END>",
+   "en": "Hate them\n<END>"
+  },
+  {
+   "jp": "どちらでもない\n<END>",
+   "en": "Neither\n<END>"
+  },
+  {
+   "jp": "ほんとぉ？\n\n\n<PAUSE>\nみんなから　嫌われてるわけじゃ\n\nないんだぁ\n<CLEAR>\nじゃあさ　\n<DPAUSE>\nじゃあさ\n<END>",
+   "en": "Really?\n\n\n<PAUSE>\n...\n\n...\n<CLEAR>\n...\n<DPAUSE>\n...\n<END>"
+  },
+  {
+   "jp": "ふぅ〜ん\n\nそぉいう変ったひとも　いるんだぁ\n\n\n<PAUSE>\nおもしろいねぇ　おじちゃん\n<END>",
+   "en": "Hmm.\n\n...\n\n\n<PAUSE>\nMister.\n<END>"
+  },
+  {
+   "jp": "きらいなのに\n\nあくまといっしょに　戦ってるのぉ？\n\n\n<PAUSE>\nヘンなのぉ〜\n<END>",
+   "en": "...\n\nDemons are people too.\n\n\n<PAUSE>\n...\n<END>"
+  },
+  {
+   "jp": "きらいなのに\n\nあくまといっしょに　戦ってるのぉ？\n\n\n<PAUSE>\nヘンなのぉ〜\n<END>",
+   "en": "...\n\nDemons are people too.\n\n\n<PAUSE>\n...\n<END>"
+  },
+  {
+   "jp": "そっかぁ\n\nあたしたちのコト\n\nそれっくらいにしか　思ってくれないんだぁ\n<CLEAR>\nあくまなんて、商売道具だもんねぇ・・・\n<END>",
+   "en": "...\n\n...\n\n...\n<CLEAR>\nDemons are people too.\n<END>"
+  },
+  {
+   "jp": "そっかぁ\n\nあたしたちのコト\n\nそれっくらいにしか　思ってくれないんだぁ\n<CLEAR>\nあくまなんて、商売道具だもんねぇ・・・\n<END>",
+   "en": "...\n\n...\n\n...\n<CLEAR>\nDemons are people too.\n<END>"
+  },
+  {
+   "jp": "ねぇねぇ　ねぇってば\n<END>",
+   "en": "Hey, listen.\n<END>"
+  },
+  {
+   "jp": "なんか　たのしいおはなし　してよぉ\n<END>",
+   "en": "Sounds fun.\n<END>"
+  },
+  {
+   "jp": "青春とは\n<END>",
+   "en": "Youth\n<END>"
+  },
+  {
+   "jp": "苦労話\n<END>",
+   "en": "Hard times\n<END>"
+  },
+  {
+   "jp": "下ネタ\n<END>",
+   "en": "Dirty joke\n<END>"
+  },
+  {
+   "jp": "ふぅ〜ん\n\nおじちゃんにも　そぉいう時代が\n\nあったんだぁ\n<END>",
+   "en": "Hmm.\n\nMister.\n\n...\n<END>"
+  },
+  {
+   "jp": "よぉし！\n\n\n<PAUSE>\nあの夕日に向かって　走るんだぁ〜！！\n<END>",
+   "en": "...\n\n\n<PAUSE>\n...\n<END>"
+  },
+  {
+   "jp": "よぉし！\n\n\n<PAUSE>\nあの夕日に向かって　走るんだぁ〜！！\n<END>",
+   "en": "...\n\n\n<PAUSE>\n...\n<END>"
+  },
+  {
+   "jp": "まぁ　たまにはそぉいうコトも　あるわよ\n\n人生山あり谷ありなんだからぁ\n<CLEAR>\nおこづかいあげるから　しっかりやるのよぉ\n\n\n<PAUSE>\n<$80><$14>　でい〜い？\n<END>",
+   "en": "...\n\n...\n<CLEAR>\nGive me allowance.\n\n\n<PAUSE>\nIs <$80><$14> okay?\n<END>"
+  },
+  {
+   "jp": "ふぅ〜ん\n\n\n<PAUSE>\nおとしよりの話は　ためになるねぇ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n\n\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\nｚｚｚ\n<DPAUSE>\n・・\n<DPAUSE>\nｚｚ\n<END>",
+   "en": "Hmm... \n<PAUSE>\n Old folks have such\n\nuseful stories. \n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\nzzz\n<DPAUSE>\n..\n<DPAUSE>\nzz\n<END>\n"
+  },
+  {
+   "jp": "？\n\n\n<PAUSE>\nねぇねぇ　♂♂♂って\n<DPAUSE>\nなぁにぃ？\n\nねぇってばぁ　♂♂♂って\n<DPAUSE>\nすごいぃ？\n<END>",
+   "en": "?\n\n\n<PAUSE>\n...\n<DPAUSE>\n...\n\n...\n<DPAUSE>\n...\n<END>"
+  },
+  {
+   "jp": "ふぅ〜ん\n\nそぉいう　しくみなんだぁ\n<CLEAR>\nものしりだねぇ　おじちゃん\n<END>",
+   "en": "Hmm.\n\n...\n<CLEAR>\nMister.\n<END>"
+  },
+  {
+   "jp": "ねぇねぇ　ねぇってば\n<END>",
+   "en": "Hey, listen.\n<END>"
+  },
+  {
+   "jp": "なんか　やってぇ\n<END>",
+   "en": "...\n<END>"
+  },
+  {
+   "jp": "おどり\n<END>",
+   "en": "Dance\n<END>"
+  },
+  {
+   "jp": "うた\n<END>",
+   "en": "Sing\n<END>"
+  },
+  {
+   "jp": "瞬間芸\n<END>",
+   "en": "Quick trick\n<END>"
+  },
+  {
+   "jp": "あははははぁ\n\nばかみたぁ〜い□\n<END>",
+   "en": "...\n\n...\n<END>"
+  },
+  {
+   "jp": "あたしも　おどるぅ〜□\n<CLEAR>\nいぇ〜い　\n<DPAUSE>\nしぇげなべいべぇ〜□\n<END>",
+   "en": "...\n<CLEAR>\n...\n<DPAUSE>\n...\n<END>"
+  },
+  {
+   "jp": "おどり続ける\n<END>",
+   "en": "Keep dancing\n<END>"
+  },
+  {
+   "jp": "攻撃\n<END>",
+   "en": "Attack\n<END>"
+  },
+  {
+   "jp": "わぁい\n\nおひねり　おひねり\n\n<$80><$14>　あげるぅ□\n<CLEAR>\nおじちゃん　またおどってねぇ\n<END>",
+   "en": "...\n\n...\n\nHere is <$80><$14>.\n<CLEAR>\nMister.\n<END>"
+  },
+  {
+   "jp": "おじちゃん　じょうずだねぇ\n\nぶいぶい　いわしてんでしょぉ\n<CLEAR>\nおじちゃんといると　たいくつしないねぇ\n\n\n<PAUSE>\nついてっちゃおっかなぁ□\n<END>",
+   "en": "Mister.\n\n...\n<CLEAR>\nMister.\n\n\n<PAUSE>\n...\n<END>"
+  },
+  {
+   "jp": "へたくそぉ〜\n\n\n<PAUSE>\nあたし　かえるぅ！\n<END>",
+   "en": "...\n\n\n<PAUSE>\nI am going home!\n<END>"
+  },
+  {
+   "jp": "・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\nｚｚｚ\n<DPAUSE>\n・・\n<DPAUSE>\nｚｚ\n<END>",
+   "en": ".\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\nzzz\n<DPAUSE>\n..\n<DPAUSE>\nzz\n<END>"
+  },
+  {
+   "jp": "うわわわっ\n\n\n<PAUSE>\nひゃあぁぁぁ！　\n<DPAUSE>\nやめてぇ〜！！\n\n\n<PAUSE>\nなかまにでも　なんでも　なるよぉ〜\n<END>",
+   "en": "...\n\n\n<PAUSE>\n...\n<DPAUSE>\n...\n\n\n<PAUSE>\nI will join you.\n<END>"
+  },
+  {
+   "jp": "うわぁ〜□\n\nおじちゃん　カ〜ッコイ〜\n\n見なおしちゃったぁ\n<END>",
+   "en": "...\n\nMister.\n\n...\n<END>"
+  },
+  {
+   "jp": "！！\n\n\n<PAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・・・\n<DPAUSE>\nあははははは\n<CLEAR>\nげいにんさんに　なったほうが\n\nいいんじゃない　\n<DPAUSE>\nおじちゃん□\n\n\n<PAUSE>\nサマナーより　よっぽど　にあってるよぉ\n<END>",
+   "en": "!!\n\n\n<PAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n...\n<DPAUSE>\n...\n<CLEAR>\n...\n\n...\n<DPAUSE>\nMister.\n\n\n<PAUSE>\n...\n<END>"
+  },
+  {
+   "jp": "！！\n\n\n<PAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・・・\n<DPAUSE>\n！？\n<END>",
+   "en": "!!\n\n\n<PAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n...\n<DPAUSE>\n!?\n<END>"
+  },
+  {
+   "jp": "！！\n\n\n<PAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・・・\n<DPAUSE>\nつまんなぁ〜い！\n\n\n<DPAUSE>\n死刑ぇ〜！！\n<END>",
+   "en": "!!\n\n\n<PAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n...\n<DPAUSE>\nBoring.\n\n\n<DPAUSE>\nDeath sentence!\n<END>"
+  },
+  {
+   "jp": "ゲ〜ムは　いちにち　いちじかんよぉ\n<END>",
+   "en": "...\n<END>"
+  },
+  {
+   "jp": "守ってるぅ？\n<END>",
+   "en": "Do you obey it?\n<END>"
+  },
+  {
+   "jp": "もちろん\n<END>",
+   "en": "Of course\n<END>"
+  },
+  {
+   "jp": "ぼちぼち\n<END>",
+   "en": "Mostly\n<END>"
+  },
+  {
+   "jp": "よけいなお世話\n<END>",
+   "en": "None of your business\n<END>"
+  },
+  {
+   "jp": "えっ\n<DPAUSE>\nら〜い！！\n\nいい子　いい子\n<CLEAR>\nごほうび　あげよぉ\n\n<$80><$14>　でい〜い？\n<END>",
+   "en": "...\n<DPAUSE>\n...\n\n...\n<CLEAR>\n...\n\nIs <$80><$14> okay?\n<END>"
+  },
+  {
+   "jp": "えっ\n<DPAUSE>\nら〜い！！\n<CLEAR>\nゲ〜ムばっかしやってるとぉ\n\nあたま　よわよわになっちゃうからねぇ\n\n\n<PAUSE>\nこわいねぇ〜\n<END>",
+   "en": "...\n<DPAUSE>\n...\n<CLEAR>\n...\n\n...\n\n\n<PAUSE>\nScary.\n<END>"
+  },
+  {
+   "jp": "ってことはぁ　\n<DPAUSE>\nあんまし守ってないなぁ？\n\n\n<PAUSE>\nうふふ　しょうじきねぇ\n\nニンゲン　すなおがいちばん\n<END>",
+   "en": "...\n<DPAUSE>\n...\n\n\n<PAUSE>\n...\n\n...\n<END>"
+  },
+  {
+   "jp": "ってことはぁ　\n<DPAUSE>\nあんまし守ってないなぁ？\n\n\n<PAUSE>\nいっけないんだぁ\n<CLEAR>\nゲ〜ムばっかしやってるとぉ\n\n人生　ふみ外しちゃうよぉ！\n<END>",
+   "en": "...\n<DPAUSE>\n...\n\n\n<PAUSE>\n...\n<CLEAR>\n...\n\n...\n<END>"
+  },
+  {
+   "jp": "なによぉ！\n\nおじちゃんのカラダのコト\n\nしんぱいしてあげたのにぃ〜！\n<END>",
+   "en": "...\n\nMister.\n\n...\n<END>"
+  },
+  {
+   "jp": "なによぉ！\n\nおじちゃんのカラダのコト\n\nしんぱいしてあげたのにぃ〜！\n<END>",
+   "en": "...\n\nMister.\n\n...\n<END>"
+  },
+  {
+   "jp": "えぇ〜！？　\n<PAUSE>\n守ってないなんてぇ〜！\n\n\n<PAUSE>\nゲ〜ムばっかしやってるとぉ\n\n人生　ふみ外しちゃうよぉ！\n<CLEAR>\nえぇ？\n\nもぉ　ふみ外してるのぉ？\n\n\n<PAUSE>\nならいいやぁ\n<CLEAR>\nばいばぁい　外道のおじちゃん□\n<END>",
+   "en": "...\n<PAUSE>\n...\n\n\n<PAUSE>\n...\n\n...\n<CLEAR>\n...\n\n...\n\n\n<PAUSE>\n...\n<CLEAR>\nMister.\n<END>"
+  },
+  {
+   "jp": "ねぇねぇ\n\nなぞなぞ　しよぉ〜\n<END>",
+   "en": "Hey.\n\n...\n<END>"
+  },
+  {
+   "jp": "<$80><$25>てぶくろ<$80><$20>のはんたい　なぁ〜んだ？\n<END>",
+   "en": "What is the opposite of <$80><$25>glove<$80><$20>?\n<END>"
+  },
+  {
+   "jp": "ろくぶて\n<END>",
+   "en": "...\n<END>"
+  },
+  {
+   "jp": "ろぶくて\n<END>",
+   "en": "...\n<END>"
+  },
+  {
+   "jp": "６回なぐる\n<END>",
+   "en": "...\n<END>"
+  },
+  {
+   "jp": "あはははぁ〜　おやくそくぅ〜\n<CLEAR>\n<$80><$25>ぐぼぉっ！　\n<DPAUSE>\nばごぉっ！　\n<DPAUSE>\nめしゃぁっ！\n\n\n<DPAUSE>\nぐべきぃっ！　\n<DPAUSE>\nばべごぉっ！！\n\n\n<PAUSE>\n<$80><$22>ずばしゃぁっ！！！<$80><$20>\n<CLEAR>\nおじちゃんとあそぶの　たぁのし〜い□\n\n\n<PAUSE>\nなかまに　なったげよぉかなぁ\n<END>",
+   "en": "...\n<CLEAR>\n<$80><$25>bam<$80><$20>\n<DPAUSE>\n...\n<DPAUSE>\n...\n\n\n<DPAUSE>\n...\n<DPAUSE>\n...\n\n\n<PAUSE>\n<$80><$22>bam<$80><$20>\n<CLEAR>\n<$80><$26>Mister<$80><$20>.\n\n\n<PAUSE>\nI will join you.\n<END>"
+  },
+  {
+   "jp": "あはははぁ〜　おやくそくぅ〜\n<CLEAR>\n<$80><$25>ぐぼぉっ！　\n<DPAUSE>\nばごぉっ！　\n<DPAUSE>\nめしゃぁっ！\n\n\n<DPAUSE>\nぐべきぃっ！　\n<DPAUSE>\nばべごぉっ！！\n\n\n<PAUSE>\n<$80><$22>ずばしゃぁっ！！！<$80><$20>\n<CLEAR>\nわぁい□\n\nたのし〜ねぇ　おじちゃん□□\n<END>",
+   "en": "...\n<CLEAR>\n<$80><$25>bam \n<DPAUSE>\n...\n<DPAUSE>\n...\n\n\n<DPAUSE>\n...\n<DPAUSE>\n...\n\n\n<PAUSE>\n<$80><$22>bam<$80><$20>\n<CLEAR>\n...\n\nMister.\n<END>"
+  },
+  {
+   "jp": "あはははぁ〜　おやくそくぅ〜\n<CLEAR>\n<$80><$25>ぐぼぉっ！　\n<DPAUSE>\nばごぉっ！　\n<DPAUSE>\nめしゃぁっ！\n\n\n<DPAUSE>\nぐべきぃっ！　\n<DPAUSE>\nばべごぉっ！！\n\n\n<PAUSE>\n<$80><$22>ずばしゃぁっ！！！<$80><$20>\n<CLEAR>\nたのしかったぁ\n\n\n<PAUSE>\nはい　<$80><$14>\n\nあそんでくれたから　あげるぅ\n<END>",
+   "en": "...\n<CLEAR>\n<$80><$25>bam \n<DPAUSE>\n...\n<DPAUSE>\n...\n\n\n<DPAUSE>\n...\n<DPAUSE>\n...\n\n\n<PAUSE>\n<$80><$22>bam<$80><$20>\n<CLEAR>\nSounds fun.\n\n\n<PAUSE>\nHere is <$80><$14>.\n\n...\n<END>"
+  },
+  {
+   "jp": "あったりぃ〜！\n<CLEAR>\n<$80><$25>ばごぉっ！　\n<DPAUSE>\nぐぼぉっ！　\n<DPAUSE>\nめぎゃぁっ！\n\n\n<DPAUSE>\nぐべぎぃっ！　\n<DPAUSE>\nばべごぉっ！！\n\n\n<PAUSE>\n<$80><$22>ぐばぎゃぁっ！！！<$80><$20>\n<CLEAR>\nわぁい　わぁ〜い□\n\n\n<PAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\nえぇ？　\n<DPAUSE>\nちがうってぇ？\n<CLEAR>\nごめんなさぁい\n\n\n<PAUSE>\nおわびに　<NNAME>ほうぎょく<$80><$20>使ったげるぅ\n<END>",
+   "en": "...\n<CLEAR>\n<$80><$25>bam \n<DPAUSE>\n...\n<DPAUSE>\n...\n\n\n<DPAUSE>\n...\n<DPAUSE>\n...\n\n\n<PAUSE>\n<$80><$22>bam<$80><$20>\n<CLEAR>\n...\n\n\n<PAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n...\n<DPAUSE>\n...\n<CLEAR>\nSorry.\n\n\n<PAUSE>\nI will use <NNAME> bead<$80><$20>.\n<END>"
+  },
+  {
+   "jp": "ばいばぁ〜い　\n<DPAUSE>\nまた遊んでねぇ〜□\n<END>",
+   "en": "Bye bye.\n<DPAUSE>\n...\n<END>"
+  },
+  {
+   "jp": "ぶっぶぅ〜\n\nはっずれぇ〜！\n<END>",
+   "en": "...\n\n...\n<END>"
+  },
+  {
+   "jp": "<$80><$25>ばきっ！　\n<DPAUSE>\nべきっ！　\n<DPAUSE>\nめきっ！　\n<DPAUSE>\nぐべきっ！\n\n\n<DPAUSE>\nぐぼぉっ！！　\n<DPAUSE>\nめしゃぁっ！！！<$80><$20>\n<END>",
+   "en": "<$80><$25>bam\n<DPAUSE>\n...\n<DPAUSE>\n...\n<DPAUSE>\n...\n\n\n<DPAUSE>\n...\n<DPAUSE>\n...<$80><$20>\n<END>"
+  },
+  {
+   "jp": "あくまを殺して　へーきなのぉ？\n<END>",
+   "en": "Do not hurt demons.\n<END>"
+  },
+  {
+   "jp": "平気\n<END>",
+   "en": "I am fine\n<END>"
+  },
+  {
+   "jp": "平気じゃない\n<END>",
+   "en": "I am not fine\n<END>"
+  },
+  {
+   "jp": "う・\n<DPAUSE>\nうそぉ　\n<DPAUSE>\nこわぁ〜い\n\n\n<PAUSE>\nねぇねぇ　あたしは殺さないよねぇ\n<CLEAR>\n<$80><$14>　あげるからぁ\n\nぶたないでぇ\n<END>",
+   "en": "...\n<DPAUSE>\nLiar.\n<DPAUSE>\nScary.\n\n\n<PAUSE>\nDeath is scary.\n<CLEAR>\nHere is <$80><$14>.\n\n...\n<END>"
+  },
+  {
+   "jp": "ふぅ〜ん\n\nあぶないおじちゃんだったんだぁ\n<END>",
+   "en": "Hmm.\n\nMister.\n<END>"
+  },
+  {
+   "jp": "あたしもね　あたしもね\n\n\n<PAUSE>\nニンゲン殺しても　\n<DPAUSE>\nへーきなのぉ□\n\n\n<PAUSE>\n死んじゃえ〜□\n<END>",
+   "en": "...\n\n\n<PAUSE>\nDeath is scary.\n<DPAUSE>\n...\n\n\n<PAUSE>\nDeath is scary.\n<END>"
+  },
+  {
+   "jp": "そりゃぁ　そぉよねぇ\n\nひとごろしと　おんなじだもんねぇ\n<END>",
+   "en": "...\n\n...\n<END>"
+  },
+  {
+   "jp": "ふぅ〜ん\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<PAUSE>\nなぁ〜んか　うそくさいなぁ\n<END>",
+   "en": "Hmm.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<PAUSE>\nLiar.\n<END>"
+  },
+  {
+   "jp": "ねぇねぇ　ねぇってば\n\n\n<PAUSE>\n死ぬってさぁ\n<END>",
+   "en": "Hey, listen.\n\n\n<PAUSE>\nDeath is scary.\n<END>"
+  },
+  {
+   "jp": "どぉいうことぉ？\n<END>",
+   "en": "...\n<END>"
+  },
+  {
+   "jp": "恐い事\n<END>",
+   "en": "Scary\n<END>"
+  },
+  {
+   "jp": "わからない\n<END>",
+   "en": "I do not know\n<END>"
+  },
+  {
+   "jp": "楽しい事\n<END>",
+   "en": "Fun\n<END>"
+  },
+  {
+   "jp": "教えてやろう！\n<END>",
+   "en": "I will show you!\n<END>"
+  },
+  {
+   "jp": "そぉよねぇ〜\n\nこの辺　こわいことだらけだからぁ\n<CLEAR>\nちょっとだけど　回復さしたげるね□\n<END>",
+   "en": "...\n\nScary.\n<CLEAR>\n...\n<END>"
+  },
+  {
+   "jp": "気をつけるんだよぉ□\n<END>",
+   "en": "...\n<END>"
+  },
+  {
+   "jp": "えぇ〜！？\n\nなっとくいかないなぁ\n\n\n<PAUSE>\nあくまは殺すくせにぃ〜！\n<END>",
+   "en": "...\n\n...\n\n\n<PAUSE>\nDo not hurt demons.\n<END>"
+  },
+  {
+   "jp": "そんなこと　ないよぉ\n\n\n<PAUSE>\nあっ　\n<DPAUSE>\nという間だよぉ\n<CLEAR>\nほらぁ□\n<END>",
+   "en": "...\n\n\n<PAUSE>\n...\n<DPAUSE>\n...\n<CLEAR>\n...\n<END>"
+  },
+  {
+   "jp": "そっかぁ・・・\n\n\n<PAUSE>\nこわいんなら\n\nいっしょにいてあげても　いいよぉ\n<END>",
+   "en": "...\n\n\n<PAUSE>\nScary.\n\n...\n<END>"
+  },
+  {
+   "jp": "そっかぁ・・・\n\nあたしも　よく知らないんだぁ\n\n\n<PAUSE>\nじゃあさ　じゃあさ　\n<PAUSE>\n死んでみてぇ□\n<END>",
+   "en": "...\n\n...\n\n\n<PAUSE>\n...\n<PAUSE>\nDeath is scary.\n<END>"
+  },
+  {
+   "jp": "ふぅ〜ん\n\n死んだら　たたって出てよぉ\n\n\n<PAUSE>\nそれでね　それでね\n<CLEAR>\nあたしに　死んだときのこと\n\n話して聞かせてぇ□\n<END>",
+   "en": "Hmm.\n\nDeath is scary.\n\n\n<PAUSE>\n...\n<CLEAR>\nDeath is scary.\n\nTell me a story.\n<END>"
+  },
+  {
+   "jp": "ふぅ〜ん\n\n死んだら　たたって出てよぉ\n\n\n<PAUSE>\nそれでね　それでね\n<CLEAR>\nあたしに　死んだときのこと\n\n話して聞かせてぇ□\n<END>",
+   "en": "Hmm.\n\nDeath is scary.\n\n\n<PAUSE>\n...\n<CLEAR>\nDeath is scary.\n\nTell me a story.\n<END>"
+  },
+  {
+   "jp": "わぁい　わぁい\n\n教えて　教えてぇ〜\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n\n<END>",
+   "en": "...\n\n...\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ねぇねぇ　ねぇってば\n<CLEAR>\n剣が　むかつくひとに\n\nずぶ\n<DPAUSE>\nずぶぅ\n<DPAUSE>\nって　刺さってくの見てると\n<END>",
+   "en": "Hey, listen.\n<CLEAR>\n...\n\n...\n<DPAUSE>\n...\n<DPAUSE>\n...\n<END>"
+  },
+  {
+   "jp": "ぞくぞくとか　しちゃう？\n<END>",
+   "en": "...\n<END>"
+  },
+  {
+   "jp": "する\n<END>",
+   "en": "Yes\n<END>"
+  },
+  {
+   "jp": "しない\n<END>",
+   "en": "No\n<END>"
+  },
+  {
+   "jp": "いやあぁぁぁぁ〜！\n\n\n<PAUSE>\nそぉいうの聞いてると　くびがぞわぞわぁ〜\n\n\n<PAUSE>\nもっとぉ〜□\n<END>",
+   "en": "...\n\n\n<PAUSE>\nTell me a story.\n\n\n<PAUSE>\n...\n<END>"
+  },
+  {
+   "jp": "いやあぁぁぁぁ〜！\n\n\n<PAUSE>\nそぉいうの聞いてると　くびがぞわぞわぁ〜\n<END>",
+   "en": "...\n\n\n<PAUSE>\nTell me a story.\n<END>"
+  },
+  {
+   "jp": "そっかぁ　しないんだぁ\n\nあたし　もっとあぶないおじちゃんだと\n\n思ってたぁ\n<END>",
+   "en": "...\n\nMister.\n\n...\n<END>"
+  },
+  {
+   "jp": "えぇ〜　しないのぉ〜\n\nへんなのぉ\n<END>",
+   "en": "...\n\n...\n<END>"
+  },
+  {
+   "jp": "おじちゃんのもみあげ\n\nなんか　こわ〜い\n<END>",
+   "en": "Mister.\n\nScary.\n<END>"
+  },
+  {
+   "jp": "どうにかならないのぉ？\n<END>",
+   "en": "...\n<END>"
+  },
+  {
+   "jp": "なだめる\n<END>",
+   "en": "...\n<END>"
+  },
+  {
+   "jp": "おこる\n<END>",
+   "en": "...\n<END>"
+  },
+  {
+   "jp": "攻撃\n<END>",
+   "en": "Attack\n<END>"
+  },
+  {
+   "jp": "ごめんなさぁい\n\nもみあげと話してるわけじゃ　ないもんね\n\n\n<PAUSE>\nカッコウとナカミは　別だもんね\n<CLEAR>\nおねがい聞いてくれたら\n\nついてったげるよぉ□\n<END>",
+   "en": "Sorry.\n\nTell me a story.\n\n\n<PAUSE>\n...\n<CLEAR>\nPlease do my favor.\n\n...\n<END>"
+  },
+  {
+   "jp": "ごめんなさぁい\n\nもみあげと話してるわけじゃ　ないもんね\n<CLEAR>\nカッコウとナカミは　別だもんね\n<END>",
+   "en": "Sorry.\n\nTell me a story.\n<CLEAR>\n...\n<END>"
+  },
+  {
+   "jp": "なによぉ\n\n注意してあげた　だけじゃなぁ〜い\n\n\n<PAUSE>\nむっかぁ〜！！\n<END>",
+   "en": "...\n\n...\n\n\n<PAUSE>\n...\n<END>"
+  },
+  {
+   "jp": "ごめんなさぁい　傷ついたぁ？\n\n\n<PAUSE>\nもみあげだって\n\nいっしょうけんめい　生きてるのに\n<CLEAR>\nおわびに　<$80><$14>\n\n\n<PAUSE>\n気にしないでねぇ\n<END>",
+   "en": "Sorry.\n\n\n<PAUSE>\n...\n\n...\n<CLEAR>\nHere is <$80><$14>.\n\n\n<PAUSE>\n...\n<END>"
+  },
+  {
+   "jp": "ごめんなさぁい\n\nにあってるよぉ　それ\n\n\n<PAUSE>\nほんと\n<END>",
+   "en": "Sorry.\n\n...\n\n\n<PAUSE>\nReally?\n<END>"
+  },
+  {
+   "jp": "なによぉ！\n\nかみのけ　さかだてたって　こわくないもん\n<END>",
+   "en": "...\n\nScary.\n<END>"
+  },
+  {
+   "jp": "ひゃあぁぁぁぁ\n\n\n<PAUSE>\nごめんなさぁい\n\n\n<PAUSE>\nにあってるよぉ　それ\n<END>",
+   "en": "...\n\n\n<PAUSE>\nSorry.\n\n\n<PAUSE>\n...\n<END>"
+  },
+  {
+   "jp": "こんど　なにかあげるから\n\n許してよぉ□\n<END>",
+   "en": "...\n\n...\n<END>"
+  },
+  {
+   "jp": "ねぇねぇ　ねぇってば\n<END>",
+   "en": "Hey, listen.\n<END>"
+  },
+  {
+   "jp": "サマナーのお仕事って　おっかない？\n<END>",
+   "en": "...\n<END>"
+  },
+  {
+   "jp": "恐くない\n<END>",
+   "en": "Not scary\n<END>"
+  },
+  {
+   "jp": "多少は恐い\n<END>",
+   "en": "A little scary\n<END>"
+  },
+  {
+   "jp": "本気で恐い\n<END>",
+   "en": "Very scary\n<END>"
+  },
+  {
+   "jp": "ほんとぉ？\n\n\n<PAUSE>\nじゃあさ　じゃあさ\n\nあたし　ついて行ってもいいかなぁ□\n<END>",
+   "en": "Really?\n\n\n<PAUSE>\n...\n\nMaybe I will join you.\n<END>"
+  },
+  {
+   "jp": "ほんとぉ？\n<END>",
+   "en": "Really?\n<END>"
+  },
+  {
+   "jp": "そっかぁ\n\n\n<PAUSE>\nまぁ　ちょっとくらいだったら\n\nこわくっても　いいかなぁ\n<END>",
+   "en": "...\n\n\n<PAUSE>\n...\n\nScary.\n<END>"
+  },
+  {
+   "jp": "えぇ〜　やっぱりおっかないんだぁ\n\nおじちゃんについて行こうと思ったけどぉ\n\n\n<PAUSE>\nやっぱり　や〜めたっと\n<CLEAR>\nばいばぁい　気をつけてねぇ\n<END>",
+   "en": "...\n\nMister.\n\n\n<PAUSE>\n...\n<CLEAR>\n...\n<END>"
+  },
+  {
+   "jp": "おじちゃんが　あくまと戦うから\n\nおっかない思い　するんだよぉ\n\n\n<PAUSE>\nもっとなかよく　できないのかなぁ\n<END>",
+   "en": "Mister.\n\n...\n\n\n<PAUSE>\n...\n<END>"
+  },
+  {
+   "jp": "おじちゃんが　あくまと戦うから\n\nおっかない思い　するんだよぉ\n<CLEAR>\nおじちゃん　ひどぉい\n\nあったま　きちゃうっ！\n<END>",
+   "en": "Mister.\n\n...\n<CLEAR>\nMister.\n\n...\n<END>"
+  },
+  {
+   "jp": "あたし　あくまだし・・・\n\nまだ　コドモだし・・・\n<CLEAR>\nそれでも　\n<DPAUSE>\nにんげんの　おんなの子と・・・\n<END>",
+   "en": "Demons are people too.\n\n...\n<CLEAR>\n...\n<DPAUSE>\n...\n<END>"
+  },
+  {
+   "jp": "同じに扱ってくれるぅ？\n<END>",
+   "en": "...\n<END>"
+  },
+  {
+   "jp": "約束する\n<END>",
+   "en": "I promise\n<END>"
+  },
+  {
+   "jp": "前向きに善処する\n<END>",
+   "en": "I will consider it\n<END>"
+  },
+  {
+   "jp": "人間と悪魔は違う\n<END>",
+   "en": "Humans and demons differ\n<END>"
+  },
+  {
+   "jp": "ほんとぉ？\n\nやくそくよぉ\n<CLEAR>\nへんなオトコのひとと　合体させたりしたら\n\n怒っちゃうんだからぁ□\n<END>",
+   "en": "Really?\n\n...\n<CLEAR>\n...\n\n...\n<END>"
+  },
+  {
+   "jp": "ほんとかなぁ\n\n\n<PAUSE>\nそんなコト言っといてぇ\n<CLEAR>\nばっちいオトコのひとと合体させたり\n\nするんでしょぉ\n<END>",
+   "en": "Really?\n\n\n<PAUSE>\n...\n<CLEAR>\n...\n\n...\n<END>"
+  },
+  {
+   "jp": "おじちゃん　<$80><$25>せいじかぁ〜<$80><$20>？\n\n<$80><$25>まえむきにぜんしょ<$80><$20>　って\n\nいみ　わかんなぁい□\n<END>",
+   "en": "bam <$80><$25>bam<$80><$20>bam\n\nWhat does <$80><$25>I will consider it<$80><$20>\n\n...\n<END>"
+  },
+  {
+   "jp": "コドモだからって　ばかにしないでよぉ\n\n\n<PAUSE>\n<$80><$25>まえむきにぜんしょ<$80><$20>　って\n\nやくそくできないって　いみでしょぉ？\n<END>",
+   "en": "...\n\n\n<PAUSE>\nWhat does <$80><$25>I will consider it<$80><$20>\n\n...\n<END>"
+  },
+  {
+   "jp": "そぉ　\n<PAUSE>\nそぉなんだぁ・・・\n<CLEAR>\nおじちゃんってぇ\n\n\n<PAUSE>\n心のせまいひとなんだねぇ\n\nちょっと　みそこなったぁ\n<END>",
+   "en": "...\n<PAUSE>\n...\n<CLEAR>\nMister.\n\n\n<PAUSE>\n...\n\n...\n<END>"
+  },
+  {
+   "jp": "そぉ　\n<PAUSE>\nそぉなんだぁ・・・\n<CLEAR>\nおじちゃんってぇ\n\n\n<PAUSE>\n心のせまいひとなんだねぇ\n<CLEAR>\nあたし　みそこなったぁ！\n\nゼッコウよ　もう！\n<END>",
+   "en": "...\n<PAUSE>\n...\n<CLEAR>\nMister.\n\n\n<PAUSE>\n...\n<CLEAR>\n...\n\n...\n<END>"
+  },
+  {
+   "jp": "ねぇねぇ　ねぇってば\n<END>",
+   "en": "Hey, listen.\n<END>"
+  },
+  {
+   "jp": "サマナ〜のお仕事って　どんなのぉ？\n<END>",
+   "en": "...\n<END>"
+  },
+  {
+   "jp": "悪魔召喚師\n<END>",
+   "en": "Demon summoner\n<END>"
+  },
+  {
+   "jp": "探偵\n<END>",
+   "en": "Detective\n<END>"
+  },
+  {
+   "jp": "街の大掃除屋\n<END>",
+   "en": "Street cleaner\n<END>"
+  },
+  {
+   "jp": "よくわからない\n<END>",
+   "en": "I do not know\n<END>"
+  },
+  {
+   "jp": "あくまを　出したりひっこめたりするのぉ？\n\nてじなみたいにぃ？\n\n\n<PAUSE>\nたのしそぉ□\n<CLEAR>\nあたしも　まぜてぇ〜□\n<END>",
+   "en": "Demons are people too.\n\n...\n\n\n<PAUSE>\nSounds fun.\n<CLEAR>\n...\n<END>"
+  },
+  {
+   "jp": "ふぅ〜ん\n\nそれで　あくまをあつめてるんだぁ\n\n\n<PAUSE>\nおもしろそぉ〜\n<CLEAR>\nあたしも　まぜてぇ〜□\n<END>",
+   "en": "Hmm.\n\nDemons are people too.\n\n\n<PAUSE>\n...\n<CLEAR>\n...\n<END>"
+  },
+  {
+   "jp": "ふぅ〜ん\n\nあくまを　出したりひっこめたりするんだぁ\n\nサマナァ〜って\n<END>",
+   "en": "Hmm.\n\nDemons are people too.\n\n...\n<END>"
+  },
+  {
+   "jp": "どぉも　あやしいおじちゃんだと思ったら\n\nたんていさん　だったんだぁ\n<END>",
+   "en": "Mister.\n\n...\n<END>"
+  },
+  {
+   "jp": "うそつきぃ〜\n\n\n<PAUSE>\nどぉして　たんていさんが\n\nあくま　つれてるのよぉ〜！\n<END>",
+   "en": "Liar.\n\n\n<PAUSE>\n...\n\nDemons are people too.\n<END>"
+  },
+  {
+   "jp": "ふぅ〜ん\n\nそれでこんなトコ　そうじしてんだぁ\n\n\n<PAUSE>\nしっかり　はたらいてねぇ□\n<CLEAR>\nばいばぁい\n<END>",
+   "en": "Hmm.\n\n...\n\n\n<PAUSE>\n...\n<CLEAR>\nBye bye.\n<END>"
+  },
+  {
+   "jp": "それって　あくまをたいじするってことぉ？\n\n\n<PAUSE>\nそんなの　にんげんだけの　つごうじゃない\n\nおかしいよぉ\n<CLEAR>\nあったま　きちゃう！\n<END>",
+   "en": "Do not hurt demons.\n\n\n<PAUSE>\n...\n\n...\n<CLEAR>\n...\n<END>"
+  },
+  {
+   "jp": "ふぅ〜ん\n\nわかんないんだぁ\n\n\n<PAUSE>\nおぉらかな　ひとだねぇ\n<CLEAR>\nおぉらかと書いて　ばかと読むぅ〜\n\n\n<PAUSE>\nやぁ〜い\n\nおぉらか　おぉらかぁ〜\n<END>",
+   "en": "Hmm.\n\n...\n\n\n<PAUSE>\n...\n<CLEAR>\n...\n\n\n<PAUSE>\n...\n\n...\n<END>"
+  },
+  {
+   "jp": "かわいそぉ〜\n\nお仕事ないから　ぷらぷらしてんでしょぉ\n\n\n<PAUSE>\nおねえちゃんが　おこづかいあげよぉ\n<CLEAR>\n<$80><$14>　でい〜い？\n\n\n<PAUSE>\n早く　お仕事見つけてねぇ〜□\n<END>",
+   "en": "Cute.\n\n...\n\n\n<PAUSE>\nGive me allowance.\n<CLEAR>\nIs <$80><$14> okay?\n\n\n<PAUSE>\n...\n<END>"
+  },
+  {
+   "jp": "ねぇねぇ\n\nラッシュアワ〜って　あるでしょぉ\n<CLEAR>\nあめの日も　\n<DPAUSE>\nかぜの日も・・・\n\n\n<PAUSE>\nぎゅうぎゅうの　乗り物で\n\n運ばれてさぁ□\n<END>",
+   "en": "Hey.\n\n...\n<CLEAR>\n...\n<DPAUSE>\n...\n\n\n<PAUSE>\n...\n\n...\n<END>"
+  },
+  {
+   "jp": "まいにち　たのし〜い？\n<END>",
+   "en": "Sounds fun.\n<END>"
+  },
+  {
+   "jp": "楽しい\n<END>",
+   "en": "Fun\n<END>"
+  },
+  {
+   "jp": "ほっといてくれ\n<END>",
+   "en": "Leave me alone\n<END>"
+  },
+  {
+   "jp": "えぇ？　ほんとぉ〜？\n\nじゃあ　あたしも乗ってみよっかなぁ\n\n\n<PAUSE>\nいっしょに行くぅ？\n<END>",
+   "en": "Really?\n\n...\n\n\n<PAUSE>\n...\n<END>"
+  },
+  {
+   "jp": "えぇ〜！？\n\nあんなの　どこがたのしいのぉ？\n\n\n<PAUSE>\nあ、わかったぁ\n<CLEAR>\nおじちゃん　<$80><$26>ちかん<$80><$20>するんでしょぉ！\n\nえっちそぉな　カオしてるもん\n\n\n<PAUSE>\nあっち行けぇ！\n<END>",
+   "en": "...\n\nSounds fun.\n\n\n<PAUSE>\n...\n<CLEAR>\n<$80><$26>Mister<$80><$20>.\n\n...\n\n\n<PAUSE>\n...\n<END>"
+  },
+  {
+   "jp": "へんなのぉ\n<CLEAR>\nいやだったら　乗らなきゃい〜のにぃ\n<END>",
+   "en": "...\n<CLEAR>\n...\n<END>"
+  },
+  {
+   "jp": "へんなのぉ\n<CLEAR>\nいやだったら　乗らなきゃい〜のにぃ\n\n\n<PAUSE>\nばっかみた〜い□\n<END>",
+   "en": "...\n<CLEAR>\n...\n\n\n<PAUSE>\n...\n<END>"
+  },
+  {
+   "jp": "ねぇねぇ\n\nおじちゃんは　小ちゃい頃\n<END>",
+   "en": "Hey.\n\nMister.\n<END>"
+  },
+  {
+   "jp": "いじめっ子だったぁ？\n<END>",
+   "en": "...\n<END>"
+  },
+  {
+   "jp": "その通り\n<END>",
+   "en": "That is right\n<END>"
+  },
+  {
+   "jp": "違う\n<END>",
+   "en": "No\n<END>"
+  },
+  {
+   "jp": "いじめられてた\n<END>",
+   "en": "I was bullied\n<END>"
+  },
+  {
+   "jp": "やっぱりぃ！！\n\n\n<PAUSE>\nだから　こんなトコまで\n\nあくまを　いじめに来るのねぇ！\n<CLEAR>\n助けてぇ〜□\n<END>",
+   "en": "...\n\n\n<PAUSE>\n...\n\nDo not hurt demons.\n<CLEAR>\nHelp me.\n<END>"
+  },
+  {
+   "jp": "やっぱりぃ！！\n\n\n<PAUSE>\nだから　こんなトコまで\n\nあくまを　いじめに来るのねぇ！\n<CLEAR>\nむっかぁ〜！！\n<END>",
+   "en": "...\n\n\n<PAUSE>\n...\n\nDo not hurt demons.\n<CLEAR>\n...\n<END>"
+  },
+  {
+   "jp": "じゃあさ　じゃあさ\n\nいつからさ\n<CLEAR>\n武器持って　こんなトコうろうろする子に\n\nなっちゃったのぉ？\n\n\n<PAUSE>\n親　泣かしちゃだめよぉ□\n<END>",
+   "en": "...\n\n...\n<CLEAR>\nYou have it.\n\n...\n\n\n<PAUSE>\n...\n<END>"
+  },
+  {
+   "jp": "うそだぁ〜\n<CLEAR>\nじゃあさ　じゃあさ\n\nどぉして　わざわざ異界まで\n\nあくまをいじめに来るのぉ？\n<END>",
+   "en": "Liar.\n<CLEAR>\n...\n\n...\n\nDo not hurt demons.\n<END>"
+  },
+  {
+   "jp": "かわいそぉに\n\nおともだち　いなかったんだぁ\n<CLEAR>\nなんかくれたら\n\n\n<PAUSE>\nあたしが　なってあげてもいいよぉ\n<END>",
+   "en": "Cute.\n\n...\n<CLEAR>\n...\n\n\n<PAUSE>\n...\n<END>"
+  },
+  {
+   "jp": "だからって\n\nオトナになってから　あくまいじめるコト\n\nないでしょぉ〜！？\n<END>",
+   "en": "...\n\nDo not hurt demons.\n\n...\n<END>"
+  },
+  {
+   "jp": "ねぇねぇ\n\nもっとよく　おカオが見たいなぁ\n<END>",
+   "en": "Hey.\n\n...\n<END>"
+  },
+  {
+   "jp": "こっちに　おいでよぉ\n<END>",
+   "en": "...\n<END>"
+  },
+  {
+   "jp": "近づく\n<END>",
+   "en": "Move closer\n<END>"
+  },
+  {
+   "jp": "近づかない\n<END>",
+   "en": "Stay back\n<END>"
+  },
+  {
+   "jp": "うふふふ・・・\n\n\n<PAUSE>\nおじちゃん　よく見ると　カッコイ〜ねぇ\n<END>",
+   "en": "...\n\n\n<PAUSE>\nMister.\n<END>"
+  },
+  {
+   "jp": "うふふふ・・・\n\n\n<PAUSE>\nおじちゃん　あまいなぁ〜\n<END>",
+   "en": "...\n\n\n<PAUSE>\nMister.\n<END>"
+  },
+  {
+   "jp": "え〜　\n<DPAUSE>\nえぇ〜　\n<DPAUSE>\nえぇぇ〜\n\n\n<DPAUSE>\nつまんないのぉ〜！\n\n\n<PAUSE>\nあたし　かえるぅ〜！\n<END>",
+   "en": "...\n<DPAUSE>\n...\n<DPAUSE>\n...\n\n\n<DPAUSE>\nBoring.\n\n\n<PAUSE>\nI am going home!\n<END>"
+  },
+  {
+   "jp": "う〜　げっそりぃ〜\n\nノリがわるいなぁ　おじちゃんはぁ\n<END>",
+   "en": "...\n\nMister.\n<END>"
+  },
+  {
+   "jp": "あぁ〜！\n\nあたしのこと　きらいなんでしょぉ！\n\n\n<PAUSE>\nおじちゃんなんか　\n<DPAUSE>\nゼッコウよぉ！！\n<END>",
+   "en": "...\n\n...\n\n\n<PAUSE>\nMister.\n<DPAUSE>\n...\n<END>"
+  },
+  {
+   "jp": "おうちのひと　心配してるんじゃなぁい？\n<END>",
+   "en": "...\n<END>"
+  },
+  {
+   "jp": "そう思う\n<END>",
+   "en": "I think so\n<END>"
+  },
+  {
+   "jp": "心配してないと思う\n<END>",
+   "en": "Probably not\n<END>"
+  },
+  {
+   "jp": "家族はいない\n<END>",
+   "en": "No family\n<END>"
+  },
+  {
+   "jp": "たまには、カオ見せにかえんなよぉ\n\nよろこぶよぉ\n<CLEAR>\n<$80><$14>　あげるね□\n\n異界の　おみやげぇ\n\n\n<PAUSE>\nおかあさんに　よろしくぅ\n<END>",
+   "en": "I am going home.\n\n...\n<CLEAR>\nHere is <$80><$14>.\n\n...\n\n\n<PAUSE>\n...\n<END>"
+  },
+  {
+   "jp": "そぉよぉ\n\nそろそろ　ごはんのじかんよぉ\n<CLEAR>\n早くかえんないと　おこられちゃうよぉ\n\n\n<PAUSE>\nばいばぁい\n<END>",
+   "en": "...\n\n...\n<CLEAR>\nI am going home.\n\n\n<PAUSE>\nBye bye.\n<END>"
+  },
+  {
+   "jp": "ふぅ〜ん\n\nおじちゃんが　死んでもぉ\n\nだぁれも　心配しないんだぁ□\n<END>",
+   "en": "Hmm.\n\nYou are dead, mister!\n\n...\n<END>"
+  },
+  {
+   "jp": "ふぅ〜ん\n\nおじちゃんが　死んでもぉ\n\nだぁれも　心配しないんだぁ□\n<END>",
+   "en": "Hmm.\n\nYou are dead, mister!\n\n...\n<END>"
+  },
+  {
+   "jp": "あ・・・\n<DPAUSE>\nごめんなさぁい\n\n傷つけちゃったぁ？\n<CLEAR>\nさびしいんだったらぁ\n\nおともだちになったげても　いいよぉ□\n<END>",
+   "en": "...\n<DPAUSE>\nSorry.\n\n...\n<CLEAR>\n...\n\n...\n<END>"
+  },
+  {
+   "jp": "あ・・・\n<DPAUSE>\nごめんなさぁい\n\n知らなかったからぁ\n<END>",
+   "en": "...\n<DPAUSE>\nSorry.\n\n...\n<END>"
+  },
+  {
+   "jp": "ねぇねぇ\n<END>",
+   "en": "Hey.\n<END>"
+  },
+  {
+   "jp": "ペット飼うんだったら　なにがい〜い？\n<END>",
+   "en": "...\n<END>"
+  },
+  {
+   "jp": "シーモンキー\n<END>",
+   "en": "Sea monkey\n<END>"
+  },
+  {
+   "jp": "いぬ\n<END>",
+   "en": "Dog\n<END>"
+  },
+  {
+   "jp": "ねこ\n<END>",
+   "en": "Cat\n<END>"
+  },
+  {
+   "jp": "とかげ\n<END>",
+   "en": "Lizard\n<END>"
+  },
+  {
+   "jp": "<$80><$10>\n<END>",
+   "en": "<$80><$10>\n<END>"
+  },
+  {
+   "jp": "あ〜　それ知ってるぅ〜\n\n\n<PAUSE>\n大きくなると　おサルになるってゆう\n\nビセイブツでしょお\n<CLEAR>\nすてきぃ〜□\n\nわくわくしちゃう□\n\n\n<PAUSE>\nおじちゃん　いかすぅ〜\n<CLEAR>\nおねがい聞いてくれたら\n\nついてっちゃおっかなぁ□\n<END>",
+   "en": "...\n\n\n<PAUSE>\n...\n\n...\n<CLEAR>\n...\n\n...\n\n\n<PAUSE>\nMister.\n<CLEAR>\nPlease do my favor.\n\n...\n<END>"
+  },
+  {
+   "jp": "なぁに　シ〜モンキ〜ってぇ？\n\nうみのおサル？\n<CLEAR>\n？？\n\nお手とか　お回りする？\n<END>",
+   "en": "...\n\n...\n<CLEAR>\n??\n\n...\n<END>"
+  },
+  {
+   "jp": "いぬは　い〜よねぇ\n\nかわい〜し\n\nなんでも　言うコト聞くしぃ〜\n<CLEAR>\nおじちゃんとは　大ちが〜い□\n<END>",
+   "en": "...\n\nCute.\n\nTell me a story.\n<CLEAR>\nMister.\n<END>"
+  },
+  {
+   "jp": "いぬは　い〜よねぇ\n\nかわい〜し\n\nなんでも　言うコト聞くしぃ〜\n<CLEAR>\nそれに・・・\n<DPAUSE>\nおいし〜しぃ□\n\n\n<PAUSE>\nおじちゃんは　おいし〜い？\n<END>",
+   "en": "...\n\nCute.\n\nTell me a story.\n<CLEAR>\n...\n<DPAUSE>\n...\n\n\n<PAUSE>\nMister.\n<END>"
+  },
+  {
+   "jp": "ねこはいいよねぇ\n\nつめが長くてぇ\n\nきばがとがっててぇ\n<CLEAR>\nあたしにも　あ〜んなつめがあればなぁ\n\n\n<PAUSE>\nおじちゃんなんか　イチコロなのにぃ\n<END>",
+   "en": "...\n\n...\n\n...\n<CLEAR>\n...\n\n\n<PAUSE>\nMister.\n<END>"
+  },
+  {
+   "jp": "えぇ〜？　ねこぉ〜？\n\n\n<PAUSE>\nあんなの　\n<DPAUSE>\nおいしくないよぉ\n\nおじちゃん　しゅみわるぅ〜い\n<END>",
+   "en": "...\n\n\n<PAUSE>\n...\n<DPAUSE>\n...\n\nMister.\n<END>"
+  },
+  {
+   "jp": "ひゃあぁ　とかげぇ〜？\n\n\n<PAUSE>\nかぁ〜わい〜い\n<CLEAR>\nあの　どこ見てるかわかんない目が\n\nい〜よねぇ\n\n\n<PAUSE>\nなんども生えてくる　しっぽもステキィ□\n<CLEAR>\nおじちゃん　いかすぅ〜\n\n\n<PAUSE>\nおねがい聞いてくれたら\n\nついてっちゃおっかなぁ□\n<END>",
+   "en": "...\n\n\n<PAUSE>\n...\n<CLEAR>\n...\n\n...\n\n\n<PAUSE>\n...\n<CLEAR>\nMister.\n\n\n<PAUSE>\nPlease do my favor.\n\n...\n<END>"
+  },
+  {
+   "jp": "ひゃあぁ　とかげぇ〜？\n\n\n<PAUSE>\nあんまり　おいしそぉじゃないよ〜\n\nお肉がなくって\n<CLEAR>\n・・・おじちゃんも　あんまし肉ないねぇ\n\n\n<PAUSE>\n少し　ふとったほうが　いいよぉ\n\nうふふ・・・\n<END>",
+   "en": "...\n\n\n<PAUSE>\n...\n\n...\n<CLEAR>\nMister.\n\n\n<PAUSE>\n...\n\nHee hee...\n<END>"
+  },
+  {
+   "jp": "そぉそぉ\n\n<$80><$10>って　かわい〜よねぇ□\n\n\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\nえ？\n<CLEAR>\nそれってば　あたしのコトぉ〜？\n\nひっどぉ〜い\n\n\n<PAUSE>\nあたし　ペットじゃないもん！\n<CLEAR>\nおじちゃんが　あたしのペットなのぉ〜！！\n<END>",
+   "en": "...\n\n<$80><$10> is cute.\n\n\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n...\n<CLEAR>\n...\n\n...\n\n\n<PAUSE>\n...\n<CLEAR>\nMister.\n<END>"
+  },
+  {
+   "jp": "そぉそぉ\n\n<$80><$10>って　かわい〜よねぇ□\n\n\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\nえ？\n<CLEAR>\nそれってば　あたしのコトぉ〜？\n\nひっどぉ〜い\n\n\n<PAUSE>\nあたし　ペットじゃないもん！\n<CLEAR>\nおじちゃんが　あたしのペットなのぉ〜！！\n<END>",
+   "en": "...\n\n<$80><$10> is cute.\n\n\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n...\n<CLEAR>\n...\n\n...\n\n\n<PAUSE>\n...\n<CLEAR>\nMister.\n<END>"
+  },
+  {
+   "jp": "おじちゃんのＳＷＯＲＤは\n\nあくまを切るために　あるんでしょぉ\n<END>",
+   "en": "Mister.\n\nDemons are people too.\n<END>"
+  },
+  {
+   "jp": "はずしてよぉ□\n<END>",
+   "en": "...\n<END>"
+  },
+  {
+   "jp": "外す\n<END>",
+   "en": "Remove it\n<END>"
+  },
+  {
+   "jp": "外さない\n<END>",
+   "en": "Do not remove it\n<END>"
+  },
+  {
+   "jp": "わぁい□\n\nおじちゃん　好きよぉ\n<END>",
+   "en": "...\n\nI like you, mister.\n<END>"
+  },
+  {
+   "jp": "わぁい□\n\nおじちゃん　好きよぉ\n<END>",
+   "en": "...\n\nI like you, mister.\n<END>"
+  },
+  {
+   "jp": "あたしを切るのぉ？\n\n\n<PAUSE>\nサクッ\n<DPAUSE>\nて□\n\n\n<PAUSE>\nそうなのぉ？\n<CLEAR>\nずばぁって　\n<DPAUSE>\nどばぁって　\n<DPAUSE>\nめっしゃぁってぇ\n\n\n<PAUSE>\nそうなのぉ？\n<END>",
+   "en": "...\n\n\n<PAUSE>\n...\n<DPAUSE>\n...\n\n\n<PAUSE>\n...\n<CLEAR>\n...\n<DPAUSE>\n...\n<DPAUSE>\n...\n\n\n<PAUSE>\n...\n<END>"
+  },
+  {
+   "jp": "あたしを切るのぉ？\n\n\n<PAUSE>\nさくっ\n<DPAUSE>\nて□\n\n\n<PAUSE>\nそうなのぉ？\n<CLEAR>\nずばぁって　\n<DPAUSE>\nどばぁって　\n<DPAUSE>\nめっしゃぁってぇ\n\n\n<PAUSE>\nいやあぁぁぁぁ\n<END>",
+   "en": "...\n\n\n<PAUSE>\n...\n<DPAUSE>\n...\n\n\n<PAUSE>\n...\n<CLEAR>\n...\n<DPAUSE>\n...\n<DPAUSE>\n...\n\n\n<PAUSE>\n...\n<END>"
+  },
+  {
+   "jp": "ねぇねぇ　おじちゃん\n<END>",
+   "en": "Mister.\n<END>"
+  },
+  {
+   "jp": "おじちゃんは　よわいものいじめ　好き？\n<END>",
+   "en": "I like you, mister.\n<END>"
+  },
+  {
+   "jp": "好き\n<END>",
+   "en": "Like them\n<END>"
+  },
+  {
+   "jp": "嫌い\n<END>",
+   "en": "Hate them\n<END>"
+  },
+  {
+   "jp": "許せない\n<END>",
+   "en": "Never\n<END>"
+  },
+  {
+   "jp": "いつからそんな\n\nゆがんだ子に　なっちゃったのぉ？\n<END>",
+   "en": "...\n\n...\n<END>"
+  },
+  {
+   "jp": "こわぁい・・・\n\n<$80><$14>　あげるから\n\n\n<PAUSE>\nスカ〜トめくんないで　\n<DPAUSE>\nね□\n<END>",
+   "en": "Scary.\n\nHere is <$80><$14>.\n\n\n<PAUSE>\n...\n<DPAUSE>\n...\n<END>"
+  },
+  {
+   "jp": "わるいコトしない　あくまは\n\n殺さないでね\n\n\n<PAUSE>\n<$80><$14>　あげるから\n<CLEAR>\nやくそくよぉ\n<END>",
+   "en": "Demons are people too.\n\nDeath is scary.\n\n\n<PAUSE>\nHere is <$80><$14>.\n<CLEAR>\n...\n<END>"
+  },
+  {
+   "jp": "オトナはいっつも　口だけなのよぉ\n<CLEAR>\nそのカオの下に\n\nあくまをいじめるカオがあるの\n<DPAUSE>\n\n\nあたし　知ってんだからぁ\n<END>",
+   "en": "...\n<CLEAR>\n...\n\nDo not hurt demons.\n<DPAUSE>\n\n\n...\n<END>"
+  },
+  {
+   "jp": "ほんとぉ？\n\n\n<PAUSE>\nなかまに　なったげよぉかなぁ\n<CLEAR>\nでもね　\n<DPAUSE>\nでもね\n\n\n<DPAUSE>\nうそついてたら　しょぉちしないわよ□\n<END>",
+   "en": "Really?\n\n\n<PAUSE>\nI will join you.\n<CLEAR>\n...\n<DPAUSE>\n...\n\n\n<DPAUSE>\nLiar.\n<END>"
+  },
+  {
+   "jp": "オトナはいっつも　口だけなのよぉ\n<CLEAR>\nそのカオの下に\n\nあくまをいじめるカオがあるの\n<DPAUSE>\n\n\nあたし　知ってんだからぁ\n<END>",
+   "en": "...\n<CLEAR>\n...\n\nDo not hurt demons.\n<DPAUSE>\n\n\n...\n<END>"
+  },
+  {
+   "jp": "このへんにはさぁ\n\nおじちゃんのコト　よく思ってないあくまが\n\nけっこぉ　いるのよぉ\n<END>",
+   "en": "...\n\nMister.\n\n...\n<END>"
+  },
+  {
+   "jp": "あぶないよぉ\n<END>",
+   "en": "...\n<END>"
+  },
+  {
+   "jp": "助力を求める\n<END>",
+   "en": "Ask for help\n<END>"
+  },
+  {
+   "jp": "助言を求める\n<END>",
+   "en": "Ask for advice\n<END>"
+  },
+  {
+   "jp": "去る\n<END>",
+   "en": "Leave\n<END>"
+  },
+  {
+   "jp": "役に立つかなぁ\n\n\n<PAUSE>\nはい　<$80><$14>\n\n\n<PAUSE>\nがんばってね　おじちゃん\n<END>",
+   "en": "...\n\n\n<PAUSE>\nHere is <$80><$14>.\n\n\n<PAUSE>\nMister.\n<END>"
+  },
+  {
+   "jp": "あたしをつれて行くのが　い〜よぉ\n<END>",
+   "en": "...\n<END>"
+  },
+  {
+   "jp": "あんまり　あくまを殺さないでね\n\n\n<PAUSE>\n嫌われるよぉ\n<END>",
+   "en": "Do not hurt demons.\n\n\n<PAUSE>\n...\n<END>"
+  },
+  {
+   "jp": "まってぇ〜□\n\n<$80><$14>　あげるぅ\n\n\n<PAUSE>\nあたし　いま　ひつよぉないからぁ\n<END>",
+   "en": "...\n\nHere is <$80><$14>.\n\n\n<PAUSE>\n...\n<END>"
+  },
+  {
+   "jp": "ばいばぁい\n\nまたねぇ〜\n<END>",
+   "en": "Bye bye.\n\nSee you.\n<END>"
+  },
+  {
+   "jp": "あたしが　いっしょに行っても\n<END>",
+   "en": "...\n<END>"
+  },
+  {
+   "jp": "じゃまじゃなぁい？\n<END>",
+   "en": "...\n<END>"
+  },
+  {
+   "jp": "邪魔じゃない\n<END>",
+   "en": "No trouble\n<END>"
+  },
+  {
+   "jp": "邪魔\n<END>",
+   "en": "Trouble\n<END>"
+  },
+  {
+   "jp": "じゃあさ　じゃあさ\n\nなかまに入れて□\n<END>",
+   "en": "...\n\nI will join you.\n<END>"
+  },
+  {
+   "jp": "そぉかぁ・・・\n\n\n<PAUSE>\nあたしが　コドモだからぁ？\n<CLEAR>\nあたしだって　役に立つんだけどなぁ\n<END>",
+   "en": "...\n\n\n<PAUSE>\n...\n<CLEAR>\n...\n<END>"
+  },
+  {
+   "jp": "ショックゥ〜\n\nおじちゃんって　敵作るのうまいでしょぉ\n<CLEAR>\nこんどあったら\n\nおじちゃんなんて　イチコロで\n\n倒しちゃうんだからぁ\n<END>",
+   "en": "...\n\nMister.\n<CLEAR>\n...\n\nMister.\n\n...\n<END>"
+  },
+  {
+   "jp": "ねぇねぇ\n\nおじちゃん　お金持ちなんでしょぉ？\n\nなにか　ちょぉだい□\n<END>",
+   "en": "Hey.\n\nMister.\n\n...\n<END>"
+  },
+  {
+   "jp": "<$80><$13>　でい〜やぁ□\n<END>",
+   "en": "I want <$80><$13>.\n<END>"
+  },
+  {
+   "jp": "渡す\n<END>",
+   "en": "Hand it over\n<END>"
+  },
+  {
+   "jp": "渡さない\n<END>",
+   "en": "Do not hand it over\n<END>"
+  },
+  {
+   "jp": "怒る\n<END>",
+   "en": "Get angry\n<END>"
+  },
+  {
+   "jp": "わぁ〜い\n\nおじちゃん　ふとっぱらぁ\n<END>",
+   "en": "Yay!\n\nMister.\n<END>"
+  },
+  {
+   "jp": "もっと　\n<DPAUSE>\nもっとぉ□\n<END>",
+   "en": "...\n<DPAUSE>\n...\n<END>"
+  },
+  {
+   "jp": "ちぇ〜っ　けちぃ〜！！\n<END>",
+   "en": "...\n<END>"
+  },
+  {
+   "jp": "ちぇ〜っ　けちぃ〜！！\n\n\n<PAUSE>\nしょぉがないなぁ\n\nじぶんで　かせいじゃお□\n<END>",
+   "en": "...\n\n\n<PAUSE>\n...\n\n...\n<END>"
+  },
+  {
+   "jp": "・・・ごめんなさぁい\n\nもう　しませぇん□\n<END>",
+   "en": "Sorry.\n\n...\n<END>"
+  },
+  {
+   "jp": "なによぉ\n\nおじちゃんだって　ときどき\n\nなんかくれ　って言うじゃなぁ〜い！\n<CLEAR>\nまねした　だけなのにぃ\n\n\n<PAUSE>\nあったま　きちゃう！\n<END>",
+   "en": "...\n\nMister.\n\n...\n<CLEAR>\n...\n\n\n<PAUSE>\n...\n<END>"
+  },
+  {
+   "jp": "あはははは□\n<END>",
+   "en": "...\n<END>"
+  },
+  {
+   "jp": "あたしをつかまえて　ごらんなさぁ〜い□\n<END>",
+   "en": "...\n<END>"
+  },
+  {
+   "jp": "捕まえる\n<END>",
+   "en": "Catch her\n<END>"
+  },
+  {
+   "jp": "無視\n<END>",
+   "en": "Ignore\n<END>"
+  },
+  {
+   "jp": "あ〜　\n<DPAUSE>\nだめだめ　おじちゃん\n\n\n<PAUSE>\nふつうはここで\n<CLEAR>\nほ〜ら　つかまえたぞぉ　こいつぅ\n\n\n<PAUSE>\nとか\n<CLEAR>\nもぉ　はなさない\n<DPAUSE>\nぞ\n\n\n<PAUSE>\nとか言うのよぉ\n\n\n<PAUSE>\nわかってないなぁ　もぉ\n<END>",
+   "en": "...\n<DPAUSE>\nMister.\n\n\n<PAUSE>\n...\n<CLEAR>\n...\n\n\n<PAUSE>\n...\n<CLEAR>\n...\n<DPAUSE>\n...\n\n\n<PAUSE>\n...\n\n\n<PAUSE>\n...\n<END>"
+  },
+  {
+   "jp": "うふふ□\n\n\n<PAUSE>\nあははははは□\n<END>",
+   "en": "...\n\n\n<PAUSE>\n...\n<END>"
+  },
+  {
+   "jp": "うふふ□\n\n\n<PAUSE>\nあははははは□\n<END>",
+   "en": "...\n\n\n<PAUSE>\n...\n<END>"
+  },
+  {
+   "jp": "うふふ□\n\n\n<PAUSE>\nあははははは□\n<END>",
+   "en": "...\n\n\n<PAUSE>\n...\n<END>"
+  },
+  {
+   "jp": "おじちゃん　おさけ飲まない？\n<CLEAR>\nあたし　持ってんだけどぉ\n\n\n<PAUSE>\n飲みくらべしよぉよ\n<END>",
+   "en": "Mister.\n<CLEAR>\nYou have it.\n\n\n<PAUSE>\nLet us drink.\n<END>"
+  },
+  {
+   "jp": "先につぶれたほうが負けよ　\n<DPAUSE>\nい〜い？\n<END>",
+   "en": "...\n<DPAUSE>\n...\n<END>"
+  },
+  {
+   "jp": "ＯＫ\n<END>",
+   "en": "OK\n<END>"
+  },
+  {
+   "jp": "酒はちょっと・・・\n<END>",
+   "en": "No drinks...\n<END>"
+  },
+  {
+   "jp": "３\n<DPAUSE>\n２\n<DPAUSE>\n１\n<DPAUSE>\nはじめぇ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nｚｚｚ\n<DPAUSE>\n・・・\n<DPAUSE>\nｚｚ・・\n<END>",
+   "en": "3\n<DPAUSE>\n 2\n<DPAUSE>\n 1\n<DPAUSE>\n Go!\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\nzzz\n<DPAUSE>\n...\n<DPAUSE>\nzz..\n<END>\n"
+  },
+  {
+   "jp": "３\n<DPAUSE>\n２\n<DPAUSE>\n１\n<DPAUSE>\nはじめぇ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nありょ？\n\n\n<PAUSE>\nもう寝ちゃったのぉ？\n<CLEAR>\nよわよわぁ\n\n\n<PAUSE>\nじゃあね　じゃあね\n\n\n<DPAUSE>\nおじちゃん　ばつげ〜むぅ□\n<END>",
+   "en": "...\n<DPAUSE>\n...\n<DPAUSE>\n...\n<DPAUSE>\n...\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\n...\n\n\n<PAUSE>\n...\n<CLEAR>\n...\n\n\n<PAUSE>\n...\n\n\n<DPAUSE>\nMister.\n<END>"
+  },
+  {
+   "jp": "のりがわるいなぁ　おとしよりはぁ\n\n\n<PAUSE>\nつまんなぁい\n<END>",
+   "en": "...\n\n\n<PAUSE>\nBoring.\n<END>"
+  },
+  {
+   "jp": "あたしのおさけが\n\n飲めないってぇのぉ！？\n\n\n<PAUSE>\nうい□\n<END>",
+   "en": "...\n\nLet us drink.\n\n\n<PAUSE>\n...\n<END>"
+  },
+  {
+   "jp": "ねぇねぇ\n\nそれ　ぱそこんでしょぉ？\n<END>",
+   "en": "Hey.\n\nLet me into the computer.\n<END>"
+  },
+  {
+   "jp": "使い方　教えてぇ□\n<END>",
+   "en": "...\n<END>"
+  },
+  {
+   "jp": "教える\n<END>",
+   "en": "Teach her\n<END>"
+  },
+  {
+   "jp": "教えない\n<END>",
+   "en": "Do not teach her\n<END>"
+  },
+  {
+   "jp": "わぁ　もっと知りたぁい□\n\n\n<PAUSE>\nなかまになれば　この中に入れるんでしょぉ\n<CLEAR>\n入れてぇ□\n<END>",
+   "en": "...\n\n\n<PAUSE>\nI will join you.\n<CLEAR>\n...\n<END>"
+  },
+  {
+   "jp": "？\n\nよくわかんないよぉ\n<CLEAR>\nここを押すとぉ\n\n\n<PAUSE>\nあっ　グベブ♂←のピー…＃ご＄\n\n０〜￥めレ珍な\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・なさぁい\n<CLEAR>\nふぅ〜\n\n\n<PAUSE>\n壊したかと　思っちゃったぁ\n<END>",
+   "en": "?\n\n...\n<CLEAR>\n...\n\n\n<PAUSE>\n...\n\n...\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n...\n<CLEAR>\n...\n\n\n<PAUSE>\n...\n<END>"
+  },
+  {
+   "jp": "ちぇっ\n\n\n<PAUSE>\nでも　なかまになれば\n\n中に入れるんだよねぇ□\n<CLEAR>\nどぉしよっかなぁ\n<END>",
+   "en": "...\n\n\n<PAUSE>\nI will join you.\n\n...\n<CLEAR>\n...\n<END>"
+  },
+  {
+   "jp": "ずっる〜い！\n\n\n<PAUSE>\nオトナはそぉやって\n\nおもしろいもの　ひとりじめするんだもん\n<CLEAR>\nかしてよぉ！\n\n\n<PAUSE>\nちょっとでい〜からぁ！\n<END>",
+   "en": "...\n\n\n<PAUSE>\n...\n\n...\n<CLEAR>\n...\n\n\n<PAUSE>\n...\n<END>"
+  },
+  {
+   "jp": "そのおようふく　いいなぁ\n<CLEAR>\nねぇねぇ　ねぇってば\n<END>",
+   "en": "...\n<CLEAR>\nHey, listen.\n<END>"
+  },
+  {
+   "jp": "それ脱いで　あたしに見してぇ□\n<END>",
+   "en": "...\n<END>"
+  },
+  {
+   "jp": "ＡＲＭＯＲを外す\n<END>",
+   "en": "Remove ARMOR\n<END>"
+  },
+  {
+   "jp": "外さない\n<END>",
+   "en": "Do not remove it\n<END>"
+  },
+  {
+   "jp": "わぁ〜い\n<CLEAR>\nふぅ〜ん\n\nいいセンスしてるねぇ　おじちゃん\n<CLEAR>\nおれいに\n\nはい　<$80><$14>\n\n\n<PAUSE>\nばいばぁい\n<END>",
+   "en": "Yay!\n<CLEAR>\nHmm.\n\nMister.\n<CLEAR>\n...\n\nHere is <$80><$14>.\n\n\n<PAUSE>\nBye bye.\n<END>"
+  },
+  {
+   "jp": "わぁ〜い\n\nひっかかったぁ〜\n\n\n<PAUSE>\nばっかが　ぬぐぅ〜□\n<END>",
+   "en": "Yay!\n\n...\n\n\n<PAUSE>\n...\n<END>"
+  },
+  {
+   "jp": "ちぇっ\n\nおじちゃん　あたしがこわいんでしょぉ\n\nオトナのくせにぃ\n<CLEAR>\nよわむしぃ〜\n\nきらぁ〜い\n<END>",
+   "en": "...\n\nYou scare me, mister.\n\n...\n<CLEAR>\n...\n\n...\n<END>"
+  },
+  {
+   "jp": "ちぇっ\n\nひっかかんなかったかぁ\n\n\n<PAUSE>\nざ〜んねん□\n<END>",
+   "en": "...\n\n...\n\n\n<PAUSE>\n...\n<END>"
+  },
+  {
+   "jp": "ねぇねぇ\n\n２人だけでね　ナイショのお話があるのぉ\n<END>",
+   "en": "Hey.\n\nTell me a story.\n<END>"
+  },
+  {
+   "jp": "ちょっと　こっち来てぇ□\n<END>",
+   "en": "...\n<END>"
+  },
+  {
+   "jp": "近づく\n<END>",
+   "en": "Move closer\n<END>"
+  },
+  {
+   "jp": "その手は喰わない\n<END>",
+   "en": "I will not fall for it\n<END>"
+  },
+  {
+   "jp": "いまなら　お安くしとくわよぉ\n<END>",
+   "en": "...\n<END>"
+  },
+  {
+   "jp": "いまなら　お安くしとくわよぉ\n<END>",
+   "en": "...\n<END>"
+  },
+  {
+   "jp": "死んでほしいのぉ□\n<END>",
+   "en": "Death is scary.\n<END>"
+  },
+  {
+   "jp": "ちぇ〜っ\n\nのりがわるいなぁ　おとしよりはぁ\n\n\n<PAUSE>\nつまんなぁ〜い！\n<END>",
+   "en": "...\n\n...\n\n\n<PAUSE>\nBoring.\n<END>"
+  },
+  {
+   "jp": "なぁ〜んだ\n\n\n<PAUSE>\nせぇ〜っかく\n\nなかまになったげよぉと　思ったのにぃ\n<CLEAR>\nざんねんねぇ　おじちゃん\n\nばいばぁい\n<END>",
+   "en": "...\n\n\n<PAUSE>\n...\n\nI will join you.\n<CLEAR>\nMister.\n\nBye bye.\n<END>"
+  },
+  {
+   "jp": "ねぇねぇ\n\n死体ごっこ　しよぉよぉ□\n\n\n<PAUSE>\nおじちゃん　死体の役ぅ〜\n<END>",
+   "en": "Hey.\n\nDeath is scary.\n\n\n<PAUSE>\nMister.\n<END>"
+  },
+  {
+   "jp": "そこに寝てぇ〜□\n<END>",
+   "en": "...\n<END>"
+  },
+  {
+   "jp": "寝る\n<END>",
+   "en": "Lie down\n<END>"
+  },
+  {
+   "jp": "その手は喰わない\n<END>",
+   "en": "I will not fall for it\n<END>"
+  },
+  {
+   "jp": "・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\nおじちゃん\n\n死んだふり　じょぉずぅ〜□\n\nよくやるのぉ？　このあそびぃ\n<CLEAR>\n<$80><$14>　あげるね\n\n\n<PAUSE>\nまた　あそんでねぇ□\n<END>",
+   "en": ".\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\nMister.\n\nDeath is scary.\n\n...\n<CLEAR>\nHere is <$80><$14>.\n\n\n<PAUSE>\n...\n<END>"
+  },
+  {
+   "jp": "・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\nつまんなぁ〜い\n\n\n<PAUSE>\nおじちゃん　動かないんだもぉ〜ん！\n<CLEAR>\nかえるぅ\n<END>",
+   "en": ".\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\nBoring.\n\n\n<PAUSE>\nMister.\n<CLEAR>\nI am going home.\n<END>"
+  },
+  {
+   "jp": "・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\nおじちゃん\n\n死んだふり　じょぉずぅ〜□\n\n\n<PAUSE>\nいっつも　あくま殺してるからでしょぉ！？\n<CLEAR>\nあったま　きちゃう！\n<END>",
+   "en": ".\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\nMister.\n\nDeath is scary.\n\n\n<PAUSE>\nDo not hurt demons.\n<CLEAR>\n...\n<END>"
+  },
+  {
+   "jp": "うふふ・・・\n\nおじちゃん　こわがってるぅ\n\n\n<PAUSE>\nただの　おあそびなのにぃ\n<END>",
+   "en": "Hee hee...\n\nYou scare me, mister.\n\n\n<PAUSE>\n...\n<END>"
+  },
+  {
+   "jp": "じゃあ　い〜よぉ〜だ\n\n\n<PAUSE>\nおじちゃんなんか　ゼッコウよぉ！\n\nこんどあったら　死体にしてやるぅ！！\n<END>",
+   "en": "...\n\n\n<PAUSE>\nMister.\n\nDeath is scary.\n<END>"
+  },
+  {
+   "jp": "うふふ・・・\n\nおじちゃん　こわがってるぅ\n\n\n<PAUSE>\n死体ごっこはねぇ\n<CLEAR>\nこぉいうやりかたも　あるんだよぉ□\n<END>",
+   "en": "Hee hee...\n\nYou scare me, mister.\n\n\n<PAUSE>\nDeath is scary.\n<CLEAR>\n...\n<END>"
+  },
+  {
+   "jp": "ねぇねぇ\n\nつかれたぁ\n<END>",
+   "en": "Hey.\n\n...\n<END>"
+  },
+  {
+   "jp": "おぶってぇ〜□\n<END>",
+   "en": "...\n<END>"
+  },
+  {
+   "jp": "おぶる\n<END>",
+   "en": "...\n<END>"
+  },
+  {
+   "jp": "却下\n<END>",
+   "en": "Refuse\n<END>"
+  },
+  {
+   "jp": "わぁ〜い□\n\nらくちん　らくちん\n<CLEAR>\nおうちにかえるの\n\nめんどうになってきちゃったなぁ\n\n\n<PAUSE>\nおじちゃんに　ついてっちゃお〜かなぁ\n<END>",
+   "en": "Yay!\n\n...\n<CLEAR>\nI am going home.\n\n...\n\n\n<PAUSE>\nMister.\n<END>"
+  },
+  {
+   "jp": "おじちゃんのせなか　おっきいねぇ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n\n\n・・・\n<DPAUSE>\nｚｚｚ\n<DPAUSE>\n・・\n<DPAUSE>\nｚｚ\n<DPAUSE>\n・・\n<END>",
+   "en": "Your back is so big,\n\nMister... \n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n...\n<DPAUSE>\nzzz\n<DPAUSE>\n..\n<DPAUSE>\nzz\n<DPAUSE>\n..\n<END>\n"
+  },
+  {
+   "jp": "おじちゃんのせなか　おっきいねぇ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n\n\nぜぇ〜んぶ　血でまっ赤になったら\n\nきれいかなぁ？\n<END>",
+   "en": "Mister.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n\n\n...\n\n...\n<END>"
+  },
+  {
+   "jp": "おぶって　おぶってぇ\n\n\n<DPAUSE>\nおぶってくれなきゃ　いやあぁぁぁ！！\n\n\n<PAUSE>\nうぅ・・・\n<CLEAR>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\nごめんなさぁい\n<END>",
+   "en": "...\n\n\n<DPAUSE>\n...\n\n\n<PAUSE>\n...\n<CLEAR>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\nSorry.\n<END>"
+  },
+  {
+   "jp": "おぶって　おぶってぇ\n\n\n<DPAUSE>\nおぶってくれなきゃ　いやあぁぁぁ！！\n<END>",
+   "en": "...\n\n\n<DPAUSE>\n...\n<END>"
+  },
+  {
+   "jp": "ねぇねぇ　ねぇってば\n\nなんか　くれるんでしょぉ？\n\n\n<PAUSE>\nんとね　んとね\n<END>",
+   "en": "Hey, listen.\n\n...\n\n\n<PAUSE>\n...\n<END>"
+  },
+  {
+   "jp": "\n<DPAUSE>\n<$80><$13>　ほし〜い□\n<END>",
+   "en": "\n<DPAUSE>\nI want <$80><$13>.\n<END>"
+  },
+  {
+   "jp": "うぅ〜\n\n持ってないのぉ〜？\n<END>",
+   "en": "...\n\nYou have it.\n<END>"
+  },
+  {
+   "jp": "あたし　かえるぅ\n<END>",
+   "en": "I am going home.\n<END>"
+  },
+  {
+   "jp": "んとね　じゃあね\n<END>",
+   "en": "...\n<END>"
+  },
+  {
+   "jp": "じゃあね　じゃあね\n<END>",
+   "en": "...\n<END>"
+  },
+  {
+   "jp": "コドモだと思ってぇ\n\nばかにしてるでしょぉ！\n<END>",
+   "en": "...\n\n...\n<END>"
+  },
+  {
+   "jp": "なにか　ちょ〜だい□\n<END>",
+   "en": "...\n<END>"
+  },
+  {
+   "jp": "うぅ〜\n\nなぁんにも　持ってないのぉ〜？\n<END>",
+   "en": "...\n\nYou have it.\n<END>"
+  },
+  {
+   "jp": "もっと　もっとぉ〜□\n<END>",
+   "en": "...\n<END>"
+  },
+  {
+   "jp": "もぉ　いやぁ\n<END>",
+   "en": "...\n<END>"
+  },
+  {
+   "jp": "コドモだと思ってぇ\n\nばかにしてるでしょぉ！\n<END>",
+   "en": "...\n\n...\n<END>"
+  },
+  {
+   "jp": "うれし〜い□\n<CLEAR>\nあたしね　あたしね\n\n<$80><$12>のね\n\n<$80><$10>っていうの\n<CLEAR>\nおじちゃん　なかよくしてね□\n<END>",
+   "en": "I am happy.\n<CLEAR>\n...\n\nFrom <$80><$12>.\n\n<$80><$10>.\n<CLEAR>\nMister.\n<END>"
+  },
+  {
+   "jp": "あぁ〜\n\nぱそこんの中　たくさんいるよぉ\n\nあたし　入れなぁ〜い\n<CLEAR>\nまたねぇ　おじちゃ〜ん\n<END>",
+   "en": "...\n\nLet me into the computer.\n\n...\n<CLEAR>\nSee you, mister.\n<END>"
+  },
+  {
+   "jp": "うれし〜い□\n\nじゃあね　\n<DPAUSE>\nじゃあね\n\n\n<PAUSE>\n<$80><$14>　と　とっかえよ□\n<END>",
+   "en": "I am happy.\n\n...\n<DPAUSE>\n...\n\n\n<PAUSE>\nTrade it for <$80><$14>.\n<END>"
+  },
+  {
+   "jp": "うれし〜い□\n<CLEAR>\nありがとぉ　おじちゃん□\n\n\n<PAUSE>\nばいばぁい\n<END>",
+   "en": "I am happy.\n<CLEAR>\nMister.\n\n\n<PAUSE>\nBye bye.\n<END>"
+  },
+  {
+   "jp": "じゃあね　\n<DPAUSE>\nじゃあね\n\n\n<DPAUSE>\nんっとね\n<CLEAR>\nおじちゃんの　命ちょ〜だい□\n<END>",
+   "en": "...\n<DPAUSE>\n...\n\n\n<DPAUSE>\n...\n<CLEAR>\nMister.\n<END>"
+  },
+  {
+   "jp": "おじちゃん　けちくさぁ〜い\n\n\n<PAUSE>\nあたし　かえろっかなぁ〜\n<END>",
+   "en": "You are stingy, mister.\n\n\n<PAUSE>\nI am going home.\n<END>"
+  },
+  {
+   "jp": "むっかぁ〜っ！！\n<END>",
+   "en": "...\n<END>"
+  },
+  {
+   "jp": "むっかぁ〜っ！！\n<END>",
+   "en": "...\n<END>"
+  },
+  {
+   "jp": "むっかぁ〜っ！！\n\nおじちゃんなんか　ゼッコウよぉ！\n\n\n<PAUSE>\nこんどあったら　殺してやるぅ！！\n<END>",
+   "en": "...\n\nMister.\n\n\n<PAUSE>\nDeath is scary.\n<END>"
+  },
+  {
+   "jp": "渡す\n<END>",
+   "en": "Hand it over\n<END>"
+  },
+  {
+   "jp": "ことわる\n<END>",
+   "en": "...\n<END>"
+  },
+  {
+   "jp": "あぁ〜\n\nぱそこんの中　たくさんいるよぉ\n\nあたし　入れなぁ〜い\n<CLEAR>\nまたねぇ　おじちゃ〜ん\n<END>",
+   "en": "...\n\nLet me into the computer.\n\n...\n<CLEAR>\nSee you, mister.\n<END>"
+  },
+  {
+   "jp": "あたしね　あたしね\n\n<$80><$12>のね\n\n<$80><$10>っていうの\n<CLEAR>\nおじちゃん　なかよくしてね□\n<END>",
+   "en": "...\n\nFrom <$80><$12>.\n\n<$80><$10>.\n<CLEAR>\nMister.\n<END>"
+  },
+  {
+   "jp": "う〜ん・・・\n\nやめとこっかなぁ〜　なかまになるの\n<CLEAR>\nにんげんとは\n\nなかよくしちゃ　いけないって\n\nおかあさんに　言われてるしなぁ\n<CLEAR>\nあっ　そぉだ\n\n\n<PAUSE>\nかわりに　<$80><$14>　あげるね\n\nあたし　いま　ひつようないからぁ\n<END>",
+   "en": "...\n\nI will join you.\n<CLEAR>\n...\n\n...\n\n...\n<CLEAR>\n...\n\n\n<PAUSE>\nHere is <$80><$14>.\n\n...\n<END>"
+  },
+  {
+   "jp": "やめとこっかなぁ〜\n\nなかまになるの・・・\n<CLEAR>\nにんげんとは\n\nなかよくしちゃ　いけないって\n\nおかあさんに　言われてるしなぁ\n<CLEAR>\nうん　\n<DPAUSE>\nきめたぁ□\n\n\n<PAUSE>\nあたし　かえるぅ〜\n<END>",
+   "en": "...\n\nI will join you.\n<CLEAR>\n...\n\n...\n\n...\n<CLEAR>\n...\n<DPAUSE>\n...\n\n\n<PAUSE>\nI am going home.\n<END>"
+  },
+  {
+   "jp": "うふふ\n\nこんばんわ〜□\n\n\n<PAUSE>\nいいお月さまだねぇ\n<END>",
+   "en": "...\n\nGood evening.\n\n\n<PAUSE>\nThe moon looks tasty.\n<END>"
+  },
+  {
+   "jp": "あたしに　ご用ぅ？\n<END>",
+   "en": "Need something?\n<END>"
+  },
+  {
+   "jp": "仲魔になれ\n<END>",
+   "en": "Join me\n<END>"
+  },
+  {
+   "jp": "なんかくれ\n<END>",
+   "en": "Give me something\n<END>"
+  },
+  {
+   "jp": "立ち去れ\n<END>",
+   "en": "Leave\n<END>"
+  },
+  {
+   "jp": "おセンチな　夜だもんねぇ\n\nおじちゃん　さみしがり屋さんだからぁ\n<CLEAR>\nいいよぉ\n<CLEAR>\nでもね　でもね\n\n\n<PAUSE>\n<$80><$10>のおねがい\n\n聞いてくれたら・・・ね□\n<END>",
+   "en": "...\n\nMister.\n<CLEAR>\n...\n<CLEAR>\n...\n\n\n<PAUSE>\nDo my favor, <$80><$10> asks.\n\nTell me a story.\n<END>"
+  },
+  {
+   "jp": "知らないおじちゃんに　ついてっちゃ\n\nだめなんだよぉ\n<CLEAR>\nうふふ・・・\n<DPAUSE>\nまたねぇ　おじちゃん□\n<END>",
+   "en": "I must not follow strangers.\n\nThat is bad.\n<CLEAR>\nHee hee...\n<DPAUSE>\nSee you, mister.\n<END>"
+  },
+  {
+   "jp": "えぇ〜？\n\nじゃあね　\n<DPAUSE>\nんっとね　\n<DPAUSE>\nんっとね\n\n\n<DPAUSE>\n<$80><$14>　あげよぉ\n<CLEAR>\n買い食いしちゃ　だめよぉ\n<END>",
+   "en": "...\n\n...\n<DPAUSE>\n...\n<DPAUSE>\n...\n\n\n<DPAUSE>\nHere is <$80><$14>.\n<CLEAR>\n...\n<END>"
+  },
+  {
+   "jp": "えぇ〜？\n\nじゃあね　\n<DPAUSE>\nんっとね　\n<DPAUSE>\nんっとね\n<CLEAR>\n\n<DPAUSE>\nはい　<NNAME>ほうぎょく<$80><$20>□\n\n<$80><$20>使ったげるね□\n<END>",
+   "en": "...\n\n...\n<DPAUSE>\n...\n<DPAUSE>\n...\n<CLEAR>\n\n<DPAUSE>\nI will use <NNAME> bead<$80><$20>.\n\n<$80><$20>I will use it.\n<END>"
+  },
+  {
+   "jp": "おんなのこを　そんなふうにあつかってると\n\nいつか　刺されちゃうわよぉ□\n<END>",
+   "en": "...\n\n...\n<END>"
+  },
+  {
+   "jp": "むっかぁ〜！\n\nおじちゃんなんか　\n<PAUSE>\n死んじゃえ！！\n<END>",
+   "en": "...\n\nMister.\n<PAUSE>\nDeath is scary.\n<END>"
+  },
+  {
+   "jp": "出会ったのが　あたしでよかったね\n\nおじちゃん\n<CLEAR>\nまんげつの時は　あぶないんだよぉ\n\n\n<PAUSE>\nみんな　こ〜ふんしてるからぁ\n<END>",
+   "en": "...\n\nMister.\n<CLEAR>\n...\n\n\n<PAUSE>\n...\n<END>"
+  },
+  {
+   "jp": "おじちゃんは　こ〜ふんしてないのぉ？\n<END>",
+   "en": "Mister.\n<END>"
+  },
+  {
+   "jp": "してる\n<END>",
+   "en": "I am\n<END>"
+  },
+  {
+   "jp": "してない\n<END>",
+   "en": "I am not\n<END>"
+  },
+  {
+   "jp": "ふぅ〜ん\n\nそういうとしごろなのねぇ　おじちゃん\n<CLEAR>\n若いからって\n\nあんまり　むりしちゃ　だめよぉ\n<CLEAR>\nはい　\n<DPAUSE>\n<NNAME>ほうぎょくぅ<$80><$20>\n\n\n<PAUSE>\n使ったげるねぇ\n<END>",
+   "en": "Hmm.\n\nMister.\n<CLEAR>\n...\n\n...\n<CLEAR>\n...\n<DPAUSE>\nI will use <NNAME> bead<$80><$20>.\n\n\n<PAUSE>\n...\n<END>"
+  },
+  {
+   "jp": "いやあぁぁぁ！\n\n\n<PAUSE>\nけだものぉ〜！！\n<END>",
+   "en": "...\n\n\n<PAUSE>\n...\n<END>"
+  },
+  {
+   "jp": "いやあぁぁぁ！\n\n\n<PAUSE>\nけだものぉ〜！！\n<END>",
+   "en": "...\n\n\n<PAUSE>\n...\n<END>"
+  },
+  {
+   "jp": "よかったぁ〜□\n\nやっと　まともなひとと　お話できたよぉ\n<CLEAR>\nあたしね　あたしね\n\n\n<PAUSE>\nまいごになっちゃったのぉ\n\n\n<PAUSE>\nなかまにしてぇ〜□\n<END>",
+   "en": "...\n\nTell me a story.\n<CLEAR>\n...\n\n\n<PAUSE>\n...\n\n\n<PAUSE>\nI will join you.\n<END>"
+  },
+  {
+   "jp": "うそつきぃ〜！\n\n\n<PAUSE>\nおじちゃん　目が　ぎらぎらしてるぅ〜！！\n<CLEAR>\nこわぁ〜い\n<END>",
+   "en": "Liar.\n\n\n<PAUSE>\nMister.\n<CLEAR>\nScary.\n<END>"
+  },
+  {
+   "jp": "うそつきぃ〜！\n\n\n<PAUSE>\nおじちゃん　目が　ぎらぎらしてるぅ〜！！\n<CLEAR>\nこわぁ〜い\n<END>",
+   "en": "Liar.\n\n\n<PAUSE>\nMister.\n<CLEAR>\nScary.\n<END>"
+  },
+  {
+   "jp": "おいしそぉな　お月さまねぇ\n\nうふふふ\n<CLEAR>\nあ〜\n\n\n<PAUSE>\nよく見たら　おじちゃんも　おいしそぉ□\n<END>",
+   "en": "The moon looks tasty.\n\n...\n<CLEAR>\n...\n\n\n<PAUSE>\nMister.\n<END>"
+  },
+  {
+   "jp": "たべちゃおっかなぁ〜□\n<END>",
+   "en": "...\n<END>"
+  },
+  {
+   "jp": "めしあがれ\n<END>",
+   "en": "Go ahead\n<END>"
+  },
+  {
+   "jp": "やめてくれ\n<END>",
+   "en": "Please stop\n<END>"
+  },
+  {
+   "jp": "まずいぞ\n<END>",
+   "en": "I taste bad\n<END>"
+  },
+  {
+   "jp": "おじちゃん　おいくら？\n\n<$80><$14>で　い〜い？\n\n\n<PAUSE>\nはい　\n<DPAUSE>\nわたしとくね\n<CLEAR>\nいった\n<DPAUSE>\nだっき\n<DPAUSE>\nまぁ〜す□\n<END>",
+   "en": "Mister.\n\nIs <$80><$14> okay?\n\n\n<PAUSE>\n...\n<DPAUSE>\n...\n<CLEAR>\n...\n<DPAUSE>\n...\n<DPAUSE>\n...\n<END>"
+  },
+  {
+   "jp": "わぁ〜い□\n\n\n<PAUSE>\nいった\n<DPAUSE>\nだっき\n<DPAUSE>\nまぁ〜す□\n<END>",
+   "en": "Yay!\n\n\n<PAUSE>\n...\n<DPAUSE>\n...\n<DPAUSE>\n...\n<END>"
+  },
+  {
+   "jp": "ちぇ〜っ\n\n\n<PAUSE>\nおじちゃんの　\n<DPAUSE>\nけちぃ〜！\n<END>",
+   "en": "...\n\n\n<PAUSE>\nMister.\n<DPAUSE>\n...\n<END>"
+  },
+  {
+   "jp": "ちぇ〜っ\n\n\n<PAUSE>\nおじちゃんの　\n<DPAUSE>\nけちぃ〜！\n<CLEAR>\nおじちゃん　死刑ぇ〜！！\n<END>",
+   "en": "...\n\n\n<PAUSE>\nMister.\n<DPAUSE>\n...\n<CLEAR>\nYou are dead, mister!\n<END>"
+  },
+  {
+   "jp": "そぉなのぉ〜？\n\n\n<PAUSE>\nじぶんで言ってるから　まちがいないかぁ\n<CLEAR>\nちぇ〜っ\n\nつまんなぁ〜い\n\n\n<PAUSE>\nかえるぅ〜\n<END>",
+   "en": "...\n\n\n<PAUSE>\n...\n<CLEAR>\n...\n\nBoring.\n\n\n<PAUSE>\nI am going home.\n<END>"
+  },
+  {
+   "jp": "うそぉ〜！？\n\n\n<PAUSE>\nあとでこっそり　\n<DPAUSE>\nたべる気でしょぉ〜！！\n<CLEAR>\nずるぅ〜い！！\n<END>",
+   "en": "Liar.\n\n\n<PAUSE>\n...\n<DPAUSE>\n...\n<CLEAR>\n...\n<END>"
+  },
+  {
+   "jp": "うそぉ〜！？\n\n\n<PAUSE>\nあとでこっそり　\n<DPAUSE>\nたべる気でしょぉ〜！！\n<CLEAR>\nずるぅ〜い！！\n<END>",
+   "en": "Liar.\n\n\n<PAUSE>\n...\n<DPAUSE>\n...\n<CLEAR>\n...\n<END>"
+  },
+  {
+   "jp": "やめとこっかなぁ〜\n\nなかまになるの・・・\n<CLEAR>\nおじちゃん\n\nこわいあくま　つれてるし・・・\n\n\n<PAUSE>\nあたし　いじめられるの　いやだもん\n<CLEAR>\nあっ　そぉだ\n\n\n<PAUSE>\nかわりに　<$80><$14>　あげるね\n\nあたし　いま　ひつようないからぁ\n<END>",
+   "en": "...\n\nI will join you.\n<CLEAR>\nMister.\n\nDemons are people too.\n\n\n<PAUSE>\n...\n<CLEAR>\n...\n\n\n<PAUSE>\nHere is <$80><$14>.\n\n...\n<END>"
+  },
+  {
+   "jp": "やめとこっかなぁ〜\n\nなかまになるの・・・\n<CLEAR>\nおじちゃん\n\nこわいあくま　つれてるし・・・\n\n\n<PAUSE>\nあたし　いじめられるの　いやだもん\n<CLEAR>\nうん　\n<DPAUSE>\nきめたぁ□\n\n\n<PAUSE>\nあたし　かえるぅ〜\n<END>",
+   "en": "...\n\nI will join you.\n<CLEAR>\nMister.\n\nDemons are people too.\n\n\n<PAUSE>\n...\n<CLEAR>\n...\n<DPAUSE>\n...\n\n\n<PAUSE>\nI am going home.\n<END>"
+  },
+  {
+   "jp": "やめとこっかなぁ〜\n\nなかまになるの・・・\n\n\n<PAUSE>\nおじちゃん　たよりなさそ〜だもん\n<CLEAR>\nもっともっと　つよいおじちゃんなら\n\nついてっても　い〜んだけどなぁ\n<CLEAR>\nあっ　そぉだ\n\n\n<PAUSE>\n<$80><$14>　あげるね\n\nあたし　いま　ひつようないからぁ\n<END>",
+   "en": "...\n\nI will join you.\n\n\n<PAUSE>\nMister.\n<CLEAR>\nMister.\n\n...\n<CLEAR>\n...\n\n\n<PAUSE>\nHere is <$80><$14>.\n\n...\n<END>"
+  },
+  {
+   "jp": "やめとこっかなぁ〜\n\nなかまになるの・・・\n\n\n<PAUSE>\nおじちゃん　たよりなさそ〜だもん\n<CLEAR>\nもっともっと　つよいおじちゃんなら\n\nついてっても　い〜んだけどなぁ\n<CLEAR>\nうん　\n<DPAUSE>\nきめたぁ□\n\n\n<PAUSE>\nあたし　かえるぅ〜\n<END>",
+   "en": "...\n\nI will join you.\n\n\n<PAUSE>\nMister.\n<CLEAR>\nMister.\n\n...\n<CLEAR>\n...\n<DPAUSE>\n...\n\n\n<PAUSE>\nI am going home.\n<END>"
+  },
+  {
+   "jp": "おいしそぉ〜な月だねぇ　うふふふ\n<END>",
+   "en": "The moon looks tasty.\n<END>"
+  },
+  {
+   "jp": "やっ\n<DPAUSE>\nほ〜□\n<END>",
+   "en": "Ya\n<DPAUSE>\nhoo!\n<END>"
+  },
+  {
+   "jp": "うぅ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\nうぇ〜ん\n\n\n<PAUSE>\nこわいよぉ〜\n<CLEAR>\nおかあさぁ〜ん・・・\n<END>",
+   "en": "...\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n...\n\n\n<PAUSE>\nScary.\n<CLEAR>\n...\n<END>"
+  }
+ ]
+}

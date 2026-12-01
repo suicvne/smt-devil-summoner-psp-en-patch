@@ -1,0 +1,195 @@
+{
+  "source_sha256": "740350f0dc9969662475633f6fceee148d98214256b762aaa7f8efd612f3ca60",
+  "notes": "Fixed-count config labels and values. Battle + Message intentionally share the native message substring. Native triangle retained.",
+  "entries": [
+    {
+      "source_offset": "0xefb80",
+      "cells": 8,
+      "en": "Start Button",
+      "max_pixels": 128,
+      "source_hex": "1d001e000b001c001e00fa008500a300"
+    },
+    {
+      "source_offset": "0xefb90",
+      "cells": 4,
+      "en": "L Button",
+      "max_pixels": 64,
+      "source_hex": "1600fa008500a300"
+    },
+    {
+      "source_offset": "0xefb98",
+      "cells": 4,
+      "en": "R Button",
+      "max_pixels": 64,
+      "source_hex": "1c00fa008500a300"
+    },
+    {
+      "source_offset": "0xefba0",
+      "cells": 4,
+      "en": "<TRIANGLE>Button",
+      "max_pixels": 64,
+      "source_hex": "7106fa008500a300"
+    },
+    {
+      "source_offset": "0xefba8",
+      "cells": 8,
+      "en": "Automap",
+      "max_pixels": 128,
+      "source_hex": "7a00ad0089009400a900fc00a300e900"
+    },
+    {
+      "source_offset": "0xefbb8",
+      "cells": 3,
+      "en": "Battle",
+      "max_pixels": 48,
+      "source_hex": "8b018c015f01"
+    },
+    {
+      "source_offset": "0xefbbe",
+      "cells": 5,
+      "en": " Message",
+      "max_pixels": 80,
+      "source_hex": "9700a9008300ad00ed00"
+    },
+    {
+      "source_offset": "0xefbc8",
+      "cells": 5,
+      "en": "Screen",
+      "max_pixels": 80,
+      "source_hex": "20041a0480007700ee00"
+    },
+    {
+      "source_offset": "0xefbd4",
+      "cells": 4,
+      "en": "Frame",
+      "max_pixels": 64,
+      "source_hex": "91009f00ad009600"
+    },
+    {
+      "source_offset": "0xefbdc",
+      "cells": 8,
+      "en": "Magic",
+      "max_pixels": 112,
+      "source_hex": "17000b00110013000d00000000000000"
+    },
+    {
+      "source_offset": "0xefbec",
+      "cells": 8,
+      "en": "Status",
+      "max_pixels": 112,
+      "source_hex": "1d001e000b001e001f001d0000000000"
+    },
+    {
+      "source_offset": "0xefbfc",
+      "cells": 8,
+      "en": "Automap",
+      "max_pixels": 112,
+      "source_hex": "0b001f001e001900000017000b001a00"
+    },
+    {
+      "source_offset": "0xefc0c",
+      "cells": 8,
+      "en": "Use Item",
+      "max_pixels": 112,
+      "source_hex": "13001e000f00170000001f001d000f00"
+    },
+    {
+      "source_offset": "0xefc1c",
+      "cells": 8,
+      "en": "Analyze",
+      "max_pixels": 112,
+      "source_hex": "0b0018000b001600230024000f000000"
+    },
+    {
+      "source_offset": "0xefc2c",
+      "cells": 8,
+      "en": "Recovery",
+      "max_pixels": 112,
+      "source_hex": "1c000f000d00190020000f001c002300"
+    },
+    {
+      "source_offset": "0xefc3c",
+      "cells": 4,
+      "en": "N. up",
+      "max_pixels": 60,
+      "source_hex": "d503cd00d4020000"
+    },
+    {
+      "source_offset": "0xefc44",
+      "cells": 4,
+      "en": "Face up",
+      "max_pixels": 60,
+      "source_hex": "af031a04cd00d402"
+    },
+    {
+      "source_offset": "0xefc4c",
+      "cells": 2,
+      "en": "Fast",
+      "max_pixels": 44,
+      "source_hex": "be014000"
+    },
+    {
+      "source_offset": "0xefc50",
+      "cells": 2,
+      "en": "Norm",
+      "max_pixels": 44,
+      "source_hex": "dc03ba01"
+    },
+    {
+      "source_offset": "0xefc54",
+      "cells": 2,
+      "en": "Slow",
+      "max_pixels": 44,
+      "source_hex": "86034000"
+    },
+    {
+      "source_offset": "0xefc58",
+      "cells": 6,
+      "en": "Normal",
+      "max_pixels": 100,
+      "source_hex": "180019001c0017000b001600"
+    },
+    {
+      "source_offset": "0xefc64",
+      "cells": 6,
+      "en": "Wide 1",
+      "max_pixels": 100,
+      "source_hex": "210013000e000f0000000200"
+    },
+    {
+      "source_offset": "0xefc70",
+      "cells": 6,
+      "en": "Wide 2",
+      "max_pixels": 100,
+      "source_hex": "210013000e000f0000000300"
+    },
+    {
+      "source_offset": "0xefc7c",
+      "cells": 6,
+      "en": "Type 1",
+      "max_pixels": 100,
+      "source_hex": "1e0023001a000f0000000200"
+    },
+    {
+      "source_offset": "0xefc88",
+      "cells": 6,
+      "en": "Type 2",
+      "max_pixels": 100,
+      "source_hex": "1e0023001a000f0000000300"
+    },
+    {
+      "source_offset": "0xefc94",
+      "cells": 6,
+      "en": "Type 3",
+      "max_pixels": 100,
+      "source_hex": "1e0023001a000f0000000400"
+    },
+    {
+      "source_offset": "0xefccc",
+      "cells": 13,
+      "en": "Open save deletion menu",
+      "max_pixels": 256,
+      "source_hex": "8300ad00f800f400ad008500c002fa0197008b00ab00ad005b00"
+    }
+  ]
+}

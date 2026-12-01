@@ -1,0 +1,365 @@
+{
+ "schema": "translation-manifest/1",
+ "_comment": [
+  "Registry of every translation catalog. The build validates against",
+  "this before writing: a missing catalog, an unregistered one, or a",
+  "changed record count fails the build. Regenerate with",
+  "python tools/lib/translation_manifest.py --write"
+ ],
+ "source_assets": {
+  "iso": "48e53b79dffc0ae4ed10a94328f6447278c1669d7acaa130f7b287fae86b6c9c",
+  "eboot": "740350f0dc9969662475633f6fceee148d98214256b762aaa7f8efd612f3ca60",
+  "eve_files": "d524fa3cd1ecb575d346b143f10ed5618a5b79842076840fdaa2fe16244000b7"
+ },
+ "catalogs": [
+  {
+   "path": "eboot/config.json",
+   "target": "eboot",
+   "source_asset": "eboot",
+   "schema": "config/1",
+   "records": "entries",
+   "count": 27,
+   "translated": 27
+  },
+  {
+   "path": "eboot/fixed_messages.json",
+   "target": "eboot",
+   "source_asset": "eboot",
+   "schema": "eboot-fixed-messages/1",
+   "records": "entries",
+   "count": 113,
+   "translated": 113
+  },
+  {
+   "path": "eboot/menu_ui.json",
+   "target": "eboot",
+   "source_asset": "eboot",
+   "schema": "menu-ui/1",
+   "records": "entries",
+   "count": 157,
+   "translated": 157
+  },
+  {
+   "path": "eve/loc_0000.json",
+   "target": "eve",
+   "source_asset": "eve_files",
+   "schema": "eve-dialogue/1",
+   "records": "entries",
+   "count": 472,
+   "translated": 472
+  },
+  {
+   "path": "eve/loc_0001.json",
+   "target": "eve",
+   "source_asset": "eve_files",
+   "schema": "eve-dialogue/1",
+   "records": "entries",
+   "count": 816,
+   "translated": 816
+  },
+  {
+   "path": "eve/loc_0002.json",
+   "target": "eve",
+   "source_asset": "eve_files",
+   "schema": "eve-dialogue/1",
+   "records": "entries",
+   "count": 329,
+   "translated": 329
+  },
+  {
+   "path": "eve/loc_0003.json",
+   "target": "eve",
+   "source_asset": "eve_files",
+   "schema": "eve-dialogue/1",
+   "records": "entries",
+   "count": 240,
+   "translated": 240
+  },
+  {
+   "path": "eve/loc_0004.json",
+   "target": "eve",
+   "source_asset": "eve_files",
+   "schema": "eve-dialogue/1",
+   "records": "entries",
+   "count": 90,
+   "translated": 90
+  },
+  {
+   "path": "eve/loc_0005.json",
+   "target": "eve",
+   "source_asset": "eve_files",
+   "schema": "eve-dialogue/1",
+   "records": "entries",
+   "count": 581,
+   "translated": 581
+  },
+  {
+   "path": "eve/loc_0006.json",
+   "target": "eve",
+   "source_asset": "eve_files",
+   "schema": "eve-dialogue/1",
+   "records": "entries",
+   "count": 543,
+   "translated": 543
+  },
+  {
+   "path": "eve/loc_0007.json",
+   "target": "eve",
+   "source_asset": "eve_files",
+   "schema": "eve-dialogue/1",
+   "records": "entries",
+   "count": 552,
+   "translated": 552
+  },
+  {
+   "path": "eve/loc_0008.json",
+   "target": "eve",
+   "source_asset": "eve_files",
+   "schema": "eve-dialogue/1",
+   "records": "entries",
+   "count": 524,
+   "translated": 524
+  },
+  {
+   "path": "eve/loc_0009.json",
+   "target": "eve",
+   "source_asset": "eve_files",
+   "schema": "eve-dialogue/1",
+   "records": "entries",
+   "count": 579,
+   "translated": 579
+  },
+  {
+   "path": "eve/loc_0010.json",
+   "target": "eve",
+   "source_asset": "eve_files",
+   "schema": "eve-dialogue/1",
+   "records": "entries",
+   "count": 600,
+   "translated": 600
+  },
+  {
+   "path": "eve/loc_0011.json",
+   "target": "eve",
+   "source_asset": "eve_files",
+   "schema": "eve-dialogue/1",
+   "records": "entries",
+   "count": 554,
+   "translated": 554
+  },
+  {
+   "path": "eve/loc_0012.json",
+   "target": "eve",
+   "source_asset": "eve_files",
+   "schema": "eve-dialogue/1",
+   "records": "entries",
+   "count": 559,
+   "translated": 559
+  },
+  {
+   "path": "eve/loc_0013.json",
+   "target": "eve",
+   "source_asset": "eve_files",
+   "schema": "eve-dialogue/1",
+   "records": "entries",
+   "count": 540,
+   "translated": 540
+  },
+  {
+   "path": "eve/loc_0014.json",
+   "target": "eve",
+   "source_asset": "eve_files",
+   "schema": "eve-dialogue/1",
+   "records": "entries",
+   "count": 595,
+   "translated": 595
+  },
+  {
+   "path": "eve/loc_0015.json",
+   "target": "eve",
+   "source_asset": "eve_files",
+   "schema": "eve-dialogue/1",
+   "records": "entries",
+   "count": 569,
+   "translated": 569
+  },
+  {
+   "path": "eve/loc_0016.json",
+   "target": "eve",
+   "source_asset": "eve_files",
+   "schema": "eve-dialogue/1",
+   "records": "entries",
+   "count": 543,
+   "translated": 543
+  },
+  {
+   "path": "eve/loc_0017.json",
+   "target": "eve",
+   "source_asset": "eve_files",
+   "schema": "eve-dialogue/1",
+   "records": "entries",
+   "count": 553,
+   "translated": 553
+  },
+  {
+   "path": "eve/loc_0018.json",
+   "target": "eve",
+   "source_asset": "eve_files",
+   "schema": "eve-dialogue/1",
+   "records": "entries",
+   "count": 565,
+   "translated": 565
+  },
+  {
+   "path": "eve/loc_0019.json",
+   "target": "eve",
+   "source_asset": "eve_files",
+   "schema": "eve-dialogue/1",
+   "records": "entries",
+   "count": 384,
+   "translated": 384
+  },
+  {
+   "path": "eve/loc_0020.json",
+   "target": "eve",
+   "source_asset": "eve_files",
+   "schema": "eve-dialogue/1",
+   "records": "entries",
+   "count": 16,
+   "translated": 16
+  },
+  {
+   "path": "regdata/demon_names.json",
+   "target": "regdata",
+   "source_asset": "regdata",
+   "schema": "demon-names/1",
+   "records": "names",
+   "count": 319
+  },
+  {
+   "path": "regdata/item_help.json",
+   "target": "regdata",
+   "source_asset": "regdata",
+   "schema": "item-help/1",
+   "records": "entries",
+   "count": 458,
+   "translated": 458
+  },
+  {
+   "path": "regdata/menu_help.json",
+   "target": "regdata",
+   "source_asset": "regdata",
+   "schema": "menu-help/1",
+   "records": "entries",
+   "count": 68,
+   "translated": 68
+  },
+  {
+   "path": "regdata/names_compact.json",
+   "target": "regdata",
+   "source_asset": "regdata",
+   "schema": "regdata-compact-names/1",
+   "records": "entries",
+   "count": 304,
+   "translated": 304
+  },
+  {
+   "path": "regdata/service_help.json",
+   "target": "regdata",
+   "source_asset": "regdata",
+   "schema": "service-help/1",
+   "records": "entries",
+   "count": 149,
+   "translated": 149
+  },
+  {
+   "path": "regdata/shop_item_names.json",
+   "target": "regdata",
+   "source_asset": "regdata",
+   "schema": "shop-item-names/1",
+   "records": "entries",
+   "count": 264,
+   "translated": 264
+  },
+  {
+   "path": "ui/battle_results.json",
+   "target": "ui",
+   "source_asset": "eboot",
+   "schema": "battle-results/1",
+   "records": "entries",
+   "count": 3,
+   "translated": 3
+  },
+  {
+   "path": "ui/compendium_status.json",
+   "target": "ui",
+   "source_asset": "eboot",
+   "schema": "compendium-status/1",
+   "records": "list_labels",
+   "count": 7,
+   "translated": 7
+  },
+  {
+   "path": "ui/demon_analysis.json",
+   "target": "ui",
+   "source_asset": "eboot",
+   "schema": "demon-analysis/1",
+   "records": "spells",
+   "count": 208,
+   "translated": 208
+  },
+  {
+   "path": "ui/enemy_comp.json",
+   "target": "ui",
+   "source_asset": "eboot",
+   "schema": "enemy-comp/1",
+   "records": "entries",
+   "count": 108,
+   "translated": 88
+  },
+  {
+   "path": "ui/location_names.json",
+   "target": "ui",
+   "source_asset": "eboot",
+   "schema": "location-names/1",
+   "records": "entries",
+   "count": 24,
+   "translated": 24
+  },
+  {
+   "path": "ui/map_confirmation.json",
+   "target": "ui",
+   "source_asset": "eboot",
+   "schema": "map-confirmation/1",
+   "records": "entries",
+   "count": 3,
+   "translated": 3
+  },
+  {
+   "path": "ui/native_grid.json",
+   "target": "ui",
+   "source_asset": "eboot",
+   "schema": "native-grid/1",
+   "records": "entries",
+   "count": 3,
+   "translated": 3
+  },
+  {
+   "path": "ui/native_name_glyphs.json",
+   "target": "ui",
+   "source_asset": "eboot",
+   "schema": "native-name-glyphs/1",
+   "records": "glyphs",
+   "count": 102
+  },
+  {
+   "path": "ui/overworld_names.json",
+   "target": "ui",
+   "source_asset": "eboot",
+   "schema": "overworld-names/1",
+   "records": "entries",
+   "count": 6,
+   "translated": 6
+  }
+ ]
+}

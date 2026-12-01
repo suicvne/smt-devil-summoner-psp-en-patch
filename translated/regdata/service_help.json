@@ -1,0 +1,1757 @@
+{
+  "format": "rr-service-help-v1",
+  "eboot_sha256": "740350f0dc9969662475633f6fceee148d98214256b762aaa7f8efd612f3ca60",
+  "font_source": "Original ISO packchr/unit_pack.bin section 0; custom service atlas; not regdata section 29",
+  "races": [
+    {
+      "id": 0,
+      "jp": "魔神",
+      "en": "Deity",
+      "abbreviation": "DE"
+    },
+    {
+      "id": 1,
+      "jp": "女神",
+      "en": "Megami",
+      "abbreviation": "MG"
+    },
+    {
+      "id": 2,
+      "jp": "大天使",
+      "en": "Herald",
+      "abbreviation": "HE"
+    },
+    {
+      "id": 3,
+      "jp": "霊鳥",
+      "en": "Avian",
+      "abbreviation": "AV"
+    },
+    {
+      "id": 4,
+      "jp": "神樹",
+      "en": "Tree",
+      "abbreviation": "TR"
+    },
+    {
+      "id": 5,
+      "jp": "秘神",
+      "en": "Entity",
+      "abbreviation": "EN"
+    },
+    {
+      "id": 6,
+      "jp": "幻魔",
+      "en": "Genma",
+      "abbreviation": "GE"
+    },
+    {
+      "id": 7,
+      "jp": "神獣",
+      "en": "Avatar",
+      "abbreviation": "AT"
+    },
+    {
+      "id": 8,
+      "jp": "聖獣",
+      "en": "Holy",
+      "abbreviation": "HO"
+    },
+    {
+      "id": 9,
+      "jp": "精霊",
+      "en": "Element",
+      "abbreviation": "EL"
+    },
+    {
+      "id": 10,
+      "jp": "御魂",
+      "en": "Mitama",
+      "abbreviation": "MI"
+    },
+    {
+      "id": 11,
+      "jp": "英雄",
+      "en": "Hero",
+      "abbreviation": "HR"
+    },
+    {
+      "id": 12,
+      "jp": "破壊神",
+      "en": "Fury",
+      "abbreviation": "FU"
+    },
+    {
+      "id": 13,
+      "jp": "地母神",
+      "en": "Lady",
+      "abbreviation": "LA"
+    },
+    {
+      "id": 14,
+      "jp": "鬼神",
+      "en": "Kishin",
+      "abbreviation": "KI"
+    },
+    {
+      "id": 15,
+      "jp": "龍神",
+      "en": "Dragon",
+      "abbreviation": "DR"
+    },
+    {
+      "id": 16,
+      "jp": "天使",
+      "en": "Divine",
+      "abbreviation": "DI"
+    },
+    {
+      "id": 17,
+      "jp": "妖鳥",
+      "en": "Flight",
+      "abbreviation": "FL"
+    },
+    {
+      "id": 18,
+      "jp": "妖魔",
+      "en": "Yoma",
+      "abbreviation": "YO"
+    },
+    {
+      "id": 19,
+      "jp": "妖精",
+      "en": "Fairy",
+      "abbreviation": "FA"
+    },
+    {
+      "id": 20,
+      "jp": "龍王",
+      "en": "Snake",
+      "abbreviation": "SN"
+    },
+    {
+      "id": 21,
+      "jp": "魔獣",
+      "en": "Beast",
+      "abbreviation": "BE"
+    },
+    {
+      "id": 22,
+      "jp": "珍獣",
+      "en": "UMA",
+      "abbreviation": "UM"
+    },
+    {
+      "id": 23,
+      "jp": "地霊",
+      "en": "Jirae",
+      "abbreviation": "JI"
+    },
+    {
+      "id": 24,
+      "jp": "夜魔",
+      "en": "Night",
+      "abbreviation": "NI"
+    },
+    {
+      "id": 25,
+      "jp": "堕天使",
+      "en": "Fallen",
+      "abbreviation": "FE"
+    },
+    {
+      "id": 26,
+      "jp": "妖鬼",
+      "en": "Brute",
+      "abbreviation": "BR"
+    },
+    {
+      "id": 27,
+      "jp": "鬼女",
+      "en": "Femme",
+      "abbreviation": "FM"
+    },
+    {
+      "id": 28,
+      "jp": "邪神",
+      "en": "Vile",
+      "abbreviation": "VI"
+    },
+    {
+      "id": 29,
+      "jp": "凶鳥",
+      "en": "Raptor",
+      "abbreviation": "RA"
+    },
+    {
+      "id": 30,
+      "jp": "妖樹",
+      "en": "Wood",
+      "abbreviation": "WO"
+    },
+    {
+      "id": 31,
+      "jp": "死神",
+      "en": "Reaper",
+      "abbreviation": "RE"
+    },
+    {
+      "id": 32,
+      "jp": "妖獣",
+      "en": "Wilder",
+      "abbreviation": "WI"
+    },
+    {
+      "id": 33,
+      "jp": "邪鬼",
+      "en": "Jaki",
+      "abbreviation": "JA"
+    },
+    {
+      "id": 34,
+      "jp": "屍鬼",
+      "en": "Undead",
+      "abbreviation": "UN"
+    },
+    {
+      "id": 35,
+      "jp": "妖虫",
+      "en": "Vermin",
+      "abbreviation": "VE"
+    },
+    {
+      "id": 36,
+      "jp": "魔王",
+      "en": "Tyrant",
+      "abbreviation": "TY"
+    },
+    {
+      "id": 37,
+      "jp": "邪龍",
+      "en": "Drake",
+      "abbreviation": "DK"
+    },
+    {
+      "id": 38,
+      "jp": "幽鬼",
+      "en": "Haunt",
+      "abbreviation": "HA"
+    },
+    {
+      "id": 39,
+      "jp": "悪霊",
+      "en": "Spirit",
+      "abbreviation": "SP"
+    },
+    {
+      "id": 40,
+      "jp": "外道",
+      "en": "Foul",
+      "abbreviation": "FO"
+    },
+    {
+      "id": 41,
+      "jp": "造魔",
+      "en": "Zoma",
+      "abbreviation": "ZO"
+    },
+    {
+      "id": 42,
+      "jp": "入",
+      "en": "Human",
+      "abbreviation": "HU"
+    }
+  ],
+  "entries": [
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c04b8",
+      "source_hex": "0300640150015101008000000000000000000000000000000000000000000000",
+      "record_bytes": 32,
+      "jp": "２身合体",
+      "en": "2x Fuse",
+      "max_line_pixels": 144,
+      "group": "goumaden"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c04d8",
+      "source_hex": "0400640150015101008000000000000000000000000000000000000000000000",
+      "record_bytes": 32,
+      "jp": "３身合体",
+      "en": "3x Fuse",
+      "max_line_pixels": 144,
+      "group": "goumaden"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c04f8",
+      "source_hex": "5701500151010080000000000000000000000000000000000000000000000000",
+      "record_bytes": 32,
+      "jp": "剣合体",
+      "en": "Sword Fusion",
+      "max_line_pixels": 144,
+      "group": "goumaden"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0518",
+      "source_hex": "4e0128019e019f01500151010080000000000000000000000000000000000000",
+      "record_bytes": 32,
+      "jp": "造魔誕生合体",
+      "en": "Create Zoma",
+      "max_line_pixels": 144,
+      "group": "goumaden"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0538",
+      "source_hex": "28019d017301aa01008000000000000000000000000000000000000000000000",
+      "record_bytes": 32,
+      "jp": "魔晶変化",
+      "en": "Crystallize",
+      "max_line_pixels": 144,
+      "group": "goumaden"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0558",
+      "source_hex": "5b015c0157005e015f0100800000000000000000000000000000000000000000",
+      "record_bytes": 32,
+      "jp": "記号の見方",
+      "en": "Guide",
+      "max_line_pixels": 144,
+      "group": "goumaden"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0578",
+      "source_hex": "5001510165016601008000000000000000000000000000000000000000000000",
+      "record_bytes": 32,
+      "jp": "合体検索",
+      "en": "Search",
+      "max_line_pixels": 144,
+      "group": "goumaden"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0598",
+      "source_hex": "82008800ad008500820000800000000000000000000000000000000000000000",
+      "record_bytes": 32,
+      "jp": "ステータス",
+      "en": "Status",
+      "max_line_pixels": 144,
+      "group": "goumaden"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c05d8",
+      "source_hex": "57013c0057010080000000000000000000000000000000000000000000000000",
+      "record_bytes": 32,
+      "jp": "剣ｘ剣",
+      "en": "Sword x Sword",
+      "max_line_pixels": 144,
+      "group": "goumaden"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c05f8",
+      "source_hex": "57013c0046012801008000000000000000000000000000000000000000000000",
+      "record_bytes": 32,
+      "jp": "剣ｘ悪魔",
+      "en": "Sword x Demon",
+      "max_line_pixels": 144,
+      "group": "goumaden"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0618",
+      "source_hex": "57013c00460128013c0003000080000000000000000000000000000000000000",
+      "record_bytes": 32,
+      "jp": "剣ｘ悪魔ｘ２",
+      "en": "Sword x 2 Dem.",
+      "max_line_pixels": 144,
+      "group": "goumaden"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0638",
+      "source_hex": "9e019f0103006401500151010080000000000000000000000000000000000000",
+      "record_bytes": 32,
+      "jp": "誕生２身合体",
+      "en": "Zoma: 2 Demons",
+      "max_line_pixels": 144,
+      "group": "goumaden"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0658",
+      "source_hex": "9e019f0104006401500151010080000000000000000000000000000000000000",
+      "record_bytes": 32,
+      "jp": "誕生３身合体",
+      "en": "Zoma: 3 Demons",
+      "max_line_pixels": 144,
+      "group": "goumaden"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0678",
+      "source_hex": "03006401500151016e0100800000000000000000000000000000000000000000",
+      "record_bytes": 32,
+      "jp": "２身合体表",
+      "en": "2x Chart",
+      "max_line_pixels": 144,
+      "group": "goumaden"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0698",
+      "source_hex": "04006401500151016e0100800000000000000000000000000000000000000000",
+      "record_bytes": 32,
+      "jp": "３身合体表",
+      "en": "3x Chart",
+      "max_line_pixels": 144,
+      "group": "goumaden"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c06b8",
+      "source_hex": "f100ad007d0003006401500151016e0100800000000000000000000000000000",
+      "record_bytes": 32,
+      "jp": "ダーク２身合体表",
+      "en": "Dark 2 Chart",
+      "max_line_pixels": 144,
+      "group": "goumaden"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c06d8",
+      "source_hex": "f100ad007d0004006401500151016e0100800000000000000000000000000000",
+      "record_bytes": 32,
+      "jp": "ダーク３身合体表",
+      "en": "Dark 3 Chart",
+      "max_line_pixels": 144,
+      "group": "goumaden"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c06f8",
+      "source_hex": "500151016a016b01650166010080000000000000000000000000000000000000",
+      "record_bytes": 32,
+      "jp": "合体可能検索",
+      "en": "Valid Fusions",
+      "max_line_pixels": 144,
+      "group": "goumaden"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0718",
+      "source_hex": "0300640150015101650166010080000000000000000000000000000000000000",
+      "record_bytes": 32,
+      "jp": "２身合体検索",
+      "en": "2-Fusion Search",
+      "max_line_pixels": 144,
+      "group": "goumaden"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0738",
+      "source_hex": "0400640150015101650166010080000000000000000000000000000000000000",
+      "record_bytes": 32,
+      "jp": "３身合体検索",
+      "en": "3-Fusion Search",
+      "max_line_pixels": 144,
+      "group": "goumaden"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0758",
+      "source_hex": "f100ad007d000300640150015101650166010080000000000000000000000000",
+      "record_bytes": 32,
+      "jp": "ダーク２身合体検索",
+      "en": "Dark 2 Search",
+      "max_line_pixels": 144,
+      "group": "goumaden"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0778",
+      "source_hex": "f100ad007d000400640150015101650166010080000000000000000000000000",
+      "record_bytes": 32,
+      "jp": "ダーク３身合体検索",
+      "en": "Dark 3 Search",
+      "max_line_pixels": 144,
+      "group": "goumaden"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0798",
+      "source_hex": "46012801b501c801008000000000000000000000000000000000000000000000",
+      "record_bytes": 32,
+      "jp": "悪魔全書",
+      "en": "Compendium",
+      "max_line_pixels": 144,
+      "group": "goumaden"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c07b8",
+      "source_hex": "c301c40100800000000000000000000000000000000000000000000000000000",
+      "record_bytes": 32,
+      "jp": "登録",
+      "en": "Register",
+      "max_line_pixels": 144,
+      "group": "goumaden"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c07d8",
+      "source_hex": "c501700100800000000000000000000000000000000000000000000000000000",
+      "record_bytes": 32,
+      "jp": "閲覧",
+      "en": "Browse",
+      "max_line_pixels": 144,
+      "group": "goumaden"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c07f8",
+      "source_hex": "6100db0067000080000000000000000000000000000000000000000000000000",
+      "record_bytes": 32,
+      "jp": "もどる",
+      "en": "Back",
+      "max_line_pixels": 144,
+      "group": "goumaden"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0818",
+      "source_hex": "46012801b501c801a901c9010080000000000000000000000000000000000000",
+      "record_bytes": 32,
+      "jp": "悪魔全書別巻",
+      "en": "Extra Volume",
+      "max_line_pixels": 144,
+      "group": "goumaden"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0838",
+      "source_hex": "0300640150015101008000000000000000000000000000000000000000000000",
+      "record_bytes": 32,
+      "jp": "２身合体",
+      "en": "2-Demon Fusion",
+      "max_line_pixels": 144,
+      "group": "goumaden"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0858",
+      "source_hex": "0400640150015101008000000000000000000000000000000000000000000000",
+      "record_bytes": 32,
+      "jp": "３身合体",
+      "en": "3-Demon Fusion",
+      "max_line_pixels": 144,
+      "group": "goumaden"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0878",
+      "source_hex": "5701ae0057015001510100800000000000000000000000000000000000000000",
+      "record_bytes": 32,
+      "jp": "剣・剣合体",
+      "en": "Sword x Sword",
+      "max_line_pixels": 144,
+      "group": "goumaden"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0898",
+      "source_hex": "5701ae0046012801500151010080000000000000000000000000000000000000",
+      "record_bytes": 32,
+      "jp": "剣・悪魔合体",
+      "en": "Sword x Demon",
+      "max_line_pixels": 144,
+      "group": "goumaden"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c08b8",
+      "source_hex": "5701ae00460128010e0103000080000000000000000000000000000000000000",
+      "record_bytes": 32,
+      "jp": "剣・悪魔×２",
+      "en": "Sword x 2 Dem.",
+      "max_line_pixels": 144,
+      "group": "goumaden"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c08d8",
+      "source_hex": "4e0128019e019f01500151010080000000000000000000000000000000000000",
+      "record_bytes": 32,
+      "jp": "造魔誕生合体",
+      "en": "Create Zoma",
+      "max_line_pixels": 144,
+      "group": "goumaden"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c08f8",
+      "source_hex": "28019d017301aa01008000000000000000000000000000000000000000000000",
+      "record_bytes": 32,
+      "jp": "魔晶変化",
+      "en": "Crystallize",
+      "max_line_pixels": 144,
+      "group": "goumaden"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0918",
+      "source_hex": "5b015c0157005e015f0100800000000000000000000000000000000000000000",
+      "record_bytes": 32,
+      "jp": "記号の見方",
+      "en": "Symbol Guide",
+      "max_line_pixels": 144,
+      "group": "goumaden"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0938",
+      "source_hex": "5001510165016601008000000000000000000000000000000000000000000000",
+      "record_bytes": 32,
+      "jp": "合体検索",
+      "en": "Fusion Search",
+      "max_line_pixels": 144,
+      "group": "goumaden"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0958",
+      "source_hex": "82008800ad008500820000800000000000000000000000000000000000000000",
+      "record_bytes": 32,
+      "jp": "ステータス",
+      "en": "Status",
+      "max_line_pixels": 144,
+      "group": "goumaden"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0978",
+      "source_hex": "67015b006100db00670000800000000000000000000000000000000000000000",
+      "record_bytes": 32,
+      "jp": "前へもどる",
+      "en": "Back",
+      "max_line_pixels": 144,
+      "group": "goumaden"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0998",
+      "source_hex": "460128010e010200008000000000000000000000000000000000000000000000",
+      "record_bytes": 32,
+      "jp": "悪魔×１",
+      "en": "1 Demon",
+      "max_line_pixels": 144,
+      "group": "goumaden"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c09b8",
+      "source_hex": "460128010e010300008000000000000000000000000000000000000000000000",
+      "record_bytes": 32,
+      "jp": "悪魔×２",
+      "en": "2 Demons",
+      "max_line_pixels": 144,
+      "group": "goumaden"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c09d8",
+      "source_hex": "5001510168016901008000000000000000000000000000000000000000000000",
+      "record_bytes": 32,
+      "jp": "合体法則",
+      "en": "Fusion Rules",
+      "max_line_pixels": 144,
+      "group": "goumaden"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c09f8",
+      "source_hex": "500151016a016b01650166010080000000000000000000000000000000000000",
+      "record_bytes": 32,
+      "jp": "合体可能検索",
+      "en": "Valid Fusions",
+      "max_line_pixels": 144,
+      "group": "goumaden"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0a18",
+      "source_hex": "03006401500151016e0100800000000000000000000000000000000000000000",
+      "record_bytes": 32,
+      "jp": "２身合体表",
+      "en": "2-Fusion Chart",
+      "max_line_pixels": 144,
+      "group": "goumaden"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0a38",
+      "source_hex": "04006401500151016e0100800000000000000000000000000000000000000000",
+      "record_bytes": 32,
+      "jp": "３身合体表",
+      "en": "3-Fusion Chart",
+      "max_line_pixels": 144,
+      "group": "goumaden"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0a58",
+      "source_hex": "f100ad007d0003006401500151016e0100800000000000000000000000000000",
+      "record_bytes": 32,
+      "jp": "ダーク２身合体表",
+      "en": "Dark 2 Chart",
+      "max_line_pixels": 144,
+      "group": "goumaden"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0a78",
+      "source_hex": "f100ad007d0004006401500151016e0100800000000000000000000000000000",
+      "record_bytes": 32,
+      "jp": "ダーク３身合体表",
+      "en": "Dark 3 Chart",
+      "max_line_pixels": 144,
+      "group": "goumaden"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0a98",
+      "source_hex": "6e0157005e015f01008000000000000000000000000000000000000000000000",
+      "record_bytes": 32,
+      "jp": "表の見方",
+      "en": "Chart Guide",
+      "max_line_pixels": 144,
+      "group": "goumaden"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0ab8",
+      "source_hex": "6f0170016e017101008000000000000000000000000000000000000000000000",
+      "record_bytes": 32,
+      "jp": "一覧表示",
+      "en": "Show List",
+      "max_line_pixels": 144,
+      "group": "goumaden"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0ad8",
+      "source_hex": "7201dd005f015700730174010080000000000000000000000000000000000000",
+      "record_bytes": 32,
+      "jp": "並び方の変更",
+      "en": "Change Sort",
+      "max_line_pixels": 144,
+      "group": "goumaden"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0af8",
+      "source_hex": "6001750196010080000000000000000000000000000000000000000000000000",
+      "record_bytes": 32,
+      "jp": "種族順",
+      "en": "By Race",
+      "max_line_pixels": 144,
+      "group": "goumaden"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0b18",
+      "source_hex": "16000b0021008501860196010080000000000000000000000000000000000000",
+      "record_bytes": 32,
+      "jp": "ＬＡＷ属性順",
+      "en": "Law First",
+      "max_line_pixels": 144,
+      "group": "goumaden"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0b38",
+      "source_hex": "0d0012000b0019001d0085018601960100800000000000000000000000000000",
+      "record_bytes": 32,
+      "jp": "ＣＨＡＯＳ属性順",
+      "en": "Chaos First",
+      "max_line_pixels": 144,
+      "group": "goumaden"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0b58",
+      "source_hex": "97019f00f9009e00960100800000000000000000000000000000000000000000",
+      "record_bytes": 32,
+      "jp": "高レベル順",
+      "en": "High Level",
+      "max_line_pixels": 144,
+      "group": "goumaden"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0b78",
+      "source_hex": "98019f00f9009e00960100800000000000000000000000000000000000000000",
+      "record_bytes": 32,
+      "jp": "低レベル順",
+      "en": "Low Level",
+      "max_line_pixels": 144,
+      "group": "goumaden"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0b98",
+      "source_hex": "990187019a019601008000000000000000000000000000000000000000000000",
+      "record_bytes": 32,
+      "jp": "五十音順",
+      "en": "JP Name",
+      "max_line_pixels": 144,
+      "group": "goumaden"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0bb8",
+      "source_hex": "9b019c0100800000000000000000000000000000000000000000000000000000",
+      "record_bytes": 32,
+      "jp": "終了",
+      "en": "Exit",
+      "max_line_pixels": 144,
+      "group": "goumaden"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0bd8",
+      "source_hex": "a101a201a3010080000000000000000000000000000000000000000000000000",
+      "record_bytes": 32,
+      "jp": "召喚士",
+      "en": "Summoner",
+      "max_line_pixels": 144,
+      "group": "goumaden"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0bf8",
+      "source_hex": "fb00ad0089008a00ad0000800000000000000000000000000000000000000000",
+      "record_bytes": 32,
+      "jp": "パートナー",
+      "en": "Partner",
+      "max_line_pixels": 144,
+      "group": "goumaden"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0c18",
+      "source_hex": "a101a201a4010080000000000000000000000000000000000000000000000000",
+      "record_bytes": 32,
+      "jp": "召喚中",
+      "en": "Summoned",
+      "max_line_pixels": 144,
+      "group": "goumaden"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0c38",
+      "source_hex": "5001510178016a016b0100800000000000000000000000000000000000000000",
+      "record_bytes": 32,
+      "jp": "合体不可能",
+      "en": "Cannot Fuse",
+      "max_line_pixels": 144,
+      "group": "goumaden"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0c58",
+      "source_hex": "7201dd005f010080000000000000000000000000000000000000000000000000",
+      "record_bytes": 32,
+      "jp": "並び方",
+      "en": "Sort Order",
+      "max_line_pixels": 144,
+      "group": "goumaden"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0c78",
+      "source_hex": "5001510157006001610100800000000000000000000000000000000000000000",
+      "record_bytes": 32,
+      "jp": "合体の種族",
+      "en": "Fusion Race",
+      "max_line_pixels": 144,
+      "group": "goumaden"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0c98",
+      "source_hex": "5001510154015700460128010080000000000000000000000000000000000000",
+      "record_bytes": 32,
+      "jp": "合体後の悪魔",
+      "en": "Fusion Result",
+      "max_line_pixels": 144,
+      "group": "goumaden"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0cb8",
+      "source_hex": "2801290100000080",
+      "record_bytes": 8,
+      "jp": "魔神",
+      "en": "DE",
+      "max_line_pixels": 24,
+      "group": "fusion-race"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0e48",
+      "source_hex": "2801290100800000",
+      "record_bytes": 8,
+      "jp": "魔神",
+      "en": "DE",
+      "max_line_pixels": 24,
+      "group": "fusion-race"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0cc0",
+      "source_hex": "2a01290100000080",
+      "record_bytes": 8,
+      "jp": "女神",
+      "en": "MG",
+      "max_line_pixels": 24,
+      "group": "fusion-race"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0e50",
+      "source_hex": "2a01290100800000",
+      "record_bytes": 8,
+      "jp": "女神",
+      "en": "MG",
+      "max_line_pixels": 24,
+      "group": "fusion-race"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0cc8",
+      "source_hex": "380139013a010080",
+      "record_bytes": 8,
+      "jp": "大天使",
+      "en": "HE",
+      "max_line_pixels": 24,
+      "group": "fusion-race"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0e58",
+      "source_hex": "3801390100800000",
+      "record_bytes": 8,
+      "jp": "大天",
+      "en": "HE",
+      "max_line_pixels": 24,
+      "group": "fusion-race"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0cd0",
+      "source_hex": "3d013e0100000080",
+      "record_bytes": 8,
+      "jp": "霊鳥",
+      "en": "AV",
+      "max_line_pixels": 24,
+      "group": "fusion-race"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0e60",
+      "source_hex": "3d013e0100800000",
+      "record_bytes": 8,
+      "jp": "霊鳥",
+      "en": "AV",
+      "max_line_pixels": 24,
+      "group": "fusion-race"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0cd8",
+      "source_hex": "2901480100000080",
+      "record_bytes": 8,
+      "jp": "神樹",
+      "en": "TR",
+      "max_line_pixels": 24,
+      "group": "fusion-race"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0e68",
+      "source_hex": "2901480100800000",
+      "record_bytes": 8,
+      "jp": "神樹",
+      "en": "TR",
+      "max_line_pixels": 24,
+      "group": "fusion-race"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0ce0",
+      "source_hex": "2b01290100000080",
+      "record_bytes": 8,
+      "jp": "秘神",
+      "en": "EN",
+      "max_line_pixels": 24,
+      "group": "fusion-race"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0e70",
+      "source_hex": "2b01290100800000",
+      "record_bytes": 8,
+      "jp": "秘神",
+      "en": "EN",
+      "max_line_pixels": 24,
+      "group": "fusion-race"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0ce8",
+      "source_hex": "3301280100000080",
+      "record_bytes": 8,
+      "jp": "幻魔",
+      "en": "GE",
+      "max_line_pixels": 24,
+      "group": "fusion-race"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0e78",
+      "source_hex": "3301280100800000",
+      "record_bytes": 8,
+      "jp": "幻魔",
+      "en": "GE",
+      "max_line_pixels": 24,
+      "group": "fusion-race"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0cf0",
+      "source_hex": "2901400100000080",
+      "record_bytes": 8,
+      "jp": "神獣",
+      "en": "AT",
+      "max_line_pixels": 24,
+      "group": "fusion-race"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0e80",
+      "source_hex": "2901400100800000",
+      "record_bytes": 8,
+      "jp": "神獣",
+      "en": "AT",
+      "max_line_pixels": 24,
+      "group": "fusion-race"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0cf8",
+      "source_hex": "4101400100000080",
+      "record_bytes": 8,
+      "jp": "聖獣",
+      "en": "HO",
+      "max_line_pixels": 24,
+      "group": "fusion-race"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0e88",
+      "source_hex": "4101400100800000",
+      "record_bytes": 8,
+      "jp": "聖獣",
+      "en": "HO",
+      "max_line_pixels": 24,
+      "group": "fusion-race"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0d00",
+      "source_hex": "35013d0100000080",
+      "record_bytes": 8,
+      "jp": "精霊",
+      "en": "EL",
+      "max_line_pixels": 24,
+      "group": "fusion-race"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0e90",
+      "source_hex": "35013d0100800000",
+      "record_bytes": 8,
+      "jp": "精霊",
+      "en": "EL",
+      "max_line_pixels": 24,
+      "group": "fusion-race"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0d08",
+      "source_hex": "4301440100000080",
+      "record_bytes": 8,
+      "jp": "御魂",
+      "en": "MI",
+      "max_line_pixels": 24,
+      "group": "fusion-race"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0e98",
+      "source_hex": "4301440100800000",
+      "record_bytes": 8,
+      "jp": "御魂",
+      "en": "MI",
+      "max_line_pixels": 24,
+      "group": "fusion-race"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0d10",
+      "source_hex": "4c014d0100000080",
+      "record_bytes": 8,
+      "jp": "英雄",
+      "en": "HR",
+      "max_line_pixels": 24,
+      "group": "fusion-race"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0ea0",
+      "source_hex": "4c014d0100800000",
+      "record_bytes": 8,
+      "jp": "英雄",
+      "en": "HR",
+      "max_line_pixels": 24,
+      "group": "fusion-race"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0d18",
+      "source_hex": "2c012d0129010080",
+      "record_bytes": 8,
+      "jp": "破壊神",
+      "en": "FU",
+      "max_line_pixels": 24,
+      "group": "fusion-race"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0ea8",
+      "source_hex": "2c012d0100800000",
+      "record_bytes": 8,
+      "jp": "破壊",
+      "en": "FU",
+      "max_line_pixels": 24,
+      "group": "fusion-race"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0d20",
+      "source_hex": "2e012f0129010080",
+      "record_bytes": 8,
+      "jp": "地母神",
+      "en": "LA",
+      "max_line_pixels": 24,
+      "group": "fusion-race"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0eb0",
+      "source_hex": "2e012f0100800000",
+      "record_bytes": 8,
+      "jp": "地母",
+      "en": "LA",
+      "max_line_pixels": 24,
+      "group": "fusion-race"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0d28",
+      "source_hex": "3001290100000080",
+      "record_bytes": 8,
+      "jp": "鬼神",
+      "en": "KI",
+      "max_line_pixels": 24,
+      "group": "fusion-race"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0eb8",
+      "source_hex": "3001290100800000",
+      "record_bytes": 8,
+      "jp": "鬼神",
+      "en": "KI",
+      "max_line_pixels": 24,
+      "group": "fusion-race"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0d30",
+      "source_hex": "3c01290100000080",
+      "record_bytes": 8,
+      "jp": "龍神",
+      "en": "DR",
+      "max_line_pixels": 24,
+      "group": "fusion-race"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0ec0",
+      "source_hex": "3c01290100800000",
+      "record_bytes": 8,
+      "jp": "龍神",
+      "en": "DR",
+      "max_line_pixels": 24,
+      "group": "fusion-race"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0d38",
+      "source_hex": "39013a0100000080",
+      "record_bytes": 8,
+      "jp": "天使",
+      "en": "DI",
+      "max_line_pixels": 24,
+      "group": "fusion-race"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0ec8",
+      "source_hex": "39013a0100800000",
+      "record_bytes": 8,
+      "jp": "天使",
+      "en": "DI",
+      "max_line_pixels": 24,
+      "group": "fusion-race"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0d40",
+      "source_hex": "34013e0100000080",
+      "record_bytes": 8,
+      "jp": "妖鳥",
+      "en": "FL",
+      "max_line_pixels": 24,
+      "group": "fusion-race"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0ed0",
+      "source_hex": "34013e0100800000",
+      "record_bytes": 8,
+      "jp": "妖鳥",
+      "en": "FL",
+      "max_line_pixels": 24,
+      "group": "fusion-race"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0d48",
+      "source_hex": "3401280100000080",
+      "record_bytes": 8,
+      "jp": "妖魔",
+      "en": "YO",
+      "max_line_pixels": 24,
+      "group": "fusion-race"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0ed8",
+      "source_hex": "3401280100800000",
+      "record_bytes": 8,
+      "jp": "妖魔",
+      "en": "YO",
+      "max_line_pixels": 24,
+      "group": "fusion-race"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0d50",
+      "source_hex": "3401350100000080",
+      "record_bytes": 8,
+      "jp": "妖精",
+      "en": "FA",
+      "max_line_pixels": 24,
+      "group": "fusion-race"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0ee0",
+      "source_hex": "3401350100800000",
+      "record_bytes": 8,
+      "jp": "妖精",
+      "en": "FA",
+      "max_line_pixels": 24,
+      "group": "fusion-race"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0d58",
+      "source_hex": "3c01370100000080",
+      "record_bytes": 8,
+      "jp": "龍王",
+      "en": "SN",
+      "max_line_pixels": 24,
+      "group": "fusion-race"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0ee8",
+      "source_hex": "3c01370100800000",
+      "record_bytes": 8,
+      "jp": "龍王",
+      "en": "SN",
+      "max_line_pixels": 24,
+      "group": "fusion-race"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0d60",
+      "source_hex": "2801400100000080",
+      "record_bytes": 8,
+      "jp": "魔獣",
+      "en": "BE",
+      "max_line_pixels": 24,
+      "group": "fusion-race"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0ef0",
+      "source_hex": "2801400100800000",
+      "record_bytes": 8,
+      "jp": "魔獣",
+      "en": "BE",
+      "max_line_pixels": 24,
+      "group": "fusion-race"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0d68",
+      "source_hex": "4201400100000080",
+      "record_bytes": 8,
+      "jp": "珍獣",
+      "en": "UM",
+      "max_line_pixels": 24,
+      "group": "fusion-race"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0ef8",
+      "source_hex": "4201400100800000",
+      "record_bytes": 8,
+      "jp": "珍獣",
+      "en": "UM",
+      "max_line_pixels": 24,
+      "group": "fusion-race"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0d70",
+      "source_hex": "2e013d0100000080",
+      "record_bytes": 8,
+      "jp": "地霊",
+      "en": "JI",
+      "max_line_pixels": 24,
+      "group": "fusion-race"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0f00",
+      "source_hex": "2e013d0100800000",
+      "record_bytes": 8,
+      "jp": "地霊",
+      "en": "JI",
+      "max_line_pixels": 24,
+      "group": "fusion-race"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0d78",
+      "source_hex": "3601280100000080",
+      "record_bytes": 8,
+      "jp": "夜魔",
+      "en": "NI",
+      "max_line_pixels": 24,
+      "group": "fusion-race"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0f08",
+      "source_hex": "3601280100800000",
+      "record_bytes": 8,
+      "jp": "夜魔",
+      "en": "NI",
+      "max_line_pixels": 24,
+      "group": "fusion-race"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0d80",
+      "source_hex": "3b0139013a010080",
+      "record_bytes": 8,
+      "jp": "堕天使",
+      "en": "FE",
+      "max_line_pixels": 24,
+      "group": "fusion-race"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0f10",
+      "source_hex": "3b01390100800000",
+      "record_bytes": 8,
+      "jp": "堕天",
+      "en": "FE",
+      "max_line_pixels": 24,
+      "group": "fusion-race"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0d88",
+      "source_hex": "3401300100000080",
+      "record_bytes": 8,
+      "jp": "妖鬼",
+      "en": "BR",
+      "max_line_pixels": 24,
+      "group": "fusion-race"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0f18",
+      "source_hex": "3401300100800000",
+      "record_bytes": 8,
+      "jp": "妖鬼",
+      "en": "BR",
+      "max_line_pixels": 24,
+      "group": "fusion-race"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0d90",
+      "source_hex": "30012a0100000080",
+      "record_bytes": 8,
+      "jp": "鬼女",
+      "en": "FM",
+      "max_line_pixels": 24,
+      "group": "fusion-race"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0f20",
+      "source_hex": "30012a0100800000",
+      "record_bytes": 8,
+      "jp": "鬼女",
+      "en": "FM",
+      "max_line_pixels": 24,
+      "group": "fusion-race"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0d98",
+      "source_hex": "3101290100000080",
+      "record_bytes": 8,
+      "jp": "邪神",
+      "en": "VI",
+      "max_line_pixels": 24,
+      "group": "fusion-race"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0f28",
+      "source_hex": "3101290100800000",
+      "record_bytes": 8,
+      "jp": "邪神",
+      "en": "VI",
+      "max_line_pixels": 24,
+      "group": "fusion-race"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0da0",
+      "source_hex": "3f013e0100000080",
+      "record_bytes": 8,
+      "jp": "凶鳥",
+      "en": "RA",
+      "max_line_pixels": 24,
+      "group": "fusion-race"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0f30",
+      "source_hex": "3f013e0100800000",
+      "record_bytes": 8,
+      "jp": "凶鳥",
+      "en": "RA",
+      "max_line_pixels": 24,
+      "group": "fusion-race"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0da8",
+      "source_hex": "3401480100000080",
+      "record_bytes": 8,
+      "jp": "妖樹",
+      "en": "WO",
+      "max_line_pixels": 24,
+      "group": "fusion-race"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0f38",
+      "source_hex": "3401480100800000",
+      "record_bytes": 8,
+      "jp": "妖樹",
+      "en": "WO",
+      "max_line_pixels": 24,
+      "group": "fusion-race"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0db0",
+      "source_hex": "3201290100000080",
+      "record_bytes": 8,
+      "jp": "死神",
+      "en": "RE",
+      "max_line_pixels": 24,
+      "group": "fusion-race"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0f40",
+      "source_hex": "3201290100800000",
+      "record_bytes": 8,
+      "jp": "死神",
+      "en": "RE",
+      "max_line_pixels": 24,
+      "group": "fusion-race"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0db8",
+      "source_hex": "3401400100000080",
+      "record_bytes": 8,
+      "jp": "妖獣",
+      "en": "WI",
+      "max_line_pixels": 24,
+      "group": "fusion-race"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0f48",
+      "source_hex": "3401400100800000",
+      "record_bytes": 8,
+      "jp": "妖獣",
+      "en": "WI",
+      "max_line_pixels": 24,
+      "group": "fusion-race"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0dc0",
+      "source_hex": "3101300100000080",
+      "record_bytes": 8,
+      "jp": "邪鬼",
+      "en": "JA",
+      "max_line_pixels": 24,
+      "group": "fusion-race"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0f50",
+      "source_hex": "3101300100800000",
+      "record_bytes": 8,
+      "jp": "邪鬼",
+      "en": "JA",
+      "max_line_pixels": 24,
+      "group": "fusion-race"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0dc8",
+      "source_hex": "4701300100000080",
+      "record_bytes": 8,
+      "jp": "屍鬼",
+      "en": "UN",
+      "max_line_pixels": 24,
+      "group": "fusion-race"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0f58",
+      "source_hex": "4701300100800000",
+      "record_bytes": 8,
+      "jp": "屍鬼",
+      "en": "UN",
+      "max_line_pixels": 24,
+      "group": "fusion-race"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0dd0",
+      "source_hex": "3401490100000080",
+      "record_bytes": 8,
+      "jp": "妖虫",
+      "en": "VE",
+      "max_line_pixels": 24,
+      "group": "fusion-race"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0f60",
+      "source_hex": "3401490100800000",
+      "record_bytes": 8,
+      "jp": "妖虫",
+      "en": "VE",
+      "max_line_pixels": 24,
+      "group": "fusion-race"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0dd8",
+      "source_hex": "2801370100000080",
+      "record_bytes": 8,
+      "jp": "魔王",
+      "en": "TY",
+      "max_line_pixels": 24,
+      "group": "fusion-race"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0f68",
+      "source_hex": "2801370100800000",
+      "record_bytes": 8,
+      "jp": "魔王",
+      "en": "TY",
+      "max_line_pixels": 24,
+      "group": "fusion-race"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0de0",
+      "source_hex": "31013c0100000080",
+      "record_bytes": 8,
+      "jp": "邪龍",
+      "en": "DK",
+      "max_line_pixels": 24,
+      "group": "fusion-race"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0f70",
+      "source_hex": "31013c0100800000",
+      "record_bytes": 8,
+      "jp": "邪龍",
+      "en": "DK",
+      "max_line_pixels": 24,
+      "group": "fusion-race"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0de8",
+      "source_hex": "4501300100000080",
+      "record_bytes": 8,
+      "jp": "幽鬼",
+      "en": "HA",
+      "max_line_pixels": 24,
+      "group": "fusion-race"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0f78",
+      "source_hex": "4501300100800000",
+      "record_bytes": 8,
+      "jp": "幽鬼",
+      "en": "HA",
+      "max_line_pixels": 24,
+      "group": "fusion-race"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0df0",
+      "source_hex": "46013d0100000080",
+      "record_bytes": 8,
+      "jp": "悪霊",
+      "en": "SP",
+      "max_line_pixels": 24,
+      "group": "fusion-race"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0f80",
+      "source_hex": "46013d0100800000",
+      "record_bytes": 8,
+      "jp": "悪霊",
+      "en": "SP",
+      "max_line_pixels": 24,
+      "group": "fusion-race"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0df8",
+      "source_hex": "4a014b0100000080",
+      "record_bytes": 8,
+      "jp": "外道",
+      "en": "FO",
+      "max_line_pixels": 24,
+      "group": "fusion-race"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0f88",
+      "source_hex": "4a014b0100800000",
+      "record_bytes": 8,
+      "jp": "外道",
+      "en": "FO",
+      "max_line_pixels": 24,
+      "group": "fusion-race"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0e00",
+      "source_hex": "4e01280100000080",
+      "record_bytes": 8,
+      "jp": "造魔",
+      "en": "ZO",
+      "max_line_pixels": 24,
+      "group": "fusion-race"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0f90",
+      "source_hex": "4e01280100800000",
+      "record_bytes": 8,
+      "jp": "造魔",
+      "en": "ZO",
+      "max_line_pixels": 24,
+      "group": "fusion-race"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0e08",
+      "source_hex": "a601000000000080",
+      "record_bytes": 8,
+      "jp": "入",
+      "en": "HU",
+      "max_line_pixels": 24,
+      "group": "fusion-race"
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1c0f98",
+      "source_hex": "a601000000800000",
+      "record_bytes": 8,
+      "jp": "入",
+      "en": "HU",
+      "max_line_pixels": 24,
+      "group": "fusion-race"
+    }
+  ]
+}

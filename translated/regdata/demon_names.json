@@ -1,0 +1,2889 @@
+{
+  "format": "rr12-demon-names-v1",
+  "regdata_sha256": "d9916886ea6bffe13e1eeeaf3558d5602f8b2b2a9f1987acc45a766511cc0bd2",
+  "section": 6,
+  "section_offset": 120336,
+  "entry_bytes": 8,
+  "charset_section": 29,
+  "names": [
+    {
+      "id": 1,
+      "jp_name": "ヴィシュヌ",
+      "en_name": "Vishnu",
+      "source_offset": 120336,
+      "raw_hex": "e6a581ab8c000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 2,
+      "jp_name": "アメン・ラー",
+      "en_name": "Amon Ra",
+      "source_offset": 120344,
+      "raw_hex": "7697a3ae9cad0000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 3,
+      "jp_name": "オーディン",
+      "en_name": "Odin",
+      "source_offset": 120352,
+      "raw_hex": "7aadf4a5a3000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 4,
+      "jp_name": "ハチマン",
+      "en_name": "Hachiman",
+      "source_offset": 120360,
+      "raw_hex": "8f8694a300000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 5,
+      "jp_name": "プロメテウス",
+      "en_name": "Prometheus",
+      "source_offset": 120368,
+      "raw_hex": "fda0978878820000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 6,
+      "jp_name": "インティ",
+      "en_name": "Inti",
+      "source_offset": 120376,
+      "raw_hex": "77a388a500000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 7,
+      "jp_name": "アナト",
+      "en_name": "Anat",
+      "source_offset": 120384,
+      "raw_hex": "768a890000000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 8,
+      "jp_name": "ラクシュミ",
+      "en_name": "Lakshmi",
+      "source_offset": 120392,
+      "raw_hex": "9c7d81ab95000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 9,
+      "jp_name": "パラスアテナ",
+      "en_name": "Pallas Athena",
+      "source_offset": 120400,
+      "raw_hex": "fb9c8276888a0000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 10,
+      "jp_name": "ブリジット",
+      "en_name": "Brigid",
+      "source_offset": 120408,
+      "raw_hex": "f89deda989000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 11,
+      "jp_name": "エルズリー",
+      "en_name": "Erzulie",
+      "source_offset": 120416,
+      "raw_hex": "799eee9dad000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 12,
+      "jp_name": "スカアハ",
+      "en_name": "Scathach",
+      "source_offset": 120424,
+      "raw_hex": "827b768f00000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 13,
+      "jp_name": "ナキサワメ",
+      "en_name": "Nakisawame",
+      "source_offset": 120432,
+      "raw_hex": "8a7c80a197000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 14,
+      "jp_name": "メタトロン",
+      "en_name": "Metatron",
+      "source_offset": 120440,
+      "raw_hex": "978589a0a3000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 15,
+      "jp_name": "スラオシャ",
+      "en_name": "Sraosha",
+      "source_offset": 120448,
+      "raw_hex": "829c7a81aa000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 16,
+      "jp_name": "サンダルフォン",
+      "en_name": "Sandalphon",
+      "source_offset": 120456,
+      "raw_hex": "80a3f19e91a8a300",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 17,
+      "jp_name": "アズラエル",
+      "en_name": "Azrael",
+      "source_offset": 120464,
+      "raw_hex": "76ee9c799e000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 18,
+      "jp_name": "ライラ",
+      "en_name": "Lailah",
+      "source_offset": 120472,
+      "raw_hex": "9c779c0000000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 19,
+      "jp_name": "ヴィクター",
+      "en_name": "Victor",
+      "source_offset": 120480,
+      "raw_hex": "e6a57d85ad000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 20,
+      "jp_name": "ガルーダ",
+      "en_name": "Garuda",
+      "source_offset": 120488,
+      "raw_hex": "e79eadf100000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 21,
+      "jp_name": "ヤタガラス",
+      "en_name": "Yatagarasu",
+      "source_offset": 120496,
+      "raw_hex": "9985e79c82000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 22,
+      "jp_name": "ヴィゾフニル",
+      "en_name": "Vidofnir",
+      "source_offset": 120504,
+      "raw_hex": "e6a5f0918b9e0000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 23,
+      "jp_name": "フェニックス",
+      "en_name": "Phoenix",
+      "source_offset": 120512,
+      "raw_hex": "91a78ba97d820000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 24,
+      "jp_name": "ハンサ",
+      "en_name": "Hamsa",
+      "source_offset": 120520,
+      "raw_hex": "8fa3800000000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 25,
+      "jp_name": "ハオマ",
+      "en_name": "Haoma",
+      "source_offset": 120528,
+      "raw_hex": "8f7a940000000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 26,
+      "jp_name": "ククノチ",
+      "en_name": "Kukunochi",
+      "source_offset": 120536,
+      "raw_hex": "7d7d8e8600000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 27,
+      "jp_name": "ダフネ",
+      "en_name": "Daphne",
+      "source_offset": 120544,
+      "raw_hex": "f1918d0000000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 28,
+      "jp_name": "オシラサマ",
+      "en_name": "Oshira-sama",
+      "source_offset": 120552,
+      "raw_hex": "7a819c8094000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 29,
+      "jp_name": "カーマ",
+      "en_name": "Kama",
+      "source_offset": 120560,
+      "raw_hex": "7bad940000000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 30,
+      "jp_name": "ヤリーロ",
+      "en_name": "Yarilo",
+      "source_offset": 120568,
+      "raw_hex": "999dada000000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 31,
+      "jp_name": "ネコショウグン",
+      "en_name": "Neko Shogun",
+      "source_offset": 120576,
+      "raw_hex": "8d7f81ac78e9a300",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 32,
+      "jp_name": "カンバリ",
+      "en_name": "Kanbari",
+      "source_offset": 120584,
+      "raw_hex": "7ba3f69d00000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 33,
+      "jp_name": "ヘイムダル",
+      "en_name": "Heimdall",
+      "source_offset": 120592,
+      "raw_hex": "927796f19e000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 34,
+      "jp_name": "ハヌマーン",
+      "en_name": "Hanuman",
+      "source_offset": 120600,
+      "raw_hex": "8f8c94ada3000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 35,
+      "jp_name": "クルースニク",
+      "en_name": "Kresnik",
+      "source_offset": 120608,
+      "raw_hex": "7d9ead828b7d0000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 36,
+      "jp_name": "クー・フーリン",
+      "en_name": "Cu Chulainn",
+      "source_offset": 120616,
+      "raw_hex": "7dadae91ad9da300",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 37,
+      "jp_name": "マウイ",
+      "en_name": "Maui",
+      "source_offset": 120624,
+      "raw_hex": "9478770000000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 38,
+      "jp_name": "ジャンバヴァン",
+      "en_name": "Jambavan",
+      "source_offset": 120632,
+      "raw_hex": "edaaa3f6e6a4a300",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 39,
+      "jp_name": "イクティニケ",
+      "en_name": "Ictinike",
+      "source_offset": 120640,
+      "raw_hex": "777d88a58b7e0000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 40,
+      "jp_name": "コンス",
+      "en_name": "Khonsu",
+      "source_offset": 120648,
+      "raw_hex": "7fa3820000000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 41,
+      "jp_name": "バロン",
+      "en_name": "Barong",
+      "source_offset": 120656,
+      "raw_hex": "f6a0a30000000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 42,
+      "jp_name": "ウカノミタマ",
+      "en_name": "Uka-no-Mitama",
+      "source_offset": 120664,
+      "raw_hex": "787b8e9585940000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 43,
+      "jp_name": "キマイラ",
+      "en_name": "Chimera",
+      "source_offset": 120672,
+      "raw_hex": "7c94779c00000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 44,
+      "jp_name": "アヌビス",
+      "en_name": "Anubis",
+      "source_offset": 120680,
+      "raw_hex": "768cf78200000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 45,
+      "jp_name": "カマプアア",
+      "en_name": "Kamapua'a",
+      "source_offset": 120688,
+      "raw_hex": "7b94fd7676000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 46,
+      "jp_name": "スレイプニル",
+      "en_name": "Sleipnir",
+      "source_offset": 120696,
+      "raw_hex": "829f77fd8b9e0000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 47,
+      "jp_name": "パピルサグ",
+      "en_name": "Pabilsag",
+      "source_offset": 120704,
+      "raw_hex": "fbfc9e80e9000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 48,
+      "jp_name": "アイラーヴァタ",
+      "en_name": "Airavata",
+      "source_offset": 120712,
+      "raw_hex": "76779cade6a48500",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 49,
+      "jp_name": "ヤツフサ",
+      "en_name": "Yatsufusa",
+      "source_offset": 120720,
+      "raw_hex": "9987918000000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 50,
+      "jp_name": "アピス",
+      "en_name": "Apis",
+      "source_offset": 120728,
+      "raw_hex": "76fc820000000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 51,
+      "jp_name": "カイチ",
+      "en_name": "Kaichi",
+      "source_offset": 120736,
+      "raw_hex": "7b77860000000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 52,
+      "jp_name": "シーサー",
+      "en_name": "Shiisaa",
+      "source_offset": 120744,
+      "raw_hex": "81ad80ad00000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 53,
+      "jp_name": "サラマンダー",
+      "en_name": "Salamander",
+      "source_offset": 120752,
+      "raw_hex": "809c94a3f1ad0000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 54,
+      "jp_name": "ウンディーネ",
+      "en_name": "Undine",
+      "source_offset": 120760,
+      "raw_hex": "78a3f4a5ad8d0000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 55,
+      "jp_name": "シルフ",
+      "en_name": "Sylph",
+      "source_offset": 120768,
+      "raw_hex": "819e910000000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 56,
+      "jp_name": "ノーム",
+      "en_name": "Gnome",
+      "source_offset": 120776,
+      "raw_hex": "8ead960000000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 57,
+      "jp_name": "サキミタマ",
+      "en_name": "Saki Mitama",
+      "source_offset": 120784,
+      "raw_hex": "807c958594000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 58,
+      "jp_name": "クシミタマ",
+      "en_name": "Kushi Mitama",
+      "source_offset": 120792,
+      "raw_hex": "7d81958594000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 59,
+      "jp_name": "アラミタマ",
+      "en_name": "Ara Mitama",
+      "source_offset": 120800,
+      "raw_hex": "769c958594000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 60,
+      "jp_name": "ニギミタマ",
+      "en_name": "Nigi Mitama",
+      "source_offset": 120808,
+      "raw_hex": "8be8958594000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 61,
+      "jp_name": "ラーマ",
+      "en_name": "Rama",
+      "source_offset": 120816,
+      "raw_hex": "9cad940000000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 62,
+      "jp_name": "カンセイテイクン",
+      "en_name": "Guansheng Dijun",
+      "source_offset": 120824,
+      "raw_hex": "7ba3837788777da3",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 63,
+      "jp_name": "ファリードゥーン",
+      "en_name": "Fariedone",
+      "source_offset": 120832,
+      "raw_hex": "91a49dadf5a6ada3",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 64,
+      "jp_name": "ヨシツネ",
+      "en_name": "Yoshitsune",
+      "source_offset": 120840,
+      "raw_hex": "9b81878d00000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 65,
+      "jp_name": "ジャンヌ・ダルク",
+      "en_name": "Jeanne d'Arc",
+      "source_offset": 120848,
+      "raw_hex": "edaaa38caef19e7d",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 66,
+      "jp_name": "シヴァ",
+      "en_name": "Shiva",
+      "source_offset": 120856,
+      "raw_hex": "81e6a40000000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 67,
+      "jp_name": "スサノオ",
+      "en_name": "Susano-o",
+      "source_offset": 120864,
+      "raw_hex": "82808e7a00000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 68,
+      "jp_name": "カルティケーヤ",
+      "en_name": "Kartikeya",
+      "source_offset": 120872,
+      "raw_hex": "7b9e88a57ead9900",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 69,
+      "jp_name": "セイテンタイセイ",
+      "en_name": "Seiten Taisei",
+      "source_offset": 120880,
+      "raw_hex": "837788a385778377",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 70,
+      "jp_name": "トリグラフ",
+      "en_name": "Triglav",
+      "source_offset": 120888,
+      "raw_hex": "899de99c91000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 71,
+      "jp_name": "オグン",
+      "en_name": "Ogun",
+      "source_offset": 120896,
+      "raw_hex": "7ae9a30000000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 72,
+      "jp_name": "カーリー",
+      "en_name": "Kali",
+      "source_offset": 120904,
+      "raw_hex": "7bad9dad00000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 73,
+      "jp_name": "キュベレ",
+      "en_name": "Cybele",
+      "source_offset": 120912,
+      "raw_hex": "7cabf99f00000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 74,
+      "jp_name": "ブラックマリア",
+      "en_name": "Black Maria",
+      "source_offset": 120920,
+      "raw_hex": "f89ca97d949d7600",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 75,
+      "jp_name": "セドナ",
+      "en_name": "Sedna",
+      "source_offset": 120928,
+      "raw_hex": "83f58a0000000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 76,
+      "jp_name": "ハリティー",
+      "en_name": "Hariti",
+      "source_offset": 120936,
+      "raw_hex": "8f9d88a5ad000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 77,
+      "jp_name": "セクメト",
+      "en_name": "Sekhmet",
+      "source_offset": 120944,
+      "raw_hex": "837d978900000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 78,
+      "jp_name": "キクリヒメ",
+      "en_name": "Kikuri-Hime",
+      "source_offset": 120952,
+      "raw_hex": "7c7d9d9097000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 79,
+      "jp_name": "マリシテン",
+      "en_name": "Marici",
+      "source_offset": 120960,
+      "raw_hex": "949d8188a3000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 80,
+      "jp_name": "ビシャモンテン",
+      "en_name": "Bishamonten",
+      "source_offset": 120968,
+      "raw_hex": "f781aa98a388a300",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 81,
+      "jp_name": "トール",
+      "en_name": "Thor",
+      "source_offset": 120976,
+      "raw_hex": "89ad9e0000000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 82,
+      "jp_name": "タケミカヅチ",
+      "en_name": "Take-Mikazuchi",
+      "source_offset": 120984,
+      "raw_hex": "857e957bf3860000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 83,
+      "jp_name": "ショウキ",
+      "en_name": "Zhong Kui",
+      "source_offset": 120992,
+      "raw_hex": "81ac787c00000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 84,
+      "jp_name": "ティール",
+      "en_name": "Tyr",
+      "source_offset": 121000,
+      "raw_hex": "88a5ad9e00000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 85,
+      "jp_name": "ナガスネヒコ",
+      "en_name": "Nagasunehiko",
+      "source_offset": 121008,
+      "raw_hex": "8ae7828d907f0000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 86,
+      "jp_name": "オトゴドウジ",
+      "en_name": "Otogo-Douji",
+      "source_offset": 121016,
+      "raw_hex": "7a89ebf578ed0000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 87,
+      "jp_name": "ショクイン",
+      "en_name": "Zhu Yin",
+      "source_offset": 121024,
+      "raw_hex": "81ac7d77a3000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 88,
+      "jp_name": "アナンタ",
+      "en_name": "Ananta",
+      "source_offset": 121032,
+      "raw_hex": "768aa38500000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 89,
+      "jp_name": "イルルヤンカシュ",
+      "en_name": "Illuyanka",
+      "source_offset": 121040,
+      "raw_hex": "779e9e99a37b81ab",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 90,
+      "jp_name": "パトリムパス",
+      "en_name": "Patrimpas",
+      "source_offset": 121048,
+      "raw_hex": "fb899d96fb820000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 91,
+      "jp_name": "ケツアルカトル",
+      "en_name": "Quetzalcoatl",
+      "source_offset": 121056,
+      "raw_hex": "7e87769e7b899e00",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 92,
+      "jp_name": "ケルプ",
+      "en_name": "Cherub",
+      "source_offset": 121064,
+      "raw_hex": "7e9efd0000000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 93,
+      "jp_name": "ソロネ",
+      "en_name": "Throne",
+      "source_offset": 121072,
+      "raw_hex": "84a08d0000000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 94,
+      "jp_name": "ドミニオン",
+      "en_name": "Dominion",
+      "source_offset": 121080,
+      "raw_hex": "f5958b7aa3000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 95,
+      "jp_name": "ヴァーチャー",
+      "en_name": "Virtue",
+      "source_offset": 121088,
+      "raw_hex": "e6a4ad86aaad0000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 96,
+      "jp_name": "パワー",
+      "en_name": "Power",
+      "source_offset": 121096,
+      "raw_hex": "fba1ad0000000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 97,
+      "jp_name": "プリンシパリティ",
+      "en_name": "Principality",
+      "source_offset": 121104,
+      "raw_hex": "fd9da381fb9d88a5",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 98,
+      "jp_name": "アークエンジェル",
+      "en_name": "Archangel",
+      "source_offset": 121112,
+      "raw_hex": "76ad7d79a3eda79e",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 99,
+      "jp_name": "エンジェル",
+      "en_name": "Angel",
+      "source_offset": 121120,
+      "raw_hex": "79a3eda79e000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 100,
+      "jp_name": "ルフ",
+      "en_name": "Roc",
+      "source_offset": 121128,
+      "raw_hex": "9e91000000000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 101,
+      "jp_name": "タイホウ",
+      "en_name": "Da Peng",
+      "source_offset": 121136,
+      "raw_hex": "8577937800000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 102,
+      "jp_name": "ホラワカ",
+      "en_name": "Holawaka",
+      "source_offset": 121144,
+      "raw_hex": "939ca17b00000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 103,
+      "jp_name": "カラドリウス",
+      "en_name": "Caladrius",
+      "source_offset": 121152,
+      "raw_hex": "7b9cf59d78820000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 104,
+      "jp_name": "タクヒ",
+      "en_name": "Tuofei",
+      "source_offset": 121160,
+      "raw_hex": "857d900000000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 105,
+      "jp_name": "ヤマチチ",
+      "en_name": "Yamachichi",
+      "source_offset": 121168,
+      "raw_hex": "9994868600000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 106,
+      "jp_name": "バー",
+      "en_name": "Ba",
+      "source_offset": 121176,
+      "raw_hex": "f6ad000000000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 107,
+      "jp_name": "ガネーシャ",
+      "en_name": "Ganesha",
+      "source_offset": 121184,
+      "raw_hex": "e78dad81aa000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 108,
+      "jp_name": "ペリ",
+      "en_name": "Peri",
+      "source_offset": 121192,
+      "raw_hex": "fe9d000000000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 109,
+      "jp_name": "シウテクトリ",
+      "en_name": "Xiuhtecuhtli",
+      "source_offset": 121200,
+      "raw_hex": "8178887d899d0000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 110,
+      "jp_name": "テング",
+      "en_name": "Tengu",
+      "source_offset": 121208,
+      "raw_hex": "88a3e90000000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 111,
+      "jp_name": "マルト",
+      "en_name": "Maruts",
+      "source_offset": 121216,
+      "raw_hex": "949e890000000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 112,
+      "jp_name": "シャイターン",
+      "en_name": "Shaytan",
+      "source_offset": 121224,
+      "raw_hex": "81aa7785ada30000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 113,
+      "jp_name": "アガシオン",
+      "en_name": "Agathion",
+      "source_offset": 121232,
+      "raw_hex": "76e7817aa3000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 114,
+      "jp_name": "オベロン",
+      "en_name": "Oberon",
+      "source_offset": 121240,
+      "raw_hex": "7af9a0a300000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 115,
+      "jp_name": "ティターニア",
+      "en_name": "Titania",
+      "source_offset": 121248,
+      "raw_hex": "88a585ad8b760000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 116,
+      "jp_name": "スプリガン",
+      "en_name": "Spriggan",
+      "source_offset": 121256,
+      "raw_hex": "82fd9de7a3000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 117,
+      "jp_name": "ローレライ",
+      "en_name": "Lorelei",
+      "source_offset": 121264,
+      "raw_hex": "a0ad9f9c77000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 118,
+      "jp_name": "ドモヴォーイ",
+      "en_name": "Domovoi",
+      "source_offset": 121272,
+      "raw_hex": "f598e6a8ad770000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 119,
+      "jp_name": "ジャックランタン",
+      "en_name": "Jack-o'-Lantern",
+      "source_offset": 121280,
+      "raw_hex": "edaaa97d9ca385a3",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 120,
+      "jp_name": "ジャックフロスト",
+      "en_name": "Jack Frost",
+      "source_offset": 121288,
+      "raw_hex": "edaaa97d91a08289",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 121,
+      "jp_name": "キジムナー",
+      "en_name": "Kijimunaa",
+      "source_offset": 121296,
+      "raw_hex": "7ced968aad000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 122,
+      "jp_name": "ピクシー",
+      "en_name": "Pixie",
+      "source_offset": 121304,
+      "raw_hex": "fc7d81ad00000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 123,
+      "jp_name": "ウロボロス",
+      "en_name": "Ouroboros",
+      "source_offset": 121312,
+      "raw_hex": "78a0faa082000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 124,
+      "jp_name": "ヤマタノオロチ",
+      "en_name": "Yamata-no-Orochi",
+      "source_offset": 121320,
+      "raw_hex": "9994858e7aa08600",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 125,
+      "jp_name": "ユルング",
+      "en_name": "Yurlungur",
+      "source_offset": 121328,
+      "raw_hex": "9a9ea3e900000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 126,
+      "jp_name": "クエレプレ",
+      "en_name": "Cuelebre",
+      "source_offset": 121336,
+      "raw_hex": "7d799ffd9f000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 127,
+      "jp_name": "ナーガ",
+      "en_name": "Naga",
+      "source_offset": 121344,
+      "raw_hex": "8aade70000000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 128,
+      "jp_name": "ヴィーヴル",
+      "en_name": "Vouivre",
+      "source_offset": 121352,
+      "raw_hex": "e6a5ade69e000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 129,
+      "jp_name": "ヤトノカミ",
+      "en_name": "Yato-no-Kami",
+      "source_offset": 121360,
+      "raw_hex": "99898e7b95000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 130,
+      "jp_name": "ケルベロス",
+      "en_name": "Cerberus",
+      "source_offset": 121368,
+      "raw_hex": "7e9ef9a082000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 131,
+      "jp_name": "アーマーン",
+      "en_name": "Ammut",
+      "source_offset": 121376,
+      "raw_hex": "76ad94ada3000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 132,
+      "jp_name": "ドゥン",
+      "en_name": "Dawon",
+      "source_offset": 121384,
+      "raw_hex": "f5a6a30000000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 133,
+      "jp_name": "ショウジョウ",
+      "en_name": "Shoujou",
+      "source_offset": 121392,
+      "raw_hex": "81ac78edac780000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 134,
+      "jp_name": "ネコマタ",
+      "en_name": "Nekomata",
+      "source_offset": 121400,
+      "raw_hex": "8d7f948500000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 135,
+      "jp_name": "カタキラウワ",
+      "en_name": "Katakirauwa",
+      "source_offset": 121408,
+      "raw_hex": "7b857c9c78a10000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 136,
+      "jp_name": "ヘアリージャック",
+      "en_name": "Hairy Jack",
+      "source_offset": 121416,
+      "raw_hex": "92769dadedaaa97d",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 137,
+      "jp_name": "カブソ",
+      "en_name": "Kabuso",
+      "source_offset": 121424,
+      "raw_hex": "7bf8840000000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 138,
+      "jp_name": "イナバシロウサギ",
+      "en_name": "Hare of Inaba",
+      "source_offset": 121432,
+      "raw_hex": "778af681a07880e8",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 139,
+      "jp_name": "アエロファンテ",
+      "en_name": "Aerophant",
+      "source_offset": 121440,
+      "raw_hex": "7679a091a4a38800",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 140,
+      "jp_name": "マメダヌキ",
+      "en_name": "Mamedanuki",
+      "source_offset": 121448,
+      "raw_hex": "9497f18c7c000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 141,
+      "jp_name": "オリバーくん",
+      "en_name": "Oliver-kun",
+      "source_offset": 121456,
+      "raw_hex": "7a9df6ad466c0000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 142,
+      "jp_name": "ゴグマゴグ",
+      "en_name": "Gogmagog",
+      "source_offset": 121464,
+      "raw_hex": "ebe994ebe9000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 143,
+      "jp_name": "ティターン",
+      "en_name": "Titan",
+      "source_offset": 121472,
+      "raw_hex": "88a585ada3000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 144,
+      "jp_name": "オオミツヌ",
+      "en_name": "Oumitsunu",
+      "source_offset": 121480,
+      "raw_hex": "7a7a95878c000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 145,
+      "jp_name": "カワンチャ",
+      "en_name": "Kwancha",
+      "source_offset": 121488,
+      "raw_hex": "7ba1a386aa000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 146,
+      "jp_name": "ドワーフ",
+      "en_name": "Dwarf",
+      "source_offset": 121496,
+      "raw_hex": "f5a1ad9100000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 147,
+      "jp_name": "リブ",
+      "en_name": "Ribhu",
+      "source_offset": 121504,
+      "raw_hex": "9df8000000000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 148,
+      "jp_name": "コロポックル",
+      "en_name": "Koropokkur",
+      "source_offset": 121512,
+      "raw_hex": "7fa0ffa97d9e0000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 149,
+      "jp_name": "ノッカー",
+      "en_name": "Knocker",
+      "source_offset": 121520,
+      "raw_hex": "8ea97bad00000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 150,
+      "jp_name": "ヒュプノス",
+      "en_name": "Hypnos",
+      "source_offset": 121528,
+      "raw_hex": "90abfd8e82000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 151,
+      "jp_name": "サキュバス",
+      "en_name": "Succubus",
+      "source_offset": 121536,
+      "raw_hex": "807cabf682000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 152,
+      "jp_name": "インキュバス",
+      "en_name": "Incubus",
+      "source_offset": 121544,
+      "raw_hex": "77a37cabf6820000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 153,
+      "jp_name": "ヒノエンマ",
+      "en_name": "Hino-Enma",
+      "source_offset": 121552,
+      "raw_hex": "908e79a394000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 154,
+      "jp_name": "ザントマン",
+      "en_name": "Sandman",
+      "source_offset": 121560,
+      "raw_hex": "eca38994a3000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 155,
+      "jp_name": "キキーモラ",
+      "en_name": "Kikimora",
+      "source_offset": 121568,
+      "raw_hex": "7c7cad989c000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 156,
+      "jp_name": "ナハトコボルト",
+      "en_name": "Nacht Kobold",
+      "source_offset": 121576,
+      "raw_hex": "8a8f897ffa9e8900",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 157,
+      "jp_name": "アブラクサス",
+      "en_name": "Abraxas",
+      "source_offset": 121584,
+      "raw_hex": "76f89c7d80820000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 158,
+      "jp_name": "ボティス",
+      "en_name": "Botis",
+      "source_offset": 121592,
+      "raw_hex": "fa88a58200000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 159,
+      "jp_name": "バルバトス",
+      "en_name": "Barbatos",
+      "source_offset": 121600,
+      "raw_hex": "f69ef68982000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 160,
+      "jp_name": "プールソン",
+      "en_name": "Purson",
+      "source_offset": 121608,
+      "raw_hex": "fdad9e84a3000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 161,
+      "jp_name": "ビフロンス",
+      "en_name": "Bifrons",
+      "source_offset": 121616,
+      "raw_hex": "f791a0a382000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 162,
+      "jp_name": "ニスロク",
+      "en_name": "Nisroc",
+      "source_offset": 121624,
+      "raw_hex": "8b82a07d00000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 163,
+      "jp_name": "メルコム",
+      "en_name": "Melchom",
+      "source_offset": 121632,
+      "raw_hex": "979e7f9600000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 164,
+      "jp_name": "ストラス",
+      "en_name": "Stolas",
+      "source_offset": 121640,
+      "raw_hex": "82899c8200000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 165,
+      "jp_name": "ヤクシャ",
+      "en_name": "Yaksa",
+      "source_offset": 121648,
+      "raw_hex": "997d81aa00000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 166,
+      "jp_name": "ベルセルク",
+      "en_name": "Berserker",
+      "source_offset": 121656,
+      "raw_hex": "f99e839e7d000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 167,
+      "jp_name": "プルキシ",
+      "en_name": "Purski",
+      "source_offset": 121664,
+      "raw_hex": "fd9e7c8100000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 168,
+      "jp_name": "ヨモツイクサ",
+      "en_name": "Yomotsu-Ikusa",
+      "source_offset": 121672,
+      "raw_hex": "9b9887777d800000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 169,
+      "jp_name": "トケビ",
+      "en_name": "Tokebi",
+      "source_offset": 121680,
+      "raw_hex": "897ef70000000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 170,
+      "jp_name": "ヤマワロ",
+      "en_name": "Yamawaro",
+      "source_offset": 121688,
+      "raw_hex": "9994a1a000000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 171,
+      "jp_name": "ボーグル",
+      "en_name": "Bogle",
+      "source_offset": 121696,
+      "raw_hex": "faade99e00000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 172,
+      "jp_name": "ランダ",
+      "en_name": "Rangda",
+      "source_offset": 121704,
+      "raw_hex": "9ca3f10000000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 173,
+      "jp_name": "ダーキニー",
+      "en_name": "Dakini",
+      "source_offset": 121712,
+      "raw_hex": "f1ad7c8bad000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 174,
+      "jp_name": "アマゾーン",
+      "en_name": "Amazon",
+      "source_offset": 121720,
+      "raw_hex": "7694f0ada3000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 175,
+      "jp_name": "ユキジョロウ",
+      "en_name": "Yuki Jorou",
+      "source_offset": 121728,
+      "raw_hex": "9a7cedaca0780000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 176,
+      "jp_name": "トドメキ",
+      "en_name": "Dodomeki",
+      "source_offset": 121736,
+      "raw_hex": "89f5977c00000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 177,
+      "jp_name": "リャナンシー",
+      "en_name": "Leanan Sidhe",
+      "source_offset": 121744,
+      "raw_hex": "9daa8aa381ad0000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 178,
+      "jp_name": "ヨモツシコメ",
+      "en_name": "Yomotsu-Shikome",
+      "source_offset": 121752,
+      "raw_hex": "9b9887817f970000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 179,
+      "jp_name": "パレス",
+      "en_name": "Pales",
+      "source_offset": 121760,
+      "raw_hex": "fb9f820000000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 180,
+      "jp_name": "トウテツ",
+      "en_name": "Tao Tie",
+      "source_offset": 121768,
+      "raw_hex": "8978888700000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 181,
+      "jp_name": "カナロア",
+      "en_name": "Kanaloa",
+      "source_offset": 121776,
+      "raw_hex": "7b8aa07600000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 182,
+      "jp_name": "ケモシ",
+      "en_name": "Chemosh",
+      "source_offset": 121784,
+      "raw_hex": "7e98810000000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 183,
+      "jp_name": "パチャカマク",
+      "en_name": "Pachacamac",
+      "source_offset": 121792,
+      "raw_hex": "fb86aa7b947d0000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 184,
+      "jp_name": "カウ",
+      "en_name": "Kau",
+      "source_offset": 121800,
+      "raw_hex": "7b78000000000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 185,
+      "jp_name": "アンズー",
+      "en_name": "Anzu",
+      "source_offset": 121808,
+      "raw_hex": "76a3eead00000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 186,
+      "jp_name": "チン",
+      "en_name": "Zhen",
+      "source_offset": 121816,
+      "raw_hex": "86a3000000000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 187,
+      "jp_name": "スチュパリデス",
+      "en_name": "Stymphalides",
+      "source_offset": 121824,
+      "raw_hex": "8286abfb9df48200",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 188,
+      "jp_name": "イツマデ",
+      "en_name": "Itsumade",
+      "source_offset": 121832,
+      "raw_hex": "778794f400000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 189,
+      "jp_name": "モー・ショボー",
+      "en_name": "Moh Shuvuu",
+      "source_offset": 121840,
+      "raw_hex": "98adae81acfaad00",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 190,
+      "jp_name": "ヒッポウ",
+      "en_name": "Bi Fang",
+      "source_offset": 121848,
+      "raw_hex": "90a9ff7800000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 191,
+      "jp_name": "エス",
+      "en_name": "Es",
+      "source_offset": 121856,
+      "raw_hex": "7982000000000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 192,
+      "jp_name": "ザックーム",
+      "en_name": "Zaccoum",
+      "source_offset": 121864,
+      "raw_hex": "eca97dad96000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 193,
+      "jp_name": "アルラウネ",
+      "en_name": "Alraune",
+      "source_offset": 121872,
+      "raw_hex": "769e9c788d000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 194,
+      "jp_name": "マンドレイク",
+      "en_name": "Mandrake",
+      "source_offset": 121880,
+      "raw_hex": "94a3f59f777d0000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 195,
+      "jp_name": "ジュボッコ",
+      "en_name": "Jubokko",
+      "source_offset": 121888,
+      "raw_hex": "edabfaa97f000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 196,
+      "jp_name": "モト",
+      "en_name": "Mot",
+      "source_offset": 121896,
+      "raw_hex": "9889000000000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 197,
+      "jp_name": "ゲーデ",
+      "en_name": "Ghede",
+      "source_offset": 121904,
+      "raw_hex": "eaadf40000000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 198,
+      "jp_name": "チェルノボグ",
+      "en_name": "Chernobog",
+      "source_offset": 121912,
+      "raw_hex": "86a79e8efae90000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 199,
+      "jp_name": "タナトス",
+      "en_name": "Thanatos",
+      "source_offset": 121920,
+      "raw_hex": "858a898200000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 200,
+      "jp_name": "イシュタム",
+      "en_name": "Ixtab",
+      "source_offset": 121928,
+      "raw_hex": "7781ab8596000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 201,
+      "jp_name": "トウコツ",
+      "en_name": "Taowu",
+      "source_offset": 121936,
+      "raw_hex": "89787f8700000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 202,
+      "jp_name": "カトブレパス",
+      "en_name": "Catoblepas",
+      "source_offset": 121944,
+      "raw_hex": "7b89f89ffb820000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 203,
+      "jp_name": "フォービ",
+      "en_name": "Porewit",
+      "source_offset": 121952,
+      "raw_hex": "91a8adf700000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 204,
+      "jp_name": "ヌエ",
+      "en_name": "Nue",
+      "source_offset": 121960,
+      "raw_hex": "8c79000000000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 205,
+      "jp_name": "スイコ",
+      "en_name": "Suiko",
+      "source_offset": 121968,
+      "raw_hex": "82777f0000000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 206,
+      "jp_name": "アーヴァンク",
+      "en_name": "Afanc",
+      "source_offset": 121976,
+      "raw_hex": "76ade6a4a37d0000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 207,
+      "jp_name": "ワイラ",
+      "en_name": "Waira",
+      "source_offset": 121984,
+      "raw_hex": "a1779c0000000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 208,
+      "jp_name": "グレンデル",
+      "en_name": "Grendel",
+      "source_offset": 121992,
+      "raw_hex": "e99fa3f49e000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 209,
+      "jp_name": "ギリメカラ",
+      "en_name": "Girimehkala",
+      "source_offset": 122000,
+      "raw_hex": "e89d977b9c000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 210,
+      "jp_name": "ガシャドクロ",
+      "en_name": "Gashadokuro",
+      "source_offset": 122008,
+      "raw_hex": "e781aaf57da00000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 211,
+      "jp_name": "オセロット",
+      "en_name": "Ocelotl",
+      "source_offset": 122016,
+      "raw_hex": "7a83a0a989000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 212,
+      "jp_name": "アシナガ",
+      "en_name": "Ashinaga",
+      "source_offset": 122024,
+      "raw_hex": "76818ae700000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 213,
+      "jp_name": "テナガ",
+      "en_name": "Tenaga",
+      "source_offset": 122032,
+      "raw_hex": "888ae70000000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 214,
+      "jp_name": "オーガ",
+      "en_name": "Ogre",
+      "source_offset": 122040,
+      "raw_hex": "7aade70000000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 215,
+      "jp_name": "パトリオット",
+      "en_name": "Patriot",
+      "source_offset": 122048,
+      "raw_hex": "fb899d7aa9890000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 216,
+      "jp_name": "ゾンビコップ",
+      "en_name": "Zombie Cop",
+      "source_offset": 122056,
+      "raw_hex": "f0a3f77fa9fd0000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 217,
+      "jp_name": "アゴニー",
+      "en_name": "Agony",
+      "source_offset": 122064,
+      "raw_hex": "76eb8bad00000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 218,
+      "jp_name": "ラスタマン",
+      "en_name": "Rasta Man",
+      "source_offset": 122072,
+      "raw_hex": "9c828594a3000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 219,
+      "jp_name": "ワックスワーク",
+      "en_name": "Waxwork",
+      "source_offset": 122080,
+      "raw_hex": "a1a97d82a1ad7d00",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 220,
+      "jp_name": "スケアクロー",
+      "en_name": "Scarecrow",
+      "source_offset": 122088,
+      "raw_hex": "827e767da0ad0000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 221,
+      "jp_name": "モスマン",
+      "en_name": "Mothman",
+      "source_offset": 122096,
+      "raw_hex": "988294a300000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 222,
+      "jp_name": "ミルメコレオ",
+      "en_name": "Myrmecolion",
+      "source_offset": 122104,
+      "raw_hex": "959e977f9f7a0000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 223,
+      "jp_name": "オキクムシ",
+      "en_name": "Okiku-Mushi",
+      "source_offset": 122112,
+      "raw_hex": "7a7c7d9681000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 224,
+      "jp_name": "ヨーウィー",
+      "en_name": "Yowie",
+      "source_offset": 122120,
+      "raw_hex": "9bad78a5ad000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 225,
+      "jp_name": "ウブ",
+      "en_name": "Ubu",
+      "source_offset": 122128,
+      "raw_hex": "78f8000000000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 226,
+      "jp_name": "シュウ",
+      "en_name": "Chi You",
+      "source_offset": 122136,
+      "raw_hex": "81ab780000000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 227,
+      "jp_name": "ネルガル",
+      "en_name": "Nergal",
+      "source_offset": 122144,
+      "raw_hex": "8d9ee79e00000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 228,
+      "jp_name": "ラーフ",
+      "en_name": "Rahu",
+      "source_offset": 122152,
+      "raw_hex": "9cad910000000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 229,
+      "jp_name": "ロキ",
+      "en_name": "Loki",
+      "source_offset": 122160,
+      "raw_hex": "a07c000000000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 230,
+      "jp_name": "バロール",
+      "en_name": "Balor",
+      "source_offset": 122168,
+      "raw_hex": "f6a0ad9e00000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 231,
+      "jp_name": "ヴァスキ",
+      "en_name": "Vasuki",
+      "source_offset": 122176,
+      "raw_hex": "e6a4827c00000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 232,
+      "jp_name": "ムシュフシュ",
+      "en_name": "Mushussu",
+      "source_offset": 122184,
+      "raw_hex": "9681ab9181ab0000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 233,
+      "jp_name": "ピュートーン",
+      "en_name": "Python",
+      "source_offset": 122192,
+      "raw_hex": "fcabad89ada30000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 234,
+      "jp_name": "バジリスク",
+      "en_name": "Basilisk",
+      "source_offset": 122200,
+      "raw_hex": "f6ed9d827d000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 235,
+      "jp_name": "ウワバミ",
+      "en_name": "Uwabami",
+      "source_offset": 122208,
+      "raw_hex": "78a1f69500000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 236,
+      "jp_name": "アスプ",
+      "en_name": "Asp",
+      "source_offset": 122216,
+      "raw_hex": "7682fd0000000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 237,
+      "jp_name": "トウビョウ",
+      "en_name": "Toubyou",
+      "source_offset": 122224,
+      "raw_hex": "8978f7ac78000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 238,
+      "jp_name": "ヴェータラ",
+      "en_name": "Vetala",
+      "source_offset": 122232,
+      "raw_hex": "e6a7ad859c000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 239,
+      "jp_name": "クドラク",
+      "en_name": "Kudlak",
+      "source_offset": 122240,
+      "raw_hex": "7df59c7d00000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 240,
+      "jp_name": "ツォロム",
+      "en_name": "Dzolob",
+      "source_offset": 122248,
+      "raw_hex": "87a8a09600000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ.",
+      "reference": "https://megamitensei.fandom.com/wiki/Dzolob"
+    },
+    {
+      "id": 241,
+      "jp_name": "エンク",
+      "en_name": "Enku",
+      "source_offset": 122256,
+      "raw_hex": "79a37d0000000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 242,
+      "jp_name": "グール",
+      "en_name": "Ghoul",
+      "source_offset": 122264,
+      "raw_hex": "e9ad9e0000000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 243,
+      "jp_name": "オバリヨン",
+      "en_name": "Obariyon",
+      "source_offset": 122272,
+      "raw_hex": "7af69d9ba3000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 244,
+      "jp_name": "ガキ",
+      "en_name": "Preta",
+      "source_offset": 122280,
+      "raw_hex": "e77c000000000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 245,
+      "jp_name": "マカーブル",
+      "en_name": "Macabre",
+      "source_offset": 122288,
+      "raw_hex": "947badf89e000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 246,
+      "jp_name": "レギオン",
+      "en_name": "Legion",
+      "source_offset": 122296,
+      "raw_hex": "9fe87aa300000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 247,
+      "jp_name": "インフェルノ",
+      "en_name": "Inferno",
+      "source_offset": 122304,
+      "raw_hex": "77a391a79e8e0000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 248,
+      "jp_name": "トルソー",
+      "en_name": "Torso",
+      "source_offset": 122312,
+      "raw_hex": "899e84ad00000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 249,
+      "jp_name": "クイックシルバー",
+      "en_name": "Quicksilver",
+      "source_offset": 122320,
+      "raw_hex": "7d77a97d819ef6ad",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 250,
+      "jp_name": "ポルターガイスト",
+      "en_name": "Poltergeist",
+      "source_offset": 122328,
+      "raw_hex": "ff9e85ade7778289",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 251,
+      "jp_name": "ドッペルゲンガー",
+      "en_name": "Doppelganger",
+      "source_offset": 122336,
+      "raw_hex": "f5a9fe9eeaa3e7ad",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 252,
+      "jp_name": "タトゥーマン",
+      "en_name": "Tattooed Man",
+      "source_offset": 122344,
+      "raw_hex": "8589a6ad94a30000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 253,
+      "jp_name": "キラーチョッパー",
+      "en_name": "Killer Chopper",
+      "source_offset": 122352,
+      "raw_hex": "7c9cad86aca9fbad",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 254,
+      "jp_name": "フーリガン",
+      "en_name": "Hooligan",
+      "source_offset": 122360,
+      "raw_hex": "91ad9de7a3000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 255,
+      "jp_name": "スライム",
+      "en_name": "Slime",
+      "source_offset": 122368,
+      "raw_hex": "829c779600000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 256,
+      "jp_name": "シェイ",
+      "en_name": "",
+      "source_offset": 122376,
+      "raw_hex": "81a7770000000000",
+      "lookup": "dynamic-buffer",
+      "note": "Native resolver uses a dynamic buffer for this ID; do not bake the default name."
+    },
+    {
+      "id": 257,
+      "jp_name": "シェイ",
+      "en_name": "",
+      "source_offset": 122384,
+      "raw_hex": "81a7770000000000",
+      "lookup": "dynamic-buffer",
+      "note": "Native resolver uses a dynamic buffer for this ID; do not bake the default name."
+    },
+    {
+      "id": 258,
+      "jp_name": "シェイ",
+      "en_name": "",
+      "source_offset": 122392,
+      "raw_hex": "81a7770000000000",
+      "lookup": "dynamic-buffer",
+      "note": "Native resolver uses a dynamic buffer for this ID; do not bake the default name."
+    },
+    {
+      "id": 259,
+      "jp_name": "シェイ",
+      "en_name": "",
+      "source_offset": 122400,
+      "raw_hex": "81a7770000000000",
+      "lookup": "dynamic-buffer",
+      "note": "Native resolver uses a dynamic buffer for this ID; do not bake the default name."
+    },
+    {
+      "id": 260,
+      "jp_name": "シェイ",
+      "en_name": "",
+      "source_offset": 122408,
+      "raw_hex": "81a7770000000000",
+      "lookup": "dynamic-buffer",
+      "note": "Native resolver uses a dynamic buffer for this ID; do not bake the default name."
+    },
+    {
+      "id": 261,
+      "jp_name": "ナゾのおとこ",
+      "en_name": "Mysterious Man",
+      "source_offset": 122416,
+      "raw_hex": "8af0574352480000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 262,
+      "jp_name": "クミコ",
+      "en_name": "Kumiko",
+      "source_offset": 122424,
+      "raw_hex": "7d957f0000000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 263,
+      "jp_name": "ドリー・カドモン",
+      "en_name": "Dolly Kadmon",
+      "source_offset": 122432,
+      "raw_hex": "f59dadae7bf598a3",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 264,
+      "jp_name": "ガキ",
+      "en_name": "Preta",
+      "source_offset": 122440,
+      "raw_hex": "e77c000000000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 265,
+      "jp_name": "スライム",
+      "en_name": "Slime",
+      "source_offset": 122448,
+      "raw_hex": "829c779600000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 266,
+      "jp_name": "ピシャーチャ",
+      "en_name": "Pisaca",
+      "source_offset": 122456,
+      "raw_hex": "fc81aaad86aa0000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 267,
+      "jp_name": "フグルマ",
+      "en_name": "Fuguruma",
+      "source_offset": 122464,
+      "raw_hex": "91e99e9400000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 268,
+      "jp_name": "ヤコウ",
+      "en_name": "Yakou",
+      "source_offset": 122472,
+      "raw_hex": "997f780000000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 269,
+      "jp_name": "アシナガ",
+      "en_name": "Ashinaga",
+      "source_offset": 122480,
+      "raw_hex": "76818ae700000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 270,
+      "jp_name": "テナガ",
+      "en_name": "Tenaga",
+      "source_offset": 122488,
+      "raw_hex": "888ae70000000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 271,
+      "jp_name": "イヌイ",
+      "en_name": "Inui",
+      "source_offset": 122496,
+      "raw_hex": "778c770000000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 272,
+      "jp_name": "ぶたいへい",
+      "en_name": "Platoon Soldier",
+      "source_offset": 122504,
+      "raw_hex": "de4e405b40000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 273,
+      "jp_name": "Ｐガルガンチュア",
+      "en_name": "P Gargantua",
+      "source_offset": 122512,
+      "raw_hex": "1ae79ee7a386ab76",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 274,
+      "jp_name": "シド",
+      "en_name": "Sid",
+      "source_offset": 122520,
+      "raw_hex": "81f5000000000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 275,
+      "jp_name": "シキオウジ",
+      "en_name": "Shiki-Ouji",
+      "source_offset": 122528,
+      "raw_hex": "817c7a78ed000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 276,
+      "jp_name": "ストリゴイイ",
+      "en_name": "Strigoii",
+      "source_offset": 122536,
+      "raw_hex": "82899deb77770000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 277,
+      "jp_name": "ストリゲス",
+      "en_name": "Strix",
+      "source_offset": 122544,
+      "raw_hex": "82899dea82000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 278,
+      "jp_name": "カシヤマ",
+      "en_name": "Kashiyama",
+      "source_offset": 122552,
+      "raw_hex": "7b81999400000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 279,
+      "jp_name": "エンク",
+      "en_name": "Enku",
+      "source_offset": 122560,
+      "raw_hex": "79a37d0000000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 280,
+      "jp_name": "ダンタリアン",
+      "en_name": "Dantalian",
+      "source_offset": 122568,
+      "raw_hex": "f1a3859d76a30000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 281,
+      "jp_name": "ユリア",
+      "en_name": "Julia",
+      "source_offset": 122576,
+      "raw_hex": "9a9d760000000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 282,
+      "jp_name": "スピーディー",
+      "en_name": "Speedy",
+      "source_offset": 122584,
+      "raw_hex": "82fcadf4a5ad0000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 283,
+      "jp_name": "ミキヤ",
+      "en_name": "Mikiya",
+      "source_offset": 122592,
+      "raw_hex": "957c990000000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 284,
+      "jp_name": "オルゴンゴースト",
+      "en_name": "Orgone Ghost",
+      "source_offset": 122600,
+      "raw_hex": "7a9eeba3ebad8289",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 285,
+      "jp_name": "オルゴンゴースト",
+      "en_name": "Orgone Ghost",
+      "source_offset": 122608,
+      "raw_hex": "7a9eeba3ebad8289",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 286,
+      "jp_name": "クバンダ",
+      "en_name": "Kumbhanda",
+      "source_offset": 122616,
+      "raw_hex": "7df6a3f100000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 287,
+      "jp_name": "カンセイテイクン",
+      "en_name": "Guansheng Dijun",
+      "source_offset": 122624,
+      "raw_hex": "7ba3837788777da3",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 288,
+      "jp_name": "テンドウ",
+      "en_name": "Tendou",
+      "source_offset": 122632,
+      "raw_hex": "88a3f57800000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 289,
+      "jp_name": "デミウルゴス",
+      "en_name": "Demiurge",
+      "source_offset": 122640,
+      "raw_hex": "f495789eeb820000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 290,
+      "jp_name": "シド",
+      "en_name": "Sid",
+      "source_offset": 122648,
+      "raw_hex": "81f5000000000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 291,
+      "jp_name": "カロン",
+      "en_name": "Charon",
+      "source_offset": 122656,
+      "raw_hex": "7ba0a30000000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 292,
+      "jp_name": "オオマガツヒ",
+      "en_name": "Ou-Magatsuhi",
+      "source_offset": 122664,
+      "raw_hex": "7a7a94e787900000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 293,
+      "jp_name": "ヤソマガツヒ",
+      "en_name": "Yaso-Magatsuhi",
+      "source_offset": 122672,
+      "raw_hex": "998494e787900000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 294,
+      "jp_name": "シド",
+      "en_name": "Sid",
+      "source_offset": 122680,
+      "raw_hex": "81f5000000000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 295,
+      "jp_name": "イナルナ",
+      "en_name": "Inaruna",
+      "source_offset": 122688,
+      "raw_hex": "778a9e8a00000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 296,
+      "jp_name": "イナルナ",
+      "en_name": "Inaruna",
+      "source_offset": 122696,
+      "raw_hex": "778a9e8a00000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 297,
+      "jp_name": "イナルナ",
+      "en_name": "Inaruna",
+      "source_offset": 122704,
+      "raw_hex": "778a9e8a00000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 298,
+      "jp_name": "ガルガンチュア",
+      "en_name": "Gargantua",
+      "source_offset": 122712,
+      "raw_hex": "e79ee7a386ab7600",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 299,
+      "jp_name": "ガルガンチュアＱ",
+      "en_name": "Gargantua Q",
+      "source_offset": 122720,
+      "raw_hex": "e79ee7a386ab761b",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 300,
+      "jp_name": "ガルガンチュアＸ",
+      "en_name": "Gargantua X",
+      "source_offset": 122728,
+      "raw_hex": "e79ee7a386ab7622",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 301,
+      "jp_name": "ガルガンチュア８",
+      "en_name": "Gargantua 8",
+      "source_offset": 122736,
+      "raw_hex": "e79ee7a386ab7609",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 302,
+      "jp_name": "ホクトセイクン",
+      "en_name": "Hokuto Seikun",
+      "source_offset": 122744,
+      "raw_hex": "937d8983777da300",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 303,
+      "jp_name": "ナントセイクン",
+      "en_name": "Nanto Seikun",
+      "source_offset": 122752,
+      "raw_hex": "8aa38983777da300",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 304,
+      "jp_name": "デビルバスターズ",
+      "en_name": "Devil Busters",
+      "source_offset": 122760,
+      "raw_hex": "f4f79ef68285adee",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 305,
+      "jp_name": "ボスりざーぶ",
+      "en_name": "",
+      "source_offset": 122768,
+      "raw_hex": "fa8266d2adde0000",
+      "lookup": "table",
+      "note": "Reserved boss slot; deliberately unmapped (?? fallback)."
+    },
+    {
+      "id": 306,
+      "jp_name": "あかマント",
+      "en_name": "Aka Manto",
+      "source_offset": 122776,
+      "raw_hex": "3f4494a389000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 307,
+      "jp_name": "あかマント",
+      "en_name": "Aka Manto",
+      "source_offset": 122784,
+      "raw_hex": "3f4494a389000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 308,
+      "jp_name": "ヨミクグツ",
+      "en_name": "Yomi-Kugutsu",
+      "source_offset": 122792,
+      "raw_hex": "9b957de987000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 309,
+      "jp_name": "ダビデ",
+      "en_name": "David",
+      "source_offset": 122800,
+      "raw_hex": "f1f7f40000000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 310,
+      "jp_name": "エノク",
+      "en_name": "Enoch",
+      "source_offset": 122808,
+      "raw_hex": "798e7d0000000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 311,
+      "jp_name": "レヴィアサン",
+      "en_name": "Leviathan",
+      "source_offset": 122816,
+      "raw_hex": "9fe6a57680a30000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 312,
+      "jp_name": "スコール",
+      "en_name": "Skoll",
+      "source_offset": 122824,
+      "raw_hex": "827fad9e00000000",
+      "lookup": "table",
+      "note": "Project English spelling; franchise/community variants may differ."
+    },
+    {
+      "id": 313,
+      "jp_name": "ボスりざーぶ",
+      "en_name": "",
+      "source_offset": 122832,
+      "raw_hex": "fa8266d2adde0000",
+      "lookup": "table",
+      "note": "Reserved boss slot; deliberately unmapped (?? fallback)."
+    },
+    {
+      "id": 314,
+      "jp_name": "ボスりざーぶ",
+      "en_name": "",
+      "source_offset": 122840,
+      "raw_hex": "fa8266d2adde0000",
+      "lookup": "table",
+      "note": "Reserved boss slot; deliberately unmapped (?? fallback)."
+    },
+    {
+      "id": 315,
+      "jp_name": "ボスりざーぶ",
+      "en_name": "",
+      "source_offset": 122848,
+      "raw_hex": "fa8266d2adde0000",
+      "lookup": "table",
+      "note": "Reserved boss slot; deliberately unmapped (?? fallback)."
+    },
+    {
+      "id": 316,
+      "jp_name": "ボスりざーぶ",
+      "en_name": "",
+      "source_offset": 122856,
+      "raw_hex": "fa8266d2adde0000",
+      "lookup": "table",
+      "note": "Reserved boss slot; deliberately unmapped (?? fallback)."
+    },
+    {
+      "id": 317,
+      "jp_name": "ボスりざーぶ",
+      "en_name": "",
+      "source_offset": 122864,
+      "raw_hex": "fa8266d2adde0000",
+      "lookup": "table",
+      "note": "Reserved boss slot; deliberately unmapped (?? fallback)."
+    },
+    {
+      "id": 318,
+      "jp_name": "ボスりざーぶ",
+      "en_name": "",
+      "source_offset": 122872,
+      "raw_hex": "fa8266d2adde0000",
+      "lookup": "table",
+      "note": "Reserved boss slot; deliberately unmapped (?? fallback)."
+    },
+    {
+      "id": 319,
+      "jp_name": "ボスりざーぶ",
+      "en_name": "",
+      "source_offset": 122880,
+      "raw_hex": "fa8266d2adde0000",
+      "lookup": "table",
+      "note": "Reserved boss slot; deliberately unmapped (?? fallback)."
+    }
+  ],
+  "references": [
+    {
+      "url": "https://megamitensei.fandom.com/wiki/List_of_Shin_Megami_Tensei:_Devil_Summoner_Demons",
+      "purpose": "Roster cross-check; community terminology, not proof of an official localization."
+    }
+  ],
+  "translation_status": "candidate: 306 named slots mapped; five dynamic slots and eight reserved slots use ??"
+}

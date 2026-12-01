@@ -1,0 +1,112 @@
+{
+  "format": "rr-compendium-status-v1",
+  "source_sha256": "740350f0dc9969662475633f6fceee148d98214256b762aaa7f8efd612f3ca60",
+  "summon": {
+    "source_offset": "0x10d3bc",
+    "source_hex": "a90a06070080",
+    "hook": "0x8aa48",
+    "jp": "召喚",
+    "en": "Summon",
+    "max_pixels": 68
+  },
+  "header_variants": {
+    "42": "Uka Mitama",
+    "62": "Guansheng",
+    "82": "Takemik.",
+    "119": "J. Lantern",
+    "124": "Y. Orochi",
+    "129": "Yato Kami",
+    "168": "Y. Ikusa",
+    "178": "Y. Shikome",
+    "261": "Mystery",
+    "272": "P. Troop",
+    "287": "Guansheng",
+    "293": "Yaso Mag.",
+    "9": "P. Athena",
+    "28": "Oshira",
+    "31": "N. Shogun",
+    "57": "S. Mitama",
+    "58": "K. Mitama",
+    "60": "N. Mitama",
+    "65": "Jeanne",
+    "69": "S. Taisei",
+    "78": "Kikuri H.",
+    "80": "Bishamon",
+    "85": "Nagasune.",
+    "86": "Otogo D.",
+    "138": "Inaba Hare",
+    "140": "Mame-d.",
+    "156": "Nachtkobold",
+    "177": "L. Sidhe",
+    "187": "Stymphal.",
+    "189": "M. Shuvuu",
+    "210": "Gashadok.",
+    "216": "Z. Cop",
+    "222": "Myrmecol.",
+    "223": "Okiku M.",
+    "251": "Doppelg.",
+    "252": "Tattoo Man",
+    "253": "K. Chopper",
+    "263": "D. Kadmon",
+    "273": "P. Garg.",
+    "284": "O. Ghost",
+    "285": "O. Ghost",
+    "292": "Ou Mag.",
+    "302": "H. Seikun",
+    "303": "N. Seikun",
+    "304": "D. Busters",
+    "308": "Yomi K."
+  },
+  "header_max_pixels": 90,
+  "list_labels": [
+    {
+      "source_offset": "0x1c1d04",
+      "source_hex": "6001750196010080000000000000000000000000000000000000000000000000",
+      "jp": "種族順",
+      "en": "By Race",
+      "max_pixels": 120
+    },
+    {
+      "source_offset": "0x1c1d24",
+      "source_hex": "16000b0021009601008000000000000000000000000000000000000000000000",
+      "jp": "LAW順",
+      "en": "Law First",
+      "max_pixels": 120
+    },
+    {
+      "source_offset": "0x1c1d44",
+      "source_hex": "0d0012000b0019001d0096010080000000000000000000000000000000000000",
+      "jp": "CHAOS順",
+      "en": "Chaos First",
+      "max_pixels": 120
+    },
+    {
+      "source_offset": "0x1c1d64",
+      "source_hex": "97019f00f9009e00960100800000000000000000000000000000000000000000",
+      "jp": "高レベル順",
+      "en": "High Level",
+      "max_pixels": 120
+    },
+    {
+      "source_offset": "0x1c1d84",
+      "source_hex": "98019f00f9009e00960100800000000000000000000000000000000000000000",
+      "jp": "低レベル順",
+      "en": "Low Level",
+      "max_pixels": 120
+    },
+    {
+      "source_offset": "0x1c1da4",
+      "source_hex": "990187019a019601008000000000000000000000000000000000000000000000",
+      "jp": "五十音順",
+      "en": "JP Name Order",
+      "max_pixels": 120
+    },
+    {
+      "source_offset": "0x1c1dc4",
+      "source_hex": "46012801c301c401c7010080",
+      "jp": "悪魔登録率",
+      "en": "Registry",
+      "max_pixels": 63
+    }
+  ]
+}

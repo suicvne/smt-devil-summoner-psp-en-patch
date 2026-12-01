@@ -1,0 +1,799 @@
+{
+ "schema": "eboot-fixed-messages/1",
+ "source": "ULJM05053_EBOOT.BIN",
+ "table_file_offset": "0x1CB09C",
+ "record_size": 46,
+ "entries": [
+  {
+   "index": "0x00",
+   "file_offset": "0x1CB09C",
+   "kind": "dialogue",
+   "jp": "オオ…　オヌシハ　素晴ラシイ…<PAUSE><END>",
+   "en": "Ohh... You are magnificent...<PAUSE>"
+  },
+  {
+   "index": "0x01",
+   "file_offset": "0x1CB0CA",
+   "kind": "dialogue",
+   "jp": "クーン　クーン□<PAUSE><END>",
+   "en": "Whine... Whine...<PAUSE>"
+  },
+  {
+   "index": "0x02",
+   "file_offset": "0x1CB0F8",
+   "kind": "dialogue",
+   "jp": "そなた…　まさに　日本一の　漢よのう…<PAUSE><END>",
+   "en": "You are truly Japan's greatest man...<PAUSE>"
+  },
+  {
+   "index": "0x03",
+   "file_offset": "0x1CB126",
+   "kind": "dialogue",
+   "jp": "あぁ　この胸の高なりはいったい……<PAUSE><END>",
+   "en": "Ah... Why is my heart pounding...?<PAUSE>"
+  },
+  {
+   "index": "0x04",
+   "file_offset": "0x1CB154",
+   "kind": "dialogue",
+   "jp": "ああ　貴方って　なんてステキなの…<PAUSE><END>",
+   "en": "Oh, you're simply wonderful...<PAUSE>"
+  },
+  {
+   "index": "0x05",
+   "file_offset": "0x1CB182",
+   "kind": "dialogue",
+   "jp": "おまえって　ほんと最高　いい奴だよな－<PAUSE><END>",
+   "en": "You're the best. A real good guy!<PAUSE>"
+  },
+  {
+   "index": "0x06",
+   "file_offset": "0x1CB1B0",
+   "kind": "dialogue",
+   "jp": "アタシだけを　見つめて◆<PAUSE><END>",
+   "en": "Keep your eyes on me alone.<PAUSE>"
+  },
+  {
+   "index": "0x07",
+   "file_offset": "0x1CB1DE",
+   "kind": "dialogue",
+   "jp": "おじさんのいうこと　なんでもきくよ！<PAUSE><END>",
+   "en": "I'll do whatever you say, Mister!<PAUSE>"
+  },
+  {
+   "index": "0x08",
+   "file_offset": "0x1CB20C",
+   "kind": "dialogue",
+   "jp": "おじちゃん　捨てないで～<PAUSE><END>",
+   "en": "Mister, don't abandon me!<PAUSE>"
+  },
+  {
+   "index": "0x09",
+   "file_offset": "0x1CB23A",
+   "kind": "dialogue",
+   "jp": "アタシは　あなたのもの…好きにして◆<PAUSE><END>",
+   "en": "I'm yours... Do as you please.<PAUSE>"
+  },
+  {
+   "index": "0x0A",
+   "file_offset": "0x1CB268",
+   "kind": "dialogue",
+   "jp": "ヒィイイイイイ　ヒィッ　ヒィッ　ヒヒ！！<PAUSE><END>",
+   "en": "Heee! Hee! Hee! Heehee!!<PAUSE>"
+  },
+  {
+   "index": "0x0B",
+   "file_offset": "0x1CB296",
+   "kind": "dialogue",
+   "jp": "もう　おまえさんしか見えないんじゃァ◆<PAUSE><END>",
+   "en": "You're all I can see anymore!<PAUSE>"
+  },
+  {
+   "index": "0x0C",
+   "file_offset": "0x1CB2C4",
+   "kind": "dialogue",
+   "jp": "きみのひとみの中に俺が見える　まじで<PAUSE><END>",
+   "en": "I see myself in your eyes. For real.<PAUSE>"
+  },
+  {
+   "index": "0x0D",
+   "file_offset": "0x1CB2F2",
+   "kind": "dialogue",
+   "jp": "いや　あんた　もう最高やな　よっ　大将！<PAUSE><END>",
+   "en": "You're the best! Way to go, boss!<PAUSE>"
+  },
+  {
+   "index": "0x0E",
+   "file_offset": "0x1CB320",
+   "kind": "dialogue",
+   "jp": "好ギガァ！　大大大大好ギガァ！！<PAUSE><END>",
+   "en": "I LUV YA! LUV YA SOOO MUCH!!<PAUSE>"
+  },
+  {
+   "index": "0x0F",
+   "file_offset": "0x1CB34E",
+   "kind": "native-diagnostic",
+   "jp": "敵魅了中仮ＭＥＳ会話種族Ｆ会話不能<PAUSE><END>",
+   "en": "Charmed: talk type F cannot speak.<PAUSE>"
+  },
+  {
+   "index": "0x10",
+   "file_offset": "0x1CB37C",
+   "kind": "dialogue",
+   "jp": "コウシテ　イルノモ　ナカナカ　ヨイナ…<PAUSE><END>",
+   "en": "Being together like this is nice...<PAUSE>"
+  },
+  {
+   "index": "0x11",
+   "file_offset": "0x1CB3AA",
+   "kind": "dialogue",
+   "jp": "ヌウ・・・オレサマ　ウキウキ□<PAUSE><END>",
+   "en": "Ugh... ME FEEL ALL GIDDY!<PAUSE>"
+  },
+  {
+   "index": "0x12",
+   "file_offset": "0x1CB3D8",
+   "kind": "dialogue",
+   "jp": "いやはや　我は　満足じゃ　はっはっはっ<PAUSE><END>",
+   "en": "Ah, I am content! Ha ha ha!<PAUSE>"
+  },
+  {
+   "index": "0x13",
+   "file_offset": "0x1CB406",
+   "kind": "dialogue",
+   "jp": "美しい　ここは夢の様に美しい<PAUSE><END>",
+   "en": "Beautiful... Like a beautiful dream.<PAUSE>"
+  },
+  {
+   "index": "0x14",
+   "file_offset": "0x1CB434",
+   "kind": "dialogue",
+   "jp": "わたくし　幸せよ　もう最高ですわ！<PAUSE><END>",
+   "en": "I'm so happy! This is wonderful!<PAUSE>"
+  },
+  {
+   "index": "0x15",
+   "file_offset": "0x1CB462",
+   "kind": "dialogue",
+   "jp": "いや－　マジ気分最高だな－　へっへ－！<PAUSE><END>",
+   "en": "Man, I feel so damn good! Heh heh!<PAUSE>"
+  },
+  {
+   "index": "0x16",
+   "file_offset": "0x1CB490",
+   "kind": "dialogue",
+   "jp": "キャハハハ……なんかー　まわってるしー<PAUSE><END>",
+   "en": "Ahahaha... Everything's spinning...<PAUSE>"
+  },
+  {
+   "index": "0x17",
+   "file_offset": "0x1CB4BE",
+   "kind": "dialogue",
+   "jp": "なあんか　いいきもち　なんでかなあ？<PAUSE><END>",
+   "en": "I feel all nice. I wonder why?<PAUSE>"
+  },
+  {
+   "index": "0x18",
+   "file_offset": "0x1CB4EC",
+   "kind": "dialogue",
+   "jp": "あははは　なんかぁ　笑いがとまらなぁい□<PAUSE><END>",
+   "en": "Ahahaha! I just can't stop laughing!<PAUSE>"
+  },
+  {
+   "index": "0x19",
+   "file_offset": "0x1CB51A",
+   "kind": "dialogue",
+   "jp": "アタシ幸せよ　もう　どうでもいい…<PAUSE><END>",
+   "en": "I'm happy... Nothing matters now...<PAUSE>"
+  },
+  {
+   "index": "0x1A",
+   "file_offset": "0x1CB548",
+   "kind": "dialogue",
+   "jp": "ハハハハハ　ヒヒヒヒヒ　ホホホッホ<PAUSE><END>",
+   "en": "Hahahaha! Heeheehee! Hohoho!<PAUSE>"
+  },
+  {
+   "index": "0x1B",
+   "file_offset": "0x1CB576",
+   "kind": "dialogue",
+   "jp": "ヒャッヒャ～！　ウヒャヒャッヒャ～！！<PAUSE><END>",
+   "en": "Hyahaha! Woo-hyahahaha!!<PAUSE>"
+  },
+  {
+   "index": "0x1C",
+   "file_offset": "0x1CB5A4",
+   "kind": "dialogue",
+   "jp": "ぼかぁ～きみといる時が　一番幸せなんだ<PAUSE><END>",
+   "en": "I'm happiest when I'm with you.<PAUSE>"
+  },
+  {
+   "index": "0x1D",
+   "file_offset": "0x1CB5D2",
+   "kind": "dialogue",
+   "jp": "いやあ　もうかって　ウハウハやな～！<PAUSE><END>",
+   "en": "Raking in the cash! Living it up!<PAUSE>"
+  },
+  {
+   "index": "0x1E",
+   "file_offset": "0x1CB600",
+   "kind": "dialogue",
+   "jp": "おでバァ　宇宙イヂィ　美美美美ジイィ<PAUSE><END>",
+   "en": "ME'S DA MOST B-B-BEAUTIFUL IN SPACE!<PAUSE>"
+  },
+  {
+   "index": "0x1F",
+   "file_offset": "0x1CB62E",
+   "kind": "native-diagnostic",
+   "jp": "敵幸福中仮ＭＥＳ会話種族Ｆ会話不能<PAUSE><END>",
+   "en": "Happy: talk type F cannot speak.<PAUSE>"
+  },
+  {
+   "index": "0x20",
+   "file_offset": "0x1CB65C",
+   "kind": "dialogue",
+   "jp": "クッ　アヤシゲナ　術ニオチタカ…　不覚…<PAUSE><END>",
+   "en": "An uncanny spell caught me... Careless.<PAUSE>"
+  },
+  {
+   "index": "0x21",
+   "file_offset": "0x1CB68A",
+   "kind": "dialogue",
+   "jp": "ヌウ・・・喰イモノ　ニオイ・・・ドコダ<PAUSE><END>",
+   "en": "Ugh... SMELL FOOD... WHERE?<PAUSE>"
+  },
+  {
+   "index": "0x22",
+   "file_offset": "0x1CB6B8",
+   "kind": "dialogue",
+   "jp": "くっ　幻なの…か　ぬおう…　うりゃっ<PAUSE><END>",
+   "en": "An illusion...? Guh... Hiyah!<PAUSE>"
+  },
+  {
+   "index": "0x23",
+   "file_offset": "0x1CB6E6",
+   "kind": "dialogue",
+   "jp": "おのれ　まやかしとはひきょうな！<PAUSE><END>",
+   "en": "You coward! Resorting to illusions!<PAUSE>"
+  },
+  {
+   "index": "0x24",
+   "file_offset": "0x1CB714",
+   "kind": "dialogue",
+   "jp": "フフッ　ああ貴方がたくさんいるわ…　フフ<PAUSE><END>",
+   "en": "Hehe... There are so many of you...<PAUSE>"
+  },
+  {
+   "index": "0x25",
+   "file_offset": "0x1CB742",
+   "kind": "dialogue",
+   "jp": "あん？　ここどこだ－？　何だ　おまえ？<PAUSE><END>",
+   "en": "Huh? Where am I? What are you?<PAUSE>"
+  },
+  {
+   "index": "0x26",
+   "file_offset": "0x1CB770",
+   "kind": "dialogue",
+   "jp": "アンタ　左肩んとこの子供ダレ？<PAUSE><END>",
+   "en": "Who's that kid on your left shoulder?<PAUSE>"
+  },
+  {
+   "index": "0x27",
+   "file_offset": "0x1CB79E",
+   "kind": "dialogue",
+   "jp": "おじさん　ここどこ　あれ？　あれれ？<PAUSE><END>",
+   "en": "Mister, where are we? Huh? Huh?!<PAUSE>"
+  },
+  {
+   "index": "0x28",
+   "file_offset": "0x1CB7CC",
+   "kind": "dialogue",
+   "jp": "あははは　おじちゃん　へんなかお～□<PAUSE><END>",
+   "en": "Ahahaha! Mister, your face is funny!<PAUSE>"
+  },
+  {
+   "index": "0x29",
+   "file_offset": "0x1CB7FA",
+   "kind": "dialogue",
+   "jp": "あなただれなの？　あれ？　アタシはだれ？<PAUSE><END>",
+   "en": "Who are you? Wait... Who am I?<PAUSE>"
+  },
+  {
+   "index": "0x2A",
+   "file_offset": "0x1CB828",
+   "kind": "dialogue",
+   "jp": "私　変ですよ　普通に話してますよね？<PAUSE><END>",
+   "en": "Am I weird? I sound normal, right?<PAUSE>"
+  },
+  {
+   "index": "0x2B",
+   "file_offset": "0x1CB856",
+   "kind": "dialogue",
+   "jp": "わしのメガネ　どこやったァ！？<PAUSE><END>",
+   "en": "Where'd my glasses go?!<PAUSE>"
+  },
+  {
+   "index": "0x2C",
+   "file_offset": "0x1CB884",
+   "kind": "dialogue",
+   "jp": "はははは　皆　死んでしまえばいいんだ！<PAUSE><END>",
+   "en": "Hahaha! Everyone should just die!<PAUSE>"
+  },
+  {
+   "index": "0x2D",
+   "file_offset": "0x1CB8B2",
+   "kind": "dialogue",
+   "jp": "はよ　金出さんかい！！　まだか　ボケが～<PAUSE><END>",
+   "en": "Cough up the cash! Hurry up, idiot!<PAUSE>"
+  },
+  {
+   "index": "0x2E",
+   "file_offset": "0x1CB8E0",
+   "kind": "dialogue",
+   "jp": "ゴンゲ□レゲレレレヂベ♂ンバェェ！！<PAUSE><END>",
+   "en": "GONGEH! REGELELELEJIBE-NBAAA!!<PAUSE>"
+  },
+  {
+   "index": "0x2F",
+   "file_offset": "0x1CB90E",
+   "kind": "native-diagnostic",
+   "jp": "敵混乱中仮ＭＥＳ会話種族Ｆ会話不能<PAUSE><END>",
+   "en": "Confused: talk type F cannot speak.<PAUSE>"
+  },
+  {
+   "index": "0x30",
+   "file_offset": "0x1CB93C",
+   "kind": "dialogue",
+   "jp": "コレ以上ノ　対話ハ　無駄ダ…　モウヨセ…<PAUSE><END>",
+   "en": "Further talk is pointless... Stop.<PAUSE>"
+  },
+  {
+   "index": "0x31",
+   "file_offset": "0x1CB96A",
+   "kind": "dialogue",
+   "jp": "グオォォォォ！！<PAUSE><END>",
+   "en": "GROOOAAARRR!!<PAUSE>"
+  },
+  {
+   "index": "0x32",
+   "file_offset": "0x1CB998",
+   "kind": "dialogue",
+   "jp": "語りおうても　時間だけを失うのみ…<PAUSE><END>",
+   "en": "Talking will only waste our time...<PAUSE>"
+  },
+  {
+   "index": "0x33",
+   "file_offset": "0x1CB9C6",
+   "kind": "dialogue",
+   "jp": "そろそろ終わりに致しましょうか<PAUSE><END>",
+   "en": "Shall we bring this to an end?<PAUSE>"
+  },
+  {
+   "index": "0x34",
+   "file_offset": "0x1CB9F4",
+   "kind": "dialogue",
+   "jp": "あら　貴方　誰だったかしら？　ホホホホホ<PAUSE><END>",
+   "en": "Oh? Who were you again? Hohoho!<PAUSE>"
+  },
+  {
+   "index": "0x35",
+   "file_offset": "0x1CBA22",
+   "kind": "dialogue",
+   "jp": "もう　おまえと話すことなんか　ね－よ！！<PAUSE><END>",
+   "en": "I've got nothing more to say to you!!<PAUSE>"
+  },
+  {
+   "index": "0x36",
+   "file_offset": "0x1CBA50",
+   "kind": "dialogue",
+   "jp": "グッチャグチャに　引き裂いてやるから！<PAUSE><END>",
+   "en": "I'll tear you into bloody shreds!<PAUSE>"
+  },
+  {
+   "index": "0x37",
+   "file_offset": "0x1CBA7E",
+   "kind": "dialogue",
+   "jp": "ボク　おじさんのこと　キライだっ！！<PAUSE><END>",
+   "en": "Mister, I hate you!!<PAUSE>"
+  },
+  {
+   "index": "0x38",
+   "file_offset": "0x1CBAAC",
+   "kind": "dialogue",
+   "jp": "おじちゃん　死刑ぇ～□<PAUSE><END>",
+   "en": "Mister, it's death for you!<PAUSE>"
+  },
+  {
+   "index": "0x39",
+   "file_offset": "0x1CBADA",
+   "kind": "dialogue",
+   "jp": "あなたって　ヒドイ人…　ほんと最低ね…<PAUSE><END>",
+   "en": "You're awful... Truly the worst...<PAUSE>"
+  },
+  {
+   "index": "0x3A",
+   "file_offset": "0x1CBB08",
+   "kind": "dialogue",
+   "jp": "ああん？　なんだ？　ん？　あ？　え？<PAUSE><END>",
+   "en": "Huh? What? Hm? Huh? Eh?<PAUSE>"
+  },
+  {
+   "index": "0x3B",
+   "file_offset": "0x1CBB36",
+   "kind": "dialogue",
+   "jp": "カンニンブクロのオッポが切れたぞォ！<PAUSE><END>",
+   "en": "You've snapped my last nerve!<PAUSE>"
+  },
+  {
+   "index": "0x3C",
+   "file_offset": "0x1CBB64",
+   "kind": "dialogue",
+   "jp": "きみ　まじで殺す<PAUSE><END>",
+   "en": "I'm seriously gonna kill you.<PAUSE>"
+  },
+  {
+   "index": "0x3D",
+   "file_offset": "0x1CBB92",
+   "kind": "dialogue",
+   "jp": "まだ　用あんのか？　あかん　あかん！<PAUSE><END>",
+   "en": "Still want something? No! No way!<PAUSE>"
+  },
+  {
+   "index": "0x3E",
+   "file_offset": "0x1CBBC0",
+   "kind": "dialogue",
+   "jp": "おばえぇぇぇぇ　許許許許ザネエェ！！<PAUSE><END>",
+   "en": "YOUUU! ME WON'T F-F-FORGIVE YAAA!!<PAUSE>"
+  },
+  {
+   "index": "0x3F",
+   "file_offset": "0x1CBBEE",
+   "kind": "native-diagnostic",
+   "jp": "敵怒中仮ＭＥＳ会話種族Ｆ会話不能<PAUSE><END>",
+   "en": "Angry: talk type F cannot speak.<PAUSE>"
+  },
+  {
+   "index": "0x40",
+   "file_offset": "0x1CBC1C",
+   "kind": "dialogue",
+   "jp": "フッ…　ナンダト　イウノダ　フッ…<PAUSE><END>",
+   "en": "Hmph... What do you want? Hmph...<PAUSE>"
+  },
+  {
+   "index": "0x41",
+   "file_offset": "0x1CBC4A",
+   "kind": "dialogue",
+   "jp": "オレサマ　オマエ　マルカジリ！！<PAUSE><END>",
+   "en": "ME EAT YOU WHOLE!!<PAUSE>"
+  },
+  {
+   "index": "0x42",
+   "file_offset": "0x1CBC78",
+   "kind": "dialogue",
+   "jp": "やめよ　我が怒り　すぐには　おさまらぬ<PAUSE><END>",
+   "en": "Enough. My anger will not fade so soon.<PAUSE>"
+  },
+  {
+   "index": "0x43",
+   "file_offset": "0x1CBCA6",
+   "kind": "dialogue",
+   "jp": "さあ　剣をお取りなさい<PAUSE><END>",
+   "en": "Now, draw your sword.<PAUSE>"
+  },
+  {
+   "index": "0x44",
+   "file_offset": "0x1CBCD4",
+   "kind": "dialogue",
+   "jp": "すこし　考えさせて　いただくわ<PAUSE><END>",
+   "en": "Allow me some time to think.<PAUSE>"
+  },
+  {
+   "index": "0x45",
+   "file_offset": "0x1CBD02",
+   "kind": "dialogue",
+   "jp": "待てよ！　ちょっとは　ほっといてくれよ！<PAUSE><END>",
+   "en": "Wait! Just leave me alone a while!<PAUSE>"
+  },
+  {
+   "index": "0x46",
+   "file_offset": "0x1CBD30",
+   "kind": "dialogue",
+   "jp": "刺してやる　ホンキよ<PAUSE><END>",
+   "en": "I'll stab you. I mean it.<PAUSE>"
+  },
+  {
+   "index": "0x47",
+   "file_offset": "0x1CBD5E",
+   "kind": "dialogue",
+   "jp": "おじさん！　ボク　おこってるんだからね！<PAUSE><END>",
+   "en": "Mister! I'm mad at you!<PAUSE>"
+  },
+  {
+   "index": "0x48",
+   "file_offset": "0x1CBD8C",
+   "kind": "dialogue",
+   "jp": "おじちゃんの　ばかぁ～！！<PAUSE><END>",
+   "en": "Mister, you big duuummy!!<PAUSE>"
+  },
+  {
+   "index": "0x49",
+   "file_offset": "0x1CBDBA",
+   "kind": "dialogue",
+   "jp": "待って　今は　あなたと話したくない…<PAUSE><END>",
+   "en": "Wait. I don't want to talk right now...<PAUSE>"
+  },
+  {
+   "index": "0x4A",
+   "file_offset": "0x1CBDE8",
+   "kind": "dialogue",
+   "jp": "なんだあ？？　なんだ？？　なんだよう！！<PAUSE><END>",
+   "en": "What?! What?! What do you want?!!<PAUSE>"
+  },
+  {
+   "index": "0x4B",
+   "file_offset": "0x1CBE16",
+   "kind": "dialogue",
+   "jp": "ちと　おきゅうをすえてやろうかのゥ<PAUSE><END>",
+   "en": "Maybe I ought to teach you a lesson.<PAUSE>"
+  },
+  {
+   "index": "0x4C",
+   "file_offset": "0x1CBE44",
+   "kind": "dialogue",
+   "jp": "ばかとは　話したくない<PAUSE><END>",
+   "en": "I don't want to talk to an idiot.<PAUSE>"
+  },
+  {
+   "index": "0x4D",
+   "file_offset": "0x1CBE72",
+   "kind": "dialogue",
+   "jp": "なんや　考え　改めるまで　話さへんで～<PAUSE><END>",
+   "en": "Change your mind, then we'll talk!<PAUSE>"
+  },
+  {
+   "index": "0x4E",
+   "file_offset": "0x1CBEA0",
+   "kind": "dialogue",
+   "jp": "おでヲォ　バガバガバガバガニズルナァ！<PAUSE><END>",
+   "en": "DON'T M-M-MAKE A FOOL OF MEEE!<PAUSE>"
+  },
+  {
+   "index": "0x4F",
+   "file_offset": "0x1CBECE",
+   "kind": "native-diagnostic",
+   "jp": "敵禁止中仮ＭＥＳ会話種族Ｆ会話不能<PAUSE><END>",
+   "en": "Talk barred: type F cannot speak.<PAUSE>"
+  },
+  {
+   "index": "0x50",
+   "file_offset": "0x1CBEFC",
+   "kind": "dialogue",
+   "jp": "オイ　ヤメテオケ　ヤツトノ対話ハ　無駄ダ<PAUSE><END>",
+   "en": "Stop. Talking to that one is pointless.<PAUSE>"
+  },
+  {
+   "index": "0x51",
+   "file_offset": "0x1CBF2A",
+   "kind": "dialogue",
+   "jp": "ヌウ・・・オレサマ　ハラペコ<PAUSE><END>",
+   "en": "Ugh... ME HUNGRY.<PAUSE>"
+  },
+  {
+   "index": "0x52",
+   "file_offset": "0x1CBF58",
+   "kind": "dialogue",
+   "jp": "やめておくがよい　意味を持たぬことはな<PAUSE><END>",
+   "en": "Best refrain from pointless actions.<PAUSE>"
+  },
+  {
+   "index": "0x53",
+   "file_offset": "0x1CBF86",
+   "kind": "dialogue",
+   "jp": "この様な外道を　のさばらせてはおけません<PAUSE><END>",
+   "en": "We cannot let such a villain run free.<PAUSE>"
+  },
+  {
+   "index": "0x54",
+   "file_offset": "0x1CBFB4",
+   "kind": "dialogue",
+   "jp": "こんな方と　お話し　しても　無駄よ<PAUSE><END>",
+   "en": "Talking to someone like that is futile.<PAUSE>"
+  },
+  {
+   "index": "0x55",
+   "file_offset": "0x1CBFE2",
+   "kind": "dialogue",
+   "jp": "つまんね－ヤツだから　構うことね－よ！！<PAUSE><END>",
+   "en": "That guy's boring! Don't bother!<PAUSE>"
+  },
+  {
+   "index": "0x56",
+   "file_offset": "0x1CC010",
+   "kind": "dialogue",
+   "jp": "刺してやろうよ　こんなの<PAUSE><END>",
+   "en": "Let's stab this one.<PAUSE>"
+  },
+  {
+   "index": "0x57",
+   "file_offset": "0x1CC03E",
+   "kind": "dialogue",
+   "jp": "このおじさん　あいてにしちゃ　ダメだよ！<PAUSE><END>",
+   "en": "Mister, don't bother with this guy!<PAUSE>"
+  },
+  {
+   "index": "0x58",
+   "file_offset": "0x1CC06C",
+   "kind": "dialogue",
+   "jp": "早く　血ぃ出そぉ　出そぉ～□<PAUSE><END>",
+   "en": "Hurry, let's make 'em bleed! Hehehe!<PAUSE>"
+  },
+  {
+   "index": "0x59",
+   "file_offset": "0x1CC09A",
+   "kind": "dialogue",
+   "jp": "だめよ！！　あんなヒドイ人　相手にしちゃ<PAUSE><END>",
+   "en": "No!! Don't bother with that awful man!<PAUSE>"
+  },
+  {
+   "index": "0x5A",
+   "file_offset": "0x1CC0C8",
+   "kind": "dialogue",
+   "jp": "やめろおおおお　やめろ　やめろ　やめろお<PAUSE><END>",
+   "en": "Stooop! Stop! Stop! Stooop!<PAUSE>"
+  },
+  {
+   "index": "0x5B",
+   "file_offset": "0x1CC0F6",
+   "kind": "dialogue",
+   "jp": "これも定めじゃけェ　カンニンしてくれェ<PAUSE><END>",
+   "en": "It's fate... Please forgive me...<PAUSE>"
+  },
+  {
+   "index": "0x5C",
+   "file_offset": "0x1CC124",
+   "kind": "dialogue",
+   "jp": "あんな奴　死んでいいよ<PAUSE><END>",
+   "en": "A guy like that deserves to die.<PAUSE>"
+  },
+  {
+   "index": "0x5D",
+   "file_offset": "0x1CC152",
+   "kind": "dialogue",
+   "jp": "あいつ　あかん！　ほっとけ！　ほっとけ！<PAUSE><END>",
+   "en": "He's no good! Leave him! Leave him!<PAUSE>"
+  },
+  {
+   "index": "0x5E",
+   "file_offset": "0x1CC180",
+   "kind": "dialogue",
+   "jp": "おばえモォ　手手手手手伝エェ<PAUSE><END>",
+   "en": "YOU H-H-H-HELP TOO!<PAUSE>"
+  },
+  {
+   "index": "0x5F",
+   "file_offset": "0x1CC1AE",
+   "kind": "native-diagnostic",
+   "jp": "敵他禁止中仮ＭＥＳ会話種族Ｆ会話不能<PAUSE><END>",
+   "en": "Other talk barred: type F cannot speak.<PAUSE>"
+  },
+  {
+   "index": "0x60",
+   "file_offset": "0x1CC1DC",
+   "kind": "dialogue",
+   "jp": "イイ　月夜ダ…　ウオオオオオ…！！！<PAUSE><END>",
+   "en": "A fine moonlit night... AWOOOO!!!<PAUSE>"
+  },
+  {
+   "index": "0x61",
+   "file_offset": "0x1CC20A",
+   "kind": "dialogue",
+   "jp": "アオォォォ！　アオアオォォォォ！！<PAUSE><END>",
+   "en": "AWOOO! AWOO-AWOOOO!!<PAUSE>"
+  },
+  {
+   "index": "0x62",
+   "file_offset": "0x1CC238",
+   "kind": "dialogue",
+   "jp": "今宵の　月は　美しい…<PAUSE><END>",
+   "en": "The moon is beautiful tonight...<PAUSE>"
+  },
+  {
+   "index": "0x63",
+   "file_offset": "0x1CC266",
+   "kind": "dialogue",
+   "jp": "何かが起こりそうな　夜ですね<PAUSE><END>",
+   "en": "Feels like something's coming tonight.<PAUSE>"
+  },
+  {
+   "index": "0x64",
+   "file_offset": "0x1CC294",
+   "kind": "dialogue",
+   "jp": "ああ　美しい月…　わたくしドキドキするわ<PAUSE><END>",
+   "en": "Oh, lovely moon... My heart is racing.<PAUSE>"
+  },
+  {
+   "index": "0x65",
+   "file_offset": "0x1CC2C2",
+   "kind": "dialogue",
+   "jp": "こんな明るい夜は　どっか遊び　行きて－な<PAUSE><END>",
+   "en": "Such a bright night... Let's go out!<PAUSE>"
+  },
+  {
+   "index": "0x66",
+   "file_offset": "0x1CC2F0",
+   "kind": "dialogue",
+   "jp": "月に１度は　ゴキゲンナナメよ！<PAUSE><END>",
+   "en": "Once a month, I'm in a bad mood!<PAUSE>"
+  },
+  {
+   "index": "0x67",
+   "file_offset": "0x1CC31E",
+   "kind": "dialogue",
+   "jp": "よふかしだ　よふかしだ　ワーイ　ワーイ<PAUSE><END>",
+   "en": "Staying up late! Yay! Yay!<PAUSE>"
+  },
+  {
+   "index": "0x68",
+   "file_offset": "0x1CC34C",
+   "kind": "dialogue",
+   "jp": "おいしそぉ～な月だねぇ　うふふふ<PAUSE><END>",
+   "en": "The moon looks sooo tasty... Hehehe.<PAUSE>"
+  },
+  {
+   "index": "0x69",
+   "file_offset": "0x1CC37A",
+   "kind": "dialogue",
+   "jp": "ねえ…　アタシ　いつもよりキレイでしょ…<PAUSE><END>",
+   "en": "Hey... I'm prettier than usual, right?<PAUSE>"
+  },
+  {
+   "index": "0x6A",
+   "file_offset": "0x1CC3A8",
+   "kind": "dialogue",
+   "jp": "ウオオオオオオ　オオオオォォオォオォ！！<PAUSE><END>",
+   "en": "WOOOOOOO! OOOOOOOOHHHH!!<PAUSE>"
+  },
+  {
+   "index": "0x6B",
+   "file_offset": "0x1CC3D6",
+   "kind": "dialogue",
+   "jp": "オォオォ　満月かい　風流じゃのゥ<PAUSE><END>",
+   "en": "Ohh, a full moon. How enchanting.<PAUSE>"
+  },
+  {
+   "index": "0x6C",
+   "file_offset": "0x1CC404",
+   "kind": "dialogue",
+   "jp": "月にかわって……なんでもねぇよ<PAUSE><END>",
+   "en": "In the name of the moon... Never mind.<PAUSE>"
+  },
+  {
+   "index": "0x6D",
+   "file_offset": "0x1CC432",
+   "kind": "dialogue",
+   "jp": "ええ　月夜や！！　一杯やりたいなあ～！！<PAUSE><END>",
+   "en": "Lovely moonlit night! I fancy a drink!<PAUSE>"
+  },
+  {
+   "index": "0x6E",
+   "file_offset": "0x1CC460",
+   "kind": "dialogue",
+   "jp": "グゲェ　丸イ月月月　美美美美ジイィ<PAUSE><END>",
+   "en": "GUGEH! ROUND M-MOON! B-B-BEAUTIFUL!<PAUSE>"
+  },
+  {
+   "index": "0x6F",
+   "file_offset": "0x1CC48E",
+   "kind": "native-diagnostic",
+   "jp": "満月中仮ＭＥＳ会話種族Ｆ会話不能<PAUSE><END>",
+   "en": "Full moon: talk type F cannot speak.<PAUSE>"
+  },
+  {
+   "index": "0x70",
+   "file_offset": "0x1CC4BC",
+   "kind": "dialogue",
+   "jp": "ＣＯＭＰ　ＳＩＧＮＡＬ－＞「ＨＡＰＰＹ」<PAUSE><END>",
+   "en": "COMP SIGNAL -> \"HAPPY\"<PAUSE>"
+  }
+ ]
+}

@@ -1,0 +1,2283 @@
+{
+ "schema": "eve-dialogue/1",
+ "source": "flwdat/eve_files.bin",
+ "location": 15,
+ "entries": [
+  {
+   "jp": "<$80><$25>ただいま　メッセージ　さくせいちゅう\n\n<$80><$22>　　　ＣＯＭＩＮＧ　ＳＯＯＮ<$80><$20>\n<END>",
+   "en": "<$80><$25>Currently creating messages\n\n<$80><$22>         COMING SOON<$80><$20>\n<END>"
+  },
+  {
+   "jp": "ＭＡＫＩＮＧ<$80><$25>ＮＯＷ<$80><$20>\n<END>",
+   "en": "MAKING<$80><$25>NOW<$80><$20>\n<END>"
+  },
+  {
+   "jp": "　　　　なかまにいるんだ〜ぜ〜！\n\n　　　　　　　　（かり）\n<END>",
+   "en": "        I'm part of the crew!\n\n(borrowed)\n<END>"
+  },
+  {
+   "jp": "オイラ　まんげつの　よるは　ハイ　なんだ\n\n　　　　　　　　（かり）\n<END>",
+   "en": "I get high on full\n\nmoon nights (borrowed)\n<END>\n"
+  },
+  {
+   "jp": "このまえは　ありがとう　なかまになるぜ〜\n\n　　　　　　　　（かり）\n<END>",
+   "en": "Thanks for before, I'll join you!\n\n(borrowed)\n<END>"
+  },
+  {
+   "jp": "このまえは　よくも　やっつけて　やるぜ〜\n\n　　　　　　　　（かり）\n<END>",
+   "en": "I'll beat you next time!\n\n(borrowed)\n<END>"
+  },
+  {
+   "jp": "このまえは　ありがとう　れいを　するぜ〜\n\n　　　　　　　　（かり）\n<END>",
+   "en": "Thanks for before, I'll honor you!\n\n(borrowed)\n<END>"
+  },
+  {
+   "jp": "わりこみ　かいし　なんか　いうんだ〜ぜ〜\n\n　　　　　　　　（かり）\n<END>",
+   "en": "I have a word on cutting in (borrowed)\n<END>"
+  },
+  {
+   "jp": "さいごの　ひとりに　なっちまったんだぜ〜\n\n　　　　　　　　（かり）\n<END>",
+   "en": "I've become the last one!\n\n(borrowed)\n<END>"
+  },
+  {
+   "jp": "<$80><$15>\n<END>",
+   "en": "<$80><$15>\n<END>"
+  },
+  {
+   "jp": "<$80><$16>\n<END>",
+   "en": "Kyouji Kuzunoha\n<END>"
+  },
+  {
+   "jp": "名乗らない\n<END>",
+   "en": "I won't tell you\n<END>"
+  },
+  {
+   "jp": "おまえこそ誰だ\n<END>",
+   "en": "Who are you?\n<END>"
+  },
+  {
+   "jp": "なんのことだ\n<END>",
+   "en": "What are you talking about?\n<END>"
+  },
+  {
+   "jp": "もちろんだ\n<END>",
+   "en": "Of course\n<END>"
+  },
+  {
+   "jp": "…………\n<END>",
+   "en": "..........\n<END>"
+  },
+  {
+   "jp": "何が見えるんだ\n<END>",
+   "en": "What can you see?\n<END>"
+  },
+  {
+   "jp": "見たい\n<END>",
+   "en": "I want to see\n<END>"
+  },
+  {
+   "jp": "別に…\n<END>",
+   "en": "Not really...\n<END>"
+  },
+  {
+   "jp": "見たくない\n<END>",
+   "en": "I don't want to see\n<END>"
+  },
+  {
+   "jp": "見せてやろうか\n<END>",
+   "en": "Shall I show you?\n<END>"
+  },
+  {
+   "jp": "見たい\n<END>",
+   "en": "I want to see\n<END>"
+  },
+  {
+   "jp": "別に…\n<END>",
+   "en": "Not really...\n<END>"
+  },
+  {
+   "jp": "見たくない\n<END>",
+   "en": "I don't want to see\n<END>"
+  },
+  {
+   "jp": "見せてやろうか\n<END>",
+   "en": "Shall I show you?\n<END>"
+  },
+  {
+   "jp": "違う\n<END>",
+   "en": "No\n<END>"
+  },
+  {
+   "jp": "そうだ\n<END>",
+   "en": "Yes\n<END>"
+  },
+  {
+   "jp": "いやサルだ\n<END>",
+   "en": "No, you're a monkey\n<END>"
+  },
+  {
+   "jp": "いや人間だ\n<END>",
+   "en": "No, you're human\n<END>"
+  },
+  {
+   "jp": "違う\n<END>",
+   "en": "No\n<END>"
+  },
+  {
+   "jp": "そうだ\n<END>",
+   "en": "Yes\n<END>"
+  },
+  {
+   "jp": "いやブタだ\n<END>",
+   "en": "No, you're a pig\n<END>"
+  },
+  {
+   "jp": "いや人間だ\n<END>",
+   "en": "No, you're human\n<END>"
+  },
+  {
+   "jp": "なんのことだ\n<END>",
+   "en": "What are you talking about?\n<END>"
+  },
+  {
+   "jp": "知るか\n<END>",
+   "en": "How should I know?\n<END>"
+  },
+  {
+   "jp": "なんのことだ\n<END>",
+   "en": "What are you talking about?\n<END>"
+  },
+  {
+   "jp": "知るか\n<END>",
+   "en": "How should I know?\n<END>"
+  },
+  {
+   "jp": "やってみろ\n<END>",
+   "en": "Give it a try\n<END>"
+  },
+  {
+   "jp": "だめだ\n<END>",
+   "en": "No way\n<END>"
+  },
+  {
+   "jp": "やめておけ\n<END>",
+   "en": "Don't bother\n<END>"
+  },
+  {
+   "jp": "やってみろ\n<END>",
+   "en": "Give it a try\n<END>"
+  },
+  {
+   "jp": "だめだ\n<END>",
+   "en": "No way\n<END>"
+  },
+  {
+   "jp": "そうか…\n<END>",
+   "en": "Is that so...\n<END>"
+  },
+  {
+   "jp": "自分も楽しい\n<END>",
+   "en": "I'm having fun too\n<END>"
+  },
+  {
+   "jp": "つまらん\n<END>",
+   "en": "Boring\n<END>"
+  },
+  {
+   "jp": "そうか…\n<END>",
+   "en": "Is that so...\n<END>"
+  },
+  {
+   "jp": "自分もうれしい\n<END>",
+   "en": "I'm happy too\n<END>"
+  },
+  {
+   "jp": "つまらん\n<END>",
+   "en": "Boring\n<END>"
+  },
+  {
+   "jp": "分かってないのか\n<END>",
+   "en": "Don't you get it?\n<END>"
+  },
+  {
+   "jp": "自分で思い出せ\n<END>",
+   "en": "Figure it out yourself\n<END>"
+  },
+  {
+   "jp": "いい加減にしろ\n<END>",
+   "en": "Cut it out\n<END>"
+  },
+  {
+   "jp": "…………\n<END>",
+   "en": "..........\n<END>"
+  },
+  {
+   "jp": "おまえのせいだ\n<END>",
+   "en": "It's your fault\n<END>"
+  },
+  {
+   "jp": "分かった\n<END>",
+   "en": "I understand\n<END>"
+  },
+  {
+   "jp": "…………\n<END>",
+   "en": "..........\n<END>"
+  },
+  {
+   "jp": "いやだ\n<END>",
+   "en": "No way\n<END>"
+  },
+  {
+   "jp": "分かった\n<END>",
+   "en": "I understand\n<END>"
+  },
+  {
+   "jp": "いやだ\n<END>",
+   "en": "No way\n<END>"
+  },
+  {
+   "jp": "おまえがやれ\n<END>",
+   "en": "You do it\n<END>"
+  },
+  {
+   "jp": "これでも食え\n<END>",
+   "en": "Take this!\n<END>"
+  },
+  {
+   "jp": "ガマンしろ\n<END>",
+   "en": "Deal with it\n<END>"
+  },
+  {
+   "jp": "そうなのか\n<END>",
+   "en": "Is that so?\n<END>"
+  },
+  {
+   "jp": "ガマンしろ\n<END>",
+   "en": "Deal with it\n<END>"
+  },
+  {
+   "jp": "ほんとう？\n<END>",
+   "en": "Really?\n<END>"
+  },
+  {
+   "jp": "分かった\n<END>",
+   "en": "I understand\n<END>"
+  },
+  {
+   "jp": "いやだ\n<END>",
+   "en": "No way\n<END>"
+  },
+  {
+   "jp": "分かった\n<END>",
+   "en": "I understand\n<END>"
+  },
+  {
+   "jp": "いやだ\n<END>",
+   "en": "No way\n<END>"
+  },
+  {
+   "jp": "無理を言うな\n<END>",
+   "en": "Don't push me\n<END>"
+  },
+  {
+   "jp": "飲む\n<END>",
+   "en": "I'll drink\n<END>"
+  },
+  {
+   "jp": "なめる\n<END>",
+   "en": "I'll taste it\n<END>"
+  },
+  {
+   "jp": "飲まない\n<END>",
+   "en": "I won't drink\n<END>"
+  },
+  {
+   "jp": "食べる\n<END>",
+   "en": "I'll eat\n<END>"
+  },
+  {
+   "jp": "一口かじる\n<END>",
+   "en": "I'll take a bite\n<END>"
+  },
+  {
+   "jp": "投げ捨てる\n<END>",
+   "en": "I'll throw it away\n<END>"
+  },
+  {
+   "jp": "こちらこそたのむ\n<END>",
+   "en": "I'm counting on you\n<END>"
+  },
+  {
+   "jp": "分かった\n<END>",
+   "en": "I understand\n<END>"
+  },
+  {
+   "jp": "遠慮しておく\n<END>",
+   "en": "I'll pass\n<END>"
+  },
+  {
+   "jp": "いやだ\n<END>",
+   "en": "No way\n<END>"
+  },
+  {
+   "jp": "別に…\n<END>",
+   "en": "Not really...\n<END>"
+  },
+  {
+   "jp": "仲魔になれ\n<END>",
+   "en": "Join me\n<END>"
+  },
+  {
+   "jp": "ここから消えろ\n<END>",
+   "en": "Get out of here\n<END>"
+  },
+  {
+   "jp": "お願いします\n<END>",
+   "en": "Please\n<END>"
+  },
+  {
+   "jp": "たのむ\n<END>",
+   "en": "I'm begging you\n<END>"
+  },
+  {
+   "jp": "結構だ\n<END>",
+   "en": "No thanks\n<END>"
+  },
+  {
+   "jp": "絶対にいやだ\n<END>",
+   "en": "Absolutely not\n<END>"
+  },
+  {
+   "jp": "そうだな…\n<END>",
+   "en": "You're right...\n<END>"
+  },
+  {
+   "jp": "いやだ\n<END>",
+   "en": "No way\n<END>"
+  },
+  {
+   "jp": "欲しいものを言え\n<END>",
+   "en": "Name your price\n<END>"
+  },
+  {
+   "jp": "そうだな\n<END>",
+   "en": "You're right\n<END>"
+  },
+  {
+   "jp": "分かった\n<END>",
+   "en": "I understand\n<END>"
+  },
+  {
+   "jp": "なんのことだ\n<END>",
+   "en": "What are you talking about?\n<END>"
+  },
+  {
+   "jp": "それがどうした\n<END>",
+   "en": "So what?\n<END>"
+  },
+  {
+   "jp": "そうだな\n<END>",
+   "en": "You're right\n<END>"
+  },
+  {
+   "jp": "そうかな\n<END>",
+   "en": "Maybe so\n<END>"
+  },
+  {
+   "jp": "そんなことはない\n<END>",
+   "en": "That's not true\n<END>"
+  },
+  {
+   "jp": "分かりました\n<END>",
+   "en": "Understood\n<END>"
+  },
+  {
+   "jp": "そうだな\n<END>",
+   "en": "You're right\n<END>"
+  },
+  {
+   "jp": "だめだ\n<END>",
+   "en": "No way\n<END>"
+  },
+  {
+   "jp": "いやだ\n<END>",
+   "en": "No way\n<END>"
+  },
+  {
+   "jp": "やめろ\n<END>",
+   "en": "Stop it\n<END>"
+  },
+  {
+   "jp": "待ってくれ\n<END>",
+   "en": "Wait\n<END>"
+  },
+  {
+   "jp": "何をするつもりだ\n<END>",
+   "en": "What are you going to do?\n<END>"
+  },
+  {
+   "jp": "その前に俺がやる\n<END>",
+   "en": "I'll do it before you\n<END>"
+  },
+  {
+   "jp": "分かった\n<END>",
+   "en": "Fine\n<END>"
+  },
+  {
+   "jp": "仕方がない\n<END>",
+   "en": "It can't be helped\n<END>"
+  },
+  {
+   "jp": "それはできない\n<END>",
+   "en": "I can't do that\n<END>"
+  },
+  {
+   "jp": "いやだ\n<END>",
+   "en": "No way\n<END>"
+  },
+  {
+   "jp": "ごめんなさい\n<END>",
+   "en": "I'm sorry\n<END>"
+  },
+  {
+   "jp": "分かった\n<END>",
+   "en": "Fine\n<END>"
+  },
+  {
+   "jp": "それはできない\n<END>",
+   "en": "I can't do that\n<END>"
+  },
+  {
+   "jp": "いやだ\n<END>",
+   "en": "No way\n<END>"
+  },
+  {
+   "jp": "あれ？\n<DPAUSE>\n\n\nん？\n<DPAUSE>\n\n\nう　ううん…\n<END>",
+   "en": "Huh?\n<DPAUSE>\n\n\nHm?\n<DPAUSE>\n\n\nN-no...\n<END>"
+  },
+  {
+   "jp": "あなた　どなたでしたっけ？\n<END>",
+   "en": "Who were you again?\n<END>"
+  },
+  {
+   "jp": "あ…　\n<DPAUSE>\nあああ…\n<PAUSE>\n\n\n思い出せんな…\n<END>",
+   "en": "Ah...\n<DPAUSE>\nAaah...\n<PAUSE>\n\n\nI can't remember...\n<END>"
+  },
+  {
+   "jp": "クッ　ククッ　\n<DPAUSE>\nクッ…\n\nフフフ　ハハハハハハ…\n\n思い出したぞ\n<END>",
+   "en": "Kuh, keh keh...\n<DPAUSE>\nKuh...\n\nFufufu, hahahahaha...\n\nI remember now\n<END>"
+  },
+  {
+   "jp": "そうか…\n\n今日は　日曜日か…\n\nクッ　ククッ　\n<DPAUSE>\nクッ…　\n<DPAUSE>\nハハハハ…\n<END>",
+   "en": "So that's how it is...\n\nToday is Sunday, huh...\n\nKuh, keh keh...\n<DPAUSE>\nKuh... \n<DPAUSE>\nHahahaha...\n<END>"
+  },
+  {
+   "jp": "そうか　知らなかった…\n<PAUSE>\n\n\nいや　知っていたの…かな…\n\nううん…\n<END>",
+   "en": "Is that so... I didn't know...\n<PAUSE>\n\n\nNo... I think I did know...\n\nNo...\n<END>"
+  },
+  {
+   "jp": "そうか…\n\n今日は　大根が安いのか…\n<END>",
+   "en": "So that's how it is...\n\nTurns out radishes are cheap today...\n<END>"
+  },
+  {
+   "jp": "クスッ　ククッ　ケケケケキヒ\n\nあなた…　\n<DPAUSE>\nあんたあ\n\n口が　きけないんだあなあ\n<END>",
+   "en": "Heh, keh keh, kekekekihi. You...\n\n\n<DPAUSE>\n You can't speak, can you...?\n<END>\n"
+  },
+  {
+   "jp": "あなたは…　お　おまえっ…\n\nクッ　ククッ　\n<DPAUSE>\nクッ…　\n<DPAUSE>\nハハハハ…\n\nヒーッヒヒヒヒ\n<END>",
+   "en": "You are... wh-who are you...\n\nKuh, keh keh...\n<DPAUSE>\nKuh... \n<DPAUSE>\nHahahaha...\n\nHeeheehehehe\n<END>"
+  },
+  {
+   "jp": "ああーん？\n\nオレは…だな\n\nえーっと　\n<DPAUSE>\n…誰だっけかなあ？\n<END>",
+   "en": "Uhhh?\n\nI am... well Umm...\n<DPAUSE>\n...who was I again?\n<END>"
+  },
+  {
+   "jp": "オレのことかあ？\n\nあーん…　\n<DPAUSE>\nうーん\n<DPAUSE>\n\n\nもちろん　<$80><$16>だああああ！！\n<END>",
+   "en": "You mean me?\n\nUhh...\n<DPAUSE>\nHmmm\n<DPAUSE>\n\n\nOf course I'm Kyouji Kuzunoha!!!\n<END>"
+  },
+  {
+   "jp": "いやあ？\n<DPAUSE>\n\n\nうんん？\n<DPAUSE>\n\n\nあれえええ！？\n<END>",
+   "en": "No way?\n<DPAUSE>\n\n\nHmmm?\n<DPAUSE>\n\n\nWhat!?\n<END>"
+  },
+  {
+   "jp": "あ　あなたにもお　見えますよね？\n<END>",
+   "en": "Y-you can see it too, right?\n<END>"
+  },
+  {
+   "jp": "見えるんだあよう！\n\nひぃいいいいっ\n\nや　\n<DPAUSE>\nやめてくれええ！！\n<END>",
+   "en": "I can see it!\n\nHeeek!\n\nS-stop...\n<DPAUSE>\nStop it!!\n<END>"
+  },
+  {
+   "jp": "なんだと\n\nあなっ…\n<DPAUSE>\nあんたああ！！\n\nあれが　見えないって言うのかああっ？\n<END>",
+   "en": "What did you say?\n\nHey...\n<DPAUSE>\nHey you!!\n\nYou mean you can't see that!?\n<END>"
+  },
+  {
+   "jp": "や　やっぱりいい…\n\nクッ　ククッ　\n<DPAUSE>\nクッ…　\n<DPAUSE>\nハハハハ…\n\nヒヒヒヒイイいいいっ\n<END>",
+   "en": "I-I'd rather not...\n\nKuh, keh keh...\n<DPAUSE>\nKuh... \n<DPAUSE>\nHahahaha...\n\nHeeheeheeheee!\n<END>"
+  },
+  {
+   "jp": "なんか　いるんですか？\n\n私には　見えない…\n<DPAUSE>\n見えねえええぇ\n\nオレには　見えねええぇぇぇんだよう！！\n<END>",
+   "en": "Is there something there?\n\nI can't see it...\n<DPAUSE>\nI can't see it!\n\nI can't see it either!!\n<END>"
+  },
+  {
+   "jp": "ぎひっ　だまらないで　おくれよう！\n\n一人にしないで　おくれよおおおう！！\n<END>",
+   "en": "Heh, don't trick me!\n\nDon't leave me alone!!\n<END>"
+  },
+  {
+   "jp": "なんで　教えてくれなかったんだ！\n<PAUSE>\n\n\nヒッ！！\n<DPAUSE>\n\n\nたっ助けてくれええぇ！！\n<END>",
+   "en": "Why didn't you tell me!\n<PAUSE>\n\n\nHeek!!\n<DPAUSE>\n\n\nS-someone help me!!\n<END>"
+  },
+  {
+   "jp": "あ〜ああああ！！\n\n見えるううううぅぅぅぅぅ\n\nわあああああ！！\n<END>",
+   "en": "Aaah!!\n\nI can see it!!\n\nAaah!!\n<END>"
+  },
+  {
+   "jp": "来るなあああああ！！\n\n助けてくれ〜！！\n\nひいいいいいいっ！！\n<END>",
+   "en": "Don't come near me!!\n\nHelp me!!\n\nHeeek!!\n<END>"
+  },
+  {
+   "jp": "うっ！\n<DPAUSE>\n\n\nぬおっ\n<DPAUSE>\n\n\nくっ………\n<END>",
+   "en": "Ugh!\n<DPAUSE>\n\n\nGuh\n<DPAUSE>\n\n\nKuh...\n<END>"
+  },
+  {
+   "jp": "あんたあ…　\n<DPAUSE>\n誰だっけ？\n<END>",
+   "en": "Hey, you...\n<DPAUSE>\nWho are you again?\n<END>"
+  },
+  {
+   "jp": "なんだあ　<$80><$15>かあ…\n\nひひ　久しぶりじゃねえかあ…\n\nん？　\n<DPAUSE>\nあ　\n<DPAUSE>\n違う？？\n<END>",
+   "en": "What is it, <$80><$15>...\n\nHeh, long time no see...\n<DPAUSE>\nHm? \n<DPAUSE>\nHuh...\n<DPAUSE>\nNo??\n<END>"
+  },
+  {
+   "jp": "<$80><$15>？？\n\n<$80><$15>だって？？？\n\nクッ　ククッ　\n<DPAUSE>\nクッ…　\n<DPAUSE>\nハハハハ…\n<END>",
+   "en": "<$80><$15>??\n\n<$80><$15> you say???\n\nKuh, keh keh...\n<DPAUSE>\nKuh... \n<DPAUSE>\nHahahaha...\n<END>"
+  },
+  {
+   "jp": "そうかあ\n<DPAUSE>\n\n\n<$80><$16>ねえ…\n\nクッ　ククッ　\n<DPAUSE>\nクッ…　\n<DPAUSE>\nハハハハ…\n<END>",
+   "en": "Is that so...\n<DPAUSE>\n\n\nKyouji Kuzunoha huh...\n\nKuh, keh keh...\n<DPAUSE>\nKuh... \n<DPAUSE>\nHahahaha...\n<END>"
+  },
+  {
+   "jp": "違うんだよお\n\nオレの知ってる<$80><$16>は\n\nこんな顔じゃあ　ないんだよおお…\n<END>",
+   "en": "That's not right\n\nThe Kyouji Kuzunoha I know\n\ndoesn't look like this...\n<END>"
+  },
+  {
+   "jp": "なーんだあ\n\n名前もねえのかよ…　\n<DPAUSE>\nヒヒッ\n\nじゃあ　今日からああ「ポチ」だああ！！\n<END>",
+   "en": "Well then\n\nYou don't even have a name... \n<DPAUSE>\nHeheh\n\nThen from today you're \"Pochi\"!!\n<END>"
+  },
+  {
+   "jp": "…………\n\nんー？　\n<DPAUSE>\nんん…？？\n\n今　オレ　なんか言ったっけえかなあ？\n<END>",
+   "en": "..........\n\nHmm?\n<DPAUSE>\nHmmm?\n\nDid I just say something?\n<END>"
+  },
+  {
+   "jp": "オレかあ！\n<DPAUSE>\n\n\nオレは　なあ…　\n<PAUSE>\nオレは　なあ…\n\nええーっと…　\n<DPAUSE>\nなんだっけ？\n<END>",
+   "en": "Me!\n<DPAUSE>\n\n\nI'm...\n<PAUSE>\nI'm...\n\nUmm...\n<DPAUSE>\nWhat was it again?\n<END>"
+  },
+  {
+   "jp": "オレの　実家は　長野だ！！\n<PAUSE>\n…と思うけど\n\nそれが　どうかしたのかあ？\n\n変な奴だあなあ…\n<END>",
+   "en": "My hometown is Nagano!!\n<PAUSE>\nI think\n\nWhat about it?\n\nYou're a weird one...\n<END>"
+  },
+  {
+   "jp": "うーんん！？\n<DPAUSE>\n\n\nぐうおわお！！\n<DPAUSE>\n\n\nん…　\n<DPAUSE>\nんんんん…\n<END>",
+   "en": "Mmm!?\n<DPAUSE>\n\n\nGuwaa!!\n<DPAUSE>\n\n\nMmm...\n<DPAUSE>\nMmmm...\n<END>"
+  },
+  {
+   "jp": "あんたにも　見えるだろう？？\n<END>",
+   "en": "You can see it too, right??\n<END>"
+  },
+  {
+   "jp": "それは　だなあ　\n<DPAUSE>\nほらあ！\n\nあれだよ！　あれ！\n\nあれ！　あれ！　あれ！　\n<DPAUSE>\nあれっ？？\n<END>",
+   "en": "Well, it's...\n<DPAUSE>\nLook!\n\nIt's that! That!\n\nThat! That! That! \n<DPAUSE>\nThat!?\n<END>"
+  },
+  {
+   "jp": "来るぞ　来るぞ\n<PAUSE>\n\n\n来た　来た　来た　来た　来たああ！\n\nいやだあああぁ〜！！\n<END>",
+   "en": "It's coming, it's coming\n<PAUSE>\n\n\nIt's here, it's here, it's here, it's\nhere, it's here! No wayyy!!\n<END>"
+  },
+  {
+   "jp": "分かってんなら　早くう　ふせろっ！\n<PAUSE>\n\n\nヒッ！　\n<DPAUSE>\nぶつかるうううぅっ！！\n<PAUSE>\n\n\n……どうしてえ　あんたあ　平気なんだあ？\n<END>",
+   "en": "If you understand, hurry up and duck!\n<PAUSE>\n\n\nHeek! \n<DPAUSE>\nI'm gonna crash!!\n<PAUSE>\n\n\n...Why are you so calm about this?\n<END>"
+  },
+  {
+   "jp": "それに…　\n<DPAUSE>\n聞こえるぞ…\n\n女ぬおおお　ヒメイだあああ〜\n\nフフフ　ハハハハハハ…\n<END>",
+   "en": "And also...\n<DPAUSE>\nI can hear it...\n\nA woman's voice, calling me...\n\nFufufu, hahahahaha...\n<END>"
+  },
+  {
+   "jp": "どぅおおおしてええ　だまってえるんだあ？\n<PAUSE>\n\n\nあーん？\n<DPAUSE>\n\n\nオレを　殺る気なのくわああぁぁ？？\n<END>",
+   "en": "Why are you so quiet?\n<PAUSE>\n\n\nHuh?\n<DPAUSE>\n\n\nAre you trying to kill me??\n<END>"
+  },
+  {
+   "jp": "あんた…　\n<DPAUSE>\nいや　あなた…\n\nおかわいそうに…\n\n耳が　聞こえないのですね…\n<END>",
+   "en": "You...\n<DPAUSE>\nNo, you...\n\nHow terrible...\n\nYou can't hear, can you...\n<END>"
+  },
+  {
+   "jp": "消えた…\n<PAUSE>\n\n\n見えたよね？　\n<DPAUSE>\n見えたよね！！\n\nあんたも　見たんだろうう？？　ええっ！\n<END>",
+   "en": "It's gone...\n<PAUSE>\n\n\nYou saw it, right? \n<DPAUSE>\nYou saw it, right!!\n\nYou saw it too, didn't you!? Huh!\n<END>"
+  },
+  {
+   "jp": "こっ来ないでえええ　来ないでくれよう！\n<PAUSE>\n\n\nせっ\n<DPAUSE>\n先生ィィィ！\n\n許してくれよう！！\n<END>",
+   "en": "Don't come near me, please don't!\n<PAUSE>\n\n\nTe...\n<DPAUSE>\nTeacher!\n\nForgive me!!\n<END>"
+  },
+  {
+   "jp": "ぐおあ　ぐげ…\n<DPAUSE>\nご\n<DPAUSE>\n\n\nぐごご…\n<DPAUSE>\n\n\nぐふう…\n<END>",
+   "en": "Guwaa, guge...\n<DPAUSE>\nGu\n<DPAUSE>\n\n\nGugugu...\n<DPAUSE>\n\n\nGufuu...\n<END>"
+  },
+  {
+   "jp": "おまえ　いったい誰なんだよう？\n<END>",
+   "en": "Who the hell are you?\n<END>"
+  },
+  {
+   "jp": "ケケケ　きひい\n<PAUSE>\n\n\nそうか　そうか…\n<END>",
+   "en": "Kekeke, kihi\n<PAUSE>\n So that's how it is...\n<END>\n"
+  },
+  {
+   "jp": "オレは　<$80><$10>だあっ！\n<PAUSE>\n\n\n<$80><$10>なんだよう…\n\n<$80><$10>なんですうっ！！\n<END>",
+   "en": "I'm <$80><$10>!\n<PAUSE>\n\n\nI'm <$80><$10>!\n\nI'm <$80><$10>!!\n<END>"
+  },
+  {
+   "jp": "なんじゃ　そりゃ！？\n\nケケケ…\n\nきひぃ〜っ！　\n<PAUSE>\nどうも…\n<END>",
+   "en": "What the heck is that!?\n\nKekeke...\n\nKihi...!\n<PAUSE>\nWell...\n<END>"
+  },
+  {
+   "jp": "そうなのか　３月生まれなのか…\n\nオレと　同じだな\n<PAUSE>\n\n\nうれしいぞおおおぉ！！\n<END>",
+   "en": "So you were born in March...\n\nSame as me\n<PAUSE>\n I'm so happy!!\n<END>\n"
+  },
+  {
+   "jp": "恥ずかしがり屋さん　なのかあ…\n<PAUSE>\n\n\nぐふひ　びひべへほ…\n\n返事ぃ　してくれよう\n<END>",
+   "en": "So you're shy...\n<PAUSE>\n\n\nGufuhi, bihibeho...\n\nAnswer me\n<END>"
+  },
+  {
+   "jp": "あ〜ん？\n<DPAUSE>\n\n\nまぼろしかあ…？？\n<DPAUSE>\n\n\n誰かと　話してなかったっけなあ…\n<END>",
+   "en": "Huh?\n<DPAUSE>\n\n\nAm I seeing things??\n<DPAUSE>\n\n\nWeren't you talking to someone...\n<END>"
+  },
+  {
+   "jp": "オレかあ？\n\nオレは　<$80><$10>って言うんだ\n\nだったら　どうすんだあ　おめえ！\n<END>",
+   "en": "Me?\n\nI'm <$80><$10>, got it?\n\nThen what are you gonna do about it!\n<END>"
+  },
+  {
+   "jp": "知るかああ！　ボケェ！！\n\nオレの　名前なんて\n\n分かるわけ　ないだろうがあ　えっ！？\n<END>",
+   "en": "How should I know! You fool!!\n\nMy name is\n\nHow would you know it! Huh!?\n<END>"
+  },
+  {
+   "jp": "あーん？\n<DPAUSE>\n\n\nうおっ！\n<DPAUSE>\n\n\nひっ！？\n<END>",
+   "en": "Huh?\n<DPAUSE>\n\n\nWhoa!\n<DPAUSE>\n\n\nHeek!?\n<END>"
+  },
+  {
+   "jp": "おっ\n<DPAUSE>\nおまえには　み\n<DPAUSE>\nみ\n<DPAUSE>\nみ\n<DPAUSE>\n見えねえのかよ？\n<END>",
+   "en": "Oh\n<DPAUSE>\nCan't you\n<DPAUSE>\ns\n<DPAUSE>\ne\n<DPAUSE>\ne it?\n<END>"
+  },
+  {
+   "jp": "なんだって！\n\nそんなことも　分かんねえのかよおおお！\n<PAUSE>\n\n\nオレにも　分かんねえんだよおおおおお！\n<END>",
+   "en": "What did you say!\n\nYou don't understand that either??\n<PAUSE>\n\n\nI don't understand it either!!\n<END>"
+  },
+  {
+   "jp": "ああん？\n\n誰に　口きいてんだあ　おめえ！\n\n死にてえ　ようだなあ？　ああ？\n<END>",
+   "en": "Huh?\n\nWho do you think you're talking to!\n\nLooks like you want to die! Huh?\n<END>"
+  },
+  {
+   "jp": "…………\n\nバカには　見えねえんだろうけどなあ…\n\nくくくく…\n<DPAUSE>\nけけ…\n<DPAUSE>\nけっけ！\n<END>",
+   "en": "..........\n\nIdiots can't see it, I guess...\n\nKuku kuku...\n<DPAUSE>\nKe ke...\n<DPAUSE>\nKeh keh!\n<END>"
+  },
+  {
+   "jp": "おまえが　つれてきたんだあ\n<PAUSE>\n\n\nおまえが　持ってきたんだあ\n<PAUSE>\n\n\nおまえさえ　いなければ　いいんだああ！\n<END>",
+   "en": "You brought it here\n<PAUSE>\n\n\nYou're the one who carried it\n<PAUSE>\n\n\nIf you weren't here, it'd be fine!\n<END>"
+  },
+  {
+   "jp": "もちろんだと！！\n\n…で　なんのことだあ？\n\nおれは　眠いぞ　寝る！！\n<END>",
+   "en": "Of course!!\n\n...What are you talking about?\n\nI'm sleepy, going to bed!\n<END>"
+  },
+  {
+   "jp": "ムシすんのかよう\n\nどうしてなんだよう\n\nオレのこと　きらってんのかよう\n<END>",
+   "en": "You want to fight?\n\nWhy would you do that?\n\nDo you hate me?\n<END>"
+  },
+  {
+   "jp": "ありゃ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n\n\nウヒ　ウヒ　ウヒョヒャ\n\n消えちまったじゃねえか…　ヒャヒャ…\n<END>",
+   "en": "Huh\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n\n\nUhi, uhi, uhiyohya\n\nIt's gone just like that... hyaha...\n<END>"
+  },
+  {
+   "jp": "決まってんじゃねえか\n\nでっかい　街だよ…\n\n空に　浮いてるだろ　ほら！\n<END>",
+   "en": "That's obvious It's a huge city...\n\nIt's floating in the sky, look!\n<END>"
+  },
+  {
+   "jp": "見える　\n<DPAUSE>\n見える　\n<DPAUSE>\n見える　\n<PAUSE>\n\n\n前より　近くなったよう\n\n前より　大きくなったよう\n<END>",
+   "en": "I can see \n<DPAUSE>\nI can see \n<DPAUSE>\nI can see \n<PAUSE>\n\n\nIt's gotten closer than before\n\nIt's gotten bigger than before\n<END>"
+  },
+  {
+   "jp": "クッ　ククッ　\n<DPAUSE>\nクッ…　\n<DPAUSE>\nケケキヒヒ…\n\nあ〜　なんだ？　おまえ\n\nクククッ\n<END>",
+   "en": "Kuh, keh keh...\n<DPAUSE>\nKuh... \n<DPAUSE>\nKekekihihi...\n\nHuh? What? Who are you?\n\nKuku kuh\n<END>"
+  },
+  {
+   "jp": "死ぬトコって　見たいだろう？　えっ？\n<END>",
+   "en": "You want to see what dying\nlooks like, right? Huh?\n<END>"
+  },
+  {
+   "jp": "そうなんだな〜\n<DPAUSE>\n\n\n見たいんだな〜\n<DPAUSE>\n\n\n見てえよなあああ　\n<DPAUSE>\nフフッ　ヒヒッ！！\n<END>",
+   "en": "So that's it...\n<DPAUSE>\n You want to see...\n<DPAUSE>\n\n\nYou want to see...\n<DPAUSE>\n You want to\n\nsee, don't you...\n<DPAUSE>\n Fufufu, heheh!!\n<END>\n"
+  },
+  {
+   "jp": "見せてやっても　いいんだぜえ\n\nヘッ　\n<DPAUSE>\nヘッ　ヘヘッ\n<END>",
+   "en": "I could show you, you know\n\nHeh \n<DPAUSE>\nHeh, heheh\n<END>"
+  },
+  {
+   "jp": "そうだろ！\n\nなっ　\n<DPAUSE>\nなっ　なっ　そう言うと思ったよ\n\n死にてええだろ　やっぱりよおお！！\n<END>",
+   "en": "Right?!\n\nW-well...\n<DPAUSE>\nW-well, I knew you'd say that\n\nYou want to die after all!!\n<END>"
+  },
+  {
+   "jp": "別にぃ〜　\n<PAUSE>\n別にだあ〜？　\n<PAUSE>\n\n\nそんなんで　いいんかあああ〜！！\n<END>",
+   "en": "Whatever...\n<PAUSE>\nWhatever...?\n<PAUSE>\n\n\nThat's all you have to say...!!\n<END>"
+  },
+  {
+   "jp": "見たいはずだ！\n<PAUSE>\n\n\nいや　\n<DPAUSE>\n見たいに違いない\n<PAUSE>\n\n\nいや　\n<DPAUSE>\n絶対にいい　見たがってるうう！！\n<END>",
+   "en": "You should want to see!\n<PAUSE>\n\n\nNo...\n<DPAUSE>\nYou definitely want to see\n<PAUSE>\n\n\nNo...\n<DPAUSE>\nYou absolutely want to see!!\n<END>"
+  },
+  {
+   "jp": "無理なんかあ　するんじゃああねえ！！\n\nいいんだぜえ！　素直になってえええっ！！\n\n見てえだろうがああ　えええええ！？\n<END>",
+   "en": "I'm not forcing you!!\n\nIt's fine! Just be honest!!\n\nYou want to see it, don't you!?\n<END>"
+  },
+  {
+   "jp": "なにを　言っても　ムダだああ！！\n<PAUSE>\n\n\nだって　おまえが　死ぬんだからなあ！\n\nクッ　ククッ　\n<DPAUSE>\nクッ…　\n<DPAUSE>\nヒヒヒッ…\n<END>",
+   "en": "No point in talking!!\n<PAUSE>\n\n\nBecause you're going to die!\n\nKuh, keh keh...\n<DPAUSE>\nKuh... \n<DPAUSE>\nHeheheh...\n<END>"
+  },
+  {
+   "jp": "見せてくれよう\n<DPAUSE>\n\n\nあ〜ん？　\n<DPAUSE>\nまだかあ〜？\n<DPAUSE>\n\n\n早くうう　見せてくれよううう！！\n<END>",
+   "en": "Show me!\n<DPAUSE>\n\n\nHuh? \n<DPAUSE>\nNot yet?\n<DPAUSE>\n\n\nHurry up and show me!!\n<END>"
+  },
+  {
+   "jp": "オレでええ\n\n試してみても　いいんだぜえええ！！\n<END>",
+   "en": "Use me You can try it out!!\n<END>"
+  },
+  {
+   "jp": "ほんとうかあああ？\n<DPAUSE>\n\n\nウヒョ　\n<DPAUSE>\nこりゃあ楽しみだ\n\n早くうう　見せてくれよううう！！\n<END>",
+   "en": "Really!?\n<DPAUSE>\n\n\nOoh\n<DPAUSE>\nThis is exciting\n\nHurry up and show me!!\n<END>"
+  },
+  {
+   "jp": "手伝ってええ　やるううう\n<DPAUSE>\nぜええええ！！\n<END>",
+   "en": "I'll help you\n<DPAUSE>\nI will!!\n<END>"
+  },
+  {
+   "jp": "フフフ　ヒ\n<DPAUSE>\nヒッ\n\nクッ　ククッ　\n<DPAUSE>\nクッ…　\n<DPAUSE>\nヒヒヒッ…\n<PAUSE>\n\n\nよう　おめえ\n<END>",
+   "en": "Fufufu, h\n<DPAUSE>\nHeh\n\nKuh, keh keh...\n<DPAUSE>\nKuh... \n<DPAUSE>\nHeheheh...\n<PAUSE>\n\n\nHey, you\n<END>"
+  },
+  {
+   "jp": "殺されるトコってのを　見たいだろうう？\n<END>",
+   "en": "You want to see what getting\nkilled looks like?\n<END>"
+  },
+  {
+   "jp": "見てえのか？\n<PAUSE>\n\n\n見てえのか？\n<PAUSE>\n\n\n見てえのかああああっ！！\n<END>",
+   "en": "You wanna see?\n<PAUSE>\n\n\nYou wanna see?\n<PAUSE>\n\n\nYou wanna see!?\n<END>"
+  },
+  {
+   "jp": "見たいだろう？\n\nええ？　\n<DPAUSE>\n心から　そう思うだろう？\n<PAUSE>\n\n\nヒーヒヒヒョ　\n<DPAUSE>\n見せてやらん！！\n<END>",
+   "en": "You want to see, right?\n\nHuh? \n<DPAUSE>\nYou really think so, right?\n<PAUSE>\n\n\nHeeheehehyo \n<DPAUSE>\nI won't show you!!\n<END>"
+  },
+  {
+   "jp": "別にだと？　\n<DPAUSE>\n何を　言ってるんだああ？\n\n見たいってえ　言い出したのはああ\n\nおまえの方じゃあ　ねえかよおおおう！！\n<END>",
+   "en": "What d'you mean, whatever?! \n<DPAUSE>\n You\n\nwere the one who wanted to see!!\n<END>\n"
+  },
+  {
+   "jp": "別にだと？\n<DPAUSE>\n\n\nオレが　言ってるのにい　別にだと？\n<PAUSE>\n\n\nオレより　エラいって　言うのかあああ！！\n<END>",
+   "en": "Whatever?\n<DPAUSE>\n I'm the one\n\ntalking and you say whatever?\n<PAUSE>\n\n\nAre you saying you're better than me!!\n<END>\n"
+  },
+  {
+   "jp": "クッ　ククッ　\n<DPAUSE>\nクッ…　\n<DPAUSE>\nヒヒヒッ…\n<PAUSE>\n\n\n……\n<DPAUSE>\nそうですか\n\nじゃあ　いいです　\n<PAUSE>\n気にしないで下さいね\n<END>",
+   "en": "Kuh, keh keh...\n<DPAUSE>\nKuh... \n<DPAUSE>\nHeheheh...\n<PAUSE>\n\n\n......\n<DPAUSE>\nIs that so\n\nThen fine, \n<PAUSE>\ndon't worry about it\n<END>"
+  },
+  {
+   "jp": "そんなこたあ　ねえはずだあ\n\nおまえってええ奴はあああ\n\n心から　見たがっているハズなんだよう！！\n<END>",
+   "en": "That can't be true You definitely\n\nwant to see it from the\nbottom of your heart!!\n<END>"
+  },
+  {
+   "jp": "クッ　ククッ　\n<DPAUSE>\nヒヒヒッ…\n<PAUSE>\n\n<END>",
+   "en": "Kuh, keh keh...\n<DPAUSE>\nHeheheh...\n<PAUSE>\n\n\n<END>"
+  },
+  {
+   "jp": "…………\n<PAUSE>\n\n\n見せるって　何を見せて下さるのですか？\n\n分からない人だなあ　あなたって人は…\n<END>",
+   "en": "..........\n<PAUSE>\n\n\nShow me what exactly?\n\nYou're a strange one...\n<END>"
+  },
+  {
+   "jp": "あ〜ん？\n<DPAUSE>\n\n\n「やろうか」だあ〜？\n<PAUSE>\n\n\n誰に　言ってんだ　このボケがあ！！\n<END>",
+   "en": "Huh?\n<DPAUSE>\n \"Shall I do it,\" you say...? \n<PAUSE>\n Who\n\nd'you think you're talking to, fool?!!\n<END>\n"
+  },
+  {
+   "jp": "クッ　ククッ　\n<DPAUSE>\nヒヒヒッ…\n<PAUSE>\n\n\nなんだあ？\n\nよ〜\n<DPAUSE>\nく　知ってるぞ〜おまえのことを！！\n<END>",
+   "en": "Kuh, keh keh...\n<DPAUSE>\nHeheheh...\n<PAUSE>\n\n\nWhat is it?\n\nWee...\n<DPAUSE>\nI know all about you!!\n<END>"
+  },
+  {
+   "jp": "あん？　おまえ　ブタだろう？\n<END>",
+   "en": "Huh? You're a pig, right?\n<END>"
+  },
+  {
+   "jp": "違うってえ　言いやがったな！\n<DPAUSE>\n\n\nそんなハズは　ないねえ〜\n<PAUSE>\n\n\nオレが　調べてやるぜえええぃ！！\n<END>",
+   "en": "Don't you dare say that!\n<DPAUSE>\n\n\nThat can't be true...\n<PAUSE>\n\n\nI'll investigate!!\n<END>"
+  },
+  {
+   "jp": "違うんじゃあ　ねえかと　思ってたんだ\n\nクッ　ククッ　\n<DPAUSE>\nヒヒヒッ…\n<PAUSE>\n\n\nじゃあ　きっと　サルだな　サル！！\n<END>",
+   "en": "I thought it might not be true\n\nKuh, keh keh...\n<DPAUSE>\nHeheheh...\n<PAUSE>\n\n\nThen it must be a monkey, a monkey!!\n<END>"
+  },
+  {
+   "jp": "ブタだってよう…\n\nヒィー　\n<DPAUSE>\nヒャヒャヒャヒョ\n<DPAUSE>\n\n\nくくっ　\n<DPAUSE>\nこのブタ野郎！！\n<END>",
+   "en": "You say I'm a pig?\n\nHee...\n<DPAUSE>\nHyahyahyahyo\n<DPAUSE>\n\n\nKukuh...\n<DPAUSE>\nYou pig!!\n<END>"
+  },
+  {
+   "jp": "じゃあ　ないて　みせろよう\n\nブヒ　ブヒ　ブッヒー　ってな\n\nクッ　ククッ　\n<DPAUSE>\nヒヒヒッ…\n<END>",
+   "en": "Then show me Oink, oink, oink!\nThat's what you sound like\n\nKuh, keh keh...\n<DPAUSE>\nHeheheh...\n<END>"
+  },
+  {
+   "jp": "いやったあああ〜っ！！\n\n食いもんだあ！！\n\n早く　食いてえええよおおおぅ〜！！\n<END>",
+   "en": "I found it!!\n\nFood!\n\nHurry up and give me food!!\n<END>"
+  },
+  {
+   "jp": "違う　違う　違う　違う　\n<PAUSE>\n\n\nオレが　サルなんだよう\n\nおまえは　ブタなんだよう\n<END>",
+   "en": "No, no, no, no, \n<PAUSE>\n\n\nI'm the monkey You're the pig\n<END>"
+  },
+  {
+   "jp": "くっ来るなあ〜！！\n\nいいか　オレに　近づくんじゃあねえ！！\n\nサルは　キライなんだよおおおう！！\n<END>",
+   "en": "Don't come near me!!\n\nListen, don't come near me!!\n\nI hate monkeys!!\n<END>"
+  },
+  {
+   "jp": "人間だあ？\n<DPAUSE>\n\n\nその　ツラでかあ？\n<PAUSE>\n\n\n笑わせてえ　くれるようなあ\n<END>",
+   "en": "You're human?\n<DPAUSE>\n\n\nWith that face?\n<PAUSE>\n\n\nDon't make me laugh\n<END>"
+  },
+  {
+   "jp": "人間？　\n<DPAUSE>\nなんだ　そりゃ？\n<PAUSE>\n\n\nそんな　品種があ　いるのかよう\n\n最近の　ブタにはよう\n<END>",
+   "en": "Human? \n<DPAUSE>\nWhat's that?\n<PAUSE>\n\n\nIs there really such a breed?\n\nNowadays pigs...\n<END>"
+  },
+  {
+   "jp": "クッ　ククッ　\n<DPAUSE>\nクッ…　\n<DPAUSE>\nヒヒヒッ…\n<END>",
+   "en": "Kuh, keh keh...\n<DPAUSE>\nKuh... \n<DPAUSE>\nHeheheh...\n<END>"
+  },
+  {
+   "jp": "ほんとうは　サルなんだろうがあ　\n<DPAUSE>\nえっ？\n<END>",
+   "en": "You're really a monkey, aren't you \n<DPAUSE>\nHuh?\n<END>"
+  },
+  {
+   "jp": "違ったのかあああ\n\nぐふう　\n<DPAUSE>\nぐふふふひ\n<END>",
+   "en": "So I was wrong?\n\nGufuu \n<DPAUSE>\nGufufufuhi\n<END>"
+  },
+  {
+   "jp": "違うだああ？\n<PAUSE>\n\n\nまさか…　\n<DPAUSE>\nひひひひひほへ\n\n人間てえ　種類の　生き物かよう？\n<END>",
+   "en": "You're not?\n<PAUSE>\n\n\nCould it be...\n<DPAUSE>\nHihihihihihohe\n\nHumans are a type of creature?\n<END>"
+  },
+  {
+   "jp": "やっぱりなああ\n\nみろよ！　\n<DPAUSE>\nオレは　いつも正しいぜえぇ\n<END>",
+   "en": "I knew it!\n\nLook! \n<DPAUSE>\nI'm always right\n<END>"
+  },
+  {
+   "jp": "あん？　何　いばってんだあ？\n<PAUSE>\n\n\nサルの　くせにいいいいぃぃ！！\n<END>",
+   "en": "Huh? What are you bragging about?\n<PAUSE>\n\n\nFor a monkey!!\n<END>"
+  },
+  {
+   "jp": "ブタだあ？\n<DPAUSE>\n\n\nいや　どう見ても　サルだあ！！\n<PAUSE>\n\n\nおまえは　サルなんだよおう！！\n<END>",
+   "en": "You're a pig?\n<DPAUSE>\n No, looking at you, you're\n\ndefinitely a monkey!!\n<PAUSE>\n You're a monkey!!\n<END>\n"
+  },
+  {
+   "jp": "……………\n<PAUSE>\n\n\nうっ　\n<DPAUSE>\nううっ\n<END>",
+   "en": "............\n<PAUSE>\n\n\nUgh...\n<DPAUSE>\nUgh...\n<END>"
+  },
+  {
+   "jp": "何を　言っとるんだね　キミは\n<PAUSE>\n\n\nキミは　れっきとした　人間だよ！\n<END>",
+   "en": "What are you saying, kid?\n<PAUSE>\n\n\nYou're a full-fledged human!\n<END>"
+  },
+  {
+   "jp": "そうですか……\n<PAUSE>\n\n\nな〜んて　納得すると　思ったんかあ！！\n\nこの　ボケがあ〜っ\n<END>",
+   "en": "Is that so...\n<PAUSE>\n\n\nI knew you wouldn't buy it!!\n\nYou old fool!!\n<END>"
+  },
+  {
+   "jp": "そんなこと　始めっから\n\n分かってるんだよう　バ〜カがあ\n\nマジで　答えんなよう！！\n<END>",
+   "en": "I knew that from the start You dummy!\n\nDon't take it seriously!!\n<END>"
+  },
+  {
+   "jp": "フッ　\n<DPAUSE>\nフッ　フッ　\n<DPAUSE>\nフッ…　\n<DPAUSE>\nヒヒヒッ…\n<END>",
+   "en": "Hmph \n<DPAUSE>\nHmph, hmph \n<DPAUSE>\nHmph... \n<DPAUSE>\nHeheheh...\n<END>"
+  },
+  {
+   "jp": "こ　これは　何なんだ？\n<END>",
+   "en": "Wh-what is this?\n<END>"
+  },
+  {
+   "jp": "これだよ　これ\n\nこれなんだよう\n<PAUSE>\n\n\nいてえ！　\n<DPAUSE>\nいてて…　いてえよおおお\n<END>",
+   "en": "This! This is it! \n<PAUSE>\n Ouch!\n\n\n<DPAUSE>\n Owww... It hurts...\n<END>\n"
+  },
+  {
+   "jp": "なんで　分かってくれないんだ〜\n\nイヒィ〜　ギヘヘヒュエッ\n\n頭があ　痛てえよお〜！！\n<END>",
+   "en": "Why won't you understand...\n\nIhihi... gihehehiye My head hurts!!\n<END>"
+  },
+  {
+   "jp": "おまえの　せいじゃあ\n\nねえのかよおお〜\n<END>",
+   "en": "It's not your fault is it?\n<END>"
+  },
+  {
+   "jp": "なあ　教えてくれよお\n\nどう　すりゃあ　いいんだあああ\n\nなんとかして　くれよおおお\n<END>",
+   "en": "Hey, tell me! What am I\n\nsupposed to do? Do something!!\n<END>\n"
+  },
+  {
+   "jp": "クッ　ククッ　\n<DPAUSE>\nクッ…　\n<DPAUSE>\nヒヒヒッ…\n\nヒャア　ヒャヒャヒャッ\n<END>",
+   "en": "Kuh, keh keh...\n<DPAUSE>\nKuh... \n<DPAUSE>\nHeheheh...\n\nHyah, hyahyahyah\n<END>"
+  },
+  {
+   "jp": "ありゃあ　何だ？　知ってるんだろう？\n<END>",
+   "en": "Huh, what is it? You know, right?\n<END>"
+  },
+  {
+   "jp": "おまえには　見えないってえ　いうのかよ？\n\nあんあにぃ　はきりしてたのにぃぃ…\n<DPAUSE>\n\n\nえっ　ほんとかよおう？\n<END>",
+   "en": "You mean you can't see it?\n\nMy brother clearly could...\n<DPAUSE>\n\n\nHuh, really?\n<END>"
+  },
+  {
+   "jp": "だめだ　だめだ\n\nおまえ　話に　なんねええんじゃあねえか\n<PAUSE>\n\n\nオレを　一人にしてくれえええ！！\n<END>",
+   "en": "No good, no good You're useless\n<PAUSE>\n\n\nLeave me alone!!\n<END>"
+  },
+  {
+   "jp": "知らないのか…\n\nそうか　そうか\n<PAUSE>\n\n\nクッ　ククッ　\n<DPAUSE>\nクッ…　\n<DPAUSE>\nヒヒヒッ…\n<END>",
+   "en": "You don't know?\n\nIs that so, is that so\n<PAUSE>\n\n\nKuh, keh keh...\n<DPAUSE>\nKuh... \n<DPAUSE>\nHeheheh...\n<END>"
+  },
+  {
+   "jp": "知らねえだああ？\n<DPAUSE>\n\n\nウソつくなよなあ\n\nおまえが　来てから　現れたんだよおお！！\n<END>",
+   "en": "You don't know?\n<DPAUSE>\n\n\nDon't lie to me\n\nIt appeared after you came!!\n<END>"
+  },
+  {
+   "jp": "クッ　ククッ　\n<DPAUSE>\nクッ…　\n<DPAUSE>\nヒヒヒッ…\n<END>",
+   "en": "Kuh, keh keh...\n<DPAUSE>\nKuh... \n<DPAUSE>\nHeheheh...\n<END>"
+  },
+  {
+   "jp": "その目を　えぐりてええんだよお\n<END>",
+   "en": "I want to gouge out those eyes\n<END>"
+  },
+  {
+   "jp": "いいのかよ〜\n\nぐり　ぐり　と　指を動かしてええ\n\nズボッと　やってもよおおう\n<END>",
+   "en": "Is it okay?\n\nDig, dig, move your finger\n\nI could just poke it right in\n<END>"
+  },
+  {
+   "jp": "やっ\n<DPAUSE>\nやらせてええぐれええ\n\nぐふうひいいいぃぃ　ひゃあぁ〜\n<END>",
+   "en": "Do i\n<DPAUSE>\nLet me do it Gufuhiieee hyyaa...\n<END>"
+  },
+  {
+   "jp": "なんで　だめなんだよお〜\n\nやりてえ　\n<DPAUSE>\n絶対にぃぃ　やりてえ\n\nたっ頼むぅぅ　やらせてくれよおおおぅ！！\n<END>",
+   "en": "Why won't you let me!\n\nI want to\n<DPAUSE>\nI really want to\n\nPlease let me do it!!\n<END>"
+  },
+  {
+   "jp": "じゃあ　おまえが　やってくれよ\n<PAUSE>\n\n\n痛いだろうなあぁぁ\n<PAUSE>\n\n\n血が　いっぱいぃぃ　出るんだろうなあぁ\n<END>",
+   "en": "Then you do it. \n<PAUSE>\n It'll hurt, won't it...\n\n\n<PAUSE>\n There'll be so much blood...\n<END>\n"
+  },
+  {
+   "jp": "ぐふうひいいいぃぃ　ひゃあぁ〜\n\nやりてええよおおう\n<END>",
+   "en": "Gufuhiieee hyyaa...\n\nI wanna do it so bad\n<END>"
+  },
+  {
+   "jp": "鼻なんかあ　スパァッと　やりてえぇ\n<END>",
+   "en": "I wanna do the nose real good...\n<END>"
+  },
+  {
+   "jp": "どうして　邪魔するんだあ\n<PAUSE>\n\n\nいいじゃないかあ\n\nおまえには　関係ないだろうがあ！！\n<END>",
+   "en": "Why are you stopping me?\n<PAUSE>\n\n\nWhat's wrong with it?\n\nIt's none of your business!!\n<END>"
+  },
+  {
+   "jp": "とめても　ムダだあぜえ\n\nおれはやる\n<DPAUSE>\n\n\nやる　やる　やる　やる　\n<DPAUSE>\nやるるるう！！！\n<END>",
+   "en": "No point in stopping me! I'm gonna do\nit Gonna do it, gonna do it, gonna do\nit\n<DPAUSE>\nI'm gonna do it!!!\n<END>"
+  },
+  {
+   "jp": "ほ　\n<DPAUSE>\nほんとに　やるぞお\n\nやっ\n<DPAUSE>\nやると言ったら　やります…やるからな\n<PAUSE>\n\n\n今度…　ケヘヒホ　ヘヘヘ！！\n<END>",
+   "en": "R-really\n<DPAUSE>\nReally gonna do it\n\nI said I'd do it, so I'm doing it\n<PAUSE>\n\n\nNext time... kehehiho, hehehe!!\n<END>"
+  },
+  {
+   "jp": "いくぞおおおぉぉ！！\n\n痛てええぞお\n\n後悔するぞおぉぉ　\n<DPAUSE>\nくくっ　きひぃ\n<END>",
+   "en": "Here I go!!\n\nIt's gonna hurt!\n\nYou'll regret it\n<DPAUSE>\nKukuh, kihi\n<END>"
+  },
+  {
+   "jp": "ぬあにをおおお〜\n\nオレは　やるぜええ　ずうええったいになぁ\n\nやらせてくでるまでえ　逃がさねえェェェ！\n<END>",
+   "en": "Nuuwaa...\n\nI'll do it, I swear I'll do it\n\nI won't let you escape until I do!!\n<END>"
+  },
+  {
+   "jp": "やるんんだああ\n\nオレは　ぜええったいにぃ　やるんだよお！\n<END>",
+   "en": "I'm gonna do it!\n\nI'm absolutely gonna do it!\n<END>"
+  },
+  {
+   "jp": "クッ　ククッ　\n<DPAUSE>\nクッ…　\n<DPAUSE>\nヒヒヒッ…\n<END>",
+   "en": "Kuh, keh keh...\n<DPAUSE>\nKuh... \n<DPAUSE>\nHeheheh...\n<END>"
+  },
+  {
+   "jp": "ヒィー　\n<DPAUSE>\nヒィッ　楽しいぞおーっ\n<END>",
+   "en": "Hee... \n<DPAUSE>\nHee, this is fun...\n<END>"
+  },
+  {
+   "jp": "ああ　楽しいいィィねえぇぇ\n\nこれが　最高の気分って　やつだからなあ\n\nフフフ　ヒィー　ヒヒッ！！\n<END>",
+   "en": "Aah, so much fun!\n\nThis is the best feeling there is\n\nFufufu, hee, heheh!!\n<END>"
+  },
+  {
+   "jp": "楽しくって　楽しくって\n\nどうしようもねええよう　ほんとに\n<PAUSE>\n\n\nぐふう　フヒッ　ヒィー　ヒヒッ！！\n<END>",
+   "en": "So fun, so fun I can't help it, really\n<PAUSE>\n\n\nGufuu, fuhii, hee, heheh!!\n<END>"
+  },
+  {
+   "jp": "おめえもかあ\n\nそりゃあ　よかった　よかった\n<PAUSE>\n\n\nフフッ\n<PAUSE>\n…で　何が　たのしいんだあ？\n<END>",
+   "en": "You too, huh?\n\nThat's good, that's good\n<PAUSE>\n\n\nFufuh\n<PAUSE>\n...What's so fun about it?\n<END>"
+  },
+  {
+   "jp": "おまえ　ぬあんかのおぉ　ことは\n\n聞いちゃあ　いないんだよおお\n<PAUSE>\n\n\nこの　マヌケ！！\n<END>",
+   "en": "You didn't hear the best part\n\nYou didn't hear!\n<PAUSE>\n\n\nYou big dummy!!\n<END>"
+  },
+  {
+   "jp": "つまらん？　\n<PAUSE>\nつまらん　つまらん\n\nフフフ　ヒィー　ヒヒッ！！\n\nオレも　つまんねえぇよう！！\n<END>",
+   "en": "Boring? \n<PAUSE>\nBoring, boring\n\nFufufu, hee, heheh!!\n\nI'm bored too!!\n<END>"
+  },
+  {
+   "jp": "フフフ　ヒヒッ！！\n\n見えるよ　見えるよ　飛んでるよ！\n\nお空は　楽しそうだあ〜\n<END>",
+   "en": "Fufufu, heheh!!\n\nI can see it, I can see it, it's flying!\n\nThe sky looks like so much fun...\n<END>"
+  },
+  {
+   "jp": "フフフ　ヒィー　ヒヒッ！！\n\nぐひゃああ　ひゃ　ひゃっ\n<END>",
+   "en": "Fufufu, hee, heheh!!\n\nGuhyaah, hyah, hyah\n<END>"
+  },
+  {
+   "jp": "ひゃひゃっ　オレは　うれしいいぞぉぉ！\n<END>",
+   "en": "Hyahyah, I'm so happy!!\n<END>"
+  },
+  {
+   "jp": "そうだよなあ　ククッ\n\nおまえには　関係ないもんなあ　\n<DPAUSE>\nああ？\n\nん〜んんっ　幸せだなあ◆\n<END>",
+   "en": "Right, kuku keh It's none of your\nbusiness, right...\n<DPAUSE>\nHuh?\n\nMmm, so happy!\n<END>"
+  },
+  {
+   "jp": "いいからあ〜\n\nいいからあああああ\n\nおまえも　よろこぶんだよおおおお！！\n<END>",
+   "en": "Listen...\n\nListen!\n\nYou should be happy too!!\n<END>"
+  },
+  {
+   "jp": "幸せな　気分にぃ　なってきただろおぅ？\n\nなあ　\n<DPAUSE>\nハッ　ハッ　ハッ　ヒィッ〜ッ！！\n<END>",
+   "en": "You're starting to feel happy, right?\n\nRight... \n<DPAUSE>\nHa, ha, ha, hee!!\n<END>"
+  },
+  {
+   "jp": "ありがとおおおぅっ！！\n<PAUSE>\n\n\nうでしいよお\n\nなんだ　おまえもかよおおおお！！\n<END>",
+   "en": "Thank you!!\n<PAUSE>\n\n\nI'm so happy Wait, you too?!!\n<END>"
+  },
+  {
+   "jp": "そうなのか……？\n<PAUSE>\n\n\nじゃ　オレ　うれしくない\n\n悲しっ！！\n<END>",
+   "en": "Is that so...?\n<PAUSE>\n\n\nThen I'm not happy I'm sad!!\n<END>"
+  },
+  {
+   "jp": "もっと　いいカオしろよ\n\nその　ブサイクなツラも\n\nちったあ　マシに　なるからよおお！！\n<END>",
+   "en": "Make a better face\n\nThat ugly mug of yours\n\nmight actually look a bit better!!\n<END>"
+  },
+  {
+   "jp": "オレ様と　話せて　そんなにうれしいかあ？\n<DPAUSE>\n\n\nそうだろう？\n\nもっと　もっと　楽しませてやるぜええ！！\n<END>",
+   "en": "You're so happy to talk to me?\n<DPAUSE>\n\n\nRight?\n\nI'll make you even happier!!\n<END>"
+  },
+  {
+   "jp": "フフフ　ヒィー　ヒヒッ！！\n<END>",
+   "en": "Fufufu, hee, heheh!!\n<END>"
+  },
+  {
+   "jp": "ん…\n<DPAUSE>\nん\n<DPAUSE>\nん\n<DPAUSE>\nん…\n<END>",
+   "en": "Mmm...\n<DPAUSE>\nMm\n<DPAUSE>\nMm\n<DPAUSE>\nMmm...\n<END>"
+  },
+  {
+   "jp": "ハッ　オレは　何を　やっているんだ？\n<END>",
+   "en": "Wait, what am I doing?\n<END>"
+  },
+  {
+   "jp": "いやあ…　おれ…\n<DPAUSE>\n私　何か　しましたっけ？\n\nご迷惑　おかけしてないですよね？\n<END>",
+   "en": "No... I...\n<DPAUSE>\nDid I do something?\n\nI hope I didn't bother you...\n<END>"
+  },
+  {
+   "jp": "なんのことでしょう？\n<PAUSE>\n\n\nさっぱり　分かりませんね…\n\nオレ…\n<DPAUSE>\nいや　私　なんか　言いました？\n<END>",
+   "en": "What are you talking about?\n<PAUSE>\n\n\nI have no idea...\n\nI...\n<DPAUSE>\nNo, did I say something?\n<END>"
+  },
+  {
+   "jp": "思い出せって　言われても…\n\nいや　おっしゃいましても\n\nなんのことか　さっぱり　分かりませんね\n<END>",
+   "en": "You want me to remember? No, even if\nyou ask me I have no idea what you're\ntalking about\n<END>"
+  },
+  {
+   "jp": "教えてくれないんだったら　もういい！！\n<DPAUSE>\n\n\n…もういいですよ\n<PAUSE>\n\n\n失礼しますね…\n<END>",
+   "en": "If you won't tell me, then fine!\n<DPAUSE>\n\n\n...Fine\n<PAUSE>\n\n\nExcuse me...\n<END>"
+  },
+  {
+   "jp": "いい加減にしろ！！\n<PAUSE>\n\n\n…失礼　いいかげんにして下さい\n\n私が　変なこと　するハズありません！！\n<END>",
+   "en": "Cut it out!\n<PAUSE>\n\n\n...Excuse me, but please stop\n\nI would never do anything strange!!\n<END>"
+  },
+  {
+   "jp": "うっ…\n<END>",
+   "en": "Ugh...\n<END>"
+  },
+  {
+   "jp": "うーん？　あなた　何やってるんですか？\n<END>",
+   "en": "Hmm? What are you doing?\n<END>"
+  },
+  {
+   "jp": "私のせいですか？\n\nすいません\n\n許して下さい…\n<END>",
+   "en": "Is it my fault?\n\nI'm sorry Please forgive me...\n<END>"
+  },
+  {
+   "jp": "おれが…\n\nいや　私が何をしたって　言うんです\n<END>",
+   "en": "Me...\n\nWhat are you saying I did?\n<END>"
+  },
+  {
+   "jp": "どうして　だまってるんです\n\n私のことで　何かあったんですか？\n<END>",
+   "en": "Why are you silent?\n\nDid something happen because of me?\n<END>"
+  },
+  {
+   "jp": "ちょっと　ちょっと…\n\nだまらないで　下さいよ\n<PAUSE>\n\n\nいやだなあ　そんな顔して…\n<END>",
+   "en": "Hey, hey...\n\nDon't ignore me\n<PAUSE>\n\n\nDon't look at me like that...\n<END>"
+  },
+  {
+   "jp": "私のせい？\n<DPAUSE>\n\n\nいったい　なんのことです\n<END>",
+   "en": "My fault?\n<DPAUSE>\n\n\nWhat are you talking about?\n<END>"
+  },
+  {
+   "jp": "私が　何かした？\n<DPAUSE>\n\n\nハハハ\n\nそんなことありませんよ　あるはずない！！\n<END>",
+   "en": "Did I do something?\n<DPAUSE>\n\n\nHahaha That's impossible!!\n<END>"
+  },
+  {
+   "jp": "クッ　ククッ　\n<DPAUSE>\nクッ…　\n<DPAUSE>\nヒヒヒッ…\n<PAUSE>\n\n\n走るんだあぁぁよう\n<END>",
+   "en": "Kuh, keh keh...\n<DPAUSE>\nKuh... \n<DPAUSE>\nHeheheh...\n<PAUSE>\n\n\nRun!\n<END>"
+  },
+  {
+   "jp": "いいから　走れよ　早くっ！\n<END>",
+   "en": "Just run, hurry up!\n<END>"
+  },
+  {
+   "jp": "そうだ！\n<PAUSE>\n\n\nいいぞ！！\n\nもっと　もっと！！！\n<END>",
+   "en": "That's right!\n<PAUSE>\n\n\nYes!!\nMore, more!!!\n<END>"
+  },
+  {
+   "jp": "クッ　ククッ　\n<DPAUSE>\nクッ…　\n<DPAUSE>\nヒヒヒッ…\n\nヒャア　ヒャヒャヒャッ\n<END>",
+   "en": "Kuh, keh keh...\n<DPAUSE>\nKuh... \n<DPAUSE>\nHeheheh...\n\nHyah, hyahyahyah\n<END>"
+  },
+  {
+   "jp": "だめだあ\n\nむおっとだあああ！！\n<DPAUSE>\n\n\nそんなんじゃあ　ダメなんだあよう！！\n<END>",
+   "en": "No good I can't take it!!\n<DPAUSE>\n\n\nThat's not enough!!\n<END>"
+  },
+  {
+   "jp": "あ〜？　\n<PAUSE>\nおまえ\n\nさからうんじゃあ　ねええぞおう！！\n<END>",
+   "en": "Huh? \n<PAUSE>\nYou Don't you dare resist!!\n<END>"
+  },
+  {
+   "jp": "なんだあ　聞こえねえのかよう？\n<PAUSE>\n\n\nそれとも　まさかとは思うが…\n\nイヤなんじゃあ　ないだろうな！！\n<END>",
+   "en": "What? Can't you hear me?\n<PAUSE>\n\n\nOr could it be...\n\nYou don't want to!!\n<END>"
+  },
+  {
+   "jp": "クッ　ククッ　\n<DPAUSE>\nクッ…　\n<DPAUSE>\nヒヒヒッ…\n\nヒャア　ヒャヒャヒャッ\n<PAUSE>\n\n\nなら　ここで　死ぬんだああな！！！\n<END>",
+   "en": "Kuh, keh keh...\n<DPAUSE>\nKuh... \n<DPAUSE>\nHeheheh...\n\nHyah, hyahyahyah\n<PAUSE>\n\n\nThen die here!!!\n<END>"
+  },
+  {
+   "jp": "イヒィ　ヒヒィ\n<DPAUSE>\n\n\nそんなことも　できないのかよう\n\n最低の　ゴミ野郎だなあ　ひゃひゃはっ\n<END>",
+   "en": "Ihi, hihi\n<DPAUSE>\n\n\nYou can't even do that\n\nYou're the worst kind of trash, hyahaha\n<END>"
+  },
+  {
+   "jp": "いやなら　いいんだあ\n\n別にな…　別に…\n\nふふん　\n<DPAUSE>\nふ〜ん　\n<DPAUSE>\nへえ〜　\n<DPAUSE>\nヒヒヒッ\n<END>",
+   "en": "If you don't want to, that's fine\n\nNot that... not that...\n\nHmm...\n<DPAUSE>\nHmm...\n<DPAUSE>\nHmm...\n<DPAUSE>\nHeheheh\n<END>"
+  },
+  {
+   "jp": "クッ　ククッ　\n<DPAUSE>\nクッ…　\n<DPAUSE>\nヒヒヒッ…\n\nヒャア　ヒャヒャヒャッ\n<PAUSE>\n\n\nなあ　おまえ〜\n<END>",
+   "en": "Kuh, keh keh...\n<DPAUSE>\nKuh... \n<DPAUSE>\nHeheheh...\n\nHyah, hyahyahyah\n<PAUSE>\n\n\nHey, you...\n<END>"
+  },
+  {
+   "jp": "とんでみせろよ　鳥だろう？　おまえ\n<END>",
+   "en": "Show me you can fly.\nYou're a bird, right?\n<END>"
+  },
+  {
+   "jp": "あ〜？　\n<DPAUSE>\n何が　分かったってえ？\n<DPAUSE>\n\n\nできんのかあ　おまえ？\n<PAUSE>\n\n\nやるんだなあ！！\n<END>",
+   "en": "Huh? \n<DPAUSE>\nWhat do you think?\n<DPAUSE>\n\n\nCan you do it?\n<PAUSE>\n\n\nThen do it!!\n<END>"
+  },
+  {
+   "jp": "・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<PAUSE>\n\n\nくくっ　バ〜カ\n\nほんとに　やるなよ！　ひっひっひっ\n<END>",
+   "en": ".\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<PAUSE>\n\n\nKukuh, you dummy\n\nYou're really gonna do it? Hehehehe\n<END>"
+  },
+  {
+   "jp": "早くしろよ　早くう！！\n\nなにを　ためらってんだよう\n<END>",
+   "en": "Hurry up, hurry!\n\nWhat are you hesitating for?\n<END>"
+  },
+  {
+   "jp": "あ〜ん？\n\nもしかして　できねえって言うんじゃ…\n\nウソつきは　死ぬんだああよおお！！\n<END>",
+   "en": "Huh?\n\nAre you saying you can't do it...\n\nLiar's gonna die!!\n<END>"
+  },
+  {
+   "jp": "いやだなんて！　\n<DPAUSE>\nいやいやいやいや\n\nオレが　いやだあああっ！！\n\nはー　はー　はー　ふう…\n<END>",
+   "en": "No way! \n<DPAUSE>\nNo no no no I don't want to!!\n\nHah... hah... hah... hoo...\n<END>"
+  },
+  {
+   "jp": "できるんだな？　\n<DPAUSE>\nいやなだけだな？\n<DPAUSE>\n\n\nええ？　\n<DPAUSE>\nできるんだな？\n<END>",
+   "en": "You can do it, right? \n<DPAUSE>\nYou\njust don't want to, right?\n<DPAUSE>\n\n\nHuh? \n<DPAUSE>\nYou can do it, right?\n<END>"
+  },
+  {
+   "jp": "くくっ　\n<DPAUSE>\nできねえんじゃあねえのかあ？\n<DPAUSE>\n\n\nフフフヒッ　\n<DPAUSE>\nバ〜カ　\n<DPAUSE>\nヒィッヒヒヒ\n<END>",
+   "en": "Kukuh...\n<DPAUSE>\nYou can do it, can't you?\n<DPAUSE>\n\n\nFufufufi...\n<DPAUSE>\nYou dummy\n<DPAUSE>\nHehehehe\n<END>"
+  },
+  {
+   "jp": "まっ\n<DPAUSE>\n待ってくれよう\n\nちっ\n<DPAUSE>\nちょっと　からかっただけ　なんだよう\n<PAUSE>\n\n\n<$80><$14>で　許してくれよ　\n<DPAUSE>\nななっ\n<END>",
+   "en": "W-wait\n<DPAUSE>\nWait a second\n\nTch\n<DPAUSE>\nI was just kidding\n<PAUSE>\n\n\nForgive me for the <$80><$14>, please\n<DPAUSE>\nWha-\n<END>"
+  },
+  {
+   "jp": "おれが　かあ？\n<DPAUSE>\n\n\nうーん…　そうだなあ・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<PAUSE>\n\n\nいやじゃあああああ〜\n<END>",
+   "en": "Me?\n<DPAUSE>\n\n\nHmm... let me think...\n<DPAUSE>\n...\n<DPAUSE>\n...\n<PAUSE>\n\n\nNo wayyy...\n<END>"
+  },
+  {
+   "jp": "クッ　ククッ　\n<DPAUSE>\nクッ…　\n<DPAUSE>\nヒヒヒッ…\n\nヒャア　ヒャヒャヒャッ\n\nヒィ〜ィィィィ…\n<END>",
+   "en": "Kuh, keh keh...\n<DPAUSE>\nKuh... \n<DPAUSE>\nHeheheh...\n\nHyah, hyahyahyah Heeeeee...\n<END>"
+  },
+  {
+   "jp": "くっ…　ハラが減ったんだよう\n<END>",
+   "en": "Kuh... I'm hungry\n<END>"
+  },
+  {
+   "jp": "ぐふぇへ\n\nいいのかあ…\n\nもうオレのもんだ！　返すもんか！！\n<END>",
+   "en": "Gufuehe Is it okay?\n\nIt's mine now! Not giving it back!!\n<END>"
+  },
+  {
+   "jp": "・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<PAUSE>\n\n\nなっ\n<DPAUSE>\nなんじゃこりゃ！？\n<DPAUSE>\n\n\nぐふぇっ　ぐふぇっ　\n<DPAUSE>\nマジィ〜\n<END>",
+   "en": ".\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<PAUSE>\n\n\nWha-\n<DPAUSE>\nWhat is this!?\n<DPAUSE>\n\n\nGufueh, gufueh...\n<DPAUSE>\nSeriously...\n<END>"
+  },
+  {
+   "jp": "いいのかあ\n\n食うぞ！食うぞ！　おまえを食うぞ！\n<PAUSE>\n\n\nおまえを　殺して…\n<DPAUSE>\nオレを食うぞ！\n<DPAUSE>\n…あれ？\n<END>",
+   "en": "Is it okay? I'm gonna eat you! Gonna\neat you! Gonna eat you!\n<PAUSE>\n\n\nI'll kill you...\n<DPAUSE>\nAnd eat you!\n<DPAUSE>\n...Huh?\n<END>"
+  },
+  {
+   "jp": "分かったよう\n\nでも　ひもじいんだよおおぉぉう\n<END>",
+   "en": "I understand But I'm so hungry\n<END>"
+  },
+  {
+   "jp": "できるか　そんなもんっ\n\nムリじゃ！　\n<PAUSE>\nイヤじゃ！　\n<PAUSE>\nダメじゃ！\n<END>",
+   "en": "Can I really?\n\nI can't!\n<PAUSE>\nI don't want to!\n<PAUSE>\nNo good!\n<END>"
+  },
+  {
+   "jp": "そうなんだよう\n\nこのままじゃあ　死んじゃうよう！！\n<END>",
+   "en": "That's how it is\n\nI'm gonna die at this rate!!\n<END>"
+  },
+  {
+   "jp": "そうなんだ…\n\nどんどん　減っていくよおおう！\n<PAUSE>\n\n\n食わせてくれよう！　\n<DPAUSE>\n食わせてくれよう！\n<END>",
+   "en": "That's right...\n\nIt keeps going down!\n<PAUSE>\n\n\nFeed me! \n<DPAUSE>\nFeed me!\n<END>"
+  },
+  {
+   "jp": "おまえらを　食わせてくれよおおう！！！\n<END>",
+   "en": "Feed me with all of you!!!\n<END>"
+  },
+  {
+   "jp": "クッ　ククッ　\n<DPAUSE>\nクッ…　\n<DPAUSE>\nヒヒヒッ…\n\nヒャア　ヒャヒャヒャッ\n\nは〜　は〜　は〜　\n<DPAUSE>\nぜいぜい\n<END>",
+   "en": "Kuh, keh keh...\n<DPAUSE>\nKuh... \n<DPAUSE>\nHeheheh...\n\nHyah, hyahyahyah\n\nHah... hah... hah...\n<DPAUSE>\nPant pant\n<END>"
+  },
+  {
+   "jp": "あ〜　のどが　カラカラだよう\n<END>",
+   "en": "Aah, my throat is parched\n<END>"
+  },
+  {
+   "jp": "イヤじゃああ\n<PAUSE>\n\n\nぎひぃ\n<DPAUSE>\n\n\nかわりのもので　いいから　くれええ！！\n<END>",
+   "en": "I don't want to!\n<PAUSE>\n\n\nIhi\n<DPAUSE>\n\n\nGive me something else instead!!\n<END>"
+  },
+  {
+   "jp": "できねええんだよおおううぅ！\n\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<PAUSE>\n\n\nいいことが　あったああっ\n<END>",
+   "en": "I can't do it!!\n\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<PAUSE>\n\n\nI got an idea!\n<END>"
+  },
+  {
+   "jp": "おまえたちぃの\n\n血を　吸わせてくでええええぇぇ！！\n<END>",
+   "en": "Let me suck your blood!!\n<END>"
+  },
+  {
+   "jp": "そうなんだあ…………ああ\n\n助けてくげえ…\n\nお願いだよう……\n<END>",
+   "en": "Is that so............ah Help me...\n\nPlease...\n<END>"
+  },
+  {
+   "jp": "オレが　ウソを言う？\n<DPAUSE>\n\n\nウソを言う？\n<PAUSE>\n\n\nウソを言うのは　おまえの方だろうがあ！！\n<END>",
+   "en": "I would lie?\n<DPAUSE>\n\n\nLie?\n<PAUSE>\n\n\nYou're the one who's lying!!\n<END>"
+  },
+  {
+   "jp": "クッ　ククッ　\n<DPAUSE>\nクッ…　\n<DPAUSE>\nヒヒヒッ…\n\nヒャア　ヒャヒャヒャッ\n\nイヒッ　エヘッ\n<END>",
+   "en": "Kuh, keh keh...\n<DPAUSE>\nKuh... \n<DPAUSE>\nHeheheh...\n\nHyah, hyahyahyah Ihi, eheh\n<END>"
+  },
+  {
+   "jp": "エヘ　ヘヘッ　オンナを出せ！\n<END>",
+   "en": "Eheh, heheh! Bring out the women!\n<END>"
+  },
+  {
+   "jp": "レイ：あたしは　イヤよ！\n<DPAUSE>\n\n\n絶対に　イ\n<DPAUSE>\nヤ！\n<DPAUSE>\n\n\nそんな目で　見ないでよね！！\n<END>",
+   "en": "Rei: I won't!\n<DPAUSE>\n\n\nAbsolutely n\n<DPAUSE>\not!\n<DPAUSE>\n\n\nDon't look at me like that!!\n<END>"
+  },
+  {
+   "jp": "どこに　いるんだあ\n\nオンナだよう　オンナ　オンナ\n\n出せ　出せ　出せ　出せえええっ！！\n<END>",
+   "en": "Where are they? Women, women,\nwomen Bring them out, bring them out,\nbring them out!!\n<END>"
+  },
+  {
+   "jp": "あ〜ん？\n<DPAUSE>\n\n\nそこの　ね〜ちゃんだけかよう\n\nうえ〜ん　え〜ん　\n<DPAUSE>\nもっと別のがいいよう\n<END>",
+   "en": "Huh?\n<DPAUSE>\n\n\nThere's only that girl over there\n\nWhaa... whaa...\n<DPAUSE>\nI want a different one\n<END>"
+  },
+  {
+   "jp": "なら　ここで死ね！\n<DPAUSE>\n\n\nなあに　少しずつ　ひねってやるからよう\n\nヒャアーッ　\n<DPAUSE>\nヒャヒャヒャッ\n<END>",
+   "en": "Then die here!\n<DPAUSE>\n\n\nI'll just squeeze you a little...\n\nHyaa-\n<DPAUSE>\nHyahyahyah\n<END>"
+  },
+  {
+   "jp": "クッ　ククッ　\n<DPAUSE>\nクッ…　\n<DPAUSE>\nヒヒヒッ…\n\nヒャア　ヒャヒャヒャッ\n\n欲しいいいいいぃっ！！\n<END>",
+   "en": "Kuh, keh keh...\n<DPAUSE>\nKuh... \n<DPAUSE>\nHeheheh...\n\nHyah, hyahyahyah I want it!!\n<END>"
+  },
+  {
+   "jp": "魂が　欲しいんだあよおおおうぅ！！\n<END>",
+   "en": "I want your soul!!\n<END>"
+  },
+  {
+   "jp": "いいんだなあ？\n\n動くなよう…\n<DPAUSE>\n\n\n分かったなあ！！\n<END>",
+   "en": "Is that okay?\n\nDon't move...\n<DPAUSE>\n\n\nGot it!!\n<END>"
+  },
+  {
+   "jp": "早くしろよ\n\n時間が　かかるんなら　このまま\n\n体ごとでも　いいんだ〜ぜ〜\n<END>",
+   "en": "Hurry up If it takes too long, I'll just\n\ntake your whole body...\n<END>"
+  },
+  {
+   "jp": "食ってやるう〜っ！！\n<END>",
+   "en": "I'm gonna eat you!!\n<END>"
+  },
+  {
+   "jp": "ムダじゃああぁ\n\nずっと　くっついていってえぇぇ\n\nいつか　とってやるうううぅっ！！\n<END>",
+   "en": "No use!\n\nI'll keep following you\n\nAnd take you someday!!\n<END>"
+  },
+  {
+   "jp": "むだじゃああっ\n\nなぶり殺しにしてええ\n\nそのあとで　とってやるううう！！\n<END>",
+   "en": "No use!\n\nI'll toy with you first Then take you!!\n<END>"
+  },
+  {
+   "jp": "ムリかあ…　ムリだってよう…\n<PAUSE>\n\n\nフッ　フフッ　\n<DPAUSE>\nフッ…　\n<DPAUSE>\nヒヒヒッ…\n\nヒャア　ヒャヒャヒャッ\n<END>",
+   "en": "Can't do it... can't do it...\n\nHmph, hmphf...\n<DPAUSE>\nHmph... \n<DPAUSE>\nHeheheh...\n\nHyah, hyahyahyah\n<END>"
+  },
+  {
+   "jp": "ムリじゃあ　ねえだろうがあ？\n\n出すしかないんだよう！！\n<PAUSE>\n\n\nそれとも　ああ？　やるってえのかあ！！\n<END>",
+   "en": "You can do it, can't you?\n\nYou have no choice!!\n<PAUSE>\n\n\nOr what? You wanna do it!!\n<END>"
+  },
+  {
+   "jp": "フッ　フフッ　\n<DPAUSE>\nフッ…　\n<DPAUSE>\nヒヒヒッ…\n\nヒャア　ヒャヒャヒャッ\n\nくふう…\n<END>",
+   "en": "Hmph, hmphf...\n<DPAUSE>\nHmph... \n<DPAUSE>\nHeheheh...\n\nHyah, hyahyahyah Gufuu...\n<END>"
+  },
+  {
+   "jp": "ん？　どうだ　飲むか？\n<END>",
+   "en": "Hm? How is it, wanna drink?\n<END>"
+  },
+  {
+   "jp": "うおおおっ\n\n飲め　飲め　飲め　飲め　飲めえええ\n<DPAUSE>\n\n\nどうだあ？　\n<DPAUSE>\nうめえだろう？\n<END>",
+   "en": "Uwaaah Drink, drink, drink, drink, drink\n<DPAUSE>\n\n\nHow is it? \n<DPAUSE>\nPretty good, right?\n<END>"
+  },
+  {
+   "jp": "うひょあおえっ　へっ　へへっ…\n<DPAUSE>\n\n\n飲んだなあ\n\nよし　よし　ひゃほうおう！！\n<END>",
+   "en": "Uhiyaueh, heh, heheh...\n<DPAUSE>\n\n\nYou drank it Good, good, hihahou!!\n<END>"
+  },
+  {
+   "jp": "そんなんで　分かんのかあ？\n<DPAUSE>\n\n\n味がだぞう　味があ…\n\nいくじのない　ヤツだなあ〜\n<END>",
+   "en": "You can tell from that?\n<DPAUSE>\n\n\nIt's about the taste, the taste...\n\nYou're a spineless one...\n<END>"
+  },
+  {
+   "jp": "あ〜あ　口に入れたな〜\n\nオレは　知らね〜ぞ\n\nどうなるかな〜　ひひひぃぃぃっ！！\n<END>",
+   "en": "Aah, you put it in your mouth...\n\nI'm not telling\n\nWhat'll happen... hihihiiii!!\n<END>"
+  },
+  {
+   "jp": "おい　聞いたか？\n\n飲まないだってええっ？\n\nひゃっ　はっへはほっ\n<END>",
+   "en": "Hey, did you hear?\n\nHe won't drink?\n\nHyah, hahhahaho\n<END>"
+  },
+  {
+   "jp": "そうかい　そうかい\n\nオレのこと　どう思っているのか\n\nよっく　分かったよう　ヒヒッヘッ\n<END>",
+   "en": "I see, I see What you think of me\n\nI understand now, heheh heh\n<END>"
+  },
+  {
+   "jp": "クッ　ククッ　\n<DPAUSE>\nクッ…　\n<DPAUSE>\nヒヒヒッ…\n\nヒャア　ヒャヒャヒャッ\n\nん？　なんだ\n<END>",
+   "en": "Kuh, keh keh...\n<DPAUSE>\nKuh... \n<DPAUSE>\nHeheheh...\n\nHyah, hyahyahyah Hm? What is it?\n<END>"
+  },
+  {
+   "jp": "おまえも　一緒に食え！\n<END>",
+   "en": "You eat too!\n<END>"
+  },
+  {
+   "jp": "くくっ　くくくっ\n\n食っちまったなあ\n\nヒャア　ヒャヒャヒャッ\n<END>",
+   "en": "Kukuh, kuku kuh You ate it all\n\nHyah, hyahyahyah\n<END>"
+  },
+  {
+   "jp": "え〜ん　え〜ん\n\nオレの分まで　食っちまったよう\n\nヒドイよぉぉぉぅ！！\n<END>",
+   "en": "Waaah, waaah You ate my share too\n\nThat's terrible!!\n<END>"
+  },
+  {
+   "jp": "そんな　食いかた　フフヒッ\n\nそれでも　男かあ！！\n\nヒャア　ヒャヒャヒャッ\n<END>",
+   "en": "That way of eating, fufufi\n\nAre you even a man?!\n\nHyah, hyahyahyah\n<END>"
+  },
+  {
+   "jp": "そんなんじゃあ　ダメだ\n\nもっと　食うんだあ〜\n<PAUSE>\n\n\n食うんだあ〜よう！！\n<END>",
+   "en": "That's not enough Eat more...\n<PAUSE>\n\n\nEat more!!\n<END>"
+  },
+  {
+   "jp": "……………\n\nそれで　いいんだ　ひいいっ\n<END>",
+   "en": "............\n\nThat's fine, hihih\n<END>"
+  },
+  {
+   "jp": "なんてえ　こと　するんだよう〜\n\nオバケが　出ちゃうよ\n\nおまえのせいだぞ　おまえが悪いんだぞ！！\n<END>",
+   "en": "What are you doing...\n\nA ghost will appear\n\nIt's your fault, it's your fault!!\n<END>"
+  },
+  {
+   "jp": "ああっ　あ〜\n\nオレの　オレの…\n\nぢくじょう　探し出してえみせるぜええっ！\n<END>",
+   "en": "Aah, ah...\n\nMy, my...\n\nI'll find it on the ground!!\n<END>"
+  },
+  {
+   "jp": "クッ　ククッ　\n<DPAUSE>\nクッ…　\n<DPAUSE>\nヒヒヒッ…\n\n決っ\n<DPAUSE>\n決めたずおおおお！！\n<END>",
+   "en": "Kuh, keh keh...\n<DPAUSE>\nKuh... \n<DPAUSE>\nHeheheh...\n\nI've\n<DPAUSE>\ndecided!!\n<END>"
+  },
+  {
+   "jp": "イヤだと言っても　ついてええいくうう！！\n<END>",
+   "en": "Even if you say no, I'm following you!!\n<END>"
+  },
+  {
+   "jp": "それで　いいんだ　ひいいっ\n\nそれで　いいんだあああああ\n<CLEAR>\nオレは　<$80><$12>　<$80><$12>　<$80><$12>！！\n\nしかも　<$80><$10>だあああぁっ！！\n\nイヒヒヒ…　フフホヒホヘ！！\n<END>",
+   "en": "That's fine, hihih That's fine!\n<CLEAR>\nI am <$80><$12> <$80><$12> <$80><$12>!!\n\nAnd I'm <$80><$10>!!\n\nHihihihi... fufuhihohe!!\n<END>"
+  },
+  {
+   "jp": "あ？\n<DPAUSE>\n\n\nん？\n<DPAUSE>\n\n\nオレ　なんか言ったかあ？\n<END>",
+   "en": "Huh?\n<DPAUSE>\n\n\nHm?\n<DPAUSE>\n\n\nDid I say something?\n<END>"
+  },
+  {
+   "jp": "ヒャア　ヒャヒャヒャッ\n<DPAUSE>\n\n\nいいぞおおおお！！\n<END>",
+   "en": "Hyah, hyahyahyah\n<DPAUSE>\n\n\nThat's great!!\n<END>"
+  },
+  {
+   "jp": "あ？\n<DPAUSE>\n\n\nなにが　分かったんだあ？\n<DPAUSE>\n\n\nオレにも　教えてくれよう　かくすなよう\n<END>",
+   "en": "Huh?\n<DPAUSE>\n\n\nWhat did you figure out?\n<DPAUSE>\n\n\nTell me too, don't keep it from me\n<END>"
+  },
+  {
+   "jp": "オレが　イヤだって言うのかあああ！！\n<PAUSE>\n\n\nあん？　\n<DPAUSE>\nそんなこと　ねえよなあ？\n<END>",
+   "en": "You're saying I don't want to!?\n<PAUSE>\n\n\nHuh? \n<DPAUSE>\nThat can't be right?\n<END>"
+  },
+  {
+   "jp": "オレが　イヤだって言うのかあああ！！\n<PAUSE>\n\n\nあん？　\n<DPAUSE>\nで　何が　イヤなんだ？\n<END>",
+   "en": "You're saying I don't want to!?\n<PAUSE>\n\n\nHuh? \n<DPAUSE>\nWhat don't you want to do?\n<END>"
+  },
+  {
+   "jp": "そうなのかああああ！！\n<DPAUSE>\n\n\nクッ　ククッ　\n<DPAUSE>\nクッ…　\n<DPAUSE>\nヒヒヒッ…\n<END>",
+   "en": "Is that so!!\n<DPAUSE>\n\n\nKuh, keh keh...\n<DPAUSE>\nKuh... \n<DPAUSE>\nHeheheh...\n<END>"
+  },
+  {
+   "jp": "いやだと？\n<DPAUSE>\n\n\nいや　いや　いや　いゆああああかあ〜！！\n<PAUSE>\n\n\nじゃ　死ね！！\n<END>",
+   "en": "You don't want to?\n<DPAUSE>\n\n\nNo, no, no, i-yu-a-a-a!!\n<PAUSE>\n\n\nThen die!!\n<END>"
+  },
+  {
+   "jp": "クッ　ククッ　\n<DPAUSE>\nクッ…　\n<DPAUSE>\nヒヒヒッ…\n\n言いたいことが　あるならああああ\n<END>",
+   "en": "Kuh, keh keh...\n<DPAUSE>\nKuh... \n<DPAUSE>\nHeheheh...\n\nIf you have something to say\n<END>"
+  },
+  {
+   "jp": "何でも　言えよおおおおおっ！！\n<END>",
+   "en": "Say it!!\n<END>"
+  },
+  {
+   "jp": "あ？\n<DPAUSE>\n\n\nええ？\n<DPAUSE>\n\n\n何も　ないのかあ…　\n<DPAUSE>\nないのかああ！！\n<END>",
+   "en": "Huh?\n<DPAUSE>\n\n\nHuh?\n<DPAUSE>\n\n\nNothing to say... \n<DPAUSE>\nNothing?!\n<END>"
+  },
+  {
+   "jp": "オレには　言えねえのかよおおおおぅ！！\n<DPAUSE>\n\n\nそうだろうな…！\n<END>",
+   "en": "You can't say it to me??\n<DPAUSE>\n\n\nI figured...\n<END>"
+  },
+  {
+   "jp": "おっ　おまえ…\n\nほんとうに　いいのかあああ？\n\nいやだってええ　言っても　離れないぜええ\n<CLEAR>\nオレは　<$80><$12>　<$80><$12>　<$80><$12>！！\n\nしかも　<$80><$10>だあああぁっ！！\n\nイヒヒヒ…　フフホヒホヘ！！\n<END>",
+   "en": "Oh, you...\n\nAre you really sure?\n\nEven if you say no, I won't leave\n<CLEAR>\nI am <$80><$12> <$80><$12> <$80><$12>!!\n\nAnd I'm <$80><$10>!!\n\nHihihihi... fufuhihohe!!\n<END>"
+  },
+  {
+   "jp": "クッ　ククッ　\n<DPAUSE>\nクッ…　\n<DPAUSE>\nヒヒヒッ…\n\nい\n<DPAUSE>\nや\n<DPAUSE>\nだ\n<DPAUSE>\nね\n<DPAUSE>\n\n\nグフフフ　\n<DPAUSE>\nイヒヒヒヒィィィィ！！\n<END>",
+   "en": "Kuh, keh keh...\n<DPAUSE>\nKuh... \n<DPAUSE>\nHeheheh...\n\nN\n<DPAUSE>\no\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n\n\nGufufufu \n<DPAUSE>\nHihihihihi!!\n<END>"
+  },
+  {
+   "jp": "あ〜ん？　\n<DPAUSE>\n誰に　いってるんだあ？\n<DPAUSE>\n\n\nだめだあああ　ぜええったいにいなあああ！\n<DPAUSE>\n\n\nグフフフ　\n<DPAUSE>\nイヒヒヒヒィィィィ！！\n<END>",
+   "en": "Huh? \n<DPAUSE>\nWho are you talking to?\n<DPAUSE>\n\n\nNo way, absolutely not!\n<DPAUSE>\n\n\nGufufufu \n<DPAUSE>\nHihihihihi!!\n<END>"
+  },
+  {
+   "jp": "ああ　消えてやるとも…\n<PAUSE>\n\n\nおまえを　やってからなああああ！！\n<DPAUSE>\n\n\nグフフフ　\n<DPAUSE>\nイヒヒヒヒィィィィ！！\n<END>",
+   "en": "Aah, I'll make you disappear...\n<PAUSE>\n\n\nAfter I deal with you!\n<DPAUSE>\n\n\nGufufufu \n<DPAUSE>\nHihihihihi!!\n<END>"
+  },
+  {
+   "jp": "グフフフ　\n<DPAUSE>\nイヒヒヒヒィィィィ！！\n\n頭をさげろよおおおおおう\n<END>",
+   "en": "Gufufufu \n<DPAUSE>\nHihihihihi!!\n\nLower your head!!\n<END>"
+  },
+  {
+   "jp": "助けてやっても　いいんだぜええぇぇ！\n<END>",
+   "en": "I could help you, you know!\n<END>"
+  },
+  {
+   "jp": "グフフ　\n<DPAUSE>\nどう　しようかなあ…\n<DPAUSE>\n\n<END>",
+   "en": "Gufufu\n<DPAUSE>\nWhat should I do...\n<DPAUSE>\n\n\n<END>"
+  },
+  {
+   "jp": "グフフ　\n<DPAUSE>\nどう　しようかなあ…\n<DPAUSE>\n\n\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\nやっぱり　いやじゃああ！！！\n<END>",
+   "en": "Gufufu\n<DPAUSE>\nWhat should I do...\n<DPAUSE>\n\n\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\nStill no!!\n<END>"
+  },
+  {
+   "jp": "グフフフ　\n<DPAUSE>\nイヒヒヒヒィィィィ！！\n\nいいんだな？　\n<DPAUSE>\nしらねええぞおお！！\n<END>",
+   "en": "Gufufufu \n<DPAUSE>\nHihihihihi!!\n\nIs that okay? \n<DPAUSE>\nI won't let you!!\n<END>"
+  },
+  {
+   "jp": "そんな態度するのかよおおおう\n<PAUSE>\n\n\nいいのかよおう\n<DPAUSE>\n\n\nほんとうに　いいのかようう！！\n<END>",
+   "en": "You're taking that attitude?\n<PAUSE>\n\n\nIs that okay?\n<DPAUSE>\n\n\nAre you really sure!!\n<END>"
+  },
+  {
+   "jp": "グフフフ　\n<DPAUSE>\nイヒヒヒヒィィィィ！！\n<DPAUSE>\n\n\n「結構だ」だああってよおおう\n<DPAUSE>\n\n\nグフフフ　\n<DPAUSE>\nイヒヒヒヒィィィィ！！\n<END>",
+   "en": "Gufufufu \n<DPAUSE>\nHihihihihi!!\n<DPAUSE>\n\n\n\"No thanks\" you say...\n<DPAUSE>\n\n\nGufufufu \n<DPAUSE>\nHihihihihi!!\n<END>"
+  },
+  {
+   "jp": "そうかあ？\n<DPAUSE>\n\n\nあ〜あ　\n<DPAUSE>\nもったいない\n<PAUSE>\n\n\nいいのかなああ？　\n<DPAUSE>\nいいのかなあああ！！\n<END>",
+   "en": "Is that so?\n<DPAUSE>\n\n\nAah...\n<DPAUSE>\nWhat a waste\n<PAUSE>\n\n\nIs it okay? \n<DPAUSE>\nIs it okay!!\n<END>"
+  },
+  {
+   "jp": "そう　\n<DPAUSE>\nなのかああああああ！！\n<PAUSE>\n\n\nまあ　そうだよな　こんなオレじゃな…！\n<END>",
+   "en": "So\n<DPAUSE>\nthat's how it is!!\n<PAUSE>\n\n\nWell, I guess so, for\nsomeone like me...!\n<END>"
+  },
+  {
+   "jp": "そう　\n<DPAUSE>\nなのかああああああ！！\n<PAUSE>\n\n\nまあ　そうだよな　こんなオレじゃな…！\n\nでも　許さないいいいぃぃぃ！！\n<END>",
+   "en": "So\n<DPAUSE>\nthat's how it is!!\n<PAUSE>\n\n\nWell, I guess so, for someone like\nme...! But I won't forgive you!!\n<END>"
+  },
+  {
+   "jp": "グフフフ　\n<DPAUSE>\nイヒヒヒヒィィィィ！！\n\nなあ…\n<DPAUSE>\nおまえよう…\n<END>",
+   "en": "Gufufufu \n<DPAUSE>\nHihihihihi!!\n\nHey...\n<DPAUSE>\nYou know...\n<END>"
+  },
+  {
+   "jp": "オレ様にも　何かめぐんでくれよう！！\n<END>",
+   "en": "Bless me with something too!!\n<END>"
+  },
+  {
+   "jp": "いいのか？\n<DPAUSE>\n\n\nいいのかああああ！！\n<DPAUSE>\n\n\nはやく　くれええええ！！\n<END>",
+   "en": "Is that okay?\n<DPAUSE>\n\n\nIs that okay!!\n<DPAUSE>\n\n\nHurry up, give it!!\n<END>"
+  },
+  {
+   "jp": "あれえ？　\n<DPAUSE>\nどうしたんだあ？\n<DPAUSE>\n\n\nまさか　いまさら　やめようってええ\n\n言うんじゃあ　ないだろうなああ？\n<END>",
+   "en": "Huh? \n<DPAUSE>\nWhat's wrong?\n<DPAUSE>\n\n\nAre you trying to back out now?\n\nThat can't be right?\n<END>"
+  },
+  {
+   "jp": "そんなああああ\n<DPAUSE>\n\n\nヤツはああああ\n<DPAUSE>\n\n\n死ねええええええええええ！！\n<END>",
+   "en": "That's...\n<DPAUSE>\n\n\nThat guy is...\n<DPAUSE>\n\n\nDie!!\n<END>"
+  },
+  {
+   "jp": "いやだあ？\n\nあ？　\n<DPAUSE>\n何　言ってんだああ？\n<DPAUSE>\n\n\nだしてもらうううううっ！！\n<END>",
+   "en": "You don't want to?\n\nHuh? \n<DPAUSE>\nWhat are you saying?\n<DPAUSE>\n\n\nI'm gonna take it!!\n<END>"
+  },
+  {
+   "jp": "ウソだろ？\n<DPAUSE>\n\n\nえっ？　\n<DPAUSE>\nほんと？\n<DPAUSE>\n\n\nなんだとおおお　\n<DPAUSE>\nこ\n<DPAUSE>\nろ\n<DPAUSE>\nすうう！！\n<END>",
+   "en": "You're lying?\n<DPAUSE>\n\n\nHuh? \n<DPAUSE>\nReally?\n<DPAUSE>\n\n\nWhat did you say! \n<DPAUSE>\nG\n<DPAUSE>\no\n<DPAUSE>\ntcha!!\n<END>"
+  },
+  {
+   "jp": "グフフフ　\n<DPAUSE>\nイヒヒヒヒィィィィ！！\n\nいいんだなあ？\n<END>",
+   "en": "Gufufufu \n<DPAUSE>\nHihihihihi!!\n\nIs that okay?\n<END>"
+  },
+  {
+   "jp": "グフヒホヘ　クククククッ…\n<PAUSE>\n\n\nいるか　おまえのもんなんかなあ！！\n<END>",
+   "en": "Gufuhihohe, kuku kuku kuh...\n<PAUSE>\n\n\nIs it really yours??\n<END>"
+  },
+  {
+   "jp": "とにかくうううう\n\n気をつけろおおおおおお！\n<END>",
+   "en": "Anyway Be careful!!\n<END>"
+  },
+  {
+   "jp": "そしてええ　いい夢みるが　いいいいっ！！\n<END>",
+   "en": "And have sweet dreams!!\n<END>"
+  },
+  {
+   "jp": "グフヒホヘ　クククククッ…\n<PAUSE>\n\n\nそうだな　\n<DPAUSE>\nだって\n\nそうだな　\n<DPAUSE>\nクククキヒィッ！\n<END>",
+   "en": "Gufuhihohe, kuku kuku kuh...\n<PAUSE>\n\n\nRight\n<DPAUSE>\nBecause Right\n<DPAUSE>\nKuku kukihih!\n<END>"
+  },
+  {
+   "jp": "そうだ　たのしいぞおおお\n<DPAUSE>\n\n\nおまえも　もうすぐみれるうううっ！！\n\nグフフフフ　キヒヒヒヒヒヒィイイ！！\n<END>",
+   "en": "Right, it's fun!\n<DPAUSE>\n\n\nYou'll be able to see it soon!!\n\nGufufufu, kihihihihihihiii!!\n<END>"
+  },
+  {
+   "jp": "まあ　いいだろおおう\n<PAUSE>\n\n\nじゃあなあああ\n<DPAUSE>\n\n\nグフフフフ　キヒヒヒヒヒヒィイイ！！\n<END>",
+   "en": "Well, fine\n<PAUSE>\n\n\nSee ya...\n<DPAUSE>\n\n\nGufufufu, kihihihihihihiii!!\n<END>"
+  },
+  {
+   "jp": "分かってないね！\n<PAUSE>\n\n\nオレが　みせてやるううううう！！\n<DPAUSE>\n\n\nぐひゃああ！！\n<END>",
+   "en": "You don't get it!\n<PAUSE>\n\n\nI'll show you!!\n<DPAUSE>\n\n\nGuhyaah!!\n<END>"
+  },
+  {
+   "jp": "なに　言ってんだあ？\n<DPAUSE>\n\n\n分かんねええのかよおおううう\n<DPAUSE>\n\n\nバ〜カがああ！！\n<END>",
+   "en": "What are you saying?\n<DPAUSE>\n\n\nYou don't get it?\n<DPAUSE>\n\n\nYou dummy!!\n<END>"
+  },
+  {
+   "jp": "そうか　よおおおく分ったぞおおお！\n<PAUSE>\n\n\nおまえ　夢も　しらねええんだなああ！！\n\nかわいそうに…\n<DPAUSE>\nうう　しくしく　ククゥッ！\n<END>",
+   "en": "Is that so, I understand now!\n<PAUSE>\n\n\nYou don't even know what dreams are!\n\nPoor thing...\n<DPAUSE>\nUgh, sob sob, kuku-!\n<END>"
+  },
+  {
+   "jp": "おい！\n<DPAUSE>\n\n\nよく　聞けええええええっ！！\n<END>",
+   "en": "Hey!\n<DPAUSE>\n\n\nListen up!!\n<END>"
+  },
+  {
+   "jp": "おれは　狂ってるんだあああ！！\n<END>",
+   "en": "I'm crazy!!\n<END>"
+  },
+  {
+   "jp": "えっ？\n<DPAUSE>\nいいのか\n<DPAUSE>\n\n\n…………\n<END>",
+   "en": "Huh?\n<DPAUSE>\nIs that okay ..........\n<END>"
+  },
+  {
+   "jp": "どうも　こうも\n\nあるかあああああああ！！\n<END>",
+   "en": "Whatever There's nothing I can do!!\n<END>"
+  },
+  {
+   "jp": "オレは　ぞうじゃねええええ！！\n\n狂ってるんだあアア！！\n<END>",
+   "en": "I'm not an elephant!!\n\nI'm crazy!!\n<END>"
+  },
+  {
+   "jp": "そうだよ！\n\n悪いか？　\n<DPAUSE>\nあん？　\n<DPAUSE>\nなんだあ　その目は！\n<PAUSE>\n\n\n死ねやああ　このクズ野郎！！\n<END>",
+   "en": "That's right!\n\nIs that bad? \n<DPAUSE>\nHuh? \n<DPAUSE>\nWhat's with that look?\n<PAUSE>\n\n\nDie, you trash!!\n<END>"
+  },
+  {
+   "jp": "ああ？\n<DPAUSE>\n\n\nええっ？\n<DPAUSE>\n\n\nまさか…　\n<DPAUSE>\nおまえもかあああ！！！\n<END>",
+   "en": "Huh?\n<DPAUSE>\n\n\nHuh?\n<DPAUSE>\n\n\nCould it be... \n<DPAUSE>\nYou too!?\n<END>"
+  },
+  {
+   "jp": "そんなことも　分かんねえのかようう！！\n<DPAUSE>\n\n\nなんだあ　おまええええ！！\n<END>",
+   "en": "You don't even understand that?\n<DPAUSE>\n\n\nWhat are you??\n<END>"
+  },
+  {
+   "jp": "いいや　オレは狂ってる\n\n狂ってえええ　いるんだああ！！\n<END>",
+   "en": "No, I'm crazy I'm absolutely crazy!!\n<END>"
+  },
+  {
+   "jp": "何言ってんだあ？\n<DPAUSE>\n\n\nジジツだよ　\n<DPAUSE>\nジジツなんだよおおお！！\n\n分かんないのかあ　\n<DPAUSE>\nおまえも狂えやあ！\n<END>",
+   "en": "What are you saying?\n<DPAUSE>\n It's the truth\n<DPAUSE>\n\n\nIt's the truth!! Don't you get it?\n\n\n<DPAUSE>\nYou should go crazy too!\n<END>\n"
+  },
+  {
+   "jp": "グフフフフ　キヒヒヒヒヒヒィイイ！！\n<END>",
+   "en": "Gufufufu, kihihihihihihiii!!\n<END>"
+  },
+  {
+   "jp": "おれのために　働けええええ！！\n<END>",
+   "en": "Work for me!!\n<END>"
+  },
+  {
+   "jp": "ああん…　\n<DPAUSE>\nおまえ\n\n素直じゃあねえかああ…\n<DPAUSE>\n\n\nそう　\n<DPAUSE>\nそれで　いいんだよ…\n<END>",
+   "en": "Ugh...\n<DPAUSE>\nYou're not being honest...\n<DPAUSE>\n\n\nYes\n<DPAUSE>\nThat's fine...\n<END>"
+  },
+  {
+   "jp": "いいんだなあ…\n<DPAUSE>\n\n\nくっ　くくっ…\n<DPAUSE>\n\n\nグフフフフ　キヒヒヒヒヒヒィイイ！！\n<END>",
+   "en": "Is that okay...\n<DPAUSE>\n\n\nKuh, kuku...\n<DPAUSE>\n\n\nGufufufu, kihihihihihihiii!!\n<END>"
+  },
+  {
+   "jp": "グフフフフ　キヒヒヒヒヒヒィイイ！！\n<DPAUSE>\n\n\nずっと　こき使ってええ　やるうううう！\n<END>",
+   "en": "Gufufufu, kihihihihihihiii!!\n<DPAUSE>\n\n\nI'll work you to the bone!!\n<END>"
+  },
+  {
+   "jp": "グフフフフ　キヒヒヒヒヒヒィイイ！！\n<DPAUSE>\n\n\nいらねええよおう　おまえなんてえ！！\n<DPAUSE>\n\n\nバ〜カがああ！！　本気で働く気かあ！！\n<END>",
+   "en": "Gufufufu, kihihihihihihiii!!\n<DPAUSE>\n\n\nI don't need you!!\n<DPAUSE>\n\n\nYou dummy!! You think I'll really work?!\n<END>"
+  },
+  {
+   "jp": "だめだあ？\n<DPAUSE>\n\n\nおまえ　何言ってんだああ？\n<DPAUSE>\n\n\nだめなんて　いう立場じゃあねえんだあ！！\n<END>",
+   "en": "No?\n<DPAUSE>\n\n\nWhat are you saying?\n<DPAUSE>\n\n\nYou're not in a position to say no!!\n<END>"
+  },
+  {
+   "jp": "いやだとおおおお！！\n<PAUSE>\n\n\nじゃあ　死ね！！\n<END>",
+   "en": "No!!\n<PAUSE>\n\n\nThen die!!\n<END>"
+  },
+  {
+   "jp": "いや？\n<DPAUSE>\n\n\nいやだって　言うのかよおおおお！！\n\n…\n<DPAUSE>\nもう　あきちまったよう　じゃあなあ\n<END>",
+   "en": "No?\n<DPAUSE>\n\n\nYou're saying no??\n...\n<DPAUSE>\nLooks like you're beyond help, see ya\n<END>"
+  },
+  {
+   "jp": "いやなのかよおおおおう！\n<DPAUSE>\n\n\nじゃあ　こうするまでだあ！！\n\nグフフフフ　キヒヒヒヒヒヒィイイ！！\n<DPAUSE>\n\n<END>",
+   "en": "You don't want to??\n<DPAUSE>\n Then I'll just have\n\nto do this! Gufufufu, kihihihihihihiii!!\n<DPAUSE>\n\n<END>\n"
+  },
+  {
+   "jp": "グフフフフ　キヒヒヒヒヒヒィイイ！！\n<DPAUSE>\n\n\nもういい…\n<END>",
+   "en": "Gufufufu, kihihihihihihiii!!\n<DPAUSE>\n\n\nThat's enough...\n<END>"
+  },
+  {
+   "jp": "ここで　死ねえええ！！\n<END>",
+   "en": "Die here!!\n<END>"
+  },
+  {
+   "jp": "グフフフフ　ヒヒヒヒヒ！\n<DPAUSE>\n\n\nだっせえ　よう\n\n「やめろ」だあってよう！　ヒヒヒ！！\n<END>",
+   "en": "Gufufufu, hihihihihi!\n<DPAUSE>\n\n\nHow lame \"Stop it\" you say! Heheh!!\n<END>"
+  },
+  {
+   "jp": "今さら　遅い！！\n<PAUSE>\n\n\nだめだね　\n<DPAUSE>\nだめだもんね！！\n<DPAUSE>\n\n\nキヒヒ　命　もらうぜええええ！！\n<END>",
+   "en": "Too late!!\n<PAUSE>\n\n\nNo good...\n<DPAUSE>\nNo good...\n<DPAUSE>\n\n\nKihih, I'll take your life!!\n<END>"
+  },
+  {
+   "jp": "いいんだぜええ　待つぐらい…\n<PAUSE>\n\n\nでも　\n<DPAUSE>\nクク　\n<DPAUSE>\nどうせ　\n<DPAUSE>\nクク\n<DPAUSE>\n\n\n死ぬんだよおおお！！\n<DPAUSE>\nフフフフフヒヒヒ！！\n<END>",
+   "en": "It's fine, just waiting...\n<PAUSE>\n\n\nBut\n<DPAUSE>\n Kuh\n<DPAUSE>\n Anyway\n<DPAUSE>\n Kuh You're\n\ngonna die!!\n<DPAUSE>\n Fufufufuhihih!!\n<END>\n"
+  },
+  {
+   "jp": "いやだね！\n<DPAUSE>\n\n\n待つか　バ〜\n<DPAUSE>\nカ！\n\nグフフフフ　ヒャヒヤヒヒヒ！\n<DPAUSE>\n\n<END>",
+   "en": "No way!\n<DPAUSE>\n\n\nWait? \n<DPAUSE>\nYou fool! Gufufufu, hyahyahihih!!\n<DPAUSE>\n\n\n<END>"
+  },
+  {
+   "jp": "ああ？\n<DPAUSE>\n\n\n分かんねえのかあああ！！\n<PAUSE>\n\n\nこうするのよおおっ！！　\n<DPAUSE>\nどうりゃああっ！\n<END>",
+   "en": "Huh?\n<DPAUSE>\n\n\nYou don't get it?\n<PAUSE>\n\n\nI'll do it like this!!\n<DPAUSE>\nTake that!\n<END>"
+  },
+  {
+   "jp": "おまえ　バカかあ？\n<DPAUSE>\n\n\nおまえ　殺されんだよう！\n<DPAUSE>\n\n\nオレになああああああ！！\n<END>",
+   "en": "Are you an idiot?\n<DPAUSE>\n\n\nYou're gonna get killed!\n<DPAUSE>\n\n\nBy me!!\n<END>"
+  },
+  {
+   "jp": "グフフフフ　ヒャヒヤヒヒヒ！\n<DPAUSE>\n\n\nできんのかあ？　\n<DPAUSE>\nおまえに？\n<DPAUSE>\n\n\nいいぞお　\n<DPAUSE>\nやってみいろよ！　\n<DPAUSE>\nほらっ！！\n<END>",
+   "en": "Gufufufu, hyahyahihih!\n<DPAUSE>\n\n\nCan you do it? \n<DPAUSE>\nYou?\n<DPAUSE>\n\n\nSure \n<DPAUSE>\nGive it a try! \n<DPAUSE>\nCome on!!\n<END>"
+  },
+  {
+   "jp": "あん？　\n<DPAUSE>\n\n\nそういわれて　やられてたまるかよおお！！\n<DPAUSE>\n\n\n死ぬえええええええぇぇぇっ！！\n<END>",
+   "en": "Huh? \n<DPAUSE>\n\n\nYou think I'll just take that??\n<DPAUSE>\n\n\nDie!!\n<END>"
+  },
+  {
+   "jp": "グフフフフ　ヒャヒヤヒヒヒ！\n<DPAUSE>\n\n\nおまえも　オレとおんなじ　最低野郎だあ！\n<END>",
+   "en": "Gufufufu, hyahyahihih!\n<DPAUSE>\n\n\nYou're the worst kind\nof scum, just like me!\n<END>"
+  },
+  {
+   "jp": "いいから　どけええっ！\n<END>",
+   "en": "Out of my way!\n<END>"
+  },
+  {
+   "jp": "あら？　\n<DPAUSE>\n\n\nいいのかよう…\n<DPAUSE>\n\n\nじゃ　\n<DPAUSE>\nじゃあな！\n<END>",
+   "en": "Oh? \n<DPAUSE>\n\n\nIs that okay...\n<DPAUSE>\n\n\nWell then\n<DPAUSE>\nSee ya!\n<END>"
+  },
+  {
+   "jp": "それでいいんだああ！\n\nじゃあなああ　最低野郎！！\n<END>",
+   "en": "That's fine!\n\nSee ya, you scum!!\n<END>"
+  },
+  {
+   "jp": "仕方？\n<DPAUSE>\n\n\n「しかた」ってなんだ？\n\n誰のことだ？　あん？\n<END>",
+   "en": "Can't be helped?\n<DPAUSE>\n\n\n\"What can't be helped\"?\n\nWho are you talking about? Huh?\n<END>"
+  },
+  {
+   "jp": "なんでもいいから　はやくどけえええ！！\n<END>",
+   "en": "I don't care, just get out of the way!!\n<END>"
+  },
+  {
+   "jp": "そうかあ…\n<DPAUSE>\n\n\nもういいいいっ！\n<DPAUSE>\n\n\n寝る！！\n<END>",
+   "en": "Is that so...\n<DPAUSE>\n\n\nThat's enough!\n<DPAUSE>\n\n\nI'm going to sleep!!\n<END>"
+  },
+  {
+   "jp": "アッ　ハハ　\n<DPAUSE>\nククク　キヒヒィィ！！\n\nそれなら　死ね！！\n<END>",
+   "en": "Ah, hahaha\n<DPAUSE>\nKuku kuku, kihihii!\n\nThen die!!\n<END>"
+  },
+  {
+   "jp": "えっ？　\n<DPAUSE>\n今　なん言った？\n<DPAUSE>\n\n\nよく　聞こえねえなあ？\n<PAUSE>\n\n\n確か「死にてえ」って　聞こえたなあ！！\n<END>",
+   "en": "Huh? \n<DPAUSE>\nWhat did you just say?\n<DPAUSE>\n\n\nI can't hear you!\n\n\n<PAUSE>\n Sounded like \"I want to die\"!!\n<END>\n"
+  },
+  {
+   "jp": "おまえが　そう言ったところで\n\nムダなんだああよおおおううう！！\n<PAUSE>\n\n\nククク　\n<DPAUSE>\nあせってやがる！！　\n<DPAUSE>\nフフフヒヒ！\n<END>",
+   "en": "Even if you say that It's no use!!\n<PAUSE>\n\n\nKuku kuku\n<DPAUSE>\nYou're panicking!! \n<DPAUSE>\nFufufufihi!\n<END>"
+  },
+  {
+   "jp": "アッ　ハハ　\n<DPAUSE>\nククク　キヒヒィィ…\n\nもう一度だけ　チャンスを　やるよう\n<END>",
+   "en": "Ah, hahaha\n<DPAUSE>\nKuku kuku, kihihii...\n\nI'll give you one more chance\n<END>"
+  },
+  {
+   "jp": "オレ様に　あやまるるんだあ！\n<END>",
+   "en": "Apologize to me!\n<END>"
+  },
+  {
+   "jp": "クフッ　\n<DPAUSE>\nそれで　いいんだあ　それで…\n<PAUSE>\n\n\nグフフフフ　ヒャヒヤヒヒヒ！\n<DPAUSE>\n\n<END>",
+   "en": "Kufuh\n<DPAUSE>\nThat's fine, that's fine...\n<PAUSE>\n\n\nGufufufu, hyahyahihih!\n<DPAUSE>\n\n\n<END>"
+  },
+  {
+   "jp": "グフフフフ　ヒャヒヤヒヒヒ！\n<DPAUSE>\n\n\nオレ様を　誰だと　思ってんだあ？\n<DPAUSE>\n\n\nおまえ　死にたいいんかああっ！！\n<END>",
+   "en": "Gufufufu, hyahyahihih!\n<DPAUSE>\n\n\nWho do you think I am?\n<DPAUSE>\n\n\nDo you want to die??\n<END>"
+  },
+  {
+   "jp": "グフフフフ　ヒヒヒャヒヤヒヒヒ！\n<DPAUSE>\n\n\nほんとうに　分かってんのかあ？\n<DPAUSE>\n\n\nよし！　許してやるうう！！\n<END>",
+   "en": "Gufufufu, hihiyahyahihih!\n<DPAUSE>\n\n\nDo you really understand?\n<DPAUSE>\n\n\nAlright! I'll forgive you!!\n<END>"
+  },
+  {
+   "jp": "この場だけ　言ってんじゃあねえだろうな？\n<DPAUSE>\n\n\nだとしたら　殺すからな！！\n<DPAUSE>\n\n\nクク…　\n<DPAUSE>\nじゃあな！！\n<END>",
+   "en": "You'd better mean that!\n\n\n<DPAUSE>\n Or I'll kill you!! \n<DPAUSE>\n Kuh... \n<DPAUSE>\nSee ya!!\n<END>\n"
+  },
+  {
+   "jp": "やるんだああ！！\n<DPAUSE>\n\n\nいいから　やるんだあああああ！！\n<PAUSE>\n\n\n…\n<DPAUSE>\nあやまらねえのかあ…\n<DPAUSE>\n　じゃあな！！\n<END>",
+   "en": "Do it!!\n<DPAUSE>\n\n\nJust do it already!!\n<PAUSE>\n\n\n...\n<DPAUSE>\nYou won't apologize...\n<DPAUSE>\nSee ya!!\n<END>"
+  },
+  {
+   "jp": "グフフフフ　ヒヒヒャヒヤヒヒヒ！\n<DPAUSE>\n\n\nそれじゃあ　死んでもらう　しかねえなあ…\n<PAUSE>\n\n\nいくぜええええぇぇ！！\n<END>",
+   "en": "Gufufufu, hihiyahyahihih!\n<DPAUSE>\n\n\nThen I'll have to kill you, I guess...\n<PAUSE>\n\n\nHere I go!!\n<END>"
+  },
+  {
+   "jp": "いや？　\n<DPAUSE>\nいやだあ？\n<PAUSE>\n\n\nだ\n<DPAUSE>\nめ\n<DPAUSE>\nだ\n<DPAUSE>\nね\n<DPAUSE>\n\n\n力ずくでえええ　あやまらせるぜええ！！\n<END>",
+   "en": "No? \n<DPAUSE>\nNo?\n<PAUSE>\n\n\nN\n<DPAUSE>\no\n<DPAUSE>\n.\n<DPAUSE>\n. I'll force you to apologize!!\n<END>"
+  },
+  {
+   "jp": "グフフフフ　ヒヒヒャヒヤヒヒヒ！\n<DPAUSE>\n\n\nイヤなら　いいんだぜええ！\n<DPAUSE>\n\n\nこれでも　くらいなっ！！　\n<DPAUSE>\nどうりゃあっ！\n<END>",
+   "en": "Gufufufu, hihiyahyahihih!\n<DPAUSE>\n\n\nIf you don't want to, that's fine!\n<DPAUSE>\n\n\nTake this!! \n<DPAUSE>\nTake that!\n<END>"
+  },
+  {
+   "jp": "　　　　　<$80><$25>こうしょう　すたーと<$80><$20>\n<END>",
+   "en": "              <$80><$25>battle start<$80><$20>\n<END>"
+  },
+  {
+   "jp": "グフヒヒ…　\n<END>",
+   "en": "Gufuhih...\n<END>"
+  },
+  {
+   "jp": "<$80><$13>くれええ…\n<END>",
+   "en": "<$80><$13>Give it...\n<END>"
+  },
+  {
+   "jp": "なんだああ　持ってね−のかあああ\n\nククク…\n<DPAUSE>\n\n\nそれじゃああああ\n<END>",
+   "en": "What? You don't have anything?\n\nKuku kuku...\n<DPAUSE>\n\n\nThen...\n<END>"
+  },
+  {
+   "jp": "……………\n<DPAUSE>\n\n\nもう　いいいいいーっ　いらんんんん！！\n<END>",
+   "en": "..........\n<DPAUSE>\n\n\nThat's enough, I don't want it!!\n<END>"
+  },
+  {
+   "jp": "あん？　\n<DPAUSE>\nそれだけじゃあな\n<PAUSE>\n\n\nんんん…　\n<DPAUSE>\nどうするか…\n<END>",
+   "en": "Huh? \n<DPAUSE>\nThat's all?\n<PAUSE>\n\n\nHmm...\n<DPAUSE>\nWhat should I do...\n<END>"
+  },
+  {
+   "jp": "ぬあにいいいいぃぃぃ…\n\nじゃあ\n<END>",
+   "en": "Nuuwiii...\nThen\n<END>"
+  },
+  {
+   "jp": "もういいぃぃぃぃ\n\nいいんだあああああああ！！！！\n<END>",
+   "en": "That's enough!\n\nThat's enough!!!\n<END>"
+  },
+  {
+   "jp": "何か　\n<DPAUSE>\n何くああぁぁ　くれええぇぇ！\n<END>",
+   "en": "Something\n<DPAUSE>\nGive me something!!\n<END>"
+  },
+  {
+   "jp": "……………\n<PAUSE>\n\n\nん？　\n<DPAUSE>\nあ？　\n<DPAUSE>\n\n\nちぇっ　何も持ってないのかよおおうぅ\n<END>",
+   "en": "..........\n<PAUSE>\n\n\nHm? \n<DPAUSE>\nHuh? \n<DPAUSE>\n\n\nTch, you don't have anything either?\n<END>"
+  },
+  {
+   "jp": "ほかにも　なにか　くれええええぇぇぇ！！\n<END>",
+   "en": "Give me something else!!\n<END>"
+  },
+  {
+   "jp": "……もう…　\n<DPAUSE>\nもう　いいいいぃぃぃっ！\n\nもう　いらん　いらん　\n<DPAUSE>\nいらないいいっ！\n<END>",
+   "en": "...That's...\n<DPAUSE>\nThat's enough!\nThat's enough, no more\n<DPAUSE>\nI don't want it!\n<END>"
+  },
+  {
+   "jp": "ああ？　\n<DPAUSE>\nおまえ　馬鹿にしてんのかああ！\n<PAUSE>\n\n\nおまえを　殴ってええええぇぇぇ\n\n気晴らし　してやるううううぅぅぃぃ！！\n<END>",
+   "en": "Huh? \n<DPAUSE>\nAre you making fun of me?\n<PAUSE>\n\n\nI'm gonna punch you I'll feel better!!\n<END>"
+  },
+  {
+   "jp": "フッ　\n<DPAUSE>\nフフフフフ　ヒヒヒ…\n<DPAUSE>\n\n\nよし…　\n<DPAUSE>\nいっしょに　行くぜえええぇぇ！！\n<CLEAR>\nオレは　<$80><$12>　<$80><$12>　<$80><$12>！！\n\nしかも　<$80><$10>だあああぁっ！！\n\nイヒヒヒ…　フフホヒホヘ！！\n<END>",
+   "en": "Hmph \n<DPAUSE>\nGufufufu, heheh...\n<DPAUSE>\n\n\nAlright...\n<DPAUSE>\nLet's go!!\n<CLEAR>\nI am <$80><$12> <$80><$12> <$80><$12>!!\n\nAnd I'm <$80><$10>!!\n\nHihihihi... fufuhihohe!!\n<END>"
+  },
+  {
+   "jp": "ん？　\n<DPAUSE>\nあん？　\n<DPAUSE>\n\n\nだれだ　おまえ…！？\n<PAUSE>\n\n\nんじゃ　そういうことで！\n<END>",
+   "en": "Hm? \n<DPAUSE>\nHuh? \n<DPAUSE>\n\n\nWho are you...!?\n<PAUSE>\n\n\nWell then, see ya!\n<END>"
+  },
+  {
+   "jp": "<$80><$14>　やる！\n<DPAUSE>\n\n\nやる　やる　やるうううぅぅっぅ！！\n<END>",
+   "en": "<$80><$14> Nice!\n<DPAUSE>\n\n\nNice, nice, nice!!\n<END>"
+  },
+  {
+   "jp": "フッ　\n<DPAUSE>\nフフフフフ　ヒヒヒ…\n<DPAUSE>\n\n\nグフフ…　フフハハホヒ…\n<PAUSE>\n\n\nじゃあなあああ！！\n<END>",
+   "en": "Hmph \n<DPAUSE>\nGufufufu, heheh...\n<DPAUSE>\n\n\nGufufu... fufuhahaha hi...\n<PAUSE>\n\n\nSee ya!!\n<END>"
+  },
+  {
+   "jp": "バカめえええぇぇ！！\n\nおまえ　ぶああくあだろううぅぅ！！\n<DPAUSE>\n\n\n死ねえええぇぇぇ　うりゃあ！\n<END>",
+   "en": "You fool!!\n\nYou're slow, aren't you!\n<DPAUSE>\n\n\nDie!!\n<END>"
+  },
+  {
+   "jp": "ああ？　\n<DPAUSE>\nなんだそりゃああ！？\n\nもう　いいいいぃぃぃぃ！！\n<END>",
+   "en": "Huh? \n<DPAUSE>\nWhat's that!?\n\nThat's enough!!\n<END>"
+  },
+  {
+   "jp": "かかってこいぃぃぃ！\n<END>",
+   "en": "Bring it on!!\n<END>"
+  },
+  {
+   "jp": "ふざけんぬああああ！！\n<PAUSE>\n\n\n死んで　\n<DPAUSE>\n死んで　わびろおおおお！！\n<END>",
+   "en": "Don't mess with me!!\n<PAUSE>\n\n\nDie\n<DPAUSE>\nDie and apologize!!\n<END>"
+  },
+  {
+   "jp": "覚えてるが　いいいい！\n\nこんど　会ったときぃぃ\n<DPAUSE>\n\n\nこんど　会ったときまでなああぁぁ！！\n<DPAUSE>\n\n<END>",
+   "en": "Remember this! Next time we meet\n<DPAUSE>\n\n\nNext time we meet!!\n<DPAUSE>\n\n\n<END>"
+  },
+  {
+   "jp": "渡す\n<END>",
+   "en": "Hand it over\n<END>"
+  },
+  {
+   "jp": "ことわる\n<END>",
+   "en": "Decline\n<END>"
+  },
+  {
+   "jp": "ん…\n<DPAUSE>\nなんだあ\n<PAUSE>\n\n\n持てないんじゃああ\n\nねえかあああぁぁぁ！！\n<END>",
+   "en": "Mmm...\n<DPAUSE>\nWhat is it\n<PAUSE>\n\n\nYou can't carry it, can you?\n\n!!\n<END>"
+  },
+  {
+   "jp": "ん…\n<DPAUSE>\nいらないと\n\n言うのかあああぁぁぁ！！\n<END>",
+   "en": "Mmm...\n<DPAUSE>\nYou're saying you don't want it??\n<END>"
+  },
+  {
+   "jp": "ああ？\n<DPAUSE>\n\n\n装備してね−じゃあねえくあああ\n<END>",
+   "en": "Huh?\n<DPAUSE>\n\n\nYou're not even equipped!\n<END>"
+  },
+  {
+   "jp": "ああ？\n<DPAUSE>\n\n\n装備してね−じゃあねえくあああ\n<END>",
+   "en": "Huh?\n<DPAUSE>\n\n\nYou're not even equipped!\n<END>"
+  },
+  {
+   "jp": "ああ？\n<DPAUSE>\n\n\n装備してね−じゃあねえくあああ\n<END>",
+   "en": "Huh?\n<DPAUSE>\n\n\nYou're not even equipped!\n<END>"
+  },
+  {
+   "jp": "ひいいぃぃぃぃっっ\n<DPAUSE>\n\n\n助けて…　\n<DPAUSE>\n助けてくれようううぅっ！！\n<END>",
+   "en": "Heeek!!\n<DPAUSE>\n\n\nHelp...\n<DPAUSE>\nSomeone help me!!\n<END>"
+  },
+  {
+   "jp": "たのむよおおおぉぉ　お願いだよおおおう\n<END>",
+   "en": "Please, I'm begging you!\n<END>"
+  },
+  {
+   "jp": "命を助ける\n<END>",
+   "en": "Spare my life\n<END>"
+  },
+  {
+   "jp": "命をうばう\n<END>",
+   "en": "Take my life\n<END>"
+  },
+  {
+   "jp": "へ？　\n<DPAUSE>\nほんと…\n<DPAUSE>\n　ほっ　\n<DPAUSE>\n本当に　いいの？\n<DPAUSE>\n\n\nこの　ご恩は一生忘れません…\n\nでも　せっかくだから…\n<END>",
+   "en": "Huh? \n<DPAUSE>\nReally...\n<DPAUSE>\n Phew... \n<DPAUSE>\nAre you sure?\n<DPAUSE>\n\n\nI'll never forget this kindness...\n\nBut since you're here...\n<END>"
+  },
+  {
+   "jp": "へ？　\n<DPAUSE>\nいいの？\n<DPAUSE>\n\n\nグフッ　\n<DPAUSE>\nついでと　言っちゃあ　何だが…\n<DPAUSE>\n\n\nなんか　もらっておこうかああ！！\n<END>",
+   "en": "Huh? \n<DPAUSE>\nYou're sure?\n<DPAUSE>\n\n\nGufuh\n<DPAUSE>\nThis might sound forward, but...\n<DPAUSE>\n\n\nCan I have something too!!\n<END>"
+  },
+  {
+   "jp": "グフフ　グヘヘヘヘ　ギィヒーィヒヒ！！\n<DPAUSE>\n\n\n甘いんだよう　\n<DPAUSE>\nここで　死ねえええ！！\n<END>",
+   "en": "Gufufu, guhehehehe, giihiiiihii!!\n<DPAUSE>\n\n\nYou're too naive...\n<DPAUSE>\nDie here!!\n<END>"
+  },
+  {
+   "jp": "なっ　\n<DPAUSE>\nなにも　命まで…\n<PAUSE>\n\n\nお願いだよう　\n<DPAUSE>\n助けてくれよう…\n<DPAUSE>\n\n\n話し合い　しようよう…　\n<DPAUSE>\nいいだろ　なっ！\n<END>",
+   "en": "Wh-no\n<DPAUSE>\nNot my life...\n\nPlease...\n<DPAUSE>\nHelp me...\n<DPAUSE>\n\n\nLet's talk about this...\n<DPAUSE>\nFine, okay!\n<END>"
+  },
+  {
+   "jp": "ああ？　\n<DPAUSE>\nなに言ってんだあ？\n\nグフフ　グヘヘヘヘ　エーヘヘッヘ！！\n<DPAUSE>\n\n\nやるってえのかあ！\n<CLEAR>\nじゃあ　かかってこいよおおお！！\n<END>",
+   "en": "Huh? \n<DPAUSE>\nWhat are you saying?\n\nGufufu, guhehehehe, eehehehheh!\n<DPAUSE>\n\n\nYou wanna fight?\n<CLEAR>\nThen bring it on!!\n<END>"
+  },
+  {
+   "jp": "グフフ　グヘヘヘヘ　エーヘヘッヘ！！\n<DPAUSE>\n\n\n殺られてたまるかよおおお！！\n\nおまえが　\n<DPAUSE>\nおまえが　死ねよおおおう！\n<END>",
+   "en": "Gufufu, guhehehehe, eehehehheh!\n<DPAUSE>\n\n\nYou won't kill me!!\n\nYou're the one\n<DPAUSE>\n You're gonna die!\n<END>\n"
+  },
+  {
+   "jp": "フフ　ヒヒ　ククッ…\n<DPAUSE>\n\n\nグフフ　グヘヘヘヘ　ギィヒーィヒヒ！！\n<DPAUSE>\n\n\nいたいとこ　なくなったかあ？　\n<DPAUSE>\n…じゃあな\n<END>",
+   "en": "Fufu, hihi, kuku...\n<DPAUSE>\n\n\nGufufu, guhehehehe, giihiiiihii!!\n<DPAUSE>\n\n\nDid it stop hurting?\n<DPAUSE>\n...See ya\n<END>"
+  },
+  {
+   "jp": "フフ　ヒヒ　ククッ…\n<DPAUSE>\n\n\nグフフ　グヘヘヘヘ　ギィヒーィヒヒ！！\n<DPAUSE>\n\n\n<$80><$14>やるうう！！　\n<DPAUSE>\n…じゃあな\n<END>",
+   "en": "Fufu, hihi, kuku...\n<DPAUSE>\n\n\nGufufu, guhehehehe, giihiiiihii!!\n<DPAUSE>\n\n\n<$80><$14>Nice!! \n<DPAUSE>\n...See ya\n<END>"
+  },
+  {
+   "jp": "フフ　ヒヒ　ククッ…\n<DPAUSE>\n\n\nグフフ　グヘヘヘヘ　ギィヒーィヒヒ！！\n<DPAUSE>\n\n\n<$80><$14>やるうう！！　\n<DPAUSE>\n…じゃあな\n<END>",
+   "en": "Fufu, hihi, kuku...\n<DPAUSE>\n\n\nGufufu, guhehehehe, giihiiiihii!!\n<DPAUSE>\n\n\n<$80><$14>Nice!! \n<DPAUSE>\n...See ya\n<END>"
+  },
+  {
+   "jp": "フフ　ヒヒ　ククッ…\n<DPAUSE>\n\n\nグフフ　グヘヘヘヘ　ギィヒーィヒヒ！！\n<DPAUSE>\n\n\n…じゃあな\n<END>",
+   "en": "Fufu, hihi, kuku...\n<DPAUSE>\n\n\nGufufu, guhehehehe, giihiiiihii!!\n<DPAUSE>\n\n\n...See ya\n<END>"
+  },
+  {
+   "jp": "ウオオオオオオ　オオオオォォオォオォ！！\n<END>",
+   "en": "Wraaaah!!\n<END>"
+  },
+  {
+   "jp": "なんかああ　いつもと違うううっ！！\n<END>",
+   "en": "Something feels different!!\n<END>"
+  },
+  {
+   "jp": "どこが違うのだ\n<END>",
+   "en": "What's different?\n<END>"
+  },
+  {
+   "jp": "どう違うのだ\n<END>",
+   "en": "How is it different?\n<END>"
+  },
+  {
+   "jp": "何か起こるのか\n<END>",
+   "en": "Is something going to happen?\n<END>"
+  },
+  {
+   "jp": "…なに？　\n<DPAUSE>\n分かんねえのかよおおおう\n<PAUSE>\n\n\nオレにも　分かんねええええ！！\n<DPAUSE>\n\n\n…一緒に　確かめてくれ　\n<DPAUSE>\nなっ　なっ！！\n<CLEAR>\nオレは　<$80><$12>　<$80><$12>　<$80><$12>！！\n\nしかも　<$80><$10>だあああぁっ！！\n\nイヒヒヒ…　フフホヒホヘ！！\n<END>",
+   "en": "...What? \n<DPAUSE>\nYou don't get it?\n<PAUSE>\n\n\nI don't get it either!!\n<DPAUSE>\n\n\n...Let me find out with you\n<DPAUSE>\nWh-what!!\n<CLEAR>\nI am <$80><$12> <$80><$12> <$80><$12>!!\n\nAnd I'm <$80><$10>!!\n\nHihihihi... fufuhihohe!!\n<END>"
+  },
+  {
+   "jp": "…なに？　\n<DPAUSE>\n分かんねえのかよおおおう\n<PAUSE>\n\n\nウソだな　\n<DPAUSE>\nぜえええったい　ウソだなっ\n<DPAUSE>\n\n\nおまえの　せいだああああ！！\n<END>",
+   "en": "...What? \n<DPAUSE>\nYou don't get it?\n<PAUSE>\n\n\nYou're lying\n<DPAUSE>\nYou're absolutely lying\n<DPAUSE>\n\n\nIt's your fault!!\n<END>"
+  },
+  {
+   "jp": "ぜんぜん　違うだろうがあ！！\n<DPAUSE>\n\n\nこの空気…　\n<DPAUSE>\nおめえは　感じねえのかあ！\n\nなっ　たのむよ　\n<DPAUSE>\n一緒に　行かせてくれよう\n<CLEAR>\nオレは　<$80><$12>　<$80><$12>　<$80><$12>！！\n\nしかも　<$80><$10>だあああぁっ！！\n\nイヒヒヒ…　フフホヒホヘ！！\n<END>",
+   "en": "That's not right at all!!\n<DPAUSE>\n\n\nThis feeling...\n<DPAUSE>\nCan't you feel it?\n\nWait\n<DPAUSE>\nPlease, let me go with you\n<CLEAR>\nI am <$80><$12> <$80><$12> <$80><$12>!!\n\nAnd I'm <$80><$10>!!\n\nHihihihi... fufuhihohe!!\n<END>"
+  },
+  {
+   "jp": "ぜんぜん　違うだろうがあ！！\n<DPAUSE>\n\n\nははあ…　\n<DPAUSE>\nおまえかあ\n<DPAUSE>\nおまえが原因かあ…\n<DPAUSE>\n\n\nじゃあ　死ぬしかねえんだあよおおおぅ！！\n<END>",
+   "en": "That's not right at all!!\n<DPAUSE>\n\n\nHaha...\n<DPAUSE>\nSo it's you\n<DPAUSE>\nYou're the cause...\n<DPAUSE>\n\n\nThen I have no choice but to die!!\n<END>"
+  },
+  {
+   "jp": "グフフ　グヘヘヘヘ　ギィヒーィヒヒ！！\n<DPAUSE>\n\n\nもとにもどさなきゃ…\n<DPAUSE>\n\n\nなっ　\n<DPAUSE>\nたのむよ　\n<DPAUSE>\n一緒に　来てくれよう\n<CLEAR>\nオレは　<$80><$12>　<$80><$12>　<$80><$12>！！\n\nしかも　<$80><$10>だあああぁっ！！\n\nイヒヒヒ…　フフホヒホヘ！！\n<END>",
+   "en": "Gufufu, guhehehehe, giihiiiihii!!\n<DPAUSE>\n\n\nI have to put it back...\n<DPAUSE>\n\n\nWait\n<DPAUSE>\nPlease\n<DPAUSE>\nCome with me\n<CLEAR>\nI am <$80><$12> <$80><$12> <$80><$12>!!\n\nAnd I'm <$80><$10>!!\n\nHihihihi... fufuhihohe!!\n<END>"
+  },
+  {
+   "jp": "分かんねえのかあ？\n<PAUSE>\n\n\n起こるに決まってるだろ　ククッ\n\nクフフフ…　おまえ　死ぬんだよ！！\n<END>",
+   "en": "You don't get it?\n<PAUSE>\n\n\nOf course it'll happen, kuku kuh\n\nGufufu... you're gonna die!!\n<END>"
+  },
+  {
+   "jp": "ウオオオオオオ　オオオオォォオォオォ！！\n<END>",
+   "en": "Wraaaah!!\n<END>"
+  },
+  {
+   "jp": "なんかああ　さけびたいいっっ！！\n<END>",
+   "en": "I wanna scream!!\n<END>"
+  },
+  {
+   "jp": "それだけか\n<END>",
+   "en": "Is that all?\n<END>"
+  },
+  {
+   "jp": "おちつけ\n<END>",
+   "en": "Calm down\n<END>"
+  },
+  {
+   "jp": "勝手にしろ\n<END>",
+   "en": "Do what you want\n<END>"
+  },
+  {
+   "jp": "そっ　\n<DPAUSE>\nそうだよう…\n<DPAUSE>\n\n\nウオオオオオオ　オオオオォォオォオォ！！\n\nふう…　\n<DPAUSE>\nすっきりした…　\n<DPAUSE>\nさっ　行こうか…\n<CLEAR>\nオレは　<$80><$12>　<$80><$12>　<$80><$12>！！\n\nしかも　<$80><$10>だあああぁっ！！\n\nイヒヒヒ…　フフホヒホヘ！！\n<END>",
+   "en": "Th-that's right...\n<DPAUSE>\nThat's how it is...\n<DPAUSE>\n\n\nWraaaah!!\n\nPhew...\n<DPAUSE>\nI feel better...\n<DPAUSE>\nWell, let's go...\n<CLEAR>\nI am <$80><$12> <$80><$12> <$80><$12>!!\n\nAnd I'm <$80><$10>!!\n\nHihihihi... fufuhihohe!!\n<END>"
+  },
+  {
+   "jp": "ウオオオオオオ　オオオオォォオォオォ！！\n<DPAUSE>\n\n\nさけんでも　足りねえええ！！\n\nおまえの血でえ　うめあわせ　するぜええ！\n<END>",
+   "en": "Wraaaah!!\n<DPAUSE>\n\n\nScreaming isn't enough!!\n\nI'll use your blood to fill the void!\n<END>"
+  },
+  {
+   "jp": "うっ…　\n<DPAUSE>\nできねえんだよう…\n<DPAUSE>\n\n\nおまえ　なんとかしてくれるのか？\n<PAUSE>\n\n\nだったら　行くぜええ　おまえとなああっ！\n<CLEAR>\nオレは　<$80><$12>　<$80><$12>　<$80><$12>！！\n\nしかも　<$80><$10>だあああぁっ！！\n\nイヒヒヒ…　フフホヒホヘ！！\n<END>",
+   "en": "Ugh...\n<DPAUSE>\nI can't do it...\n<DPAUSE>\n\n\nCan you do something about it?\n<PAUSE>\n\n\nThen let's go, you and me!\n<CLEAR>\nI am <$80><$12> <$80><$12> <$80><$12>!!\n\nAnd I'm <$80><$10>!!\n\nHihihihi... fufuhihohe!!\n<END>"
+  },
+  {
+   "jp": "うっ…　\n<DPAUSE>\nできねえんだよう…\n<DPAUSE>\n\n\nおまえ　なんとかしてくれるのか？\n<PAUSE>\n\n\nできる訳ねえよなあ　おまえじゃあなあっ！\n<END>",
+   "en": "Ugh...\n<DPAUSE>\nI can't do it...\n<DPAUSE>\n\n\nCan you do something about it?\n<PAUSE>\n\n\nYou can't do anything, can you!\n<END>"
+  },
+  {
+   "jp": "うっ…　\n<DPAUSE>\nそんなふうに　言うなよう\n<DPAUSE>\n\n\nたっ　\n<DPAUSE>\nたのむ…　\n<DPAUSE>\n助けてくれよう　なっ！\n<DPAUSE>\n\n\n一緒に　連れってって　くれよう！！\n<CLEAR>\nオレは　<$80><$12>　<$80><$12>　<$80><$12>！！\n\nしかも　<$80><$10>だあああぁっ！！\n\nイヒヒヒ…　フフホヒホヘ！！\n<END>",
+   "en": "Ugh...\n<DPAUSE>\nDon't say that...\n<DPAUSE>\n\n\nP-please...\n<DPAUSE>\nHelp me...\n<DPAUSE>\n\n\nTake me with you!!\n<CLEAR>\nI am <$80><$12> <$80><$12> <$80><$12>!!\n\nAnd I'm <$80><$10>!!\n\nHihihihi... fufuhihohe!!\n<END>"
+  },
+  {
+   "jp": "あん？　\n<DPAUSE>\n誰に言ってんだあ？　おまえ！！\n<PAUSE>\n\n\n死にてえようだなあああ　\n<DPAUSE>\nああん？\n<END>",
+   "en": "Huh? \n<DPAUSE>\nWho do you think you're talking\n\nto!\n<PAUSE>\n Looks like you want to die...\n<DPAUSE>\n Huh?\n<END>\n"
+  },
+  {
+   "jp": "ウオオオオオオ　オオオオォォオォオォ！！\n<DPAUSE>\n\n\nまるいなああああ　月は…\n<END>",
+   "en": "Wraaaah!!\n<DPAUSE>\n\n\nThe moon is so round...\n<END>"
+  },
+  {
+   "jp": "なんで　四角じゃあ　ないいんだよおう？\n<END>",
+   "en": "Why isn't it square?\n<END>"
+  },
+  {
+   "jp": "分からない\n<END>",
+   "en": "I don't know\n<END>"
+  },
+  {
+   "jp": "知らない\n<END>",
+   "en": "I don't know\n<END>"
+  },
+  {
+   "jp": "まるい方がいいだろ\n<END>",
+   "en": "A round one is better, right?\n<END>"
+  },
+  {
+   "jp": "なんでえ…　\n<DPAUSE>\nなんで分かんねえんだよおう！\n\n…なんだ　オレと　同じかあ…\n<PAUSE>\n\n\n気に入ったぜええ！！　一緒に行くぜええ！\n<CLEAR>\nオレは　<$80><$12>　<$80><$12>　<$80><$12>！！\n\nしかも　<$80><$10>だあああぁっ！！\n\nイヒヒヒ…　フフホヒホヘ！！\n<END>",
+   "en": "Why...\n<DPAUSE>\nWhy don't you get it!\n\n...What, same as me...\n<PAUSE>\n\n\nI like you!! Let's go together!\n<CLEAR>\nI am <$80><$12> <$80><$12> <$80><$12>!!\n\nAnd I'm <$80><$10>!!\n\nHihihihi... fufuhihohe!!\n<END>"
+  },
+  {
+   "jp": "グフフ　グヘヘヘヘ　ギィヒーィヒヒ！！\n<DPAUSE>\n\n\nなあんだああ　\n<DPAUSE>\nそうかあ…　分かんねえかあ\n<PAUSE>\n\n\n…じゃあ　死ね！！\n<END>",
+   "en": "Gufufu, guhehehehe, giihiiiihii!!\n<DPAUSE>\n Oh...\n\n\n<DPAUSE>\nSo you don't know... \n<PAUSE>\n ...Then die!!\n<END>\n"
+  },
+  {
+   "jp": "なんでえ…　\n<DPAUSE>\nなんで知らねええんだよおう！\n\n…なんだ　オレと　同じかあ…\n<PAUSE>\n\n\n気に入ったぜええ！！　一緒に行くぜええ！\n<CLEAR>\nオレは　<$80><$12>　<$80><$12>　<$80><$12>！！\n\nしかも　<$80><$10>だあああぁっ！！\n\nイヒヒヒ…　フフホヒホヘ！！\n<END>",
+   "en": "Why...\n<DPAUSE>\nWhy don't you know!\n\n...What, same as me...\n<PAUSE>\n\n\nI like you!! Let's go together!\n<CLEAR>\nI am <$80><$12> <$80><$12> <$80><$12>!!\n\nAnd I'm <$80><$10>!!\n\nHihihihi... fufuhihohe!!\n<END>"
+  },
+  {
+   "jp": "グフフ　グヘヘヘヘ　ギィヒーィヒヒ！！\n<DPAUSE>\n\n\nなあんだああ　\n<DPAUSE>\nそうかあ…　知らねえかあ\n<PAUSE>\n\n\n…じゃあ　死ね！！\n<END>",
+   "en": "Gufufu, guhehehehe, giihiiiihii!!\n<DPAUSE>\n Oh...\n\n\n<DPAUSE>\nSo you don't know... \n<PAUSE>\n ...Then die!!\n<END>\n"
+  },
+  {
+   "jp": "・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<PAUSE>\n\n\nそれもそうだな…\n<DPAUSE>\n\n\nいいだろう…　一緒に行くよおおう！！\n<CLEAR>\nオレは　<$80><$12>　<$80><$12>　<$80><$12>！！\n\nしかも　<$80><$10>だあああぁっ！！\n\nイヒヒヒ…　フフホヒホヘ！！\n<END>",
+   "en": ".\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<PAUSE>\n\n\nThat's true too...\n<DPAUSE>\n\n\nFine... let's go together!!\n<CLEAR>\nI am <$80><$12> <$80><$12> <$80><$12>!!\n\nAnd I'm <$80><$10>!!\n\nHihihihi... fufuhihohe!!\n<END>"
+  },
+  {
+   "jp": "どおおうしてだよう　\n<DPAUSE>\nえっ？\n<DPAUSE>\n\n\nどうしてなんだよおおう！！\n\nいい加減に言いやがったなあ！　\n<DPAUSE>\n死ねえ！！\n<END>",
+   "en": "Why is it...\n<DPAUSE>\nHuh?\n<DPAUSE>\n\n\nWhy would that be!!\n\nDon't give me that nonsense! \n<DPAUSE>\nDie!!\n<END>"
+  },
+  {
+   "jp": "ウオオオオオオ　オオオオォォオォオォ！！\n<DPAUSE>\n\n\nつ…　\n<DPAUSE>\n月があああああっ\n<END>",
+   "en": "Wraaaah!!\n<DPAUSE>\n\n\nTh-the...\n<DPAUSE>\nMoon!!\n<END>"
+  },
+  {
+   "jp": "あっ\n<DPAUSE>\n明るいぃぃっ　まぶしいよおおおう！！\n<END>",
+   "en": "Ah\n<DPAUSE>\nIt's so bright, so blinding!!\n<END>"
+  },
+  {
+   "jp": "そうかな\n<END>",
+   "en": "Is that so?\n<END>"
+  },
+  {
+   "jp": "いつもと変わらない\n<END>",
+   "en": "Nothing's changed\n<END>"
+  },
+  {
+   "jp": "満月だからかな\n<END>",
+   "en": "Maybe because it's a full moon\n<END>"
+  },
+  {
+   "jp": "なんとかしてくれよ　\n<DPAUSE>\nなっ　なっ\n<DPAUSE>\n\n\nオレを連れてってくれよ　\n<DPAUSE>\nなっ　なっ！！\n<CLEAR>\nオレは　<$80><$12>　<$80><$12>　<$80><$12>！！\n\nしかも　<$80><$10>だあああぁっ！！\n\nイヒヒヒ…　フフホヒホヘ！！\n<END>",
+   "en": "Do something about it\n<DPAUSE>\nWh-what\n<DPAUSE>\n\n\nTake me with you\n<DPAUSE>\nWh-what!!\n<CLEAR>\nI am <$80><$12> <$80><$12> <$80><$12>!!\n\nAnd I'm <$80><$10>!!\n\nHihihihi... fufuhihohe!!\n<END>"
+  },
+  {
+   "jp": "ちくしょう　ちくしょう！！\n<DPAUSE>\n\n\nひとごとだと　思いやがってえええ！！\n<PAUSE>\n\n\nおめえ　始末してやるううううぅっ！！\n<END>",
+   "en": "Damn it, damn it!\n<DPAUSE>\n\n\nYou think this is a joke!!\n<PAUSE>\n\n\nI'll deal with you!!\n<END>"
+  },
+  {
+   "jp": "ぜんぜん　違うだろうがあああっ！！\n<DPAUSE>\n\n\n分かんねえのかよう…　\n<DPAUSE>\nなあ…　\n<DPAUSE>\nたのむよ…\n<DPAUSE>\n\n\nオレを連れてってくれよ…　いいな！！\n<CLEAR>\nオレは　<$80><$12>　<$80><$12>　<$80><$12>！！\n\nしかも　<$80><$10>だあああぁっ！！\n\nイヒヒヒ…　フフホヒホヘ！！\n<END>",
+   "en": "That's not right at all!!\n<DPAUSE>\n\n\nYou don't get it...\n<DPAUSE>\nHey...\n<DPAUSE>\nPlease...\n<DPAUSE>\n\n\nTake me with you... alright!!\n<CLEAR>\nI am <$80><$12> <$80><$12> <$80><$12>!!\n\nAnd I'm <$80><$10>!!\n\nHihihihi... fufuhihohe!!\n<END>"
+  },
+  {
+   "jp": "ちくしょう！！　\n<DPAUSE>\nぜんぜん　違うだろうがあ\n\nひとごとだと　思いやがってえええ！！\n<PAUSE>\n\n\n今すぐ　始末してやるううううぅっ！！\n<END>",
+   "en": "Damn it!! \n<DPAUSE>\nThat's not right at all\n\nYou think this is a joke!!\n<PAUSE>\n\n\nI'll deal with you right now!!\n<END>"
+  },
+  {
+   "jp": "分かってんのなら　オレを助けてくれよう！\n<DPAUSE>\n\n\nオレを連れてってくれよ…\n<DPAUSE>\n\n\nたのむよう…　\n<DPAUSE>\nいいな！！\n<CLEAR>\nオレは　<$80><$12>　<$80><$12>　<$80><$12>！！\n\nしかも　<$80><$10>だあああぁっ！！\n\nイヒヒヒ…　フフホヒホヘ！！\n<END>",
+   "en": "If you understand, help me!\n<DPAUSE>\n\n\nTake me with you...\n<DPAUSE>\n\n\nPlease...\n<DPAUSE>\nAlright!!\n<CLEAR>\nI am <$80><$12> <$80><$12> <$80><$12>!!\n\nAnd I'm <$80><$10>!!\n\nHihihihi... fufuhihohe!!\n<END>"
+  },
+  {
+   "jp": "ちくしょう　ちくしょう！！\n<DPAUSE>\n\n\n分かってるなら　なんとかしてくれよおう！\n\nくっそおおう　始末してやるうううぅっ！！\n<END>",
+   "en": "Damn it, damn it!\n<DPAUSE>\n\n\nIf you understand, do something!!\n\nDamn it, I'll deal with you!!\n<END>"
+  },
+  {
+   "jp": "ウフ　\n<DPAUSE>\nグフ　\n<DPAUSE>\nフフフヒヒ…\n<DPAUSE>\n\n\nよう　元気かよう？\n<END>",
+   "en": "Ufu\n<DPAUSE>\nGufu\n<DPAUSE>\nFufufuhihi...\n<DPAUSE>\n\n\nHey, how's it going?\n<END>"
+  },
+  {
+   "jp": "なんだあ？　\n<DPAUSE>\n助けて欲しいのかあ？\n<END>",
+   "en": "What is it? \n<DPAUSE>\nYou want me to help you?\n<END>"
+  },
+  {
+   "jp": "たのむ\n<END>",
+   "en": "Please\n<END>"
+  },
+  {
+   "jp": "別に…\n<END>",
+   "en": "Not really...\n<END>"
+  },
+  {
+   "jp": "フフフフヒヒヒヒヒ…\n<DPAUSE>\n\n\nオレに　たのむだってよう…\n<DPAUSE>\n\n\nいいだろう…　フフヒヒィ！！\n<CLEAR>\nオレは　<$80><$12>　<$80><$12>　<$80><$12>！！\n\nしかも　<$80><$10>だあああぁっ！！\n\nイヒヒヒ…　フフホヒホヘ！！\n<END>",
+   "en": "Fufufufufufufu...\n<DPAUSE>\n\n\nYou want me to help you...\n<DPAUSE>\n\n\nFine... fufuhih!!\n<CLEAR>\nI am <$80><$12> <$80><$12> <$80><$12>!!\n\nAnd I'm <$80><$10>!!\n\nHihihihi... fufuhihohe!!\n<END>"
+  },
+  {
+   "jp": "フフフフヒヒヒヒヒ…\n<DPAUSE>\n\n\nオレに　たのむだってよう…\n<DPAUSE>\n\n\nだめだね！　\n<DPAUSE>\nぜええったい　\n<DPAUSE>\nだ\n<DPAUSE>\nめ\n<DPAUSE>\nだ\n<DPAUSE>\nね！\n<END>",
+   "en": "Fufufufufufufu...\n<DPAUSE>\n\n\nYou want me to help you...\n<DPAUSE>\n\n\nNo way! \n<DPAUSE>\nAbsolutely\n<DPAUSE>\nn\n<DPAUSE>\no\n<DPAUSE>\nway!\n<END>"
+  },
+  {
+   "jp": "フフフフヒヒヒヒヒ…\n<DPAUSE>\n　イヤだね　\n<DPAUSE>\n\n\nおまえがああ　なんて言ってもおおお！！\n\nオレは　ついて行くぜえええええっ！！\n<CLEAR>\nオレは　<$80><$12>　<$80><$12>　<$80><$12>！！\n\nしかも　<$80><$10>だあああぁっ！！\n\nイヒヒヒ…　フフホヒホヘ！！\n<END>",
+   "en": "Fufufufufufufu...\n<DPAUSE>\n I don't want to\n<DPAUSE>\n\n\nNo matter what you say!!\n\nI'm coming with you!!\n<CLEAR>\nI am <$80><$12> <$80><$12> <$80><$12>!!\n\nAnd I'm <$80><$10>!!\n\nHihihihi... fufuhihohe!!\n<END>"
+  },
+  {
+   "jp": "あん？\n<DPAUSE>\n\n\nいいのか？\n<DPAUSE>\n\n\nほんとに　いいのっかなっ！！　フフヒヒ…\n<END>",
+   "en": "Huh?\n<DPAUSE>\n\n\nIs that okay?\n<DPAUSE>\n\n\nIs it really okay!? Fufuhih...\n<END>"
+  },
+  {
+   "jp": "ウフ　\n<DPAUSE>\nグフ　\n<DPAUSE>\nフフフヒヒ…\n<DPAUSE>\n\n\nよう　元気かよう？\n\nまあ　がんばってくれよう　\n<DPAUSE>\nククッ…\n<END>",
+   "en": "Ufu\n<DPAUSE>\nGufu\n<DPAUSE>\nFufufuhihi...\n<DPAUSE>\n\n\nHey, how's it going?\n\nKeep it up... \n<DPAUSE>\nKukuh...\n<END>"
+  },
+  {
+   "jp": "ああん？\n<DPAUSE>\n\n\nうーん？\n<DPAUSE>\n\n\n思い出したぞおおおっ　\n<DPAUSE>\nおまえかああっ！！\n<END>",
+   "en": "Huh?\n<DPAUSE>\n\n\nHmm?\n<DPAUSE>\n\n\nI remember now\n<DPAUSE>\nIt's you!!\n<END>"
+  },
+  {
+   "jp": "この前は　よくもおおっ！！　死ねやああっ\n<END>",
+   "en": "Last time you really did it!! Now die!\n<END>"
+  },
+  {
+   "jp": "あやまる\n<END>",
+   "en": "Apologize\n<END>"
+  },
+  {
+   "jp": "無視する\n<END>",
+   "en": "Ignore\n<END>"
+  },
+  {
+   "jp": "ふっ　\n<DPAUSE>\nなんだあ〜\n<DPAUSE>\n\n\nあ〜\n<DPAUSE>\nあ　\n<DPAUSE>\nつまんねえええ！！\n\nじゃあな！\n<END>",
+   "en": "Hmph\n<DPAUSE>\nWhat is it...\n<DPAUSE>\n\n\nAah...\n<DPAUSE>\nA\n<DPAUSE>\nBoring!!\nSee ya!\n<END>"
+  },
+  {
+   "jp": "ククッ　ククッ…\n<DPAUSE>\n\n\nだめだね　だめだ　だめだ　だめだよう！！\n<DPAUSE>\n\n\nいいから　オレにいいぃ　やられろおうぅ！\n<END>",
+   "en": "Kukuh, kukuh...\n<DPAUSE>\n\n\nNo good, no good, no good, no good!!\n<DPAUSE>\n\n\nJust let me do it to you!\n<END>"
+  },
+  {
+   "jp": "えっ？\n<DPAUSE>\n\n\nちょ\n<DPAUSE>\n　ちょっと…　\n<DPAUSE>\nそりゃないでしょ…\n<DPAUSE>\n\n\nお〜い！！　どこ行くんだあああ〜！！\n<END>",
+   "en": "Huh?\n<DPAUSE>\n\n\nW-wait...\n<DPAUSE>\nThat's not fair...\n<DPAUSE>\n\n\nHey!! Where are you going??\n<END>"
+  },
+  {
+   "jp": "なに　あさっての方　向いてんだよう！！\n<DPAUSE>\n\n\nいいから　死ねやあああっ！！\n<END>",
+   "en": "Why are you looking the other way?\n<DPAUSE>\n\n\nJust die already!!\n<END>"
+  },
+  {
+   "jp": "あん？\n<DPAUSE>\n　おお！！\n<DPAUSE>\n\n\nおまえかあああ！！\n<DPAUSE>\n\n\n覚えてええ　いるぞおおおっ！！\n<END>",
+   "en": "Huh?\n<DPAUSE>\nOh!!\n<DPAUSE>\n\n\nIt's you!!\n<DPAUSE>\n\n\nI remember you!!\n<END>"
+  },
+  {
+   "jp": "オレに　礼を　させてくれええええっ！！\n<END>",
+   "en": "Let me thank you!!\n<END>"
+  },
+  {
+   "jp": "いいからはやく行け\n<END>",
+   "en": "Fine, just go already\n<END>"
+  },
+  {
+   "jp": "なにもいらない\n<END>",
+   "en": "I don't want anything\n<END>"
+  },
+  {
+   "jp": "いやだ　いやだ　いやだあああっ！！\n<DPAUSE>\n\n\nそんなの　いやだあああ！！！\n<DPAUSE>\n\n\n<$80><$14>持ってってくれええ！！\n<END>",
+   "en": "No no no!!\n<DPAUSE>\n\n\nI don't want that!!!\n<DPAUSE>\n\n\n<$80><$14>Take it!!\n<END>"
+  },
+  {
+   "jp": "いやだ　いやだ　いやだあああっ！！\n<DPAUSE>\n\n\n…でも　まあ　いいかあ？\n<END>",
+   "en": "No no no!!\n<DPAUSE>\n\n\n...Well, I guess that's fine?\n<END>"
+  },
+  {
+   "jp": "なんだ　ちえっ…\n<PAUSE>\n\n\nやっぱり　そんなの　いやだあああ！！！\n<DPAUSE>\n\n\n回復してやるううううっ！！\n<END>",
+   "en": "What, tch...\n<PAUSE>\n\n\nI really don't want that!!!\n<DPAUSE>\n\n\nI'll heal you!!\n<END>"
+  },
+  {
+   "jp": "そうか…\n<DPAUSE>\n\n\nせっかくなのにな　バカなヤツ…\n<DPAUSE>\n\n\nじゃあな　ククク…\n<END>",
+   "en": "Is that so...\n<DPAUSE>\n\n\nWhat a waste, you fool...\n<DPAUSE>\n\n\nSee ya, kuku kuh...\n<END>"
+  },
+  {
+   "jp": "いやだ　いやだ　いやだあああっ！！\n<DPAUSE>\n\n\nそんなの　いやだあああ！！！\n<END>",
+   "en": "No no no!!\n<DPAUSE>\n\n\nI don't want that!!!\n<END>"
+  },
+  {
+   "jp": "えっ？　\n<DPAUSE>\n持てないのかよう…\n<DPAUSE>\n\n\nハハハッハハハッ　ヒヒヒッ！！\n<END>",
+   "en": "Huh? \n<DPAUSE>\nYou can't carry it?\n<DPAUSE>\n\n\nHahahahaha!!\n<END>"
+  },
+  {
+   "jp": "まてよう\n<DPAUSE>\n\n\nオレと　お話ししようぜええ！！\n<END>",
+   "en": "Wait\n<DPAUSE>\n\n\nLet's talk!!\n<END>"
+  },
+  {
+   "jp": "あん？\n<DPAUSE>\n\n\n何　やってんだあ？\n<DPAUSE>\n\n\nこちらだ　こっち…\n<END>",
+   "en": "Huh?\n<DPAUSE>\n\n\nWhat are you doing?\n<DPAUSE>\n\n\nOver here, come here...\n<END>"
+  },
+  {
+   "jp": "待てえええっ\n<DPAUSE>\n\n\nオレは　ここだあああ\n<END>",
+   "en": "Wait!!\n<DPAUSE>\n\n\nI'm right here!\n<END>"
+  },
+  {
+   "jp": "何　やってんだあ　おまえ\n<DPAUSE>\n\n\nえっ？　\n<DPAUSE>\n気付いてないの…\n<END>",
+   "en": "What are you doing?\n<DPAUSE>\n\n\nHuh? \n<DPAUSE>\nYou didn't notice?\n<END>"
+  },
+  {
+   "jp": "グフフ　グヘヘヘヘ　ギィヒーィヒヒ！！\n<DPAUSE>\n\n\nいままで　オレのこと　信用してたのかよ\n<CLEAR>\nククッ…　\n<DPAUSE>\nバ〜カがあああっ！！\n<DPAUSE>\n\n\nオレは　絶対に仲魔になれねえんだよおお！\n<END>",
+   "en": "Gufufu, guhehehehe, giihiiiihii!!\n<DPAUSE>\n\n\nYou actually trusted me?\n<CLEAR>\nKukuh...\n<DPAUSE>\nYou fool!!\n<DPAUSE>\n\n\nI'll never join you as a companion!!\n<END>"
+  },
+  {
+   "jp": "グフフ　グヘヘヘヘ　ギィヒーィヒヒ！！\n<DPAUSE>\n\n\nいままで　オレのこと　信用してたのかよ\n<CLEAR>\nおまえらのなかに　どうしても\n\n気に入らねえヤツが　いるんだよおおっ！\n<END>",
+   "en": "Gufufu, guhehehehe, giihiiiihii!!\n<DPAUSE>\n\n\nYou actually trusted me?\n<CLEAR>\nThere's someone in your group\n\nI just can't stand!!\n<END>"
+  },
+  {
+   "jp": "グフフ　グヘヘヘヘ　ギィヒーィヒヒ！！\n<DPAUSE>\n\n\nいままで　オレのこと　信用してたのかよ\n<CLEAR>\nおめえ　みてえな　貧弱なヤツと\n\n行ける訳ね〜だろうがああ！！\n<END>",
+   "en": "Gufufu, guhehehehe, giihiiiihii!!\n<DPAUSE>\n\n\nYou actually trusted me?\n<CLEAR>\nA weakling like you\n\nThere's no way I'd go with you!!\n<END>"
+  },
+  {
+   "jp": "クフッ…\n<DPAUSE>\n\n\n<$80><$14>　やるよ…\n<PAUSE>\n\n\nじゃあな…　\n<DPAUSE>\nグフフ　グヘヘヘ！！\n<END>",
+   "en": "Kufuh...\n<DPAUSE>\n\n\n<$80><$14> Fine...\n<PAUSE>\n\n\nSee ya...\n<DPAUSE>\nGufufu, guhehehe!!\n<END>"
+  },
+  {
+   "jp": "クフッ…\n<DPAUSE>\n\n\nじゃあな…　\n<DPAUSE>\nグフフ　グヘヘヘ！！\n<END>",
+   "en": "Kufuh...\n<DPAUSE>\n\n\nSee ya...\n<DPAUSE>\nGufufu, guhehehe!!\n<END>"
+  },
+  {
+   "jp": "・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n\n\nえっ　いいのか\n\nグフフフフィイイィ\n<DPAUSE>\n…じゃあな\n<END>",
+   "en": ".\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n\n\nHuh, really?\nGufufufuhih\n<DPAUSE>\n...See ya\n<END>"
+  },
+  {
+   "jp": "ククククッ…\n<DPAUSE>\n\n\nオレがいる…\n\nおまえの仲魔にオレがいる…\n<END>",
+   "en": "Kuku kuku kuh...\n<DPAUSE>\n\n\nI'm here...\n\nI'm in your party...\n<END>"
+  }
+ ]
+}

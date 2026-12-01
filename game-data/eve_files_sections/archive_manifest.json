@@ -1,0 +1,256 @@
+{
+  "format": "devil-summoner-size-table-archive-v1",
+  "source": "JPtoEN/extracted/tmp/eve_files.bin",
+  "archive_size": 2830640,
+  "header_size": 124,
+  "section_count": 30,
+  "sections": [
+    {
+      "index": 0,
+      "filename": "section_0000.bin",
+      "offset": 124,
+      "size": 73728,
+      "declared_size": 73728,
+      "sha256": "8c74bcf7ce615de8b4119916ac521f8381c323f83e8601774927d6b8e2a3f11f"
+    },
+    {
+      "index": 1,
+      "filename": "section_0001.bin",
+      "offset": 73852,
+      "size": 73728,
+      "declared_size": 73728,
+      "sha256": "f71b48daad756dbc666e500c7fef238f8d97fc3c05267eea18ca114747a6b9b1"
+    },
+    {
+      "index": 2,
+      "filename": "section_0002.bin",
+      "offset": 147580,
+      "size": 73728,
+      "declared_size": 73728,
+      "sha256": "06543750809b147dcb60319bc3fa3ea63da9df3c485f27ccb0a8b181517dbe53"
+    },
+    {
+      "index": 3,
+      "filename": "section_0003.bin",
+      "offset": 221308,
+      "size": 73728,
+      "declared_size": 73728,
+      "sha256": "b3566b8b795953b805f44a452456c12798848666c1cdb1adf7f82a77c0290bbb"
+    },
+    {
+      "index": 4,
+      "filename": "section_0004.bin",
+      "offset": 295036,
+      "size": 73728,
+      "declared_size": 73728,
+      "sha256": "dc233343a4711b7027abe4905ee21ed181a10e0602a1a912de566de3ac589abd"
+    },
+    {
+      "index": 5,
+      "filename": "section_0005.bin",
+      "offset": 368764,
+      "size": 999424,
+      "declared_size": 999424,
+      "sha256": "13b6b403e3e48b3caef1ed693861ee81ad20d73ad9f06bf541cc641f9bae4580"
+    },
+    {
+      "index": 6,
+      "filename": "section_0006.bin",
+      "offset": 1368188,
+      "size": 64,
+      "declared_size": 64,
+      "sha256": "c1702dd5843f8c3d8bd0caac79cd173ed66bff628dc7dfe9c3285fe9c26f5bd9"
+    },
+    {
+      "index": 7,
+      "filename": "section_0007.bin",
+      "offset": 1368252,
+      "size": 73728,
+      "declared_size": 73728,
+      "sha256": "95803eef200127fc09dc4544b9434ea9de1e3307f9ab32a32a482fb7de6709ad"
+    },
+    {
+      "index": 8,
+      "filename": "section_0008.bin",
+      "offset": 1441980,
+      "size": 73728,
+      "declared_size": 73728,
+      "sha256": "18e1e7e916907c31a0952612022d2b31176caaf3ac015263fcb56bd35066f4bf"
+    },
+    {
+      "index": 9,
+      "filename": "section_0009.bin",
+      "offset": 1515708,
+      "size": 73728,
+      "declared_size": 73728,
+      "sha256": "7cc049655b9efb9c3565a960a465fffe79f056bbed7e83abe8c133c39f3ee8f7"
+    },
+    {
+      "index": 10,
+      "filename": "section_0010.bin",
+      "offset": 1589436,
+      "size": 73728,
+      "declared_size": 73728,
+      "sha256": "bd7693c12b4531a4568ce9f151c521bea65c5bdccf4d837f9785c5d527cacaee"
+    },
+    {
+      "index": 11,
+      "filename": "section_0011.bin",
+      "offset": 1663164,
+      "size": 73728,
+      "declared_size": 73728,
+      "sha256": "ea52bd117c98d2dbe5704b0c6b6581dc88b456115a4e4b78c684165e60f309ee"
+    },
+    {
+      "index": 12,
+      "filename": "section_0012.bin",
+      "offset": 1736892,
+      "size": 73728,
+      "declared_size": 73728,
+      "sha256": "3f4c9e671fd71ae25bb1a33e0b8067638c8c94026e74af765817a6149611257c"
+    },
+    {
+      "index": 13,
+      "filename": "section_0013.bin",
+      "offset": 1810620,
+      "size": 73728,
+      "declared_size": 73728,
+      "sha256": "464831aedd3306a8d7710e2820df27bb9b842ca337814830dd386925fa6e15f7"
+    },
+    {
+      "index": 14,
+      "filename": "section_0014.bin",
+      "offset": 1884348,
+      "size": 73728,
+      "declared_size": 73728,
+      "sha256": "8ecdbd00af032b15dacdc6fa8c3775967c1e35ebfc7f7f7d0b832f2934bafcf9"
+    },
+    {
+      "index": 15,
+      "filename": "section_0015.bin",
+      "offset": 1958076,
+      "size": 73728,
+      "declared_size": 73728,
+      "sha256": "e7eb564ee5d04a22ccfd7036299f96189f5c96344af1064163df6ab5b8ac001d"
+    },
+    {
+      "index": 16,
+      "filename": "section_0016.bin",
+      "offset": 2031804,
+      "size": 73728,
+      "declared_size": 73728,
+      "sha256": "f582921e65acc9dedc187e27aee2ec23eb23a74748499e31aa47d03d62c042cc"
+    },
+    {
+      "index": 17,
+      "filename": "section_0017.bin",
+      "offset": 2105532,
+      "size": 73728,
+      "declared_size": 73728,
+      "sha256": "8a900ac8994b1830c386816577ceddffacecbf788e0a9e7d32e88502124f0241"
+    },
+    {
+      "index": 18,
+      "filename": "section_0018.bin",
+      "offset": 2179260,
+      "size": 73728,
+      "declared_size": 73728,
+      "sha256": "ddda10c3459a4725674d4b4c1a54245bbcb4ef5bdb94daa9c2682408f37d48d9"
+    },
+    {
+      "index": 19,
+      "filename": "section_0019.bin",
+      "offset": 2252988,
+      "size": 73728,
+      "declared_size": 73728,
+      "sha256": "e121859c5c39bf54192331719aad653d72311836b8d09fd53a3bb07f016e9cb3"
+    },
+    {
+      "index": 20,
+      "filename": "section_0020.bin",
+      "offset": 2326716,
+      "size": 73728,
+      "declared_size": 73728,
+      "sha256": "f8c99f42c2a1027b4abc829acbfa7a64796067e96c0e78a49a054c9617b585cf"
+    },
+    {
+      "index": 21,
+      "filename": "section_0021.bin",
+      "offset": 2400444,
+      "size": 73728,
+      "declared_size": 73728,
+      "sha256": "9d9fad962dcb8ae9bde877ae9eb57361d176ae38ba9b23c964f41bcc08305534"
+    },
+    {
+      "index": 22,
+      "filename": "section_0022.bin",
+      "offset": 2474172,
+      "size": 73728,
+      "declared_size": 73728,
+      "sha256": "ad3e8077e556748d38bd51e47eb6877407e8a982664066c03e29631c0d15e9ff"
+    },
+    {
+      "index": 23,
+      "filename": "section_0023.mig",
+      "offset": 2547900,
+      "size": 263376,
+      "declared_size": 263376,
+      "sha256": "0255ade255163f902e5ac4edad903fba6abf4e820e024d13f74348f9b3470eba"
+    },
+    {
+      "index": 24,
+      "filename": "section_0024.mig",
+      "offset": 2811276,
+      "size": 976,
+      "declared_size": 976,
+      "sha256": "205c9250c3abc86e76024aa0d4a28044e4401cd5c5dd61073c9dfc90a6183939"
+    },
+    {
+      "index": 25,
+      "filename": "section_0025.mig",
+      "offset": 2812252,
+      "size": 976,
+      "declared_size": 976,
+      "sha256": "f72b275c135ca82e90a96aa64e123c86108203deffe074a9733e3a75fc8eb623"
+    },
+    {
+      "index": 26,
+      "filename": "section_0026.mig",
+      "offset": 2813228,
+      "size": 1360,
+      "declared_size": 1360,
+      "sha256": "78d01e2b5b209f88fc81be274ba234795585c328fe92324b78b2f889b23001f3"
+    },
+    {
+      "index": 27,
+      "filename": "section_0027.mig",
+      "offset": 2814588,
+      "size": 1360,
+      "declared_size": 1360,
+      "sha256": "cccca7e2e37b43b58b26c970241412033f73cb5bf26e38bf14da6a4b2490d53f"
+    },
+    {
+      "index": 28,
+      "filename": "section_0028.mig",
+      "offset": 2815948,
+      "size": 14672,
+      "declared_size": 14672,
+      "sha256": "ccd1b0247e3fe9a84758eb8bf09f4b5bb2d29082e0b3838183758ecdd82d3500"
+    },
+    {
+      "index": 29,
+      "filename": "section_0029.bin",
+      "offset": 2830620,
+      "size": 10,
+      "declared_size": 10,
+      "sha256": "9e757ab65bd9159697b74caabf36704602408b38aedd226d8b56b177580fdc25"
+    }
+  ],
+  "trailing": {
+    "filename": "trailing.bin",
+    "offset": 2830630,
+    "size": 10,
+    "sha256": "36b8420496996507d14f6e74486a8efd2bc5a2342d0758739dd3f8d06f5f4676"
+  },
+  "sha256": "4355db7002fd692e3ae05d7a5763e96debd7f5c8fd51bc49a3ef94a6c3b5f59d"
+}

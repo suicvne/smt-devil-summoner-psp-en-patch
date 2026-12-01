@@ -1,0 +1,2387 @@
+{
+ "schema": "eve-dialogue/1",
+ "source": "flwdat/eve_files.bin",
+ "location": 14,
+ "entries": [
+  {
+   "jp": "<$80><$25>ただいま　メッセージ　さくせいちゅう\n\n<$80><$22>　　　ＣＯＭＩＮＧ　ＳＯＯＮ<$80><$20>\n<END>",
+   "en": "<$80><$25>Currently creating messages\n\n<$80><$22>         COMING SOON<$80><$20>\n<END>"
+  },
+  {
+   "jp": "ＭＡＫＩＮＧ<$80><$25>ＮＯＷ<$80><$20>\n<END>",
+   "en": "MAKING<$80><$25>NOW<$80><$20>\n<END>"
+  },
+  {
+   "jp": "　　　　なかまにいるんだ〜ぜ〜！\n\n　　　　　　　　（かり）\n<END>",
+   "en": "        I'm part of the crew!\n\n(borrowed)\n<END>"
+  },
+  {
+   "jp": "オイラ　まんげつの　よるは　ハイ　なんだ\n\n　　　　　　　　（かり）\n<END>",
+   "en": "I get high on full\n\nmoon nights (borrowed)\n<END>\n"
+  },
+  {
+   "jp": "このまえは　ありがとう　なかまになるぜ〜\n\n　　　　　　　　（かり）\n<END>",
+   "en": "Thanks for before, I'll join you!\n\n(borrowed)\n<END>"
+  },
+  {
+   "jp": "このまえは　よくも　やっつけて　やるぜ〜\n\n　　　　　　　　（かり）\n<END>",
+   "en": "I'll beat you next time!\n\n(borrowed)\n<END>"
+  },
+  {
+   "jp": "このまえは　ありがとう　れいを　するぜ〜\n\n　　　　　　　　（かり）\n<END>",
+   "en": "Thanks for before, I'll honor you!\n\n(borrowed)\n<END>"
+  },
+  {
+   "jp": "わりこみ　かいし　なんか　いうんだ〜ぜ〜\n\n　　　　　　　　（かり）\n<END>",
+   "en": "I have a word on cutting in (borrowed)\n<END>"
+  },
+  {
+   "jp": "さいごの　ひとりに　なっちまったんだぜ〜\n\n　　　　　　　　（かり）\n<END>",
+   "en": "I've become the last one!\n\n(borrowed)\n<END>"
+  },
+  {
+   "jp": "ほほえむ\n<END>",
+   "en": "Smile\n<END>"
+  },
+  {
+   "jp": "あいさつする\n<END>",
+   "en": "Greet\n<END>"
+  },
+  {
+   "jp": "冷静をよそおう\n<END>",
+   "en": "Play it cool\n<END>"
+  },
+  {
+   "jp": "無視する\n<END>",
+   "en": "Ignore\n<END>"
+  },
+  {
+   "jp": "最高だ\n<END>",
+   "en": "Great\n<END>"
+  },
+  {
+   "jp": "まあまあだ\n<END>",
+   "en": "So-so\n<END>"
+  },
+  {
+   "jp": "いまいちだ\n<END>",
+   "en": "Not great\n<END>"
+  },
+  {
+   "jp": "最低だ\n<END>",
+   "en": "Terrible\n<END>"
+  },
+  {
+   "jp": "まあな\n<END>",
+   "en": "Fair enough\n<END>"
+  },
+  {
+   "jp": "どうかな\n<END>",
+   "en": "I wonder\n<END>"
+  },
+  {
+   "jp": "そうかな\n<END>",
+   "en": "Really\n<END>"
+  },
+  {
+   "jp": "ありがとう\n<END>",
+   "en": "Thanks\n<END>"
+  },
+  {
+   "jp": "まあな\n<END>",
+   "en": "Fair enough\n<END>"
+  },
+  {
+   "jp": "そうかな\n<END>",
+   "en": "Really\n<END>"
+  },
+  {
+   "jp": "そんなことない\n<END>",
+   "en": "Not really\n<END>"
+  },
+  {
+   "jp": "分かった\n<END>",
+   "en": "Fine\n<END>"
+  },
+  {
+   "jp": "いやだ\n<END>",
+   "en": "No way\n<END>"
+  },
+  {
+   "jp": "よろこんで\n<END>",
+   "en": "Gladly\n<END>"
+  },
+  {
+   "jp": "ほんとう？\n<END>",
+   "en": "Really?\n<END>"
+  },
+  {
+   "jp": "分かった\n<END>",
+   "en": "Fine\n<END>"
+  },
+  {
+   "jp": "だめだ\n<END>",
+   "en": "No way\n<END>"
+  },
+  {
+   "jp": "ＯＫ\n<END>",
+   "en": "OK\n<END>"
+  },
+  {
+   "jp": "分かった\n<END>",
+   "en": "Fine\n<END>"
+  },
+  {
+   "jp": "いやだ\n<END>",
+   "en": "No way\n<END>"
+  },
+  {
+   "jp": "そんな暇はない\n<END>",
+   "en": "I'm busy\n<END>"
+  },
+  {
+   "jp": "それで？\n<END>",
+   "en": "And?\n<END>"
+  },
+  {
+   "jp": "そうなのか\n<END>",
+   "en": "Is that so\n<END>"
+  },
+  {
+   "jp": "いいだろう\n<END>",
+   "en": "Sure\n<END>"
+  },
+  {
+   "jp": "分かった\n<END>",
+   "en": "Fine\n<END>"
+  },
+  {
+   "jp": "だめだ\n<END>",
+   "en": "No way\n<END>"
+  },
+  {
+   "jp": "いやだ\n<END>",
+   "en": "No way\n<END>"
+  },
+  {
+   "jp": "そうだな\n<END>",
+   "en": "You're right\n<END>"
+  },
+  {
+   "jp": "まあな\n<END>",
+   "en": "Fair enough\n<END>"
+  },
+  {
+   "jp": "そうかな？\n<END>",
+   "en": "Really?\n<END>"
+  },
+  {
+   "jp": "関係ないだろう\n<END>",
+   "en": "That's none of your business\n<END>"
+  },
+  {
+   "jp": "もちろんだ\n<END>",
+   "en": "Of course\n<END>"
+  },
+  {
+   "jp": "仕方がない\n<END>",
+   "en": "It can't be helped\n<END>"
+  },
+  {
+   "jp": "そんな訳がない\n<END>",
+   "en": "That's impossible\n<END>"
+  },
+  {
+   "jp": "そんなことない\n<END>",
+   "en": "Not really\n<END>"
+  },
+  {
+   "jp": "仕方がない\n<END>",
+   "en": "It can't be helped\n<END>"
+  },
+  {
+   "jp": "どうでもいい\n<END>",
+   "en": "Whatever\n<END>"
+  },
+  {
+   "jp": "よろこんで\n<END>",
+   "en": "Gladly\n<END>"
+  },
+  {
+   "jp": "いいだろう\n<END>",
+   "en": "Sure\n<END>"
+  },
+  {
+   "jp": "悪魔とデートしろ\n<END>",
+   "en": "Go on a date with a demon\n<END>"
+  },
+  {
+   "jp": "いやだ\n<END>",
+   "en": "No way\n<END>"
+  },
+  {
+   "jp": "ＯＫ\n<END>",
+   "en": "OK\n<END>"
+  },
+  {
+   "jp": "仕方ないな\n<END>",
+   "en": "I guess I have no choice\n<END>"
+  },
+  {
+   "jp": "そんな暇はない\n<END>",
+   "en": "I'm busy\n<END>"
+  },
+  {
+   "jp": "それほどでもない\n<END>",
+   "en": "Not that much\n<END>"
+  },
+  {
+   "jp": "もちろんだ\n<END>",
+   "en": "Of course\n<END>"
+  },
+  {
+   "jp": "もっと強くなりたい\n<END>",
+   "en": "I want to get stronger\n<END>"
+  },
+  {
+   "jp": "そうかな？\n<END>",
+   "en": "Really?\n<END>"
+  },
+  {
+   "jp": "そうでもない\n<END>",
+   "en": "Not really\n<END>"
+  },
+  {
+   "jp": "ただの悪魔\n<END>",
+   "en": "Just a demon\n<END>"
+  },
+  {
+   "jp": "美しい\n<END>",
+   "en": "Beautiful\n<END>"
+  },
+  {
+   "jp": "好きだ\n<END>",
+   "en": "I like you\n<END>"
+  },
+  {
+   "jp": "ＯＫ\n<END>",
+   "en": "OK\n<END>"
+  },
+  {
+   "jp": "だめだ\n<END>",
+   "en": "No way\n<END>"
+  },
+  {
+   "jp": "いやだ\n<END>",
+   "en": "No way\n<END>"
+  },
+  {
+   "jp": "そうだな\n<END>",
+   "en": "You're right\n<END>"
+  },
+  {
+   "jp": "そうかな？\n<END>",
+   "en": "Really?\n<END>"
+  },
+  {
+   "jp": "装備してない\n<END>",
+   "en": "Not equipped\n<END>"
+  },
+  {
+   "jp": "逃げる\n<END>",
+   "en": "Run away\n<END>"
+  },
+  {
+   "jp": "とどまる\n<END>",
+   "en": "Stay\n<END>"
+  },
+  {
+   "jp": "お願いします\n<END>",
+   "en": "Please\n<END>"
+  },
+  {
+   "jp": "分かった\n<END>",
+   "en": "Fine\n<END>"
+  },
+  {
+   "jp": "いやだ\n<END>",
+   "en": "No way\n<END>"
+  },
+  {
+   "jp": "やめてくれ\n<END>",
+   "en": "Stop it\n<END>"
+  },
+  {
+   "jp": "そうだな\n<END>",
+   "en": "You're right\n<END>"
+  },
+  {
+   "jp": "試してみるか\n<END>",
+   "en": "I'll give it a try\n<END>"
+  },
+  {
+   "jp": "こちらこそたのむ\n<END>",
+   "en": "I'm counting on you\n<END>"
+  },
+  {
+   "jp": "分かった\n<END>",
+   "en": "Fine\n<END>"
+  },
+  {
+   "jp": "遠慮しておく\n<END>",
+   "en": "I'll pass\n<END>"
+  },
+  {
+   "jp": "いやだ\n<END>",
+   "en": "No way\n<END>"
+  },
+  {
+   "jp": "別に…\n<END>",
+   "en": "Not really...\n<END>"
+  },
+  {
+   "jp": "仲魔になれ\n<END>",
+   "en": "Join me\n<END>"
+  },
+  {
+   "jp": "ここから消えろ\n<END>",
+   "en": "Get out of here\n<END>"
+  },
+  {
+   "jp": "お願いします\n<END>",
+   "en": "Please\n<END>"
+  },
+  {
+   "jp": "たのむ\n<END>",
+   "en": "I'm begging you\n<END>"
+  },
+  {
+   "jp": "結構だ\n<END>",
+   "en": "No thanks\n<END>"
+  },
+  {
+   "jp": "絶対にいやだ\n<END>",
+   "en": "Absolutely not\n<END>"
+  },
+  {
+   "jp": "そうだな…\n<END>",
+   "en": "You're right...\n<END>"
+  },
+  {
+   "jp": "守ってやる\n<END>",
+   "en": "I'll protect you\n<END>"
+  },
+  {
+   "jp": "欲しいものを言え\n<END>",
+   "en": "Name your price\n<END>"
+  },
+  {
+   "jp": "分かった\n<END>",
+   "en": "Fine\n<END>"
+  },
+  {
+   "jp": "おまえもな\n<END>",
+   "en": "You too\n<END>"
+  },
+  {
+   "jp": "放っておいてくれ\n<END>",
+   "en": "Leave me alone\n<END>"
+  },
+  {
+   "jp": "それなら助けてくれ\n<END>",
+   "en": "Then help me\n<END>"
+  },
+  {
+   "jp": "そうだな\n<END>",
+   "en": "You're right\n<END>"
+  },
+  {
+   "jp": "そうかな\n<END>",
+   "en": "Really\n<END>"
+  },
+  {
+   "jp": "そんなことはない\n<END>",
+   "en": "That's not true\n<END>"
+  },
+  {
+   "jp": "生まれつきだ\n<END>",
+   "en": "It's in my nature\n<END>"
+  },
+  {
+   "jp": "そうかな\n<END>",
+   "en": "Really\n<END>"
+  },
+  {
+   "jp": "そうだな\n<END>",
+   "en": "You're right\n<END>"
+  },
+  {
+   "jp": "悪いのか\n<END>",
+   "en": "Is that bad?\n<END>"
+  },
+  {
+   "jp": "やめて下さい\n<END>",
+   "en": "Please stop\n<END>"
+  },
+  {
+   "jp": "待ってくれ\n<END>",
+   "en": "Wait\n<END>"
+  },
+  {
+   "jp": "できるのか？\n<END>",
+   "en": "Can you?\n<END>"
+  },
+  {
+   "jp": "その前に俺がやる\n<END>",
+   "en": "I'll do it before you\n<END>"
+  },
+  {
+   "jp": "分かった\n<END>",
+   "en": "Fine\n<END>"
+  },
+  {
+   "jp": "仕方がない\n<END>",
+   "en": "It can't be helped\n<END>"
+  },
+  {
+   "jp": "それはできない\n<END>",
+   "en": "I can't do that\n<END>"
+  },
+  {
+   "jp": "いやだ\n<END>",
+   "en": "No way\n<END>"
+  },
+  {
+   "jp": "ごめんなさい\n<END>",
+   "en": "I'm sorry\n<END>"
+  },
+  {
+   "jp": "分かった\n<END>",
+   "en": "Fine\n<END>"
+  },
+  {
+   "jp": "それはできない\n<END>",
+   "en": "I can't do that\n<END>"
+  },
+  {
+   "jp": "いやだ\n<END>",
+   "en": "No way\n<END>"
+  },
+  {
+   "jp": "あなたの　ような人に\n\n会いたかったのよ\n<END>",
+   "en": "I wanted to meet someone like you\n<END>"
+  },
+  {
+   "jp": "ごきげん　いかが…\n<END>",
+   "en": "How do you do...\n<END>"
+  },
+  {
+   "jp": "ステキな笑顔ね\n\n戦っている人には　見えないわ\n<PAUSE>\n\n\n突然で　おどろくでしょうけど\n<END>",
+   "en": "What a lovely smile\n\nYou don't seem like a fighter\n<PAUSE>\n\n\nForgive the suddenness\n<END>"
+  },
+  {
+   "jp": "フフフ\n<PAUSE>\n\n\nかわいいとこ　あるのね…\n<END>",
+   "en": "Fufufu\n<PAUSE>\n You're cute...\n<END>\n"
+  },
+  {
+   "jp": "ごきげん　みたいね\n<PAUSE>\n\n\nそう\n<DPAUSE>\n\n\nそれは　よかった…\n<END>",
+   "en": "You seem well\n<PAUSE>\n\n\nYes\n<DPAUSE>\n\n\nThat's good...\n<END>"
+  },
+  {
+   "jp": "よかった\n\n返事してくれて…\n<PAUSE>\n\n\nいきなりだけど　よく聞いてね\n<END>",
+   "en": "Good You answered me...\n<PAUSE>\n\n\nListen closely, even though it's sudden\n<END>"
+  },
+  {
+   "jp": "なんだ　普通の答えなのね…\n\nもっと　楽しみにしてたのに\n<END>",
+   "en": "What, just a normal answer...\n\nI was looking forward to more\n<END>"
+  },
+  {
+   "jp": "フフフ\n<PAUSE>\n\n\nムリしちゃって…\n<END>",
+   "en": "Fufufu\n<PAUSE>\n Don't push yourself...\n<END>\n"
+  },
+  {
+   "jp": "どうして　だまっているの…\n\nもっと　お話　しましょうよ\n<END>",
+   "en": "Why are you silent...\n\nLet's talk more\n<END>"
+  },
+  {
+   "jp": "クールなひとなのね…\n<END>",
+   "en": "How cool...\n<END>"
+  },
+  {
+   "jp": "そんな　冷たい態度とらないで…\n\nイジワルな人ね…\n<PAUSE>\n\n\nでも\n<END>",
+   "en": "Don't be so cold...\n\nHow cruel...\n<PAUSE>\n\n\nBut\n<END>"
+  },
+  {
+   "jp": "どうして　無視するのよ\n\nあなたのこと　気になっていたのに…\n<END>",
+   "en": "Why are you ignoring me\n\nI was curious about you...\n<END>"
+  },
+  {
+   "jp": "今日は　お天気も　良くって\n\nいい一日だったわね\n<END>",
+   "en": "Nice weather today Good day\n<END>"
+  },
+  {
+   "jp": "あなたの　気分は　どう？\n<END>",
+   "en": "How are you feeling?\n<END>"
+  },
+  {
+   "jp": "そう　\n<DPAUSE>\nよかったわね\n<PAUSE>\n\n\nあなたには\n\nはっきり　言うわ\n<END>",
+   "en": "Good\n<DPAUSE>\nThat's great\n<PAUSE>\n\n\nI'll tell you straight up\n<END>"
+  },
+  {
+   "jp": "そう　\n<DPAUSE>\nそれじゃあ\n\n私と　お話　しましょう\n<END>",
+   "en": "Good\n<DPAUSE>\nThen let's talk\n<END>"
+  },
+  {
+   "jp": "そうなの\n\nそれじゃあ　すこしは　かまってくれる？\n\nあなた　とっても　優しそう…\n<END>",
+   "en": "Is that so Then will you spend some\ntime with me? You seem very kind...\n<END>"
+  },
+  {
+   "jp": "それは　残念ね…\n<PAUSE>\n\n\nこんなに　お天気が　いいのに…\n<END>",
+   "en": "That's a shame...\n<PAUSE>\n\n\nEven though the weather is so nice...\n<END>"
+  },
+  {
+   "jp": "じゃあ　私が\n\n気分を　まぎらわせて　あげる<$80><$26>◆<$80><$20>\n<END>",
+   "en": "Then I'll take your mind off things<$80><$26>.<$80><$20>\n<END>"
+  },
+  {
+   "jp": "どうして　そんなに　強がりを　言うの\n\n良くないなら　はっきり言えば　いいのに…\n<PAUSE>\n\n\nでも\n<END>",
+   "en": "Why do you act so tough\n\nIf you don't like it, just say so...\n<PAUSE>\n\n\nBut\n<END>"
+  },
+  {
+   "jp": "お気の毒ね…\n\nそれで　そんなに　無口になっているのね…\n<END>",
+   "en": "That's too bad...\n\nIs that why you're so quiet...\n<END>"
+  },
+  {
+   "jp": "じゃあ　かまってもらえないのね\n\n残念だわ…\n<END>",
+   "en": "So you won't pay attention to me\n\nWhat a shame...\n<END>"
+  },
+  {
+   "jp": "あら…\n\nあなた　人間ね…\n<END>",
+   "en": "Oh my...\n\nYou're human...\n<END>"
+  },
+  {
+   "jp": "どう　元気？\n<END>",
+   "en": "How are you?\n<END>"
+  },
+  {
+   "jp": "よかった…　元気そうで\n<PAUSE>\n\n\nその笑顔…\n<END>",
+   "en": "Good... you seem well\n<PAUSE>\n That smile...\n<END>\n"
+  },
+  {
+   "jp": "そう　\n<DPAUSE>\nそれは　よかった…\n\nあまり　おしゃべりな人じゃないのね\n<END>",
+   "en": "Good\n<DPAUSE>\nThat's good...\n\nYou're not much of a talker\n<END>"
+  },
+  {
+   "jp": "フフフ\n<PAUSE>\n\n\nそう　\n<DPAUSE>\nそれは　よかったわね\n<END>",
+   "en": "Fufufu\n<PAUSE>\n\n\nGood\n<DPAUSE>\nThat's great\n<END>"
+  },
+  {
+   "jp": "フフフ\n<PAUSE>\n\n\nあいさつしてくれる　元気は　あるのね\n<END>",
+   "en": "Fufufu\n<PAUSE>\n\n\nYou have the energy to greet me\n<END>"
+  },
+  {
+   "jp": "なにを　そんなに　かしこまっているの？\n<PAUSE>\n\n\n変な人…\n<END>",
+   "en": "Why are you so formal?\n<PAUSE>\n\n\nWeirdo...\n<END>"
+  },
+  {
+   "jp": "そんなに　かたくならなくっても　いいのよ\n<PAUSE>\n\n\n私　普通のオンナよ\n<END>",
+   "en": "You don't have to be so stiff\n<PAUSE>\n\n\nI'm just a normal woman\n<END>"
+  },
+  {
+   "jp": "なに　かたくなってるの…\n<END>",
+   "en": "Why are you being so stubborn...\n<END>"
+  },
+  {
+   "jp": "すこしは　かまってくれても　いいじゃない\n<END>",
+   "en": "Can't you spend a little time with me?\n<END>"
+  },
+  {
+   "jp": "そんな　目で見ないで…\n<END>",
+   "en": "Don't look at me like that...\n<END>"
+  },
+  {
+   "jp": "今日は　いいお天気だったけど\n\nなんか　気分は　イマイチね…\n<END>",
+   "en": "Today was nice but\n\nI'm feeling a bit down...\n<END>"
+  },
+  {
+   "jp": "あなたは　どう？\n<END>",
+   "en": "And you?\n<END>"
+  },
+  {
+   "jp": "そう　\n<DPAUSE>\nよかったわね…\n\nあなた　とっても　明るいのね…\n<END>",
+   "en": "Good\n<DPAUSE>\nThat's great...\n\nHow cheerful...\n<END>"
+  },
+  {
+   "jp": "そうなの…\n<PAUSE>\n\n\n私は　こんなふうなのに…\n<END>",
+   "en": "Is that so...\n<PAUSE>\n\n\nI feel like this...\n<END>"
+  },
+  {
+   "jp": "私よりは　すこし　マシみたいね…\n<PAUSE>\n\n\nそれは　よかった…\n<END>",
+   "en": "You're better off than me...\n<PAUSE>\n\n\nThat's good...\n<END>"
+  },
+  {
+   "jp": "そうやって　いられるのなら\n\nいいじゃない…\n<END>",
+   "en": "If only I could be like that...\n<END>"
+  },
+  {
+   "jp": "いいわね…\n\n私のことも　元気づけて欲しいわ\n<END>",
+   "en": "That's nice...\n\nCheer me up too\n<END>"
+  },
+  {
+   "jp": "そう　\n<DPAUSE>\n私と　おんなじね…\n<END>",
+   "en": "Good\n<DPAUSE>\nWe're the same...\n<END>"
+  },
+  {
+   "jp": "そうやって　合わせてくれなくっても\n\nいいのよ\n<END>",
+   "en": "No need to play along It's fine\n<END>"
+  },
+  {
+   "jp": "ウソ　\n<PAUSE>\nそんなこと　ないんでしょ\n<PAUSE>\n\n\n私には　分かるのよ\n<END>",
+   "en": "Lies\n<PAUSE>\nThat's not true, is it?\n<PAUSE>\n\n\nI can tell\n<END>"
+  },
+  {
+   "jp": "そうなの…\n<DPAUSE>\n\n\nあなたも　いろいろ　あるみたいね\n<PAUSE>\n\n\nでも　うかない顔しちゃ　ダメ…\n<END>",
+   "en": "Is that so...\n<DPAUSE>\n\n\nYou've been through a lot too\n<PAUSE>\n\n\nBut don't make that face...\n<END>"
+  },
+  {
+   "jp": "そんなこと　ないんじゃない？\n\nそうは　見えないわよ\n<END>",
+   "en": "That's not true, is it?\n\nIt doesn't look that way\n<END>"
+  },
+  {
+   "jp": "なんだ\n\n人間のオトコかあ…\n<PAUSE>\n\n\nまぁ　いいわ\n<END>",
+   "en": "What A human man, huh...\n<PAUSE>\n\n\nWell, that's fine\n<END>"
+  },
+  {
+   "jp": "こんにちは\n<END>",
+   "en": "Hello\n<END>"
+  },
+  {
+   "jp": "そういう顔に　弱いのよね…\n<END>",
+   "en": "I'm weak to that kind of face...\n<END>"
+  },
+  {
+   "jp": "フフフ\n<PAUSE>\n\n\nあんまり　いいオトコじゃないのね…\n<PAUSE>\n\n\nウソよ　そんな顔しないで\n<END>",
+   "en": "Fufufu\n<PAUSE>\n Not a good man...\n<PAUSE>\n Stop that face\n<END>\n"
+  },
+  {
+   "jp": "なに　ニヤニヤしてるのよ\n\n変な人ね…\n<END>",
+   "en": "What are you grinning at Weirdo...\n<END>"
+  },
+  {
+   "jp": "そう…　\n<PAUSE>\nそれくらいのことは\n\nしてくれるのね\n<END>",
+   "en": "Yes...\n<PAUSE>\nThat's the least you could do\n<END>"
+  },
+  {
+   "jp": "そう…　\n<PAUSE>\nそれくらいのことしか\n\n言ってくれないのね…\n<PAUSE>\n\n\nやっぱり　聞いていたとおりの人なのね…\n<END>",
+   "en": "Yes...\n<PAUSE>\nThat's all you have to say...\n<PAUSE>\n\n\nYou really are the\nperson I heard about...\n<END>"
+  },
+  {
+   "jp": "それだけ？\n\nなんだ　つまんない…\n<END>",
+   "en": "That's it?\n\nBoring...\n<END>"
+  },
+  {
+   "jp": "フフフ\n<PAUSE>\n\n\n緊張しているのね\n<END>",
+   "en": "Fufufu\n<PAUSE>\n You're nervous\n<END>\n"
+  },
+  {
+   "jp": "そんなふうに　カッコつけても　ムダよ\n<END>",
+   "en": "Acting tough is useless\n<END>"
+  },
+  {
+   "jp": "ひどいわ…\n<PAUSE>\n\n\n私のこと　ムシするなんて…\n\nそれなら　ここで死ねば　いいんだわ！\n<END>",
+   "en": "How awful...\n<PAUSE>\n\n\nIgnoring me...\n\nThen you should die here!\n<END>"
+  },
+  {
+   "jp": "許せない…\n\nせっかく　話しかけてあげたのに…\n<END>",
+   "en": "Unforgivable...\n\nI tried to talk...\n<END>"
+  },
+  {
+   "jp": "こんなに　いい天気だと\n\nなんか　逆に　イヤに　なってくるわね\n<END>",
+   "en": "Such a nice day I feel bad\n<END>"
+  },
+  {
+   "jp": "あなたの方は　どうなの？\n<END>",
+   "en": "And you?\n<END>"
+  },
+  {
+   "jp": "あら？　\n<DPAUSE>\nそうなの…\n<PAUSE>\n\n\nそんなふうに　言われると\n\nちょっと　興味　出てくるわね…\n<END>",
+   "en": "Oh?\n<DPAUSE>\nIs that so...\n<PAUSE>\n\n\nWhen you say that\n\nI'm getting a little interested...\n<END>"
+  },
+  {
+   "jp": "私の気分は　最悪なのに\n\nそれは　ないんじゃない\n<END>",
+   "en": "My mood is terrible Not right\n<END>"
+  },
+  {
+   "jp": "そうなの？\n\nでも　まだ　あなたの方が　まだマシね\n<END>",
+   "en": "Is that so?\n\nYou're still better off\n<END>"
+  },
+  {
+   "jp": "それは　残念ね\n\nなんとか　してくれるって\n\nすこし　期待してたのに…\n<END>",
+   "en": "That's a shame\n\nI expected a little more...\n<END>"
+  },
+  {
+   "jp": "あなたも　そうなのね…\n<PAUSE>\n\n\n分かるわ　その気持ち…\n<END>",
+   "en": "You too, huh...\n<PAUSE>\n\n\nI understand that feeling...\n<END>"
+  },
+  {
+   "jp": "仕方のない人…　\n<DPAUSE>\n私に　合わせたりして…\n<DPAUSE>\n\n\nそんなことで　どうするの！\n<PAUSE>\n\n\nあなたって　分からない人ね\n<END>",
+   "en": "You're hopeless...\n<DPAUSE>\nTrying to match me...\n<DPAUSE>\n\n\nWhat are you going to do with that!\n<PAUSE>\n\n\nYou're so confusing\n<END>"
+  },
+  {
+   "jp": "あなたも　私と　おんなじなのね\n\nでも　気を　とりなおして…\n<END>",
+   "en": "Same as me...\n\nCheer up...\n<END>"
+  },
+  {
+   "jp": "バカね\n\n「最低だ」なんて　言ってるだけじゃ\n\nあなたの状況は　変わらないわよ\n<END>",
+   "en": "Fool Saying \"it's terrible\" won't help\n<END>"
+  },
+  {
+   "jp": "そこが　あなたの\n\nいいところなのかしら？\n<END>",
+   "en": "Is that your good side?\n<END>"
+  },
+  {
+   "jp": "ステキな人ね…\n<END>",
+   "en": "How wonderful...\n<END>"
+  },
+  {
+   "jp": "ますます　気に入ったわ…\n<END>",
+   "en": "I like you more...\n<END>"
+  },
+  {
+   "jp": "私　あなたのこと　気に入ったわ…\n<PAUSE>\n\n\nでもね\n<END>",
+   "en": "I like you...\n<PAUSE>\n\n\nBut...\n<END>"
+  },
+  {
+   "jp": "フフフ\n<PAUSE>\n\n\n調子に乗りやすいのね…\n<END>",
+   "en": "Fufufu\n<PAUSE>\n You're easy to flatter...\n<END>\n"
+  },
+  {
+   "jp": "そんな　照れなくっても　いいのよ\n\nフフフフフ\n<END>",
+   "en": "No need to be shy Fufufufu\n<END>"
+  },
+  {
+   "jp": "フフフ\n<PAUSE>\n\n\n言ってみただけよ\n<END>",
+   "en": "Fufufu\n<PAUSE>\n I was just saying\n<END>\n"
+  },
+  {
+   "jp": "そうよ\n\n自分じゃ　意識してないのね\n<END>",
+   "en": "Yes You don't realize\n<END>"
+  },
+  {
+   "jp": "いいえ　どういたしまして\n\nあなたの態度は　変わらないのね…\n<END>",
+   "en": "You're welcome\n\nYour attitude unchanged...\n<END>"
+  },
+  {
+   "jp": "素直に　答えてくれるのね…\n<PAUSE>\n\n\nとっても　楽しかったわ\n\nまた　お話　しましょうね\n<END>",
+   "en": "You answer so honestly...\n<PAUSE>\n\n\nIt was so much fun Let's talk again\n<END>"
+  },
+  {
+   "jp": "それに　とっても強そう…\n<PAUSE>\n\n\n悪魔を　倒してるんでしょう？\n<END>",
+   "en": "And you seem so strong...\n<PAUSE>\n\n\nYou're defeating demons, right?\n<END>"
+  },
+  {
+   "jp": "ずいぶん　たのもしいのね…\n<END>",
+   "en": "How reliable...\n<END>"
+  },
+  {
+   "jp": "ステキ・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n\n<END>",
+   "en": "Wonderful\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n\n\n<END>"
+  },
+  {
+   "jp": "フフフ\n<PAUSE>\n\n\nそんなことないって　顔にかいてあるわよ\n<END>",
+   "en": "Fufufu\n<PAUSE>\n It's written all over your face\n<END>\n"
+  },
+  {
+   "jp": "そんなに　テレなくっても\n\nかまわないのに…\n<END>",
+   "en": "No need to be shy It's fine...\n<END>"
+  },
+  {
+   "jp": "フフフ\n<PAUSE>\n\n\nあなた　また　けんそんなんかして…\n<END>",
+   "en": "Fufufu\n<PAUSE>\n You're being modest again...\n<END>\n"
+  },
+  {
+   "jp": "あなたの　そういうところ\n\n特に　好きよ…\n<PAUSE>\n\n\nでもね\n<END>",
+   "en": "I especially like that part of you...\n<PAUSE>\n\n\nBut...\n<END>"
+  },
+  {
+   "jp": "あら　\n<DPAUSE>\nそうなの\n<PAUSE>\n\n\nそれ　本当？\n<END>",
+   "en": "Oh\n<DPAUSE>\nIs that so\n<PAUSE>\n\n\nReally?\n<END>"
+  },
+  {
+   "jp": "人間のオトコのこと\n\n私　すごく　興味あるの…\n<PAUSE>\n\n\nいいでしょ\n<END>",
+   "en": "About human men I'm very interested...\n<PAUSE>\n\n\nThat's fine, right?\n<END>"
+  },
+  {
+   "jp": "もっと　人間のこと　話して…\n<END>",
+   "en": "Tell me about humans...\n<END>"
+  },
+  {
+   "jp": "話してくれるのね　うれしいわ…\n<PAUSE>\n\n\nあなたと会えて　よかった…\n<PAUSE>\n\n\nでもね\n<END>",
+   "en": "You'll tell me? I'm so happy...\n<PAUSE>\n\n\nI'm glad I met you...\n<PAUSE>\n\n\nBut...\n<END>"
+  },
+  {
+   "jp": "どうしたの？\n\nそんな　言い方して…\n<PAUSE>\n\n\n私と　話しても　つまらないのね…\n<END>",
+   "en": "What's wrong?\n\nWhy are you being like that...\n<PAUSE>\n\n\nTalking to me is boring, huh...\n<END>"
+  },
+  {
+   "jp": "そんな　つめたいこと　言わないでよ\n\nあなたも　素直になって　ちょうだい…\n<END>",
+   "en": "Don't be so cold Be honest...\n<END>"
+  },
+  {
+   "jp": "そう…　\n<DPAUSE>\nそうなの\n<PAUSE>\n\n\nそれでも　私\n\nあなたのこと　キライになれない…\n<END>",
+   "en": "Yes...\n<DPAUSE>\nIs that so\n<PAUSE>\n\n\nEven so, I can't hate you...\n<END>"
+  },
+  {
+   "jp": "なによ　その態度\n\n私が　悪魔だからなの？\n<END>",
+   "en": "That attitude Because I'm a demon?\n<END>"
+  },
+  {
+   "jp": "うれしいけど…\n\nちょっと　うまくいきすぎね\n\nあなたって　なにか　ヘンだわ！\n<END>",
+   "en": "Happy but...\n\nGoing too well You're weird!\n<END>"
+  },
+  {
+   "jp": "うれしい…\n<DPAUSE>\n\n\nそんなふうに　言ってくれて…\n<END>",
+   "en": "I'm happy...\n<DPAUSE>\n\n\nThat you'd say that...\n<END>"
+  },
+  {
+   "jp": "なんか　あなたのこと\n\nすごく　興味が出てきたわ\n<END>",
+   "en": "I'm getting interested in you\n<END>"
+  },
+  {
+   "jp": "ねぇ　\n<DPAUSE>\nあなたのこと　もっと知りたい…\n<END>",
+   "en": "Hey\n<DPAUSE>\nI want to know you...\n<END>"
+  },
+  {
+   "jp": "もちろんよ\n<PAUSE>\n\n\n私のこと　疑っているのね…\n<END>",
+   "en": "Of course\n<PAUSE>\n You doubt me...\n<END>\n"
+  },
+  {
+   "jp": "そうに　決まってるじゃない\n<PAUSE>\n\n\nどうして　分かってくれないの…\n<END>",
+   "en": "Of course\n<PAUSE>\n Why won't you understand...\n<END>\n"
+  },
+  {
+   "jp": "ありがとう\n<PAUSE>\n\n\nあなたなら　そう言ってくれると\n\n思ってたわ…\n<END>",
+   "en": "Thank you\n<PAUSE>\n I thought you'd say that...\n<END>\n"
+  },
+  {
+   "jp": "ありがとう\n<PAUSE>\n\n\nそれなら　私のお願い　聞いて\n<END>",
+   "en": "Thank you\n<PAUSE>\n Then listen to my request\n<END>\n"
+  },
+  {
+   "jp": "そんなふうに　言われると\n\nますます　興味が　出てきちゃう…\n<END>",
+   "en": "When you say that\n\nI'm even more interested...\n<END>"
+  },
+  {
+   "jp": "そう　\n<DPAUSE>\nそれなら　いいの…\n<PAUSE>\n\n\nここで　お別れね…\n\nさようなら\n<END>",
+   "en": "Good\n<DPAUSE>\nThen that's fine...\n<PAUSE>\n\n\nThis is where we part ways...\n\nGoodbye\n<END>"
+  },
+  {
+   "jp": "あれ…\n<DPAUSE>\n\n\nどこに　いったのかしら？\n<PAUSE>\n\n\n私　コンタクト　落としたみたい…\n<END>",
+   "en": "Oh...\n<DPAUSE>\n\n\nWhere did she go?\n<PAUSE>\n\n\nI think I dropped my contact lens...\n<END>"
+  },
+  {
+   "jp": "一緒に　探してくれない？\n<END>",
+   "en": "Help me look?\n<END>"
+  },
+  {
+   "jp": "ありがとう　じゃあ　お願いね\n<PAUSE>\n\n\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n　あっ　\n<DPAUSE>\nあった！\n<PAUSE>\n\n\nなにか　お礼が　したいんだけど…\n<END>",
+   "en": "Thanks, please\n<PAUSE>\n\n\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n Ah!\n<DPAUSE>\n Found it!\n<PAUSE>\n\n\nWant to thank you somehow...\n<END>"
+  },
+  {
+   "jp": "ありがとう　じゃあ　お願いね\n<PAUSE>\n\n\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n　ないわ　\n<DPAUSE>\nどこにも…\n<PAUSE>\n\n\n困っちゃうわね\n<END>",
+   "en": "Thanks, please\n<PAUSE>\n\n\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n It's not here\n<DPAUSE>\n anywhere...\n<PAUSE>\n\n\nWhat should I do...\n<END>"
+  },
+  {
+   "jp": "じゃあ　お願い\n<PAUSE>\n\n\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n動かないで！　そう…　\n<DPAUSE>\nそのまま\n<PAUSE>\n\n\nあったわ！　\n<PAUSE>\nよかった…\n<END>",
+   "en": "Then please\n<PAUSE>\n\n\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n Don't move! Yes...\n<DPAUSE>\n Just like that\n<PAUSE>\n\n\nFound it!\n<PAUSE>\nThank goodness...\n<END>"
+  },
+  {
+   "jp": "なに　そのイヤそうな顔…\n<END>",
+   "en": "That look...\n<END>"
+  },
+  {
+   "jp": "なによ！　その言い方\n<PAUSE>\n\n\n…無理には　たのまないわ\n<PAUSE>\n\n\nいいのよ　一人で探すから…\n<END>",
+   "en": "What! With that tone\n<PAUSE>\n\n\n...I won't force you\n<PAUSE>\n\n\nIt's fine, I'll look alone...\n<END>"
+  },
+  {
+   "jp": "そう…　\n<PAUSE>\nやっぱり　つめたいのね…\n<PAUSE>\n\n\nそれでも　いいわ\n<END>",
+   "en": "Yes...\n<PAUSE>\nYou really are cold...\n<PAUSE>\n\n\nThat's fine though\n<END>"
+  },
+  {
+   "jp": "そう　\n<DPAUSE>\nそれなら　いいのよ\n\n自分で　探すから…\n<PAUSE>\n\n\n踏まないうちに　どこかへ　行きなさい！\n<END>",
+   "en": "All right. \n<DPAUSE>\nI'll find it myself...\n<PAUSE>\n\n\nGo away before you step on it!\n<END>\n"
+  },
+  {
+   "jp": "そう…　\n<DPAUSE>\nもういいわ\n<PAUSE>\n\n\nあなたなんかに　たのむんじゃなかった…\n<END>",
+   "en": "Yes...\n<DPAUSE>\nThat's enough\n<PAUSE>\n\n\nI shouldn't have asked\nsomeone like you...\n<END>"
+  },
+  {
+   "jp": "冗談じゃない！　\n<PAUSE>\nなによ　大声で\n<PAUSE>\n\n\nなら　さっさと　帰ってよ！\n<END>",
+   "en": "You've got to be kidding!\n<PAUSE>\nWhat\ndo you mean, yelling like that\n<PAUSE>\n\n\nThen just leave already!\n<END>"
+  },
+  {
+   "jp": "私　ちょっと　困ってるの…\n<PAUSE>\n\n\n実はね　さっきまで　一緒にいた\n\n友達が　いなくなっちゃって…\n<END>",
+   "en": "I'm in a bit of trouble...\n<PAUSE>\n\n\nActually, the friend I was with\n\njust disappeared...\n<END>"
+  },
+  {
+   "jp": "それで　友達を　探しているの…\n<END>",
+   "en": "Looking for my friend...\n<END>"
+  },
+  {
+   "jp": "なによ　その言い方\n<PAUSE>\n\n\nもしかして　私のこと　イヤなの？\n<END>",
+   "en": "What do you mean, with that tone\n<PAUSE>\n\n\nDo you hate me or something?\n<END>"
+  },
+  {
+   "jp": "あら　探してくれるの？\n<DPAUSE>\n\n\nあなたが？　\n<DPAUSE>\nほんとに？\n<DPAUSE>\n\n\nそんな訳ないわよね…\n<END>",
+   "en": "Oh, you'll help me look?\n<DPAUSE>\n\n\nYou will?\n<DPAUSE>\nReally?\n<DPAUSE>\n\n\nThat can't be true...\n<END>"
+  },
+  {
+   "jp": "あなたの　答えが　どうであれ\n\n私は　協力するつもりよ\n<END>",
+   "en": "Whatever your answer I'll cooperate\n<END>"
+  },
+  {
+   "jp": "私には　とっても　大切な友達なの\n<PAUSE>\n\n\nあなたには　大事な人は　いないの？\n<DPAUSE>\n\n\nほんとに　分かってないんだから…\n<END>",
+   "en": "She's a dear friend.\n\n\n<PAUSE>\n Don't you care about anyone?\n\n\n<DPAUSE>\n You just don't understand...\n<END>\n"
+  },
+  {
+   "jp": "冷たい言い方するのね\n<DPAUSE>\n\n\n私にとって　大切な友達なのに…\n<END>",
+   "en": "You're being cold\n<DPAUSE>\n\n\nShe's an important friend to me...\n<END>"
+  },
+  {
+   "jp": "まるで　他人事って感じの　返事ね…\n<END>",
+   "en": "Sounds like none of your business...\n<END>"
+  },
+  {
+   "jp": "あなたは　関心なさそうね…\n<PAUSE>\n\n\nそうよね…　\n<DPAUSE>\n関係ないよね…\n<END>",
+   "en": "You don't seem interested...\n<PAUSE>\n\n\nThat's right...\n<DPAUSE>\nIt doesn't involve you...\n<END>"
+  },
+  {
+   "jp": "もっと　リラックスしてちょうだい\n\nそうねぇ…　\n<DPAUSE>\nじゃあ\n<END>",
+   "en": "Relax Well...\n<DPAUSE>\nThen\n<END>"
+  },
+  {
+   "jp": "剣なんか　はずしてよ…\n<END>",
+   "en": "Put down that sword...\n<END>"
+  },
+  {
+   "jp": "フフフ\n<PAUSE>\n\n\nそう　\n<DPAUSE>\nそれで　いいのよ\n\nカンタンでしょ？\n<END>",
+   "en": "Fufufu\n<PAUSE>\n\n\nGood\n<DPAUSE>\nThat's fine It's easy, right?\n<END>"
+  },
+  {
+   "jp": "フフフ　\n<PAUSE>\nおバカさんね\n\nいつも　素直なのが\n\nいいって訳じゃないのよ\n<END>",
+   "en": "Fufufu\n<PAUSE>\nSilly Being\n\nhonest always isn't good\n<END>\n"
+  },
+  {
+   "jp": "おりこうさんね\n<PAUSE>\n\n\nちゃんと　言うことを　きくのね…\n<END>",
+   "en": "Good boy\n<PAUSE>\n You listen so well...\n<END>\n"
+  },
+  {
+   "jp": "そう　\n<DPAUSE>\nそれでいいのよ\n<PAUSE>\n\n\nあなた　ほんとうに　いい子ね\n<END>",
+   "en": "Good\n<DPAUSE>\nThat's fine\n<PAUSE>\n\n\nYou're such a good boy\n<END>"
+  },
+  {
+   "jp": "仕方ないわね\n\n言うことを　きかない　いけない人…\n<PAUSE>\n\n\nでも　まぁ　いいわ…\n<END>",
+   "en": "I can't help it\n\nYou won't listen, you bad person...\n<PAUSE>\n\n\nBut oh well...\n<END>"
+  },
+  {
+   "jp": "まぁ　\n<DPAUSE>\n私に対して\n\nそんな　態度を　とるわけ？\n<END>",
+   "en": "Well\n<DPAUSE>\nYou dare to take that attitude?\n<END>"
+  },
+  {
+   "jp": "・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<PAUSE>\n\n\nそこまで　私に　逆らった人は\n\nいなかったわ…\n<END>",
+   "en": ".\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<PAUSE>\n\n\nNo one has ever defied me like that...\n<END>"
+  },
+  {
+   "jp": "いいわ　あなたについていって　あ\n<DPAUSE>\nげ\n<DPAUSE>\nる\n<PAUSE>\n\n\nあなたなら　私のこと\n\nなんとか　できるかもしれないわね\n<CLEAR>\n私の名前は　<$80><$12><$80><$10>…\n\nよろしくね…\n<END>",
+   "en": "Fine, I'll follow you a\n<DPAUSE>\nn\n<DPAUSE>\nd\n<PAUSE>\n\n\nYou might be able to handle me...\n<CLEAR>\nMy name is <$80><$12><$80><$10>...\n\nPlease take care of me...\n<END>"
+  },
+  {
+   "jp": "そう　\n<DPAUSE>\nそういうつもりなの\n<PAUSE>\n\n\n別にいいのよ　それならそれで\n<END>",
+   "en": "Good\n<DPAUSE>\nThat's what I meant\n<PAUSE>\n\n\nThat's fine, if that's how it is\n<END>"
+  },
+  {
+   "jp": "そんなことじゃ\n\nせっかくの　二人の時間が\n\nだいなしに　なっちゃうじゃない…\n<END>",
+   "en": "That would ruin our time together\n<END>"
+  },
+  {
+   "jp": "それに　銃なんか　いらないでしょ…\n<END>",
+   "en": "Besides, no gun needed...\n<END>"
+  },
+  {
+   "jp": "それでいいのよ…　\n<DPAUSE>\n男らしいわ\n<PAUSE>\n\n\n私が　見込んだオトコだけのことは\n\nあるわね\n<END>",
+   "en": "That's fine...\n<DPAUSE>\nHow manly\n<PAUSE>\n\n\nThe man I chose is something else\n<END>"
+  },
+  {
+   "jp": "口だけじゃ　ダメ！\n\n男なら　行動しなくちゃ！！\n<PAUSE>\n\n\nそんな気　ないくせに…\n<END>",
+   "en": "Talk isn't enough! A man has to take\n\naction!!\n<PAUSE>\n Not that you intend to...\n<END>\n"
+  },
+  {
+   "jp": "銃を　はずすのは\n\nカンベンして　あげるけど…\n<PAUSE>\n\n\nあなた　ほんとうに　そう思ってるの？\n<END>",
+   "en": "I'll let you off\n\nfrom taking off your gun...\n<PAUSE>\n\n\nDo you really think that?\n<END>"
+  },
+  {
+   "jp": "フフフ\n\nはずしちゃったわね…\n<PAUSE>\n\n\nこれで　かわいがって　あげられるのね！\n<END>",
+   "en": "Fufufu You took it off...\n<PAUSE>\n\n\nNow I can take care of you!\n<END>"
+  },
+  {
+   "jp": "そうよ　\n<DPAUSE>\n分からないの？\n<PAUSE>\n\n\n私の　言うことが　きけないのね…\n<PAUSE>\n\n\nやっぱり　そういうことなのね\n<END>",
+   "en": "Yes\n<DPAUSE>\nDon't you understand?\n<PAUSE>\n\n\nYou won't listen to me...\n<PAUSE>\n\n\nI knew it was like that\n<END>"
+  },
+  {
+   "jp": "いいから　おとなしく　言うとおりにして！\n<PAUSE>\n\n\n心配しなくても　いいのよ…\n<PAUSE>\n\n\nそう　\n<DPAUSE>\nそれでいいわ\n<END>",
+   "en": "Just do as I say!\n<PAUSE>\n\n\nYou don't have to worry...\n<PAUSE>\n\n\nGood\n<DPAUSE>\nThat's fine\n<END>"
+  },
+  {
+   "jp": "私の　言うことが　きけないの…\n<PAUSE>\n\n\nそう　\n<DPAUSE>\n分かったわ\n\nじゃあ　ここで　死ぬのね！\n<END>",
+   "en": "You won't listen to me...\n<PAUSE>\n\n\nGood\n<DPAUSE>\nI understand Then you'll die here!\n<END>"
+  },
+  {
+   "jp": "あなたは　悪魔にも　ホンネで\n\n話してくれるのね…\n<END>",
+   "en": "You talk to demons honestly...\n<END>"
+  },
+  {
+   "jp": "いいえ　関係あるの\n<PAUSE>\n\n\n私のために　はずしてもらうわ\n\nあなたに　撃たれたくないもの…\n<END>",
+   "en": "No, it matters\n<PAUSE>\n\n\nI'll have you take it off for me\n\nI don't want to be shot by you...\n<END>"
+  },
+  {
+   "jp": "あなたのこと\n\nひどい人だって　みんな　言ってるわ\n<PAUSE>\n\n\n悪魔を　殺すんですってね\n<END>",
+   "en": "Everyone says you're a terrible person\n<PAUSE>\n\n\nThey say you kill demons\n<END>"
+  },
+  {
+   "jp": "そんなこと…　\n<DPAUSE>\n平気なの？\n<END>",
+   "en": "That's...\n<DPAUSE>\nDoesn't that bother you?\n<END>"
+  },
+  {
+   "jp": "恐いわ…\n<PAUSE>\n\n\nそう言い切るなんて…\n<END>",
+   "en": "I'm scared...\n<PAUSE>\n\n\nTo say that so definitively...\n<END>"
+  },
+  {
+   "jp": "そうなの…\n<PAUSE>\n\n\n私も　悪魔よ\n\n私のことも　そうするつもりなの？\n<END>",
+   "en": "Is that so...\n<PAUSE>\n\n\nI'm a demon too\n\nDo you intend to do the same to me?\n<END>"
+  },
+  {
+   "jp": "そうよね…\n<PAUSE>\n\n\nあなたにとっては　それくらいのこと\n\n大した問題じゃないのよね…\n<END>",
+   "en": "That's right...\n<PAUSE>\n\n\nFor you, something like that\n\nis no big deal...\n<END>"
+  },
+  {
+   "jp": "じゃあ　私が　あなたのことを\n\n殺すのも　仕方がないことなのね…\n<PAUSE>\n\n<END>",
+   "en": "Then I guess it can't be helped\n\nif I kill you...\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "よかった…\n<DPAUSE>\n\n\nあなたが　私の思ってたとおりの人で\n<PAUSE>\n\n\nそんなはず　ないって　信じてる…\n<END>",
+   "en": "I'm glad... \n<DPAUSE>\n You're who I thought you\n\nwere. \n<PAUSE>\n I knew it couldn't be true...\n<END>\n"
+  },
+  {
+   "jp": "そんな言葉だけじゃ　信じられないわ\n<END>",
+   "en": "Words alone won't convince me\n<END>"
+  },
+  {
+   "jp": "ウソ！　\n<PAUSE>\n信じられない…\n<END>",
+   "en": "Lies!\n<PAUSE>\nCan't believe it...\n<END>"
+  },
+  {
+   "jp": "自分よりも　弱いものたちを\n\nつぎつぎと　倒してゆく…\n<END>",
+   "en": "Defeating the weak one by one...\n<END>"
+  },
+  {
+   "jp": "そんなことが　楽しいの？\n<END>",
+   "en": "Enjoy that?\n<END>"
+  },
+  {
+   "jp": "分かったわ\n<PAUSE>\n\n\nウソは　言ってないようだから\n\n信じて　あげるわ…\n<END>",
+   "en": "I understand\n<PAUSE>\n\n\nYou don't seem to be lying\n\nSo I'll believe you...\n<END>"
+  },
+  {
+   "jp": "いいわ　\n<DPAUSE>\n信じてあげる\n<END>",
+   "en": "Fine\n<DPAUSE>\nI'll believe you\n<END>"
+  },
+  {
+   "jp": "言葉では　なんとでも　言えるわ…\n\nあなたの　誠意が　見たいの…\n<END>",
+   "en": "Words are cheap...\n\nShow me sincerity...\n<END>"
+  },
+  {
+   "jp": "なによ　その言い方！\n\nもっと　考えてから　言いなさいよ！\n<END>",
+   "en": "That tone!\n\nThink before you speak!\n<END>"
+  },
+  {
+   "jp": "そう　\n<DPAUSE>\n残念ね…\n<PAUSE>\n\n\n考え直してくれると　思ったのに…\n<END>",
+   "en": "Good\n<DPAUSE>\nThat's a shame...\n<PAUSE>\n\n\nI thought you'd reconsider...\n<END>"
+  },
+  {
+   "jp": "あなたの　本心は　分かっているわ\n\nそんなこと言っても　ムダよ\n<END>",
+   "en": "I know your feelings\n\nNo point saying that\n<END>"
+  },
+  {
+   "jp": "ほんとうに　あきれた人ね…\n<END>",
+   "en": "Really hopeless...\n<END>"
+  },
+  {
+   "jp": "普段どおりの　あなたが　見てみたい…\n<PAUSE>\n\n\nねぇ　いいでしょ\n<END>",
+   "en": "I want to see the real you...\n<PAUSE>\n\n\nHey, is that okay?\n<END>"
+  },
+  {
+   "jp": "たまには　デートしてくれない？\n<END>",
+   "en": "Date me sometime?\n<END>"
+  },
+  {
+   "jp": "ほんと？　\n<DPAUSE>\nうれしい！\n\nきっとね　約束よ！！\n<END>",
+   "en": "Really?\n<DPAUSE>\nHappy!\n\nIt's a promise!!\n<END>"
+  },
+  {
+   "jp": "ほんとに　いいの？\n<DPAUSE>\n\n\nだったら　うれしいんだけど…\n<END>",
+   "en": "Really?\n<DPAUSE>\n\n\nThen I'd be happy...\n<END>"
+  },
+  {
+   "jp": "なによ　\n<DPAUSE>\nその言い方\n<PAUSE>\n\n\nそれなら　条件があるわ\n<END>",
+   "en": "What\n<DPAUSE>\nWith that tone\n<PAUSE>\n\n\nThen there are conditions\n<END>"
+  },
+  {
+   "jp": "なによ　\n<DPAUSE>\nその言い方\n<PAUSE>\n\n\nそんなに　エラそうにするのなら\n\nこちらから　お断りよ！！\n<END>",
+   "en": "What\n<DPAUSE>\nWith that tone\n<PAUSE>\n\n\nIf you're going to be so bossy\n\nThen I'll cancel!!\n<END>"
+  },
+  {
+   "jp": "分かった…\n<PAUSE>\n\n\nあなたが　そういうのなら\n\n私は　従うわ…\n<END>",
+   "en": "Fine...\n<PAUSE>\n\n\nIf that's what you want I'll obey...\n<END>"
+  },
+  {
+   "jp": "そうします！\n<PAUSE>\n\n\nもう　話しかけないで！！\n<END>",
+   "en": "I understand!\n<PAUSE>\n\n\nDon't talk to me anymore!!\n<END>"
+  },
+  {
+   "jp": "そう　\n<DPAUSE>\nそれは残念ね…\n<PAUSE>\n\n\nあなたのこと　気に入ってるのに…\n\n<$80><$14>をあげる…\n<END>",
+   "en": "Good\n<DPAUSE>\nThat's a shame...\n<PAUSE>\n\n\nI like you...\n\nI'll give you <$80><$14>...\n<END>"
+  },
+  {
+   "jp": "私だと　思って　大事にして…\n<END>",
+   "en": "Think of me and take care...\n<END>"
+  },
+  {
+   "jp": "そう　\n<DPAUSE>\nじゃあ　仕方ないわね…\n<PAUSE>\n\n\nあきらめるわ…\n<END>",
+   "en": "Good\n<DPAUSE>\nThen I guess I have no choice...\n<PAUSE>\n\n\nI'll give up...\n<END>"
+  },
+  {
+   "jp": "そんなに　カッコつけなくっても\n\nいいのよ…\n<PAUSE>\n\n\n普段の　あなたで　いてくれるなら\n<END>",
+   "en": "You don't have to act so tough\n\nIt's fine...\n<PAUSE>\n\n\nAs long as you're your normal self\n<END>"
+  },
+  {
+   "jp": "今夜あたり　どう？\n<END>",
+   "en": "Tonight?\n<END>"
+  },
+  {
+   "jp": "ほんとに？\n\nじゃあ　今夜ね\n<PAUSE>\n\n\n楽しみにしてるわ…\n<END>",
+   "en": "Really?\n\nThen tonight\n<PAUSE>\n\n\nI'm looking forward to it...\n<END>"
+  },
+  {
+   "jp": "うれしいわ\n\nじゃあ　こっちに来て…\n<PAUSE>\n\n\nそう…　\n<DPAUSE>\n恐がらなくていいのよ…\n<END>",
+   "en": "I'm happy Come here...\n<PAUSE>\n\n\nYes...\n<DPAUSE>\nDon't be afraid...\n<END>"
+  },
+  {
+   "jp": "フフフフフ\n<PAUSE>\n\n\nあなたは　私のもの…\n\nもう離さないわ…\n<END>",
+   "en": "Fufufufu\n<PAUSE>\n You're mine...\n\nI won't let you go...\n<END>\n"
+  },
+  {
+   "jp": "とにかく　いいのね…\n\n<$80><$14>　渡しておくわ\n<PAUSE>\n\n\n約束の　しるしよ…\n<END>",
+   "en": "Anyway, that's fine...\n\nI'll give you <$80><$14>\n<PAUSE>\n\n\nAs a token of our promise...\n<END>"
+  },
+  {
+   "jp": "なによ　その言い方\n<PAUSE>\n\n\nそれなら　もう　いいわ！\n<END>",
+   "en": "What's with that tone\n<PAUSE>\n Then forget it!\n<END>\n"
+  },
+  {
+   "jp": "そうなの　じゃあ\n\nまた　今度に　しましょうか…\n<END>",
+   "en": "Is that so Another time...\n<END>"
+  },
+  {
+   "jp": "それくらいのこと\n\nしてくれても　いいんじゃない？\n<PAUSE>\n\n\nひどい人…\n<END>",
+   "en": "Something like that is fine, isn't it?\n<PAUSE>\n\n\nHow awful...\n<END>"
+  },
+  {
+   "jp": "きっと　自分に　自信があるからなのね…\n<END>",
+   "en": "Confident in yourself...\n<END>"
+  },
+  {
+   "jp": "あなた　強いんでしょうね…\n<END>",
+   "en": "You must be strong...\n<END>"
+  },
+  {
+   "jp": "ますます　気に入ったわ…\n\n私のこと　好きにして…\n<CLEAR>\n私の名前は　<$80><$12><$80><$10>…\n\n絶対に　放さないでね…\n<END>",
+   "en": "I like you more...\n\nDo with me as you please...\n<CLEAR>\nMy name is <$80><$12><$80><$10>...\n\nNever let me go...\n<END>"
+  },
+  {
+   "jp": "また　そんなこと言って…\n<DPAUSE>\n\n\n私の前では　素直になって！\n<END>",
+   "en": "There you go again...\n<DPAUSE>\n\n\nBe honest in front of me!\n<END>"
+  },
+  {
+   "jp": "じゃあ　私のこと　守ってね\n<PAUSE>\n\n\nずっと　そばに　いるから…\n<CLEAR>\n私の名前は　<$80><$12><$80><$10>…\n\n絶対に　放さないでね…\n<END>",
+   "en": "Then protect me\n<PAUSE>\n\n\nI'll always be by your side...\n<CLEAR>\nMy name is <$80><$12><$80><$10>...\n\nNever let me go...\n<END>"
+  },
+  {
+   "jp": "じゃあ　試してみても　いいわね\n<PAUSE>\n\n\n私が　相手をしてあげる！！\n<END>",
+   "en": "Then I can test you\n<PAUSE>\n\n\nI'll be your opponent!!\n<END>"
+  },
+  {
+   "jp": "あなたの願い　かなえてあげたい…\n<PAUSE>\n\n\n<$80><$14>を持っていって\n\nきっと　役に立つわ\n<END>",
+   "en": "I want to grant your wish...\n<PAUSE>\n\n\nTake this <$80><$14>\n\nIt will surely be useful\n<END>"
+  },
+  {
+   "jp": "そうなの…\n<DPAUSE>\n\n\nそれなら　興味は　ないわ…\n<END>",
+   "en": "Is that so...\n<DPAUSE>\n\n\nThen I'm not interested...\n<END>"
+  },
+  {
+   "jp": "あなたの心は　分かっているわ\n\n私なんかと　話してくれるなんて\n<END>",
+   "en": "I know your heart You'd talk to me\n<END>"
+  },
+  {
+   "jp": "ほんとに　優しいのね…\n<END>",
+   "en": "Really kind...\n<END>"
+  },
+  {
+   "jp": "そうよ…\n<DPAUSE>\n\n\nあなたに　私のすべてを　任せるわ…\n<CLEAR>\n私の名前は　<$80><$12><$80><$10>…\n\n絶対に　放さないでね…\n<END>",
+   "en": "Yes...\n<DPAUSE>\n\n\nI'll entrust everything to you...\n<CLEAR>\nMy name is <$80><$12><$80><$10>...\n\nNever let me go...\n<END>"
+  },
+  {
+   "jp": "そうよ　気づいてないの？\n<PAUSE>\n\n\nフフフ\n<DPAUSE>\n\n\nあなたらしいわね…\n<END>",
+   "en": "Yes, didn't you notice?\n<PAUSE>\n\n\nFufufu\n<DPAUSE>\n\n\nThat's so like you...\n<END>"
+  },
+  {
+   "jp": "あなたの　そういう　素直なところが\n\n大好きよ！！\n<END>",
+   "en": "I love that honesty!!\n<END>"
+  },
+  {
+   "jp": "フフフ\n<PAUSE>\n\n\nおだてに乗りやすいなんて　単純ね\n<END>",
+   "en": "Fufufu\n<PAUSE>\n\n\nYou're so easy to flatter, how simple\n<END>"
+  },
+  {
+   "jp": "ねぇ　あなたに\n\n確かめておきたいことが　あるの…\n<END>",
+   "en": "Hey, something I want to confirm...\n<END>"
+  },
+  {
+   "jp": "私のこと　どう思う？\n<END>",
+   "en": "What do you think of me?\n<END>"
+  },
+  {
+   "jp": "そう…　\n<DPAUSE>\nじゃあ　いいわ…\n<DPAUSE>\n\n\nビジネスライクに　いきましょう\n<PAUSE>\n\n\n私にも　条件があるの\n<END>",
+   "en": "Yes...\n<DPAUSE>\nThen fine...\n<DPAUSE>\n\n\nLet's be businesslike about this\n<PAUSE>\n\n\nI have conditions too\n<END>"
+  },
+  {
+   "jp": "そうよね…\n<DPAUSE>\n\n\nあなたにとって　私なんて…\n<END>",
+   "en": "That's right...\n<DPAUSE>\n\n\nFor you, someone like me...\n<END>"
+  },
+  {
+   "jp": "ふん！\n<PAUSE>\n\n\nそんなふうに　思ってたのね…\n<DPAUSE>\n\n\nがっかりしたわ\n<END>",
+   "en": "Hmph!\n<PAUSE>\n\n\nSo that's what you thought...\n<DPAUSE>\n\n\nI'm disappointed\n<END>"
+  },
+  {
+   "jp": "そう言われると　私　弱いのよね…\n<PAUSE>\n\n\nでも　すぐに従うって訳じゃないのよ\n<END>",
+   "en": "When you say that, I'm weak...\n<PAUSE>\n\n\nBut that doesn't mean\nI'll obey right away\n<END>"
+  },
+  {
+   "jp": "ありがとう\n<DPAUSE>\n\n\nその言葉　とっても　うれしい…\n<END>",
+   "en": "Thank you\n<DPAUSE>\n\n\nThat means so much to me...\n<END>"
+  },
+  {
+   "jp": "だったら　私の言うこと　きいて…\n<PAUSE>\n\n\nこっちに来て…　\n<DPAUSE>\n私の目を見て…\n<DPAUSE>\n\n\nそう…\n<END>",
+   "en": "Then listen to me...\n<PAUSE>\n\n\nCome here...\n<DPAUSE>\nLook into my eyes...\n<DPAUSE>\n\n\nYes...\n<END>"
+  },
+  {
+   "jp": "フフフ　\n<DPAUSE>\nこれで　私のもの…\n<END>",
+   "en": "Fufufu\n<DPAUSE>\nNow you're mine...\n<END>"
+  },
+  {
+   "jp": "だったら　私の言うこと　きいて…\n<PAUSE>\n\n\nこっちに来て…　\n<DPAUSE>\n私の目を見て…\n<DPAUSE>\n\n\nそう…\n<END>",
+   "en": "Then listen to me...\n<PAUSE>\n\n\nCome here...\n<DPAUSE>\nLook into my eyes...\n<DPAUSE>\n\n\nYes...\n<END>"
+  },
+  {
+   "jp": "どう？　ドキドキしたでしょ？\n<END>",
+   "en": "Heart skip a beat?\n<END>"
+  },
+  {
+   "jp": "ねぇ　聞いて！\n\nあなたの　お手伝いが　したいの…\n<END>",
+   "en": "Hey, listen!\n\nI want to help...\n<END>"
+  },
+  {
+   "jp": "彼女に　してくれても　いいでしょ？\n<END>",
+   "en": "Be my girlfriend, right?\n<END>"
+  },
+  {
+   "jp": "いいの？　\n<DPAUSE>\nうれしい…\n<PAUSE>\n\n\nもう　あなたから　離れない…\n<CLEAR>\n私の名前は　<$80><$12><$80><$10>…\n\nあなたの　好きにして…\n<END>",
+   "en": "Really?\n<DPAUSE>\nI'm happy...\n<PAUSE>\n\n\nI won't leave your side anymore...\n<CLEAR>\nMy name is <$80><$12><$80><$10>...\n\nDo with me as you please...\n<END>"
+  },
+  {
+   "jp": "ありがとう\n<PAUSE>\n\n\nずっと　あなたのこと　想ってるわ…\n<END>",
+   "en": "Thank you\n<PAUSE>\n I'll always think of you...\n<END>\n"
+  },
+  {
+   "jp": "そう　\n<DPAUSE>\n残念ね…\n\nそれなら　仕方ないわ…\n\nさようなら…\n<END>",
+   "en": "Good\n<DPAUSE>\nShame...\n\nNo choice...\n\nGoodbye...\n<END>"
+  },
+  {
+   "jp": "分かったわ\n\n悪魔は　相手に　できないってことね\n\nそんな人だとは　思わなかったわ…\n<END>",
+   "en": "I understand Can't date a demon\n\nDidn't think you were that kind...\n<END>"
+  },
+  {
+   "jp": "そう　\n<DPAUSE>\n分かったわ\n<PAUSE>\n\n\n毒を　飲んで　死んでやる！！\n<END>",
+   "en": "Good\n<DPAUSE>\nI understand\n<PAUSE>\n\n\nI'll drink poison and die!!\n<END>"
+  },
+  {
+   "jp": "そう　よく分かったわ…\n<PAUSE>\n\n\n後悔しても　しらないから！！\n<END>",
+   "en": "Good, I understand now...\n<PAUSE>\n\n\nYou'll regret it!!\n<END>"
+  },
+  {
+   "jp": "私…\n<DPAUSE>\n\n\nあなたのこと　知りたいのよ…\n<END>",
+   "en": "I...\n<DPAUSE>\n\n\nI want to know more about you...\n<END>"
+  },
+  {
+   "jp": "防具なんて　邪魔なだけでしょ…\n<END>",
+   "en": "Armor is in the way, right...\n<END>"
+  },
+  {
+   "jp": "フフフ\n<PAUSE>\n\n\nはずしてくれるのね…\n<PAUSE>\n\n\nそれで　いいのよ…\n<END>",
+   "en": "Fufufu\n<PAUSE>\n You'll take it off\n\nfor me...\n<PAUSE>\n That's fine...\n<END>\n"
+  },
+  {
+   "jp": "フフフ\n<PAUSE>\n\n\nはずしてくれたのね…\n<PAUSE>\n\n\n私は　何もしない…　\n<DPAUSE>\n好きにして…\n<END>",
+   "en": "Fufufu\n<PAUSE>\n\n\nYou took it off for me...\n<PAUSE>\n\n\nI won't do anything...\n<DPAUSE>\nDo as you like...\n<END>"
+  },
+  {
+   "jp": "そう思うんなら\n\nとらなくっても　いいわ\n<PAUSE>\n\n\nでも　私との話も　ここまでよ\n<END>",
+   "en": "If that's what you think\n\nYou don't have to capture me\n<PAUSE>\n\n\nBut our conversation ends here\n<END>"
+  },
+  {
+   "jp": "そうよ　いいから　とりなさい！\n<PAUSE>\n\n\nフフフ\n<DPAUSE>\n\n\nこれで　私と　おんなじね\n<END>",
+   "en": "Yes, just take it!\n<PAUSE>\n\n\nFufufu\n<DPAUSE>\n\n\nNow we're the same\n<END>"
+  },
+  {
+   "jp": "ウソつき！\n\nほんとに　ひどい人！！\n<END>",
+   "en": "Liar!\n\nReally terrible!!\n<END>"
+  },
+  {
+   "jp": "あきれた…　\n<DPAUSE>\nほんとに　装備してないのね…\n<PAUSE>\n\n\nちょうどいいわ　ここで死になさい！\n<END>",
+   "en": "I can't believe it...\n<DPAUSE>\nYou really\ndon't have equipment on...\n<PAUSE>\n\n\nPerfect, die here!\n<END>"
+  },
+  {
+   "jp": "あなたの　好きにさせて　あ\n<DPAUSE>\nげ\n<DPAUSE>\nる\n<PAUSE>\n\n\nもし望むなら\n<END>",
+   "en": "I'll let you do as you ple\n<DPAUSE>\na\n<DPAUSE>\nse\n<PAUSE>\n\n\nIf you wish\n<END>"
+  },
+  {
+   "jp": "逃げても　いいのよ…\n<END>",
+   "en": "You can run away...\n<END>"
+  },
+  {
+   "jp": "さよなら…\n<END>",
+   "en": "Goodbye...\n<END>"
+  },
+  {
+   "jp": "逃がして　あげるはず　ないじゃない\n<DPAUSE>\n\n\n残念でした\n<END>",
+   "en": "I wouldn't let you escape\n<DPAUSE>\n\n\nToo bad\n<END>"
+  },
+  {
+   "jp": "いじめて　あ\n<DPAUSE>\nげ\n<DPAUSE>\nる\n<DPAUSE>\n<$80><$26>◆<$80><$20>\n<END>",
+   "en": "I'll te\n<DPAUSE>\na\n<DPAUSE>\nch\n<DPAUSE>\n you\n<DPAUSE>\n a\n<DPAUSE>\n <$80><$26>.<$80><$20>\n<END>"
+  },
+  {
+   "jp": "そう…\n<DPAUSE>\nありがとう…\n<END>",
+   "en": "Yes...\n<DPAUSE>\nThank you...\n<END>"
+  },
+  {
+   "jp": "あなたのこと　ひどい人だと　思ってるわ…\n<PAUSE>\n\n\n違うって　言うのなら\n<END>",
+   "en": "I think you're a terrible person...\n<PAUSE>\n\n\nIf you say that's not true\n<END>"
+  },
+  {
+   "jp": "たまには　やられてみない？\n<END>",
+   "en": "Want to try getting hit?\n<END>"
+  },
+  {
+   "jp": "あら！？\n<DPAUSE>\n\n\nそんなに　ひどい人じゃない　みたいね\n\n今の一言で　分かったわ\n<END>",
+   "en": "Oh!?\n<DPAUSE>\n\n\nYou're not such a terrible person after\nall I could tell from that one remark\n<END>"
+  },
+  {
+   "jp": "いいのね　いくわよ！\n<PAUSE>\n\n\n　えいっ！\n<PAUSE>\n\n\n　　　　　　　　　　　　　　　ピシッ！\n<END>",
+   "en": "Fine, here I go! \n<PAUSE>\n Hyah! \n<PAUSE>\n Smack!\n<END>\n"
+  },
+  {
+   "jp": "これで　カンベンしてあげる！\n<END>",
+   "en": "That'll teach you!\n<END>"
+  },
+  {
+   "jp": "いいのね？\n<DPAUSE>\n\n\nじゃあ　いくわよ！\n<PAUSE>\n\n\n…\n<DPAUSE>\nやっぱり　私には　できないわ…\n<END>",
+   "en": "Ready?\n<DPAUSE>\n\n\nHere I go!\n<PAUSE>\n\n\n...\n<DPAUSE>\nI still can't do it...\n<END>"
+  },
+  {
+   "jp": "いいのね？\n<DPAUSE>\n\n\nじゃあ　いくわよ！\n<END>",
+   "en": "Ready?\n<DPAUSE>\n\n\nHere I go!\n<END>"
+  },
+  {
+   "jp": "もっと　男らしく　しなさい！\n<PAUSE>\n\n\nがっかり　させないでよ！！\n<END>",
+   "en": "Be more manly!\n<PAUSE>\n\n\nDon't disappoint me!!\n<END>"
+  },
+  {
+   "jp": "そんなこと　言ってもムダよ…\n<PAUSE>\n\n\nもう　決めているの\n<DPAUSE>\n\n\nあなたのこと　殺すって！\n<END>",
+   "en": "Saying that won't help...\n<PAUSE>\n\n\nI've already decided\n<DPAUSE>\n\n\nTo kill you!\n<END>"
+  },
+  {
+   "jp": "そこまで　言うのなら\n\n考えて　あげても　いいわ\n<END>",
+   "en": "If you say that much I could consider it\n<END>"
+  },
+  {
+   "jp": "・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<PAUSE>\n\n\nいいわ…　許してあげる！\n<END>",
+   "en": ".\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<PAUSE>\n\n\nFine... I'll forgive you!\n<END>"
+  },
+  {
+   "jp": "いいかげんに　しなさい！\n<PAUSE>\n\n\nそういうところが　いけないのよ！！\n<PAUSE>\n\n\n私が　直してあげるわ！！\n<END>",
+   "en": "Enough already!\n<PAUSE>\n\n\nThat's what's wrong with you!!\n<PAUSE>\n\n\nI'll fix you!!\n<END>"
+  },
+  {
+   "jp": "あなたのこと　いろいろ聞いているわ…\n<DPAUSE>\n\n\nおもしろ半分に　悪魔たちを\n\nつかまえるんですって！？\n<END>",
+   "en": "I've heard a lot about you...\n<DPAUSE>\n\n\nThey say you catch demons for fun!?\n<END>"
+  },
+  {
+   "jp": "別の　楽しみかたも　あるでしょう…\n<END>",
+   "en": "Other ways to have fun...\n<END>"
+  },
+  {
+   "jp": "分かってるなら\n\nなぜ　あなたは　自分を変えてくれないの？\n<END>",
+   "en": "If you understand Why not change?\n<END>"
+  },
+  {
+   "jp": "分かっていて　やっているのね…\n\nいいわ　みんなに　かわって\n\n私が　オシオキしてあげる！\n<END>",
+   "en": "Know what you're doing...\n\nFine, I'll take your place\n\nand punish you!\n<END>"
+  },
+  {
+   "jp": "試すって…　別の楽しみを？\n\nうーん　\n<DPAUSE>\nそうね…\n<DPAUSE>\n\n\n試してみようかしら…\n<END>",
+   "en": "Try something different?\nHmm...\n<DPAUSE>\nWell then...\n<DPAUSE>\n\n\nMaybe I'll try it...\n<END>"
+  },
+  {
+   "jp": "やめてよね！\n\nそうやって　ごまかすのは\n<PAUSE>\n\n\n絶対に　イヤよ！！\n<END>",
+   "en": "Stop it!\n\nTrying to dodge like that\n<PAUSE>\n\n\nI absolutely won't allow it!!\n<END>"
+  },
+  {
+   "jp": "私…\n<PAUSE>\n\n\n決めたわ！！\n<END>",
+   "en": "I...\n<PAUSE>\n\n\nI've decided!!\n<END>"
+  },
+  {
+   "jp": "あなたのそばに　いさせてちょうだい！\n<END>",
+   "en": "Let me stay by your side!\n<END>"
+  },
+  {
+   "jp": "うれしい！\n<DPAUSE>\n\n\n約束する　ずっと　そばにいるって！\n<CLEAR>\n私の名前は　<$80><$12><$80><$10>…\n\n絶対に　放さないでね…\n<END>",
+   "en": "I'm happy!\n<DPAUSE>\n\n\nI promise, I'll always be by your side!\n<CLEAR>\nMy name is <$80><$12><$80><$10>...\n\nNever let me go...\n<END>"
+  },
+  {
+   "jp": "そうねぇ…\n<DPAUSE>\n\n\nやっぱり　いざとなると　迷うわね…\n\nどうしようかなあ…\n<END>",
+   "en": "Let me see...\n<DPAUSE>\n\n\nWhen it comes down to it, I hesitate...\n\nWhat should I do...\n<END>"
+  },
+  {
+   "jp": "よかった　そう言ってくれて…\n<PAUSE>\n\n\nでもね　「タダ」って訳にも　いかないのよ\n<END>",
+   "en": "Good, you said that...\n<PAUSE>\n\n\nBut \"for free\" isn't really an option\n<END>"
+  },
+  {
+   "jp": "本当に　私の気持ち　分かっているの？\n<DPAUSE>\n\n\nそんな　言い方じゃね…\n<PAUSE>\n\n\nやっぱり　あなたのこと　信じられない！\n<END>",
+   "en": "Do you really understand my feelings?\n<DPAUSE>\n\n\nThat tone...\n<PAUSE>\n\n\nI still can't believe you!\n<END>"
+  },
+  {
+   "jp": "そんなこと　言わないで！\n<PAUSE>\n\n\n…って　言っても　ムダなのかしら…？\n<DPAUSE>\n\n\nきっと　そうよね…\n<END>",
+   "en": "Don't say that!\n<PAUSE>\n\n\n...is it pointless to say that...?\n<DPAUSE>\n\n\nThat must be true...\n<END>"
+  },
+  {
+   "jp": "そう…　\n<DPAUSE>\n仕方ない…\n<DPAUSE>\n\n\nあきらめるわ\n<PAUSE>\n\n\nさよなら　楽しかった…\n<END>",
+   "en": "Yes...\n<DPAUSE>\nIt can't be helped...\n<DPAUSE>\n\n\nI'll give up\n<PAUSE>\n\n\nGoodbye, it was fun...\n<END>"
+  },
+  {
+   "jp": "そう　分かったわ\n<DPAUSE>\n\n\nムリにとは　言わないわ…\n<PAUSE>\n\n\nいろいろ　ありがとう　\n<DPAUSE>\nさよなら！\n<END>",
+   "en": "Good, I understand\n<DPAUSE>\n\n\nI won't force you...\n<PAUSE>\n\n\nThanks for everything\n<DPAUSE>\nGoodbye!\n<END>"
+  },
+  {
+   "jp": "そう…　\n<DPAUSE>\nそうやって平気でキズつけるのね…\n<PAUSE>\n\n\n分かったわ！\n<DPAUSE>\n\n<DPAUSE>\n\n\nさよなら！\n<END>",
+   "en": "Yes...\n<DPAUSE>\nYou can hurt people so easily...\n<PAUSE>\n\n\nI understand!\n<DPAUSE>\n\n\nGoodbye!\n<END>"
+  },
+  {
+   "jp": "私　あなたのために　何かしたい…\n<END>",
+   "en": "Want to do something for you...\n<END>"
+  },
+  {
+   "jp": "私にできることが　あれば　言って！\n<END>",
+   "en": "If there's anything, tell me!\n<END>"
+  },
+  {
+   "jp": "そう　\n<DPAUSE>\n欲のない人ね\n\n<$80><$14>を　あげる！\n\nがんばってね！\n<END>",
+   "en": "Good\n<DPAUSE>\nNot greedy Here's <$80><$14>!\n\nGood luck!\n<END>"
+  },
+  {
+   "jp": "そう　それなら　いいの…\n<DPAUSE>\n\n\nがんばってね…\n<END>",
+   "en": "Good, that's fine...\n<DPAUSE>\n\n\nGood luck...\n<END>"
+  },
+  {
+   "jp": "…いいわ　分かった\n<PAUSE>\n\n\n私のこと　大切にして…\n<CLEAR>\n私の名前は　<$80><$12><$80><$10>…\n\n絶対に　放さないでね…\n<END>",
+   "en": "...Fine, I understand\n<PAUSE>\n\n\nTake care of me...\n<CLEAR>\nMy name is <$80><$12><$80><$10>...\n\nNever let me go...\n<END>"
+  },
+  {
+   "jp": "ダメ　\n<PAUSE>\nそれだけは　ダメ\n<PAUSE>\n\n\n私には　できない…\n<END>",
+   "en": "No\n<PAUSE>\nNot that, anything but that\n<PAUSE>\n\n\nI can't do it...\n<END>"
+  },
+  {
+   "jp": "あなたが　そう言うなら　私は従うわ…\n<PAUSE>\n\n\nさよなら　楽しかった…\n<END>",
+   "en": "If you say so, I'll obey...\n<PAUSE>\n\n\nGoodbye, it was fun...\n<END>"
+  },
+  {
+   "jp": "それだけは　イヤよ！！\n<PAUSE>\n\n\nあなたから　離れたくないの…\n<END>",
+   "en": "Anything but that!!\n<PAUSE>\n\n\nI don't want to leave your side...\n<END>"
+  },
+  {
+   "jp": "あなたが　頭をさげるのなら\n<END>",
+   "en": "If you bow your head\n<END>"
+  },
+  {
+   "jp": "助けてあげても　いいわよ\n<END>",
+   "en": "Could help you out\n<END>"
+  },
+  {
+   "jp": "どうしようかな…\n<DPAUSE>\n\n\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<END>",
+   "en": "What should I do...\n<DPAUSE>\n\n\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<END>"
+  },
+  {
+   "jp": "どうしようかな…\n<DPAUSE>\n\n\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\nやっぱり　やめた！　\n<PAUSE>\nごめんなさい！！\n<END>",
+   "en": "What should I do...\n<DPAUSE>\n\n\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n\nActually, I changed my mind!\n<PAUSE>\nI'm sorry!!\n<END>"
+  },
+  {
+   "jp": "仕方ないわね\n\nじゃあ…\n<END>",
+   "en": "Can't help it Then...\n<END>"
+  },
+  {
+   "jp": "そんな態度で　いいの？\n<PAUSE>\n\n\nそう…\n<DPAUSE>\n\n\nふ〜ん…\n<END>",
+   "en": "Is that attitude okay?\n<PAUSE>\n\n\nYes...\n<DPAUSE>\n\n\nHmm...\n<END>"
+  },
+  {
+   "jp": "そう…\n<DPAUSE>\n\n\nそうなの\n<DPAUSE>\n\n<DPAUSE>\n\n\nなら　無理にとは　言わないわ\n<END>",
+   "en": "Yes...\n<DPAUSE>\n\n\nIs that so\n<DPAUSE>\n\n\nThen I won't force you\n<END>"
+  },
+  {
+   "jp": "そう…\n<DPAUSE>\n\n\nまあ　せいぜい　がんばって　ちょうだい\n<PAUSE>\n\n\nじゃあね！\n<END>",
+   "en": "Yes...\n<DPAUSE>\n\n\nWell, do your best\n<PAUSE>\n\n\nSee you!\n<END>"
+  },
+  {
+   "jp": "そう　\n<DPAUSE>\n分かったわ\n\nさよなら！\n<END>",
+   "en": "Good\n<DPAUSE>\nUnderstand Goodbye!\n<END>"
+  },
+  {
+   "jp": "そう…\n<DPAUSE>\n\n\nあなたの気持ち　よ〜\n<DPAUSE>\nく　分かりました！\n<PAUSE>\n\n\nじゃあね！　ほんと　ひとの気も知らないで\n<END>",
+   "en": "Yes... \n<DPAUSE>\n I understand you ve\n<DPAUSE>\nr\n<DPAUSE>\ny well!\n\n\n<PAUSE>\n Goodbye! You don't care how I feel!\n<END>\n"
+  },
+  {
+   "jp": "ねえ…\n<DPAUSE>\n\n\nあなた　私のこと　大切にしてくれると\n\n思うけど…\n<END>",
+   "en": "Hey...\n<DPAUSE>\n\n\nI think you'll take care of me...\n\nBut...\n<END>"
+  },
+  {
+   "jp": "私のために　何かしてくれるわよね？\n<END>",
+   "en": "You'll do something for me?\n<END>"
+  },
+  {
+   "jp": "そうやって　考え込まないと\n\n答えられないのね…\n<END>",
+   "en": "Have to think that hard to answer...\n<END>"
+  },
+  {
+   "jp": "ウソでも　いいから\n\nもっと　マシなこと言ってよ！\n<PAUSE>\n\n\n私のこと　ちっとも　分かってないっ！\n<END>",
+   "en": "Even if it's a lie, at least\n\nsay something better!\n<PAUSE>\n\n\nYou don't understand me at all!\n<END>"
+  },
+  {
+   "jp": "それ　ほんとう？\n<PAUSE>\n\n\nなら　証明して！！\n<END>",
+   "en": "Really?\n<PAUSE>\n\n\nThen prove it!!\n<END>"
+  },
+  {
+   "jp": "ウソでしょ？\n<DPAUSE>\n\n\n信じられないわ！\n<END>",
+   "en": "You're lying, right?\n<DPAUSE>\n\n\nI can't believe it!\n<END>"
+  },
+  {
+   "jp": "いいの？　\n<DPAUSE>\nやったあ！\n<END>",
+   "en": "Really?\n<DPAUSE>\nYay!\n<END>"
+  },
+  {
+   "jp": "言っても　どうせ　くれないんでしょ\n<PAUSE>\n\n\nそれじゃあねぇ…\n<END>",
+   "en": "Even if you say that, you\nwon't give it to me, right?\n<PAUSE>\n\n\nWell then...\n<END>"
+  },
+  {
+   "jp": "もう　いいわ\n\nよく　分かったわ！\n<END>",
+   "en": "Enough!\n\nUnderstand now!\n<END>"
+  },
+  {
+   "jp": "とにかく　気をつけることね！\n<END>",
+   "en": "Anyway, be careful!\n<END>"
+  },
+  {
+   "jp": "くれぐれも　無理を　しないことね…\n<DPAUSE>\n\n\n<$80><$14>でも　持って行って！\n<END>",
+   "en": "Whatever you do, don't push yourself...\n<DPAUSE>\n\n\nTake this <$80><$14>!\n<END>"
+  },
+  {
+   "jp": "仲魔にも　注意するのよ！\n<PAUSE>\n\n\nいい？　\n<DPAUSE>\nこれは　忠告よ！！\n<END>",
+   "en": "Watch out for your demons too!\n<PAUSE>\n\n\nListen?\n<DPAUSE>\nThis is a warning!!\n<END>"
+  },
+  {
+   "jp": "ありがと\n<DPAUSE>\n\n\nでも　心配は　いらないわ！\n<PAUSE>\n\n\nじゃあね　さよなら！\n<END>",
+   "en": "Thanks\n<DPAUSE>\n\n\nBut don't worry!\n<PAUSE>\n\n\nSee you, goodbye!\n<END>"
+  },
+  {
+   "jp": "なによ　その言い方！\n\nひとが　せっかく　忠告してるっていうのに\n<END>",
+   "en": "That tone!\n\nGiving you a warning!\n<END>"
+  },
+  {
+   "jp": "そう　分かったわ！\n<PAUSE>\n\n\n仲魔にまで　放っておかれないように\n\n気をつけることね！\n<END>",
+   "en": "Good, I understand!\n<PAUSE>\n\n\nDon't let your demons ignore you\neither Be careful!\n<END>"
+  },
+  {
+   "jp": "何よ　それ？\n<DPAUSE>\n\n\n私が　直してあげなきゃ　ダメみたいね\n<PAUSE>\n\n\nいいわ　かかってらっしゃい！！\n<END>",
+   "en": "What is that?\n<DPAUSE>\n\n\nI guess I'll have to fix you\n<PAUSE>\n\n\nFine, bring it on!!\n<END>"
+  },
+  {
+   "jp": "あなたのこと　分かったような　気がする…\n<PAUSE>\n\n\n私の言うこと　よく聞いて\n<END>",
+   "en": "I think I'm starting\nto understand you...\n<PAUSE>\n\n\nListen carefully to what I say\n<END>"
+  },
+  {
+   "jp": "今のままの　あなただと　かなり危険よ！\n<END>",
+   "en": "You're in danger as you are!\n<END>"
+  },
+  {
+   "jp": "じゃあねぇ…\n<END>",
+   "en": "Well then...\n<END>"
+  },
+  {
+   "jp": "そうねぇ…\n<PAUSE>\n\n\nそれは　できないわ！　\n<DPAUSE>\nごめんなさい！\n<END>",
+   "en": "Let me see...\n<PAUSE>\n\n\nI can't do that!\n<DPAUSE>\nI'm sorry!\n<END>"
+  },
+  {
+   "jp": "さすがに　自分のことは　分かるのね\n<DPAUSE>\n\n\nいいわ　助けてあげる\n<PAUSE>\n\n\nただし　条件次第よ！\n<END>",
+   "en": "You at least understand yourself\n<DPAUSE>\n\n\nFine, I'll help you\n<PAUSE>\n\n\nBut it depends on the conditions!\n<END>"
+  },
+  {
+   "jp": "分かってるのなら\n\n自分の力で　何とかしなきゃ\n<DPAUSE>\n…ねっ！\n<END>",
+   "en": "If you understand\n\ndeal with it yourself\n<DPAUSE>\n...right!\n<END>"
+  },
+  {
+   "jp": "そうよ！\n<DPAUSE>\n\n\n自分の状態に　気をつけて…！\n<END>",
+   "en": "That's right!\n<DPAUSE>\n\n\nWatch your condition...!\n<END>"
+  },
+  {
+   "jp": "分かってないのね…\n<DPAUSE>\n\n\nこの場所は　悪魔のものなのよ！\n\nその意味を　よく考えて！\n<END>",
+   "en": "You don't understand...\n<DPAUSE>\n\n\nThis place belongs to demons!\n\nThink carefully about what that means!\n<END>"
+  },
+  {
+   "jp": "そう言って　いられるのも\n\n今のうちだけ…\n<PAUSE>\n\n\nあなたにも　すぐ分かる…\n<END>",
+   "en": "You can only say that for now...\n<PAUSE>\n\n\nYou'll understand soon enough...\n<END>"
+  },
+  {
+   "jp": "そうやって　強がっていれば　いいじゃない\n<PAUSE>\n\n\n好きに　すれば！\n<END>",
+   "en": "You can act tough all you want\n<PAUSE>\n\n\nDo whatever you like!\n<END>"
+  },
+  {
+   "jp": "あなたって人は\n\nずっと　そんな調子なの？\n<END>",
+   "en": "Always like this?\n<END>"
+  },
+  {
+   "jp": "あなたって　ほんと調子いいんだから…\n<END>",
+   "en": "Really have some nerve...\n<END>"
+  },
+  {
+   "jp": "そうなの？\n\nそうは　見えないけど…\n<PAUSE>\n\n\nあなたって　見た目と中身　全然違うのね\n<END>",
+   "en": "Is that so? That's not how\n\nit looks...\n<PAUSE>\n You look nothing\n\nlike what you are inside\n<END>\n"
+  },
+  {
+   "jp": "ウソ？\n\nあなた　どこか変よ\n<PAUSE>\n\n\nうまく　言えないけど…\n<END>",
+   "en": "Really?\n\nYou're kind of weird\n<PAUSE>\n\n\nI can't explain it but...\n<END>"
+  },
+  {
+   "jp": "フフフ　\n<DPAUSE>\nいいわ　気に入ったわ！！\n<PAUSE>\n\n\n条件次第だけど　イイコトしてあげる！\n<END>",
+   "en": "Fufufu\n<DPAUSE>\nGood, I like you!!\n<PAUSE>\n\n\nDepending on the conditions,\nI'll do something nice for you!\n<END>"
+  },
+  {
+   "jp": "もう！　\n<DPAUSE>\n\n\n自分のことも　分かってないんだから…\n<PAUSE>\n\n\nもっと　しっかりしてよね！\n<END>",
+   "en": "Geez!\n<DPAUSE>\n\n\nYou don't even understand yourself...\n<PAUSE>\n\n\nGet it together!\n<END>"
+  },
+  {
+   "jp": "フフフ\n<DPAUSE>\n\n\nよく　分かってるんじゃない\n<PAUSE>\n\n\nあなたのこと　気に入ったわ！\n<END>",
+   "en": "Fufufu\n<DPAUSE>\n\n\nYou seem to understand pretty well\n<PAUSE>\n\n\nI like you!\n<END>"
+  },
+  {
+   "jp": "自分で　分かってるのに　その調子なの？\n<PAUSE>\n\n\n私が　直してあげるしか　ないわね\n<PAUSE>\n\n\n痛いけど　ガマンしてね！\n<END>",
+   "en": "You know, yet you act like that?\n\n\n<PAUSE>\n I'll have to straighten you out.\n\n\n<PAUSE>\n It'll hurt. Bear with me!\n<END>\n"
+  },
+  {
+   "jp": "なによ　それ！\n<DPAUSE>\n\n\nその　言い方！！\n<PAUSE>\n\n\n開き直らないでよね　\n<DPAUSE>\nまったく！！\n<END>",
+   "en": "What is that!\n<DPAUSE>\n\n\nWith that tone!!\n<PAUSE>\n\n\nDon't get defensive\n<DPAUSE>\nHonestly!!\n<END>"
+  },
+  {
+   "jp": "ええ　悪いわ！\n<DPAUSE>\n\n\nそういう男って　許せないのよね！\n<PAUSE>\n\n\n私が　こらしめてやるっ！！\n<END>",
+   "en": "Yes, I'm sorry!\n<DPAUSE>\n\n\nI can't forgive a man like that!\n<PAUSE>\n\n\nI'll punish you!!\n<END>"
+  },
+  {
+   "jp": "もういい！\n<DPAUSE>\n\n\nあなたなんか\n<END>",
+   "en": "Enough!\n<DPAUSE>\n\n\nSomeone like you\n<END>"
+  },
+  {
+   "jp": "私の手で　殺してやる！！\n<END>",
+   "en": "Kill you with my own hands!!\n<END>"
+  },
+  {
+   "jp": "そこまで　言うのなら　考えてあげる！\n<DPAUSE>\n\n\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<PAUSE>\n\n\nいいわ　許してあげる　\n<DPAUSE>\n今度だけはね…\n<END>",
+   "en": "If you say that much, I'll\n\nthink about it!\n<DPAUSE>\n .\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<PAUSE>\n Fine, I'll\n\nforgive you\n<DPAUSE>\n Just this once...\n<END>\n"
+  },
+  {
+   "jp": "今さら　遅いのよね\n\n覚悟しなさい！！\n<END>",
+   "en": "Too late now Prepare yourself!!\n<END>"
+  },
+  {
+   "jp": "いいわよ　待つぐらいわね！\n<PAUSE>\n\n\nでも　あなた　どうせ死ぬのよ…\n<DPAUSE>\n\n\nフフフフフ…\n<END>",
+   "en": "Fine, I can wait!\n<PAUSE>\n\n\nBut you're going to die anyway...\n<DPAUSE>\n\n\nFufufufu...\n<END>"
+  },
+  {
+   "jp": "待てないわ！\n<DPAUSE>\n\n\nいいから　もう　あきらめなさい！\n<END>",
+   "en": "I can't wait!\n<DPAUSE>\n\n\nJust give up already!\n<END>"
+  },
+  {
+   "jp": "うっ…　\n<DPAUSE>\n私には　できない…\n<PAUSE>\n\n\nさよなら\n\nもう　私の前に　現れないで！\n<END>",
+   "en": "Ugh...\n<DPAUSE>\nI can't do it...\n<PAUSE>\n\n\nGoodbye Don't show your face\nin front of me again!\n<END>"
+  },
+  {
+   "jp": "できるわよ！\n<DPAUSE>\n\n\n私　もう　決めたんだから…\n<PAUSE>\n\n\nえーい！！\n<END>",
+   "en": "I can!\n<DPAUSE>\n\n\nI've already decided...\n<PAUSE>\n\n\nHere I go!!\n<END>"
+  },
+  {
+   "jp": "いいわよ！\n<DPAUSE>\n\n\nやってみなさいよ！　\n<DPAUSE>\nほらっ！！\n<END>",
+   "en": "Fine!\n<DPAUSE>\n\n\nTry it!\n<DPAUSE>\nHere!\n<END>"
+  },
+  {
+   "jp": "残念でした！　\n<DPAUSE>\n気づいてなかったの？\n<DPAUSE>\n\n\nあなたは　もう　そんなことできる\n\n状態じゃ　ないのよ！　\n<DPAUSE>\n\n<DPAUSE>\nフフフ\n<END>",
+   "en": "Too bad!\n<DPAUSE>\n Didn't you notice?\n<DPAUSE>\n\n\nYou're not in any condition\n\nto do that anymore!\n<DPAUSE>\n Fufufu\n<END>\n"
+  },
+  {
+   "jp": "ほんと　あなたって　最低ね！\n<END>",
+   "en": "Really the worst!\n<END>"
+  },
+  {
+   "jp": "いいから　どいてちょうだい！\n<END>",
+   "en": "Move out of the way!\n<END>"
+  },
+  {
+   "jp": "あら？　\n<DPAUSE>\nやけに　素直ね…\n<DPAUSE>\n\n\n少し　見直したわ\n<PAUSE>\n\n\nもう　すこし　いてあげる…\n<END>",
+   "en": "Oh?\n<DPAUSE>\nYou're being surprisingly honest...\n<DPAUSE>\n\n\nI've reevaluated you a little\n<PAUSE>\n\n\nI'll stay with you a bit longer...\n<END>"
+  },
+  {
+   "jp": "そう　それでいいのよ！\n\n今度は　もっと　よく考えて話すことね！\n<END>",
+   "en": "Fine!\n\nNext time, think before speaking!\n<END>"
+  },
+  {
+   "jp": "…………\n\nまぁ　いいわ\n<PAUSE>\n\n\nさよなら　もう顔も見たくないわ！\n<END>",
+   "en": "......... Well, that's fine\n<PAUSE>\n Goodbye,\n\nI don't want to see your face anymore!\n<END>\n"
+  },
+  {
+   "jp": "なによ！　その言い方は！\n<PAUSE>\n\n\nせっかく　許してあげようと　思ったのに…\n<END>",
+   "en": "What! With that tone!\n<PAUSE>\n\n\nI was about to forgive you...\n<END>"
+  },
+  {
+   "jp": "やっぱり　あなたを　倒してから\n\n行くことにするわ！\n<DPAUSE>\n\n\nいいわね！\n<END>",
+   "en": "I've decided to defeat you first\n\nbefore I go!\n<DPAUSE>\n\n\nThat's fine!\n<END>"
+  },
+  {
+   "jp": "そう　それなら　仕方ないわ\n<PAUSE>\n\n\n倒してでも　私　行くから！\n<DPAUSE>\n\n\n覚悟しなさい！\n<END>",
+   "en": "Good, then I have no choice\n<PAUSE>\n\n\nI'm going even if I have to defeat you!\n<DPAUSE>\n\n\nPrepare yourself!\n<END>"
+  },
+  {
+   "jp": "そう　\n<DPAUSE>\nそれなら\n\nここで　死になさい！\n<END>",
+   "en": "Good\n<DPAUSE>\nThen die here!\n<END>"
+  },
+  {
+   "jp": "えっ？　\n<DPAUSE>\n今　なんて言ったの？\n<DPAUSE>\n\n\nやっぱり　私のこと　想っていてくれたのね\n<PAUSE>\n\n\nあなたのこと　見直したわ\n<END>",
+   "en": "Huh?\n<DPAUSE>\nWhat did you just say?\n<DPAUSE>\n\n\nYou were thinking about me after all\n<PAUSE>\n\n\nI've reevaluated you\n<END>"
+  },
+  {
+   "jp": "あなたが　決めることじゃないのよ！\n<DPAUSE>\n\n\n私　もう　決めたの！\n<DPAUSE>\n\n\nもう　あなたの顔なんて　見たくない…\n<END>",
+   "en": "That's not for you to decide!\n<DPAUSE>\n\n\nI've already decided!\n<DPAUSE>\n\n\nI don't want to see your face anymore...\n<END>"
+  },
+  {
+   "jp": "もう一度だけ　チャンスを　あげるわ\n<END>",
+   "en": "One more chance\n<END>"
+  },
+  {
+   "jp": "あやまるなら　今のうちよ！\n<END>",
+   "en": "Apologize now or never!\n<END>"
+  },
+  {
+   "jp": "それで　いいのよ\n\nそれで…\n<PAUSE>\n\n\nいいわ　許してあげる！\n<END>",
+   "en": "That's fine And then...\n<PAUSE>\n\n\nFine, I'll forgive you!\n<END>"
+  },
+  {
+   "jp": "そんな　あやまり方じゃ　ダメ！\n\n態度で示してもらうわ\n\nじっとしてなさい！　\n<DPAUSE>\n行くわよ！　それっ！\n<END>",
+   "en": "That apology won't do!\n\nShow with attitude\n\nStay still!\n<DPAUSE>\nHere I come!\n<END>"
+  },
+  {
+   "jp": "ほんとうに　分かっているの？\n\n信じていいのね…\n<END>",
+   "en": "Really understand?\n\nCan I trust you...\n<END>"
+  },
+  {
+   "jp": "ほんとう？\n\n口だけでしょ　どうせ！\n<END>",
+   "en": "Really?\n\nJust talk, right?\n<END>"
+  },
+  {
+   "jp": "やってみなさいよ！\n<PAUSE>\n\n\n私を　おこらせて　命を失ってもいいの？\n<PAUSE>\n\n\n…ふん！　\n<DPAUSE>\nもう　いいわ　さよなら…\n<END>",
+   "en": "Try it!\n<PAUSE>\n Are you okay with making\n\nme angry and losing your life?\n<PAUSE>\n\n\n...Hmph!\n<DPAUSE>\n That's enough, goodbye...\n<END>\n"
+  },
+  {
+   "jp": "できないなら　ムリにとは　言わないわ！\n<PAUSE>\n\n\nただ　死んでもらう　だけのことだから…\n<PAUSE>\n\n\nいくわよ！\n<END>",
+   "en": "If you can't do it, I won't force you!\n<PAUSE>\n\n\nI'll just have to kill you then...\n<PAUSE>\n\n\nHere I come!\n<END>"
+  },
+  {
+   "jp": "いや？　\n<DPAUSE>\nなに言ってるの？\n<DPAUSE>\n\n\n自分の状況が　分かってるの？\n<DPAUSE>\n\n\n…ほんとに　あきれた人ね！\n<END>",
+   "en": "No?\n<DPAUSE>\nWhat are you saying?\n<DPAUSE>\n\n\nDo you understand your situation?\n<DPAUSE>\n\n\n...You really are hopeless!\n<END>"
+  },
+  {
+   "jp": "イヤなら　いいのよ！\n<DPAUSE>\n\n\nおとなしく　死ねばいいんだから…\n<PAUSE>\n\n\nそろそろ　行くわよ！！\n<END>",
+   "en": "If you don't want to, that's fine!\n<DPAUSE>\n\n\nJust die quietly...\n<PAUSE>\n\n\nHere I come!!\n<END>"
+  },
+  {
+   "jp": "　　　　　<$80><$25>こうしょう　すたーと<$80><$20>\n<END>",
+   "en": "           <$80><$25>Battle start<$80><$20>\n<END>"
+  },
+  {
+   "jp": "そうね…　\n<END>",
+   "en": "Let me see...\n<END>"
+  },
+  {
+   "jp": "<$80><$13>ちょうだい…\n<END>",
+   "en": "Give me <$80><$13>...\n<END>"
+  },
+  {
+   "jp": "なんだ…　持ってないじゃない\n\n仕方ないわね…\n\nじゃあねぇ…\n<END>",
+   "en": "What... you don't have it No choice...\n\nSee you...\n<END>"
+  },
+  {
+   "jp": "また　今度に　しましょうか\n<END>",
+   "en": "Another time\n<END>"
+  },
+  {
+   "jp": "せっかくだけど　それぐらいじゃね…\n<PAUSE>\n\n\nどうしようかな…\n<END>",
+   "en": "That's nice but that's not enough...\n<PAUSE>\n\n\nWhat should I do...\n<END>"
+  },
+  {
+   "jp": "仕方ないわね…\n\nそれじゃあ…\n<END>",
+   "en": "Can't help it...\n\nThen...\n<END>"
+  },
+  {
+   "jp": "もういいわ\n\nほんと　がっかりしたわ…\n<END>",
+   "en": "Enough Really disappointed...\n<END>"
+  },
+  {
+   "jp": "とにかく　何か　ちょうだい…\n<END>",
+   "en": "Anyway, give me something...\n<END>"
+  },
+  {
+   "jp": "……………\n<PAUSE>\n\n\nなに黙ってるの？\n<PAUSE>\n\n\nなんだ　なにも持ってないじゃない\n<END>",
+   "en": ".............\n<PAUSE>\n\n\nWhy are you silent?\n<PAUSE>\n\n\nWhat, you don't have anything either\n<END>"
+  },
+  {
+   "jp": "それじゃあねぇ…\n<CLEAR>\nほかにも　なにか　ちょうだい\n<END>",
+   "en": "Well then...\n<CLEAR>\nGive me something else\n<END>"
+  },
+  {
+   "jp": "……もういいわ\n\nあなたに期待した　私が馬鹿だったわ…\n<END>",
+   "en": "...Enough\n\nFool to expect anything from you...\n<END>"
+  },
+  {
+   "jp": "馬鹿にしないでよ！\n\nほんと　あなたって許せない…\n<PAUSE>\n\n\n私の手で　倒してあげるわ！\n<END>",
+   "en": "Don't make fun of me!\n\nI really can't forgive you...\n<PAUSE>\n\n\nI'll defeat you myself!\n<END>"
+  },
+  {
+   "jp": "これなら　いいわ\n\nいっしょに　行きましょ！\n<CLEAR>\n私の名前は　<$80><$12><$80><$10>…\n\nあなたの　好きにしていいのよ…\n<END>",
+   "en": "Fine Let's go together!\n<CLEAR>\nMy name is <$80><$12><$80><$10>...\n\nDo with me as you please...\n<END>"
+  },
+  {
+   "jp": "ありがとう\n\nまた　会えるのを　楽しみにしてるわ\n<PAUSE>\n\n\nじゃあね…\n<END>",
+   "en": "Thank you\n\nI'm looking forward to seeing you again\n<PAUSE>\n\n\nSee you...\n<END>"
+  },
+  {
+   "jp": "なかなか　楽しかったわ\n\nお礼に　<$80><$14>を　あげる\n\n私だと思って　大事にしてね<$80><$26>◆<$80><$20>\n<END>",
+   "en": "Quite fun As thanks, here's <$80><$14>\n\nTake care of it<$80><$26>.<$80><$20>\n<END>"
+  },
+  {
+   "jp": "どうもありがとう\n\nじゃあね…\n<END>",
+   "en": "Thank you See you...\n<END>"
+  },
+  {
+   "jp": "フフフ　おバカさんね\n\nこうなる運命だったのにね…\n<PAUSE>\n\n<END>",
+   "en": "Fufufu, silly\n\nDestined to end this way...\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "これ以上\n\nあなたとお話しすることはないわ…\n<PAUSE>\n\n\nさよなら\n<END>",
+   "en": "There's nothing more\n\nto talk about with you...\n<PAUSE>\n\n\nGoodbye\n<END>"
+  },
+  {
+   "jp": "かかってきなさいよ！\n<PAUSE>\n\n\nまあ　あなたに　そんな勇気があるとは\n\n思えないけど\n<END>",
+   "en": "Come at me!\n<PAUSE>\n\n\nWell, I didn't think you had\n\nthe courage to do that\n<END>"
+  },
+  {
+   "jp": "ひどい人\n\nもう　許せない　\n<PAUSE>\n死んでもらうわ！\n<END>",
+   "en": "How awful Can't forgive anymore\n<PAUSE>\nDie!\n<END>"
+  },
+  {
+   "jp": "こんど　会ったときは\n\n今みたいには　いかないわよ！\n<END>",
+   "en": "Next time we meet won't go like this!\n<END>"
+  },
+  {
+   "jp": "渡す\n<END>",
+   "en": "Give\n<END>"
+  },
+  {
+   "jp": "ことわる\n<END>",
+   "en": "Refuse\n<END>"
+  },
+  {
+   "jp": "ありがとう\n\nまた　会えるのを　楽しみにしてるわ\n<PAUSE>\n\n\nじゃあね…\n<END>",
+   "en": "Thank you\n\nI'm looking forward to seeing you again\n<PAUSE>\n\n\nSee you...\n<END>"
+  },
+  {
+   "jp": "いっしょに　連れてって！\n\nいやだって言っても　ついて行くから！\n<END>",
+   "en": "Take me with you!\n\nEven if you say no, coming!\n<END>"
+  },
+  {
+   "jp": "<$80><$14>　あげる！\n\n私の気持ちよ！\n<END>",
+   "en": "Here's <$80><$14>!\n\nFrom the heart!\n<END>"
+  },
+  {
+   "jp": "ごめんなさい\n\n許して…　\n<DPAUSE>\nねっ<$80><$26>◆<$80><$20>\n<END>",
+   "en": "Sorry Forgive me...\n<DPAUSE>\nOkay<$80><$26>.<$80><$20>\n<END>"
+  },
+  {
+   "jp": "私のこと　必要ないようね…\n\nまた　会える日を　楽しみにしてるわ<$80><$26>◆<$80><$20>\n<END>",
+   "en": "Don't seem to need me...\n\nLooking forward to seeing you<$80><$26>.<$80><$20>\n<END>"
+  },
+  {
+   "jp": "仲魔に　いれて　\n<DPAUSE>\nねっ<$80><$26>◆<$80><$20>\n<END>",
+   "en": "Join me\n<DPAUSE>\nOkay<$80><$26>.<$80><$20>\n<END>"
+  },
+  {
+   "jp": "…なんてね\n\nあれ　本気にした？\n<END>",
+   "en": "...Just kidding Took that seriously?\n<END>"
+  },
+  {
+   "jp": "また　会える日を　楽しみにしてるわ<$80><$26>◆<$80><$20>\n<END>",
+   "en": "Looking forward to seeing you<$80><$26>.<$80><$20>\n<END>"
+  },
+  {
+   "jp": "仲魔に　いれて　\n<DPAUSE>\nねっ<$80><$26>◆<$80><$20>\n<END>",
+   "en": "Join me\n<DPAUSE>\nOkay<$80><$26>.<$80><$20>\n<END>"
+  },
+  {
+   "jp": "あなたに　かかっているのよ！\n<END>",
+   "en": "Up to you!\n<END>"
+  },
+  {
+   "jp": "ん…\n<DPAUSE>\nなんだ\n\nもう　持てないみたいね\n\n残念だったわね…\n<END>",
+   "en": "Hm...\n<DPAUSE>\nWhat is it\n\nCan't carry more\n\nShame...\n<END>"
+  },
+  {
+   "jp": "ん…\n<DPAUSE>\nもしかして　いらなかった？\n\n残念ね…\n<END>",
+   "en": "Hm...\n<DPAUSE>\nDidn't want it?\n\nShame...\n<END>"
+  },
+  {
+   "jp": "あれ？　装備してないんじゃない\n\nそれじゃ　仕方ないわね…\n<END>",
+   "en": "Not equipped?\n\nNo choice...\n<END>"
+  },
+  {
+   "jp": "あれ？　装備してないんじゃない\n\nそれじゃ　仕方ないわね…\n<END>",
+   "en": "Not equipped?\n\nNo choice...\n<END>"
+  },
+  {
+   "jp": "「そうかな」じゃないわよ！\n\nでも…　\n<DPAUSE>\nあれ？　装備してないんじゃない\n\nそれじゃ　仕方ないわね…\n<END>",
+   "en": "\"That's nice\" isn't good enough!\n\nBut...\n<DPAUSE>\nNot equipped?\n\nNo choice...\n<END>"
+  },
+  {
+   "jp": "あれ？　装備してないんじゃない\n\nそれじゃ　仕方ないわね…\n<END>",
+   "en": "Not equipped?\n\nNo choice...\n<END>"
+  },
+  {
+   "jp": "「そうかな」じゃないわよ！\n\nでも…　\n<DPAUSE>\nあれ？　装備してないんじゃない\n\nそれじゃ　仕方ないわね…\n<END>",
+   "en": "\"That's nice\" isn't good enough!\n\nBut...\n<DPAUSE>\nNot equipped?\n\nNo choice...\n<END>"
+  },
+  {
+   "jp": "ひどいわ…\n<DPAUSE>\n\n\n私のことも　殺すつもりなの？\n<END>",
+   "en": "That's terrible...\n<DPAUSE>\n\n\nDo you intend to kill me too?\n<END>"
+  },
+  {
+   "jp": "でも　もういい…　\n<DPAUSE>\nあなたの自由にして…\n<END>",
+   "en": "Enough...\n<DPAUSE>\nDo as you like...\n<END>"
+  },
+  {
+   "jp": "命を助ける\n<END>",
+   "en": "Spare my life\n<END>"
+  },
+  {
+   "jp": "命をうばう\n<END>",
+   "en": "Take my life\n<END>"
+  },
+  {
+   "jp": "ありがとう…\n\nあなたに　お礼が　したいの…\n<END>",
+   "en": "Thank you...\n\nWant to thank you...\n<END>"
+  },
+  {
+   "jp": "ありがとう…\n\nお礼に　あなたのお話　聞くわ…\n<END>",
+   "en": "Thank you...\n\nAs thanks, I'll listen...\n<END>"
+  },
+  {
+   "jp": "あなたって　どんなときでも　人がいいのね\n<PAUSE>\n\n\nでも　知ってる？\n<DPAUSE>\n\n\nそれが　不幸をまねく　ときも　あるのよ！\n<END>",
+   "en": "You're always so kind\n<PAUSE>\n\n\nBut did you know?\n<DPAUSE>\n\n\nThat can sometimes bring misfortune!\n<END>"
+  },
+  {
+   "jp": "そっ…\n<DPAUSE>\nそんな！\n<DPAUSE>\n　ひどい人ね！！\n<DPAUSE>\n\n\nねえ…　\n<DPAUSE>\n考え直して　\n<DPAUSE>\nお願い…\n\nあなたの話に　応じるわ…\n<END>",
+   "en": "Wha...\n<DPAUSE>\nNo!\n<DPAUSE>\n That's awful!!\n<DPAUSE>\n\n\nHey...\n<DPAUSE>\nThink again\n<DPAUSE>\nPlease...\n\nI'll agree to your terms...\n<END>"
+  },
+  {
+   "jp": "…\n<DPAUSE>\nもういい　分かったわ！\n<DPAUSE>\n\n\nあなたって　最低！！\n<DPAUSE>\n\n\n私　戦うわ！！　かかってきなさいよ！！\n<END>",
+   "en": "...\n<DPAUSE>\nThat's enough, I understand!\n<DPAUSE>\n\n\nYou're the worst!!\n<DPAUSE>\n\n\nI'll fight you!! Come at me!!\n<END>"
+  },
+  {
+   "jp": "そう…\n<DPAUSE>\n　分かったわ…\n<PAUSE>\n\n\nあなたに　命を　うばわれるくらいなら\n\nあなたを殺して　私も　死んでやる！！\n<END>",
+   "en": "Yes...\n<DPAUSE>\n I understand...\n<PAUSE>\n\n\nIf I'm going to have my life taken by\nyou I'll kill you and die too!!\n<END>"
+  },
+  {
+   "jp": "あら　あなただったの…\n<DPAUSE>\n\n\n元気なさそうね…\n<DPAUSE>\n\n\nこれで　元気を出して…\n<END>",
+   "en": "Oh, it was you...\n<DPAUSE>\n\n\nYou don't look so good...\n<DPAUSE>\n\n\nCheer up with this...\n<END>"
+  },
+  {
+   "jp": "あら　あなただったの…\n<DPAUSE>\n\n\n<$80><$14>あげる\n\n持っていって！！\n<END>",
+   "en": "Oh, it was you...\n<DPAUSE>\n\n\nHere's <$80><$14>\n\nTake it!!\n<END>"
+  },
+  {
+   "jp": "あら　あなただったの…\n<DPAUSE>\n\n\n<$80><$14>あげる\n\nあなたに　使って欲しいの…\n<END>",
+   "en": "Oh, it was you...\n<DPAUSE>\n\n\nHere's <$80><$14>\n\nI want you to use it...\n<END>"
+  },
+  {
+   "jp": "あら　あなただったの…\n<DPAUSE>\n\n\nどう？　私の仲魔は元気？\n<END>",
+   "en": "Oh, it was you...\n<DPAUSE>\n\n\nHow are my demons doing?\n<END>"
+  },
+  {
+   "jp": "ほんとに　キレイな月ね…\n\nこんな　夜は\n<END>",
+   "en": "Beautiful moon tonight...\n\nOn nights like this\n<END>"
+  },
+  {
+   "jp": "何が　起こっても　おかしくないわね…\n<END>",
+   "en": "Anything could happen...\n<END>"
+  },
+  {
+   "jp": "いつ起こるのだ\n<END>",
+   "en": "When will it happen\n<END>"
+  },
+  {
+   "jp": "どこで起こるのだ\n<END>",
+   "en": "Where will it happen\n<END>"
+  },
+  {
+   "jp": "何が起こるのだ\n<END>",
+   "en": "What will happen\n<END>"
+  },
+  {
+   "jp": "私には　分からない…\n\nでも　確かめてみたいわ\n<PAUSE>\n\n\nねえ！　\n<DPAUSE>\n私を連れてって！　いいでしょ！\n<CLEAR>\n私の名前は　<$80><$12><$80><$10>…\n\n絶対に　放さないでね…\n<END>",
+   "en": "I don't know...\n\nBut I want to find out\n<PAUSE>\n\n\nHey!\n<DPAUSE>\nTake me with you! Is that okay!\n<CLEAR>\nMy name is <$80><$12><$80><$10>...\n\nNever let me go...\n<END>"
+  },
+  {
+   "jp": "フフフ…　分からないの…\n<PAUSE>\n\n\nでも　\n<DPAUSE>\nすぐに分かるわよ\n\nだって　あなたが　死ぬのは　今すぐだもの\n<END>",
+   "en": "Fufufu... you don't know...\n<PAUSE>\n\n\nBut\n<DPAUSE>\nYou'll find out soon\n\nBecause you're about to die\n<END>"
+  },
+  {
+   "jp": "私には　分からない…\n\nでも　確かめてみたいわ\n<PAUSE>\n\n\nねえ！　\n<DPAUSE>\n私を連れてって！　いいでしょ！\n<CLEAR>\n私の名前は　<$80><$12><$80><$10>…\n\n絶対に　放さないでね…\n<END>",
+   "en": "I don't know...\n\nBut I want to find out\n<PAUSE>\n\n\nHey!\n<DPAUSE>\nTake me with you! Is that okay!\n<CLEAR>\nMy name is <$80><$12><$80><$10>...\n\nNever let me go...\n<END>"
+  },
+  {
+   "jp": "フフフ…　分からないの…\n<PAUSE>\n\n\nあなたが　死ぬのよ　ここでね！\n<END>",
+   "en": "Fufufu... you don't know...\n<PAUSE>\n\n\nYou're going to die here, right now!\n<END>"
+  },
+  {
+   "jp": "私には　分からない…\n\nでも　確かめてみたいわ\n<PAUSE>\n\n\nねえ！　\n<DPAUSE>\n私を連れてって！　いいでしょ！\n<CLEAR>\n私の名前は　<$80><$12><$80><$10>…\n\n絶対に　放さないでね…\n<END>",
+   "en": "I don't know...\n\nBut I want to find out\n<PAUSE>\n\n\nHey!\n<DPAUSE>\nTake me with you! Is that okay!\n<CLEAR>\nMy name is <$80><$12><$80><$10>...\n\nNever let me go...\n<END>"
+  },
+  {
+   "jp": "フフフ…　分からないの…\n<PAUSE>\n\n\nそれはね…\n<DPAUSE>\n\n\nあなたの死よ！！\n<END>",
+   "en": "Fufufu... you don't know...\n<PAUSE>\n\n\nThat is...\n<DPAUSE>\n\n\nYour death!!\n<END>"
+  },
+  {
+   "jp": "ああ…\n<DPAUSE>\n\n\nやっと　会えたのね…\n<END>",
+   "en": "Ah...\n<DPAUSE>\n\n\nWe finally meet...\n<END>"
+  },
+  {
+   "jp": "こんなステキな出会いを　想像していたの…\n<END>",
+   "en": "Imagined such a wonderful encounter...\n<END>"
+  },
+  {
+   "jp": "そうなのか\n<END>",
+   "en": "Is that so\n<END>"
+  },
+  {
+   "jp": "どこがだ\n<END>",
+   "en": "How so\n<END>"
+  },
+  {
+   "jp": "そうでもない\n<END>",
+   "en": "Not really\n<END>"
+  },
+  {
+   "jp": "そうよ…\n\nあなたを　ずっと　待っていたの…\n\n私を　連れて行って　\n<DPAUSE>\nお願い！！\n<CLEAR>\n私の名前は　<$80><$12><$80><$10>…\n\n絶対に　放さないでね…\n<END>",
+   "en": "Yes...\n\nWaited for you so long...\n\nTake me\n<DPAUSE>\nPlease!!\n<CLEAR>\nMy name is <$80><$12><$80><$10>...\n\nNever let go...\n<END>"
+  },
+  {
+   "jp": "あら…　\n<DPAUSE>\nあなたは　違ったのね…\n<DPAUSE>\n\n\n残念だわ…\n<PAUSE>\n\n\nじゃあ　死ぬしかないわね…　\n<DPAUSE>\nフフフ…\n<END>",
+   "en": "Oh...\n<DPAUSE>\n It wasn't you... \n<DPAUSE>\n What a shame...\n<PAUSE>\n\n\nThen you'll have to die... \n<DPAUSE>\nFufufu...\n<END>\n"
+  },
+  {
+   "jp": "あなたが　どう思っていようと\n\n私は　いいの！\n\nずっと　そばにいさせて！\n<CLEAR>\n私の名前は　<$80><$12><$80><$10>…\n\n絶対に　放さないでね…\n<END>",
+   "en": "No matter what you think Don't care!\n\nStay by your side forever!\n<CLEAR>\nMy name is <$80><$12><$80><$10>...\n\nNever let go...\n<END>"
+  },
+  {
+   "jp": "あら…　\n<DPAUSE>\nあなたは　そう思ってないのね…\n<DPAUSE>\n\n\n残念だわ…\n<PAUSE>\n\n\nじゃあ　死ぬしかないわね…　\n<DPAUSE>\nフフフ…\n<END>",
+   "en": "Oh...\n<DPAUSE>\n You don't think so...\n<DPAUSE>\n\n\nWhat a shame...\n<PAUSE>\n Then I guess\n\nyou'll have to die...\n<DPAUSE>\n Fufufu...\n<END>\n"
+  },
+  {
+   "jp": "そんなことない！\n\n一緒に　いれば　あなたにも分かる…\n\nもう　あなたから離れない…\n<CLEAR>\n私の名前は　<$80><$12><$80><$10>…\n\n絶対に　放さないでね…\n<END>",
+   "en": "Not true!\n\nTogether, you'll understand...\n\nWon't leave your side...\n<CLEAR>\nMy name is <$80><$12><$80><$10>...\n\nNever let go...\n<END>"
+  },
+  {
+   "jp": "あなたは　私の思い込みだって言うの？\n<PAUSE>\n\n\nフフフ…　\n<DPAUSE>\n\n\nあなたには　死んでもらうわ！　\n<DPAUSE>\nフフフ…\n<END>",
+   "en": "Are you saying I'm just\n\nimagining things?\n<PAUSE>\n Fufufu...\n<DPAUSE>\n\n\nYou'll have to die!\n<DPAUSE>\n Fufufu...\n<END>\n"
+  },
+  {
+   "jp": "フフフ…\n\n今夜の月は　ほんとにキレイね…\n<END>",
+   "en": "Fufufu...\n\nMoon is really beautiful tonight...\n<END>"
+  },
+  {
+   "jp": "どう　デートしない？\n<END>",
+   "en": "How about a date?\n<END>"
+  },
+  {
+   "jp": "いいだろう\n<END>",
+   "en": "Sure\n<END>"
+  },
+  {
+   "jp": "そうだな\n<END>",
+   "en": "You're right\n<END>"
+  },
+  {
+   "jp": "それはちょっと…\n<END>",
+   "en": "Well, that's a bit...\n<END>"
+  },
+  {
+   "jp": "ありがとう…\n\nじゃあ　はやく行きましょ！\n<CLEAR>\n私の名前は　<$80><$12><$80><$10>…\n\nあなたの　好きにして…\n<END>",
+   "en": "Thank you...\n\nLet's go quickly!\n<CLEAR>\nMy name is <$80><$12><$80><$10>...\n\nDo with me as you please...\n<END>"
+  },
+  {
+   "jp": "なによ！　そんな言い方じゃ　イヤ！！\n<DPAUSE>\n\n\nゲンメツしたわ！！\n\n死神とでも　デートすれば！！\n<END>",
+   "en": "What! With that tone, no!!\n<DPAUSE>\n\n\nI'm so disappointed!! Go on a date with\nthe Grim Reaper instead!!\n<END>"
+  },
+  {
+   "jp": "ありがとう…\n\nじゃあ　はやく行きましょ！\n<CLEAR>\n私の名前は　<$80><$12><$80><$10>…\n\nあなたの　好きにして…\n<END>",
+   "en": "Thank you...\n\nLet's go quickly!\n<CLEAR>\nMy name is <$80><$12><$80><$10>...\n\nDo with me as you please...\n<END>"
+  },
+  {
+   "jp": "なによ！　その言い方！！\n<DPAUSE>\n\n\nエラそうに…\n\n地獄におちなさい！　あなたなんかキライ！\n<END>",
+   "en": "What! With that tone!!\n<DPAUSE>\n\n\nSo bossy...\n\nGo to hell! I hate you!\n<END>"
+  },
+  {
+   "jp": "どうして…\n<DPAUSE>\n\n\nとにかく　行くわよ！！\n\nはやくしなさい！\n<CLEAR>\n私の名前は　<$80><$12><$80><$10>…\n\nあなたの　好きにしていいのよ！\n<END>",
+   "en": "Why...\n<DPAUSE>\n\n\nAnyway, let's go!!\n\nHurry up!\n<CLEAR>\nMy name is <$80><$12><$80><$10>...\n\nDo with me as you please!\n<END>"
+  },
+  {
+   "jp": "なによ！　ヒドイ…\n<DPAUSE>\n\n\n私が　悪魔なのが　いけないの？\n<PAUSE>\n\n\n信じられない　\n<DPAUSE>\n殺してやる！！\n<END>",
+   "en": "What! That's awful...\n<DPAUSE>\n\n\nIs it because I'm a demon?\n<PAUSE>\n\n\nI can't believe it\n<DPAUSE>\nI'll kill you!!\n<END>"
+  },
+  {
+   "jp": "ほんとに　キレイな月ね…\n\nこんな　夜は\n<END>",
+   "en": "Beautiful moon tonight...\n\nOn nights like this\n<END>"
+  },
+  {
+   "jp": "アタシ　いつもよりキレイでしょ？\n<END>",
+   "en": "Prettier than usual?\n<END>"
+  },
+  {
+   "jp": "まあな\n<END>",
+   "en": "Fair enough\n<END>"
+  },
+  {
+   "jp": "いつもと変わらない\n<END>",
+   "en": "Same as always\n<END>"
+  },
+  {
+   "jp": "おまえに関心はない\n<END>",
+   "en": "Not interested in you\n<END>"
+  },
+  {
+   "jp": "「まあな」か…\n<PAUSE>\n\n\nフフフ…　\n<DPAUSE>\nまあ　いいわ\n\nあなたと　行ってあげる…\n<CLEAR>\n私の名前は　<$80><$12><$80><$10>…\n\nあなたの　好きにしていいのよ…\n<END>",
+   "en": "\"Fair enough\"...\n<PAUSE>\n\n\nFufufu...\n<DPAUSE>\nWell, that's fine\n\nI'll go with you...\n<CLEAR>\nMy name is <$80><$12><$80><$10>...\n\nDo with me as you please...\n<END>"
+  },
+  {
+   "jp": "なによ　その言い方！\n<DPAUSE>\n\n\n私のこと　分かってくれない人は\n\nここで死ぬのよ！\n<END>",
+   "en": "What's with that tone!\n<DPAUSE>\n\n\nIf you don't understand me\n\nyou'll die here!\n<END>"
+  },
+  {
+   "jp": "えっ？　\n<DPAUSE>\n\n\nいつも変わらずキレイですって！\n<PAUSE>\n\n\nうれしいわ　\n<DPAUSE>\n私のこと　連れて行って！\n<CLEAR>\n私の名前は　<$80><$12><$80><$10>…\n\nあなたの　好きにしていいのよ\n<END>",
+   "en": "Huh?\n<DPAUSE>\n\n\nYou're always beautiful!\n<PAUSE>\n\n\nI'm happy\n<DPAUSE>\nTake me with you!\n<CLEAR>\nMy name is <$80><$12><$80><$10>...\n\nDo with me as you please\n<END>"
+  },
+  {
+   "jp": "なによ　その言い方！\n<DPAUSE>\n\n\n私のこと　分かってくれない人は\n\nここで死ぬのよ！\n<END>",
+   "en": "What's with that tone!\n<DPAUSE>\n\n\nIf you don't understand me\n\nyou'll die here!\n<END>"
+  },
+  {
+   "jp": "お願い　そんなこと言わないで！\n<DPAUSE>\n\n\n私のこと　連れて行って！\n<CLEAR>\n私の名前は　<$80><$12><$80><$10>…\n\n絶対に　離れないから…\n<END>",
+   "en": "Please don't say that!\n<DPAUSE>\n\n\nTake me with you!\n<CLEAR>\nMy name is <$80><$12><$80><$10>...\n\nI'll never leave you...\n<END>"
+  },
+  {
+   "jp": "なによ　その言い方！\n<DPAUSE>\n\n\n悪魔だからって　きらってるのね…\n<DPAUSE>\n\n\nひどい人！　\n<DPAUSE>\n死ねばいいんだわ！\n<END>",
+   "en": "What's with that tone!\n<DPAUSE>\n\n\nYou hate me because I'm a demon...\n<DPAUSE>\n\n\nHow awful!\n<DPAUSE>\nJust die!\n<END>"
+  },
+  {
+   "jp": "あなたは　以前　会った人ね…\n<END>",
+   "en": "You're the person I met before...\n<END>"
+  },
+  {
+   "jp": "私を　探してくれていたの？\n<END>",
+   "en": "Looking for me?\n<END>"
+  },
+  {
+   "jp": "そうだ\n<END>",
+   "en": "That's right\n<END>"
+  },
+  {
+   "jp": "別に…\n<END>",
+   "en": "Not really...\n<END>"
+  },
+  {
+   "jp": "いいわ…\n<DPAUSE>\n\n\n私　あなたと一緒に行く！\n<DPAUSE>\n\n\n大切にしてね…\n<CLEAR>\n私の名前は　<$80><$12><$80><$10>…\n\nあなたの　好きにして…\n<END>",
+   "en": "Fine...\n<DPAUSE>\n\n\nI'll go with you!\n<DPAUSE>\n\n\nTake care of me...\n<CLEAR>\nMy name is <$80><$12><$80><$10>...\n\nDo with me as you please...\n<END>"
+  },
+  {
+   "jp": "そう　うれしいわ…\n\nどうも　ありがとう\n<PAUSE>\n\n\nじゃあね　\n<DPAUSE>\nまた会いましょうね！\n<END>",
+   "en": "Good, I'm happy...\n\nThank you very much\n<PAUSE>\n\n\nSee you\n<DPAUSE>\nLet's meet again!\n<END>"
+  },
+  {
+   "jp": "そうなの…　\n<DPAUSE>\nでも　いいわ…\n<DPAUSE>\n\n\n私　あなたと一緒に行く！\n<DPAUSE>\n\n\nもう　決めたの！！\n<CLEAR>\n私の名前は　<$80><$12><$80><$10>…\n\nあなたの　好きにして…\n<END>",
+   "en": "Is that so...\n<DPAUSE>\nBut that's fine...\n<DPAUSE>\n\n\nI'll go with you!\n<DPAUSE>\n\n\nI've already decided!!\n<CLEAR>\nMy name is <$80><$12><$80><$10>...\n\nDo with me as you please...\n<END>"
+  },
+  {
+   "jp": "そうなの…\n<DPAUSE>\n\n\nなんだ…　\n<DPAUSE>\n期待したのに…\n<DPAUSE>\n\n\n残念ね…\n<END>",
+   "en": "Is that so...\n<DPAUSE>\n\n\nWhat...\n<DPAUSE>\nI was expecting something...\n<DPAUSE>\n\n\nWhat a shame...\n<END>"
+  },
+  {
+   "jp": "あなたは　以前　会った人ね…\n<DPAUSE>\n\n\n元気で　がんばってね！\n<END>",
+   "en": "You're the person I met before...\n<DPAUSE>\n\n\nTake care and do your best!\n<END>"
+  },
+  {
+   "jp": "あれ…　\n<DPAUSE>\nあなたは！\n\nまた　ヒドイことを　してるのね…\n<END>",
+   "en": "Oh...\n<DPAUSE>\nYou!\n\nDoing terrible things again...\n<END>"
+  },
+  {
+   "jp": "許せない！　私がオシオキしてあげるわ！\n<END>",
+   "en": "Can't forgive you! I'll punish you!\n<END>"
+  },
+  {
+   "jp": "あやまる\n<END>",
+   "en": "Apologize\n<END>"
+  },
+  {
+   "jp": "命乞いする\n<END>",
+   "en": "Beg for mercy\n<END>"
+  },
+  {
+   "jp": "フフッ…　\n<DPAUSE>\n情けない人ね…\n<DPAUSE>\n\n\nこんな　くだらない人\n\nかまっていられないわ！\n<END>",
+   "en": "Fufu...\n<DPAUSE>\nHow pathetic...\n<DPAUSE>\n\n\nI can't bother with someone this boring!\n<END>"
+  },
+  {
+   "jp": "ぜったいに　許せない！\n<DPAUSE>\n\n\nじっとしてなさい　いくわよ！\n<END>",
+   "en": "I absolutely cannot forgive you!\n<DPAUSE>\n\n\nStay still, here I come!\n<END>"
+  },
+  {
+   "jp": "仕方ないわね…\n<PAUSE>\n\n\nいいわ　どこへでも　行きなさい\n\nさあ　はやく！！\n<END>",
+   "en": "I can't help it...\n<PAUSE>\n\n\nFine, go wherever you want\n\nCome on, hurry!!\n<END>"
+  },
+  {
+   "jp": "フフフ…　\n<DPAUSE>\nそんなことしてもムダよ！\n<PAUSE>\n\n\nあなたは　こうなるのよ…　\n<DPAUSE>\nフフフ…\n<END>",
+   "en": "Fufufu...\n<DPAUSE>\nThat won't help!\n<PAUSE>\n\n\nYou're going to end up\nlike this...\n<DPAUSE>\nFufufu...\n<END>"
+  },
+  {
+   "jp": "あら　あなたは…\n<DPAUSE>\n\n\nうれしい！　\n<DPAUSE>\n約束　覚えてくれていたのね\n<PAUSE>\n\n\nあなたのこと　忘れられなかったのよ…\n<END>",
+   "en": "Oh, it's you...\n<DPAUSE>\n\n\nI'm happy!\n<DPAUSE>\nYou remembered our promise\n<PAUSE>\n\n\nI couldn't forget about you...\n<END>"
+  },
+  {
+   "jp": "何か　お礼がしたいんだけど…\n<END>",
+   "en": "Want to thank you somehow...\n<END>"
+  },
+  {
+   "jp": "仲魔になれ\n<END>",
+   "en": "Join me\n<END>"
+  },
+  {
+   "jp": "なにもいらない\n<END>",
+   "en": "Don't need anything\n<END>"
+  },
+  {
+   "jp": "それは　できないわ…\n<DPAUSE>\n\n\nかわりって訳じゃないけど\n\n<$80><$14>を　あげる！\n<END>",
+   "en": "I can't do that...\n<DPAUSE>\n\n\nIt's not really a substitute, but\n\nI'll give you <$80><$14>!\n<END>"
+  },
+  {
+   "jp": "ごめんなさい\n\nそれだけは　できないの…\n<END>",
+   "en": "Sorry Can't do that...\n<END>"
+  },
+  {
+   "jp": "なんだ　ほんとに　それでいいの？\n<PAUSE>\n\n\nそれなら　回復してあげる\n\nこれで　いいでしょ！\n<END>",
+   "en": "What, is that really okay?\n<PAUSE>\n\n\nThen I'll heal you That should do it!\n<END>"
+  },
+  {
+   "jp": "そうなの…\n\nそれは残念ね…\n<PAUSE>\n\n\nせっかく　また会ったのに…\n<END>",
+   "en": "Is that so...\n\nThat's a shame...\n<PAUSE>\n\n\nI was hoping we'd meet again...\n<END>"
+  },
+  {
+   "jp": "それは　できないの\n<DPAUSE>\n\n\nごめんなさい\n<END>",
+   "en": "I can't do that\n<DPAUSE>\n\n\nI'm sorry\n<END>"
+  },
+  {
+   "jp": "あら…　\n<DPAUSE>\nもう持てないみたい…\n<DPAUSE>\n\n\n残念だったわね…\n<END>",
+   "en": "Oh...\n<DPAUSE>\nIt looks like you\ncan't carry any more...\n<DPAUSE>\n\n\nWhat a shame...\n<END>"
+  },
+  {
+   "jp": "待って\n<DPAUSE>\n\n\n私と　お話しましょ…\n<END>",
+   "en": "Wait\n<DPAUSE>\n\n\nLet's talk...\n<END>"
+  },
+  {
+   "jp": "何を　してるの\n<DPAUSE>\n\n\nあなたの　目当ては　こっちよ！\n<END>",
+   "en": "What are you doing\n<DPAUSE>\n\n\nYour target is over here!\n<END>"
+  },
+  {
+   "jp": "待って\n<DPAUSE>\n\n\n私は　ここよ\n<END>",
+   "en": "Wait\n<DPAUSE>\n\n\nI'm here\n<END>"
+  },
+  {
+   "jp": "何　してるの\n<DPAUSE>\n\n\nあれ…　私に　気付いて　なかったのね…\n<END>",
+   "en": "What are you doing\n<DPAUSE>\n\n\nOh... you didn't notice me...\n<END>"
+  },
+  {
+   "jp": "気をもたせておいて　悪いんだけど…\n\n実は　私　仲魔になれないの…\n<END>",
+   "en": "Feel bad for hopes up, but...\n\nActually, can't join you...\n<END>"
+  },
+  {
+   "jp": "…ごめんなさい\n<DPAUSE>\n\n\nいろいろ　してもらって　悪いんだけど\n<CLEAR>\nあなたの仲魔\n\n私のこと　なんだか　きらってるみたい…\n<END>",
+   "en": "...I'm sorry\n<DPAUSE>\n\n\nI feel bad for everything you did for\nme\n<CLEAR>\nYour demon seems to dislike me...\n<END>"
+  },
+  {
+   "jp": "…ごめんなさい\n<DPAUSE>\n\n\nいろいろ　してもらって　悪いんだけど…\n<CLEAR>\nやっぱり　あなたって\n\n私とは　つりあわないみたいね…\n<END>",
+   "en": "...I'm sorry\n<DPAUSE>\n\n\nI feel bad for everything\nyou did for me...\n<CLEAR>\nAs I thought, you\n\nand I aren't compatible...\n<END>"
+  },
+  {
+   "jp": "せっかくだけど　失礼するわ\n<PAUSE>\n\n\nかわりって訳じゃないけど　\n\n<$80><$14>持っていって！\n<END>",
+   "en": "I appreciate it but I'll take my leave\n<PAUSE>\n\n\nIt's not really a substitute, but\n\ntake this <$80><$14>!\n<END>"
+  },
+  {
+   "jp": "せっかくだけど　失礼するわ\n<PAUSE>\n\n\nじゃあね…\n<END>",
+   "en": "I appreciate it but I'll take my leave\n<PAUSE>\n\n\nSee you...\n<END>"
+  },
+  {
+   "jp": "そんなの　イヤ！\n\n絶対にイヤ！！\n<END>",
+   "en": "Don't want that!\n\nAbsolutely not!!\n<END>"
+  },
+  {
+   "jp": "待って\n<DPAUSE>\n私はここよ！\n<PAUSE>\n\n\n…なんだ\n\nもう私の友達が一緒にいるのね…\n<END>",
+   "en": "Wait\n<DPAUSE>\nI'm over here!\n<PAUSE>\n\n\n...What is it\n\nYou already have my friend with you...\n<END>"
+  }
+ ]
+}

@@ -1,0 +1,2179 @@
+{
+ "schema": "eve-dialogue/1",
+ "source": "flwdat/eve_files.bin",
+ "location": 16,
+ "entries": [
+  {
+   "jp": "おぉ、\n<DPAUSE>\nおぉ。\n\n\n<PAUSE>\nわしの友人がおる様じゃのゥ。\n\nせいぜい、大事にしてやっとくれェ。\n<CLEAR>\nこの通りじゃけェ。\n<END>",
+   "en": "Oh,\n<DPAUSE>\noh.\n\n\n<PAUSE>\nI have a friend.\n\nTake care of them.\n<CLEAR>\nThat's how it is.\n<END>"
+  },
+  {
+   "jp": "おぉ、\n<DPAUSE>\nおぉ。\n\n\n<PAUSE>\nわしの友人がおる様じゃのゥ。\n\nせいぜい、大事にしてやっとくれェ。\n<CLEAR>\n<$80><$14>を、やるけェ。\n\n\n<PAUSE>\nこの通りじゃァ、若いの。\n<END>",
+   "en": "Oh,\n<DPAUSE>\noh.\n\n\n<PAUSE>\nI have a friend.\n\nTake care of them.\n<CLEAR>\nHere's some <$80><$14> for you.\n\n\n<PAUSE>\nThat's how it is, young one.\n<END>"
+  },
+  {
+   "jp": "おぉ、\n<DPAUSE>\nおぉ。\n\n\n<PAUSE>\nわしの友人がおる様じゃのゥ。\n\nせいぜい、大事にしてやっとくれェ。\n<CLEAR>\n<$80><$14>を、やるけェ。\n\n\n<PAUSE>\nこの通りじゃァ、若いの。\n<END>",
+   "en": "Oh,\n<DPAUSE>\noh.\n\n\n<PAUSE>\nI have a friend.\n\nTake care of them.\n<CLEAR>\nHere's some <$80><$14> for you.\n\n\n<PAUSE>\nThat's how it is, young one.\n<END>"
+  },
+  {
+   "jp": "おぉ、\n<DPAUSE>\nおぉ。\n\n\n<PAUSE>\nわしの友人がおる様じゃのゥ。\n\nせいぜい、大事にしてやっとくれェ。\n<CLEAR>\nわしが愛飲しちょる、\n\n健康酒を飲ませてやるけェ。\n<END>",
+   "en": "Oh,\n<DPAUSE>\noh.\n\n\n<PAUSE>\nI have a friend.\n\nTake care of them.\n<CLEAR>\nI'll let you drink\n\nmy favorite health tonic.\n<END>"
+  },
+  {
+   "jp": "こいつのおかげで、まだ現役なんじゃァ。\n\n\n<DPAUSE>\nヒャッヒャッヒャ〜。\n<END>",
+   "en": "Still going strong.\n\n\n<DPAUSE>\nHeh heh heh.\n<END>"
+  },
+  {
+   "jp": "若いの。\n\nいつかの、仲魔になっちゃる約束。\n\nありゃァ、忘れてくれい。\n<CLEAR>\nやっぱり、歳にゃァ勝てん。\n\n\n<PAUSE>\nマイコンも、相変わらず一杯だしのゥ。\n<CLEAR>\nおまえさんと過ごした時間は、忘れんぞォ。\n\n\n<PAUSE>\nいい思い出を、\n\nあの世に持ってく事ができそうじゃァ。\n<CLEAR>\nヒャッヒャッヒャ〜。\n\n達者でのゥ！！\n<END>",
+   "en": "Young one.\n\nThat promise to be an ally...\nForget it.\n<CLEAR>\nCan't win against old age.\n\n\n<PAUSE>\nMycon is as busy as ever too.\n<CLEAR>\nI won't forget our time together.\n\n\n<PAUSE>\nI can take good memories with me.\n<CLEAR>\nHeh heh heh.\n\nTake care!!\n<END>"
+  },
+  {
+   "jp": "おゥ、若いの！\n\nマイコンの整理が、ついたようじゃの。\n\n\n<PAUSE>\nそれじゃァ約束通り、\n<END>",
+   "en": "Oh, young one!\n\nYou sorted out the Mycon situation.\n\n\n<PAUSE>\nThen as promised,\n<END>"
+  },
+  {
+   "jp": "仲魔に加えてもらおうかのゥ。\n<END>",
+   "en": "Join me?\n<END>"
+  },
+  {
+   "jp": "もちろん\n<END>",
+   "en": "Of course\n<END>"
+  },
+  {
+   "jp": "だめだ\n<END>",
+   "en": "No way\n<END>"
+  },
+  {
+   "jp": "よっしゃァ〜！\n\n待ちかねたぞォ！！\n<END>",
+   "en": "Alright!\n\nI've been waiting for this!!\n<END>"
+  },
+  {
+   "jp": "よっしゃァ〜！\n\n待ちかねたぞォ！！\n<END>",
+   "en": "Alright!\n\nI've been waiting for this!!\n<END>"
+  },
+  {
+   "jp": "そうかい。\n\n\n<PAUSE>\n年寄りはァ、邪魔かい\n<DPAUSE>\n…\n<DPAUSE>\n…\n\n\n<DPAUSE>\n寂しいのゥ。\n<CLEAR>\n<$80><$14>をやろうかの。\n\n\n<PAUSE>\nわしのかわりじゃ、とっとけ。\n\n\n<PAUSE>\n達者での。\n<END>",
+   "en": "Is that so.\n\n\n<PAUSE>\nSo old folks are just\n<DPAUSE>\nin the way...\n<DPAUSE>...\n\n\n<DPAUSE>\nHow lonely.\n<CLEAR>\nWant me to give you some <$80><$14>?\n\n\n<PAUSE>\nTake this, in my stead.\n\n\n<PAUSE>\nTake care.\n<END>"
+  },
+  {
+   "jp": "そうかい。\n\n\n<PAUSE>\n年寄りはァ、邪魔かい\n<DPAUSE>\n…\n<DPAUSE>\n…\n\n\n<DPAUSE>\n寂しいのゥ。\n<END>",
+   "en": "Is that so.\n\n\n<PAUSE>\nSo old folks are just\n<DPAUSE>\nin the way...\n<DPAUSE>...\n\n\n<DPAUSE>\nHow lonely.\n<END>"
+  },
+  {
+   "jp": "くおらァ、ハナタレェェ！\n\nまた出おったかァァ！！\n<END>",
+   "en": "You greenhorn!!\nHere again?!\n<END>"
+  },
+  {
+   "jp": "今日という今日はァ、容赦せんぞォ！！\n<END>",
+   "en": "No mercy today!!\n<END>"
+  },
+  {
+   "jp": "返り討ちにしてやる\n<END>",
+   "en": "I'll turn the tables\n<END>"
+  },
+  {
+   "jp": "なんの話だ\n<END>",
+   "en": "What's this\n<END>"
+  },
+  {
+   "jp": "おゥ！\n\n威勢がええのゥ。\n\n\n<PAUSE>\nこんなところで死なすのは惜しい。\n<CLEAR>\nどうじゃァ。\n\n\n<PAUSE>\nわしと組んでみんかァ？\n\n\n<DPAUSE>\nヒャッヒャッヒャ〜。\n<END>",
+   "en": "Oh!\n\nYou've got spirit.\n\n\n<PAUSE>\nShame to let you die here.\n<CLEAR>\nHow about it.\n\n\n<PAUSE>\nWant to team up with me?\n\n\n<DPAUSE>\nHeh heh heh.\n<END>"
+  },
+  {
+   "jp": "喰\n<DPAUSE>\nら\n<DPAUSE>\nえェェェッ！！\n<END>",
+   "en": "Ea\n<DPAUSE>\nt\n<DPAUSE>\nthis!!\n<END>"
+  },
+  {
+   "jp": "細かい事を気にしていると、\n\n大きな人物になれんぞォ！！\n<END>",
+   "en": "Don't sweat the small stuff.\n\nYou'll never be great!!\n<END>"
+  },
+  {
+   "jp": "細かい事を気にしていると、\n\n大きな人物になれんぞォ！！\n<END>",
+   "en": "Don't sweat the small stuff.\n\nYou'll never be great!!\n<END>"
+  },
+  {
+   "jp": "おぉ、\n<DPAUSE>\nおぉ。\n\n\n<PAUSE>\n見つけたぞォ。\n<CLEAR>\nおまえさんに渡すもんを、\n\n持って来たんじゃァ。\n<END>",
+   "en": "Oh,\n<DPAUSE>\noh.\n\n\n<PAUSE>\nI found you.\n<CLEAR>\nI brought something to give to you.\n<END>"
+  },
+  {
+   "jp": "ほれッ。\n<END>",
+   "en": "Here.\n<END>"
+  },
+  {
+   "jp": "受け取る\n<END>",
+   "en": "Accept\n<END>"
+  },
+  {
+   "jp": "いらない\n<END>",
+   "en": "Don't need it\n<END>"
+  },
+  {
+   "jp": "聞いて驚くなァ。\n\n<$80><$14>じゃァ！\n\nヒャッヒャッヒャ〜。\n<CLEAR>\nン？\n\n\n<PAUSE>\nあまり、驚いとらんなァ。\n\nつまらん。\n<END>",
+   "en": "Prepare yourself.\n\nIt's <$80><$14>!\n\nHeh heh heh.\n<CLEAR>\nHm?\n\n\n<PAUSE>\nYou don't seem very surprised.\n\nHow boring.\n<END>"
+  },
+  {
+   "jp": "聞いて驚くなァ。\n\n<$80><$14>じゃァ！\n\nヒャッヒャッヒャ〜。\n<CLEAR>\nン？\n\n\n<PAUSE>\nあまり、驚いとらんなァ。\n\nつまらん。\n<END>",
+   "en": "Prepare yourself.\n\nIt's <$80><$14>!\n\nHeh heh heh.\n<CLEAR>\nHm?\n\n\n<PAUSE>\nYou don't seem very surprised.\n\nHow boring.\n<END>"
+  },
+  {
+   "jp": "まァ、そう言わずに受け取れェ！\n<CLEAR>\n聞いて驚くなァ。\n\n<$80><$14>じゃァ！\n\nヒャッヒャッヒャ〜。\n<CLEAR>\nン？\n\n\n<PAUSE>\nあまり、驚いとらんなァ。\n\nつまらん。\n<END>",
+   "en": "Take it!\n<CLEAR>\nPrepare yourself.\n\nIt's <$80><$14>!\n\nHeh heh heh.\n<CLEAR>\nHm?\n\n\n<PAUSE>\nYou don't seem very surprised.\n\nHow boring.\n<END>"
+  },
+  {
+   "jp": "なんじゃ、せっかく持ってきたのに。\n\n\n<PAUSE>\n良い剣なのにのゥ。\n\n\n<PAUSE>\nおまえさん、もったいない事をしたのゥ。\n<CLEAR>\nでは、\n<DPAUSE>\nさらばじゃァ。\n\n\n<DPAUSE>\nヒャッヒャッヒャ〜。\n<END>",
+   "en": "What's the matter? I brought it all\n\nthis way. \n<PAUSE>\nIt's a fine sword, too.\n\n\n<PAUSE>\nYou've been wasteful.\n<CLEAR>\nWell then,\n<DPAUSE>\n farewell. \n<DPAUSE>\nHeh heh heh.\n<END>\n"
+  },
+  {
+   "jp": "さびしいのゥ。\n\n\n<PAUSE>\n年寄りには、話しかけてくれんのかのゥ。\n<END>",
+   "en": "How lonely.\n\n\n<PAUSE>\nNobody talks to an old man?\n<END>"
+  },
+  {
+   "jp": "ぶぇ〜〜〜\n<DPAUSE>\nっくしょん！！\n\nちきしょうめェ！\n\n\n<PAUSE>\nいや、\n<DPAUSE>\nこりゃァ失礼したァ。\n<END>",
+   "en": "Beeeeee\n<DPAUSE>\nACHOO!!\n\nYou darn kid!\n\n\n<PAUSE>\nWell,\n<DPAUSE>\npardon me for that.\n<END>"
+  },
+  {
+   "jp": "これ、若いの。\n\n\n<PAUSE>\n年寄りを、ないがしろにするでない。\n<END>",
+   "en": "Here, young one.\n\n\n<PAUSE>\nDon't neglect your elders.\n<END>"
+  },
+  {
+   "jp": "さびしいのゥ。\n\n\n<PAUSE>\nわしも、若い衆と話がしたいのゥ。\n<END>",
+   "en": "How lonely.\n\n\n<PAUSE>\nI want to talk with the young folks.\n<END>"
+  },
+  {
+   "jp": "おぉ、\n<DPAUSE>\nおぉ。\n\n\n<PAUSE>\nこんなジジィをいじめて、楽しいかィ。\n<CLEAR>\n無駄な殺生はァ、\n\nするもんじゃねェぞ。\n<END>",
+   "en": "Oh,\n<DPAUSE>\noh.\n\n\n<PAUSE>\nBullying an old man?\n<CLEAR>\nNeedless killing is\n\nsomething you shouldn't do.\n<END>"
+  },
+  {
+   "jp": "なッ、\n<DPAUSE>\nなッ。\n<END>",
+   "en": "Nn,\n<DPAUSE>\nnn.\n<END>"
+  },
+  {
+   "jp": "見逃してやる\n<END>",
+   "en": "I'll let you go\n<END>"
+  },
+  {
+   "jp": "逃がさない\n<END>",
+   "en": "I won't let you escape\n<END>"
+  },
+  {
+   "jp": "おぉ、\n<DPAUSE>\nおぉ。\n\n\n<PAUSE>\nさすがは、サマナーじゃァ。\n<CLEAR>\nよしッ。\n\n\n<PAUSE>\nこの命、おまえさんに預けてみるかィ！\n<END>",
+   "en": "Oh,\n<DPAUSE>\noh.\n\n\n<PAUSE>\nAs expected of a Summoner.\n<CLEAR>\nAll right.\n\n\n<PAUSE>\nI'll entrust my life to you!\n<END>"
+  },
+  {
+   "jp": "おぉ、\n<DPAUSE>\nおぉ。\n\n\n<PAUSE>\nさすがは、サマナーじゃァ。\n<CLEAR>\nよしッ。\n\n\n<PAUSE>\nこの命、おまえさんに預けてみるかィ！\n<END>",
+   "en": "Oh,\n<DPAUSE>\noh.\n\n\n<PAUSE>\nAs expected of a Summoner.\n<CLEAR>\nAll right.\n\n\n<PAUSE>\nI'll entrust my life to you!\n<END>"
+  },
+  {
+   "jp": "甘い甘いィ！\n\n\n<PAUSE>\nガムシロップの様に、甘いわァ！！\n<END>",
+   "en": "Sweet, sweet!\n\n\n<PAUSE>\nAs sweet as corn syrup!!\n<END>"
+  },
+  {
+   "jp": "おぉ、\n<DPAUSE>\nおぉ。\n\n\n<PAUSE>\nさすがはサマナー。\n\n自分の主張は、頑として曲げんらしい。\n<CLEAR>\n男じゃのゥ。\n\n\n<PAUSE>\nよしッ、\n<DPAUSE>\n気にいった。\n\n\n<PAUSE>\nこの命、おまえさんに預けてみるかィ！\n<END>",
+   "en": "Oh,\n<DPAUSE>\noh.\n\n\n<PAUSE>\nAs expected of a Summoner. You never\nback down from what you believe in.\n<CLEAR>\nYou're a real man.\n\n\n<PAUSE>\nAll right,\n<DPAUSE>\nI like your style.\n\n\n<PAUSE>\nI'll entrust my life to you!\n<END>"
+  },
+  {
+   "jp": "年寄りを甘く見ちゃァ、\n<DPAUSE>\nいかんぞォ！！\n<END>",
+   "en": "Don't underestimate me,\n<DPAUSE>\nor\nyou'll regret it!!\n<END>"
+  },
+  {
+   "jp": "年寄りを甘く見ちゃァ、\n<DPAUSE>\nいかんぞォ！！\n<END>",
+   "en": "Don't underestimate me,\n<DPAUSE>\nor\nyou'll regret it!!\n<END>"
+  },
+  {
+   "jp": "<$80><$14>を、手に入れた。\n<END>",
+   "en": "You got <$80><$14>.\n<END>"
+  },
+  {
+   "jp": "はて。\n\n\n<PAUSE>\nおまえさん、欲張ってはいかんのゥ。\n\n\n<PAUSE>\nもう、それで十分じゃァ。\n<CLEAR>\nそれじゃ、達者でのゥ。\n<END>",
+   "en": "Well now.\n\n\n<PAUSE>\nDon't be greedy, young one.\n\n\n<PAUSE>\nThat should be enough.\n<CLEAR>\nTake care, now.\n<END>"
+  },
+  {
+   "jp": "持っていないじゃァねェか。\n<END>",
+   "en": "You don't have it?\n<END>"
+  },
+  {
+   "jp": "年寄りを、ばかにするもんじゃァねェ！\n<END>",
+   "en": "Don't mock an old man!\n<END>"
+  },
+  {
+   "jp": "年寄りをばかにするにも、\n\nほどがあるぞゥ！！\n<END>",
+   "en": "Don't push your luck!\n<END>"
+  },
+  {
+   "jp": "毎日まいにち、ご苦労だのゥ。\n<END>",
+   "en": "Hard day's work.\n<END>"
+  },
+  {
+   "jp": "今日は、何の用じゃ。\n<END>",
+   "en": "What brings you?\n<END>"
+  },
+  {
+   "jp": "仲魔になれ\n<END>",
+   "en": "Join me\n<END>"
+  },
+  {
+   "jp": "なんかくれ\n<END>",
+   "en": "Give me something\n<END>"
+  },
+  {
+   "jp": "話がある\n<END>",
+   "en": "I have something to say\n<END>"
+  },
+  {
+   "jp": "去れ\n<END>",
+   "en": "Leave\n<END>"
+  },
+  {
+   "jp": "そいつァ、どうしたもんかのゥ。\n\n\n<PAUSE>\nおまえさんしだいかのゥ。\n<END>",
+   "en": "Now, what should we do about that...\n\n\n<PAUSE>\nIt's up to you.\n<END>"
+  },
+  {
+   "jp": "そいつァ、どうしたもんかのゥ。\n<END>",
+   "en": "What should we do?\n<END>"
+  },
+  {
+   "jp": "おぉ、\n<DPAUSE>\nおぉ。\n\n\n<PAUSE>\n<$80><$14>がァ、欲しいんかい。\n\n\n<PAUSE>\nよし、よし。\n<END>",
+   "en": "Oh,\n<DPAUSE>\noh.\n\n\n<PAUSE>\nSo you want <$80><$14>?\n\n\n<PAUSE>\nAll right, all right.\n<END>"
+  },
+  {
+   "jp": "そいつァ、どうしたもんかのゥ。\n<END>",
+   "en": "What should we do?\n<END>"
+  },
+  {
+   "jp": "おぉ、\n<DPAUSE>\nおぉ。\n\n\n<PAUSE>\n話相手になってくれるんかい。\n<END>",
+   "en": "Oh,\n<DPAUSE>\noh.\n\n\n<PAUSE>\nTalk with me?\n<END>"
+  },
+  {
+   "jp": "おぉ、\n<DPAUSE>\nおぉ。\n\n\n<PAUSE>\n話相手になってくれるんかい。\n<END>",
+   "en": "Oh,\n<DPAUSE>\noh.\n\n\n<PAUSE>\nTalk with me?\n<END>"
+  },
+  {
+   "jp": "寂しいのゥ。\n\n\n<PAUSE>\nどうして年寄りはァ、\n<DPAUSE>\n\n\n邪魔者扱いかァのゥ。\n<CLEAR>\n寂しいのゥ。\n<END>",
+   "en": "How lonely.\n\n\n<PAUSE>\nWhy do people treat\n<DPAUSE>\n\n\nold folks as nuisances?\n<CLEAR>\nHow lonely.\n<END>"
+  },
+  {
+   "jp": "寂しいのゥ。\n\n\n<PAUSE>\nだァれも、\n\n\n<PAUSE>\nだァれも年寄りの話を、聞いてくれよらん。\n<CLEAR>\n寂しいのゥ。\n<END>",
+   "en": "How lonely.\n\n\n<PAUSE>\nNobody,\n\n\n<PAUSE>\nNobody listens to an old man's stories.\n<CLEAR>\nHow lonely.\n<END>"
+  },
+  {
+   "jp": "毎日まいにち、ご苦労だのゥ。\n<END>",
+   "en": "Hard day's work.\n<END>"
+  },
+  {
+   "jp": "今日は、何しに来よったんじゃァ。\n<END>",
+   "en": "What brings you?\n<END>"
+  },
+  {
+   "jp": "あなたに会うため\n<END>",
+   "en": "To see you\n<END>"
+  },
+  {
+   "jp": "仲魔探し\n<END>",
+   "en": "Looking for allies\n<END>"
+  },
+  {
+   "jp": "鍛練\n<END>",
+   "en": "Training\n<END>"
+  },
+  {
+   "jp": "悪魔退治\n<END>",
+   "en": "Demon hunting\n<END>"
+  },
+  {
+   "jp": "よけいなお世話\n<END>",
+   "en": "None of your business\n<END>"
+  },
+  {
+   "jp": "おぉ、\n<DPAUSE>\nおぉ。\n\n\n<PAUSE>\nうれしい事を、言いよる。\n<CLEAR>\nおまえさんの出方次第によっちゃァ、\n\n共に暴れてやらんでもないがの。\n<END>",
+   "en": "Oh,\n<DPAUSE>\noh.\n\n\n<PAUSE>\nNice words.\n<CLEAR>\nIf you behave, I might join you.\n<END>"
+  },
+  {
+   "jp": "おぉ、\n<DPAUSE>\nおぉ。\n\n\n<PAUSE>\nうれしい事を、言いよるのゥ。\n<END>",
+   "en": "Oh,\n<DPAUSE>\noh.\n\n\n<PAUSE>\nNice words.\n<END>"
+  },
+  {
+   "jp": "おぉ、\n<DPAUSE>\nおぉ。\n\n\n<PAUSE>\nそいつァ、難儀なこった。\n<CLEAR>\nわしにも何か、手伝えんかのゥ。\n\n\n<PAUSE>\nまァ、おまえさんの出方次第じゃが。\n<END>",
+   "en": "Oh,\n<DPAUSE>\noh.\n\n\n<PAUSE>\nThat sounds rough.\n<CLEAR>\nCan I help?\n\n\n<PAUSE>\nWell, that depends on you.\n<END>"
+  },
+  {
+   "jp": "おぉ、\n<DPAUSE>\nおぉ。\n\n\n<PAUSE>\nそうじゃったかァ。\n<END>",
+   "en": "Oh,\n<DPAUSE>\noh.\n\n\n<PAUSE>\nIs that so.\n<END>"
+  },
+  {
+   "jp": "そいつァ、偉いのゥ。\n\n若いのにのゥ。\n\n\n<PAUSE>\nわしにも何か、手伝えんかのゥ。\n<END>",
+   "en": "Admirable.\n\nFor someone so young.\n\n\n<PAUSE>\nCan I help?\n<END>"
+  },
+  {
+   "jp": "おぉ、\n<DPAUSE>\nおぉ。\n\n\n<PAUSE>\nそうじゃったかァ。\n<END>",
+   "en": "Oh,\n<DPAUSE>\noh.\n\n\n<PAUSE>\nIs that so.\n<END>"
+  },
+  {
+   "jp": "悲しいのゥ。\n<CLEAR>\n若い衆にゃァ、\n<DPAUSE>\n命の重さっちゅうか、\n\n\n<DPAUSE>\n大事さっちゅうもんがァ、\n\n\n<DPAUSE>\n分かっとらんらしい。\n<END>",
+   "en": "How sad.\n<CLEAR>\nYoung folks these days,\n<DPAUSE>\ndon't understand\n\n\n<DPAUSE>\nthe weight of life,\n\n\n<DPAUSE>\nor what's important.\n<END>"
+  },
+  {
+   "jp": "おぉ、\n<DPAUSE>\nおぉ。\n\n\n<PAUSE>\nそうじゃったかァ。\n\n\n<PAUSE>\nそいつァ、大変じゃのゥ。\n<END>",
+   "en": "Oh,\n<DPAUSE>\noh.\n\n\n<PAUSE>\nIs that so.\n\n\n<PAUSE>\nThat sounds terrible.\n<END>"
+  },
+  {
+   "jp": "寂しいのゥ。\n\nどうして年寄りを、粗末に扱うかのゥ。\n\n\n<PAUSE>\nはてさて、\n<DPAUSE>\nどうしたもんか。\n<END>",
+   "en": "How lonely. Why do people treat old\nfolks so poorly?\n\n\n<PAUSE>\nWell now. What can you do.\n<END>"
+  },
+  {
+   "jp": "年寄りは、邪魔者扱いかい。\n\n\n<PAUSE>\n昔は良かったのゥ。\n\n\n<PAUSE>\n寂しいのゥ。\n<END>",
+   "en": "Old folks are just nuisances, huh?\n\n\n<PAUSE>\nThings were better in the old days.\n\n\n<PAUSE>\nHow lonely.\n<END>"
+  },
+  {
+   "jp": "元気にやっとるかァ、若いの。\n<END>",
+   "en": "How are you, young one?\n<END>"
+  },
+  {
+   "jp": "わしに、何の用じゃァ。\n<END>",
+   "en": "What do you want?\n<END>"
+  },
+  {
+   "jp": "仲魔になれ\n<END>",
+   "en": "Join me\n<END>"
+  },
+  {
+   "jp": "なんかくれ\n<END>",
+   "en": "Give me something\n<END>"
+  },
+  {
+   "jp": "話がある\n<END>",
+   "en": "I have something to say\n<END>"
+  },
+  {
+   "jp": "去れ\n<END>",
+   "en": "Leave\n<END>"
+  },
+  {
+   "jp": "うれしい事を、言ってくれよる。\n<CLEAR>\nおまえさんの出方次第によっちゃァ、\n\n共に暴れてやらんでもないぞォ。\n<END>",
+   "en": "You've said something nice.\n<CLEAR>\nIf you behave, I might join you.\n<END>"
+  },
+  {
+   "jp": "はてさて、\n<DPAUSE>\nどうしたもんか。\n<END>",
+   "en": "Well now.\nWhat can you do.\n<END>"
+  },
+  {
+   "jp": "いいとも、いいとも。\n\nこづかいじゃァ。\n<CLEAR>\n<$80><$14>じゃァ。\n\n\n<PAUSE>\nお母さんには、黙っとけェ。\n<END>",
+   "en": "Of course, of course.\n\nHere's a little spending money.\n<CLEAR>\nIt's <$80><$14>.\n\n\n<PAUSE>\nDon't tell your mother.\n<END>"
+  },
+  {
+   "jp": "はてさて、\n<DPAUSE>\nどうしたもんかのゥ。\n<END>",
+   "en": "Well now.\nWhat can you do.\n<END>"
+  },
+  {
+   "jp": "おぉ、\n<DPAUSE>\nおぉ。\n\n\n<PAUSE>\n話相手になってくれるんかい。\n<END>",
+   "en": "Oh,\n<DPAUSE>\noh.\n\n\n<PAUSE>\nTalk with me?\n<END>"
+  },
+  {
+   "jp": "何でェわしが、\n\nこんなハナタレのお守をせにゃァ、\n\nならんのじゃァ。\n<CLEAR>\n気に喰わん。\n<END>",
+   "en": "Why babysit a greenhorn?\nI just don't get it.\n<CLEAR>\nI don't like it.\n<END>"
+  },
+  {
+   "jp": "悲しいのゥ。\n\n年寄りは、邪魔者扱いかい。\n\n\n<PAUSE>\n歳は取りたくないもんじゃァ。\n<END>",
+   "en": "How sad.\nOld folks are nuisances, huh?\n\n\n<PAUSE>\nNobody wants to get old.\n<END>"
+  },
+  {
+   "jp": "おぉ、\n<DPAUSE>\nおぉ。\n\n\n<PAUSE>\n年寄りだと思うて、言ってくれるのゥ。\n<END>",
+   "en": "Oh,\n<DPAUSE>\noh.\n\n\n<PAUSE>\nYou think I'm just an\nold man, don't you.\n<END>"
+  },
+  {
+   "jp": "元気でやっとるかァ、若いの。\n<END>",
+   "en": "How are you, young one?\n<END>"
+  },
+  {
+   "jp": "何しに来よったんじゃァ。\n<END>",
+   "en": "What do you want?\n<END>"
+  },
+  {
+   "jp": "あなたに会うため\n<END>",
+   "en": "To see you\n<END>"
+  },
+  {
+   "jp": "仲魔探し\n<END>",
+   "en": "Looking for allies\n<END>"
+  },
+  {
+   "jp": "鍛練\n<END>",
+   "en": "Training\n<END>"
+  },
+  {
+   "jp": "悪魔退治\n<END>",
+   "en": "Demon hunting\n<END>"
+  },
+  {
+   "jp": "よけいなお世話\n<END>",
+   "en": "None of your business\n<END>"
+  },
+  {
+   "jp": "おぉ、\n<DPAUSE>\nおぉ。\n\n\n<PAUSE>\nうれしい事を、言いよるのゥ。\n<CLEAR>\nおまえさんの出方次第によっちゃァ、\n\n共に暴れてやらんでもないぞォ。\n<END>",
+   "en": "Oh,\n<DPAUSE>\noh.\n\n\n<PAUSE>\nNice words.\n<CLEAR>\nIf you behave, I might join you.\n<END>"
+  },
+  {
+   "jp": "それはァ、それはァ。\n\n\n<PAUSE>\nご苦労なこってェ。\n<END>",
+   "en": "My, my.\n\n\n<PAUSE>\nYou've been through a lot, eh.\n<END>"
+  },
+  {
+   "jp": "おぉ、\n<DPAUSE>\nおぉ。\n\n\n<PAUSE>\nそいつァ、難儀なこったァ。\n<END>",
+   "en": "Oh,\n<DPAUSE>\noh.\n\n\n<PAUSE>\nThat sounds rough.\n<END>"
+  },
+  {
+   "jp": "おぉ、\n<DPAUSE>\nおぉ。\n\n\n<PAUSE>\nそいつァ、難儀なこったァ。\n<END>",
+   "en": "Oh,\n<DPAUSE>\noh.\n\n\n<PAUSE>\nThat sounds rough.\n<END>"
+  },
+  {
+   "jp": "そいつァ、偉いのゥ。\n\nまだまだ、遊びたい盛りじゃろうに。\n\n\n<PAUSE>\nヒャッヒャッヒャ〜。\n<END>",
+   "en": "That's admirable. And you're still at\nthe age where you want to have fun.\n\n\n<PAUSE>\nHeh heh heh.\n<END>"
+  },
+  {
+   "jp": "通り魔の真似事が、\n<DPAUSE>\nかァ。\n\n\n<PAUSE>\nものは言い様じゃのゥ。\n<END>",
+   "en": "So you've been going\n<DPAUSE>\non a rampage,\n\n\n<PAUSE>\nhuh.\n<END>"
+  },
+  {
+   "jp": "悲しいのゥ。\n<CLEAR>\n若い衆にゃァ、\n<DPAUSE>\n命の重さっちゅうか、\n\n\n<DPAUSE>\n大事さっちゅうもんがァ、\n\n\n<DPAUSE>\n分かっとらんらしい。\n<CLEAR>\n恐ろしい事よのゥ。\n<END>",
+   "en": "How sad.\n<CLEAR>\nYoung folks these days,\n<DPAUSE>\ndon't understand\n\n\n<DPAUSE>\nthe weight of life,\n\n\n<DPAUSE>\nor what's important.\n<CLEAR>\nHow terrifying.\n<END>"
+  },
+  {
+   "jp": "なんじゃとォ！\n\n\n<PAUSE>\n年寄りだと思うて、\n\nあなどってはいかんぞォ！！\n<END>",
+   "en": "What!\n\n\n<PAUSE>\nDon't underestimate me!!\n<END>"
+  },
+  {
+   "jp": "寂しいのゥ。\n\nどうして年寄りを、粗末に扱うかのゥ。\n\n\n<PAUSE>\nはてさて、\n<DPAUSE>\nどうしたもんか。\n<END>",
+   "en": "How lonely. Why do people treat old\nfolks so poorly?\n\n\n<PAUSE>\nWell now. What can you do.\n<END>"
+  },
+  {
+   "jp": "年寄りは、邪魔者扱いかい。\n\n\n<PAUSE>\n昔は良かったのゥ。\n\n\n<PAUSE>\n寂しいのゥ。\n<END>",
+   "en": "Old folks are just nuisances, huh?\n\n\n<PAUSE>\nThings were better in the old days.\n\n\n<PAUSE>\nHow lonely.\n<END>"
+  },
+  {
+   "jp": "小僧めェ。\n\n\n<PAUSE>\nまァた、悪さをしに来おったかァ。\n<END>",
+   "en": "You little brat.\n\n\n<PAUSE>\nHere you come again, causing trouble.\n<END>"
+  },
+  {
+   "jp": "用を言えェ。\n<END>",
+   "en": "What is it?\n<END>"
+  },
+  {
+   "jp": "仲魔になれ\n<END>",
+   "en": "Join me\n<END>"
+  },
+  {
+   "jp": "なんかくれ\n<END>",
+   "en": "Give me something\n<END>"
+  },
+  {
+   "jp": "話がある\n<END>",
+   "en": "I have something to say\n<END>"
+  },
+  {
+   "jp": "去れ\n<END>",
+   "en": "Leave\n<END>"
+  },
+  {
+   "jp": "何をぬかすと思えば。\n<END>",
+   "en": "What nonsense.\n<END>"
+  },
+  {
+   "jp": "はてさて。\n\n何をぬかすと思えば。\n<END>",
+   "en": "Well now.\nWhat nonsense.\n<END>"
+  },
+  {
+   "jp": "はてさて。\n\n何をぬかすと思えば。\n<END>",
+   "en": "Well now.\nWhat nonsense.\n<END>"
+  },
+  {
+   "jp": "はてさて。\n\n何をぬかすと思えば。\n\n\n<PAUSE>\nそれが、目上のもんに口をきく態度かァ！\n<END>",
+   "en": "Well now.\n\nWhat nonsense.\n\n\n<PAUSE>\nIs that how you treat your elder?\n<END>"
+  },
+  {
+   "jp": "たわけッ。\n\n\n<PAUSE>\nそれが、目上のもんに口をきく態度かァ！\n<END>",
+   "en": "You fool!\n\n\n<PAUSE>\nIs that how you treat your elder?\n<END>"
+  },
+  {
+   "jp": "たわけッ。\n\n\n<PAUSE>\nそれが、目上のもんに口をきく態度かァ！\n<END>",
+   "en": "You fool!\n\n\n<PAUSE>\nIs that how you treat your elder?\n<END>"
+  },
+  {
+   "jp": "たわけッ。\n\n\n<PAUSE>\nそれが、目上のもんに口をきく態度かァ！\n<END>",
+   "en": "You fool!\n\n\n<PAUSE>\nIs that how you treat your elder?\n<END>"
+  },
+  {
+   "jp": "年寄りだと思って、\n\nあなどってはいかんぞォ！！\n<END>",
+   "en": "Don't underestimate me!!\n<END>"
+  },
+  {
+   "jp": "くおらァ！\n\nこの、ハナタレがァ！\n<END>",
+   "en": "You!\nYou greenhorn!\n<END>"
+  },
+  {
+   "jp": "わしんとこへ、何しに来たかァ！\n<END>",
+   "en": "What are you doing here?\n<END>"
+  },
+  {
+   "jp": "あなたに会いに\n<END>",
+   "en": "To see you\n<END>"
+  },
+  {
+   "jp": "仲魔探し\n<END>",
+   "en": "Looking for allies\n<END>"
+  },
+  {
+   "jp": "鍛練\n<END>",
+   "en": "Training\n<END>"
+  },
+  {
+   "jp": "悪魔退治\n<END>",
+   "en": "Demon hunting\n<END>"
+  },
+  {
+   "jp": "よけいなお世話\n<END>",
+   "en": "None of your business\n<END>"
+  },
+  {
+   "jp": "１\n<DPAUSE>\n０\n<DPAUSE>\n０\n<DPAUSE>\n０\n<DPAUSE>\n０\n<DPAUSE>\n０\n<DPAUSE>\n年、\n<DPAUSE>\n早いわァ！\n\n\n<PAUSE>\n出直して来い。\n\nヒャッヒャッヒャ〜。\n<END>",
+   "en": "1\n<DPAUSE>\n0\n<DPAUSE>\n0\n<DPAUSE>\n0\n<DPAUSE>\n0\n<DPAUSE>\n0\n<DPAUSE>\nyears,\n<DPAUSE>\nand counting!\n\n\n<PAUSE>\nCome back when you've learned some\nmanners. Heh heh heh.\n<END>"
+  },
+  {
+   "jp": "小僧が、何かさえずりよる。\n\n\n<PAUSE>\nヒャッヒャッヒャ〜。\n<END>",
+   "en": "The kid won't shut up.\n\n\n<PAUSE>\nHeh heh heh.\n<END>"
+  },
+  {
+   "jp": "おぉ、\n<DPAUSE>\nおぉ。\n\n\n<PAUSE>\nそいつァ、難儀じゃのゥ。\n<END>",
+   "en": "Oh,\n<DPAUSE>\noh.\n\n\n<PAUSE>\nThat sounds rough.\n<END>"
+  },
+  {
+   "jp": "それで、わしんとこへ来たじゃとォ。\n<CLEAR>\n１\n<DPAUSE>\n０\n<DPAUSE>\n０\n<DPAUSE>\n０\n<DPAUSE>\n０\n<DPAUSE>\n０\n<DPAUSE>\n年、\n<DPAUSE>\n早いわァ！\n\n\n<PAUSE>\n出直して来い。\n<END>",
+   "en": "So you came to me for that, huh.\n<CLEAR>\n1\n<DPAUSE>\n0\n<DPAUSE>\n0\n<DPAUSE>\n0\n<DPAUSE>\n0\n<DPAUSE>\n0\n<DPAUSE>\nyears,\n<DPAUSE>\nand counting!\n\n\n<PAUSE>\nCome back when you've\n\nlearned some manners.\n<END>"
+  },
+  {
+   "jp": "そいつァ、偉いのゥ。\n\n\n<PAUSE>\n若いのにのゥ。\n<END>",
+   "en": "That's admirable.\n\n\n<PAUSE>\nFor someone so young.\n<END>"
+  },
+  {
+   "jp": "通り魔の真似事が、\n<DPAUSE>\nかァ。\n\n年寄りをだましちゃァ、いかん。\n<END>",
+   "en": "So you've been going\n<DPAUSE>\non a rampage.\n\nDon't fool an old man.\n<END>"
+  },
+  {
+   "jp": "なんちゅう事を！\n\n\n<PAUSE>\nこの、バチ当たりがァ！\n<END>",
+   "en": "How dare you!\n\n\n<PAUSE>\nYou wretched thing!\n<END>"
+  },
+  {
+   "jp": "なんちゅう事を！\n\n\n<PAUSE>\nこの、バチ当たりがァ！\n<END>",
+   "en": "How dare you!\n\n\n<PAUSE>\nYou wretched thing!\n<END>"
+  },
+  {
+   "jp": "寂しいのゥ。\n\n\n<PAUSE>\nどうして年寄りはァ、\n<DPAUSE>\n\n\n邪魔者扱いかァのゥ。\n<CLEAR>\n寂しいのゥ。\n<END>",
+   "en": "How lonely.\n\n\n<PAUSE>\nWhy do people treat\n<DPAUSE>\n\n\nold folks as nuisances?\n<CLEAR>\nHow lonely.\n<END>"
+  },
+  {
+   "jp": "なんじゃとォ！\n<CLEAR>\n年寄りだと思うて、\n\nあなどってはいかんぞォ！\n\n\n<PAUSE>\nヒャッヒャッヒャ〜。\n<END>",
+   "en": "What!\n<CLEAR>\nDon't underestimate me\n\njust because I'm old!\n\n\n<PAUSE>\nHeh heh heh.\n<END>"
+  },
+  {
+   "jp": "こんな所におったら、家族が心配するぞ。\n<END>",
+   "en": "Go home before your family worries.\n<END>"
+  },
+  {
+   "jp": "さっさと帰って、小便して寝るこった。\n<END>",
+   "en": "Go home, kid.\n<END>"
+  },
+  {
+   "jp": "わかった\n<END>",
+   "en": "Fine\n<END>"
+  },
+  {
+   "jp": "よけいなお世話\n<END>",
+   "en": "None of your business\n<END>"
+  },
+  {
+   "jp": "おぉ、\n<DPAUSE>\nおぉ。\n\n\n<PAUSE>\nいい子じゃのゥ。\n\n<$80><$14>を、くれてやろう。\n<CLEAR>\n達者でな。\n<END>",
+   "en": "Oh,\n<DPAUSE>\noh.\n\n\n<PAUSE>\nWhat a good kid.\n\nHere's some <$80><$14> for you.\n<CLEAR>\nTake care.\n<END>"
+  },
+  {
+   "jp": "なんじゃ。\n\n骨のない奴じゃのゥ。\n<END>",
+   "en": "What's the matter.\n\nYou've got no backbone.\n<END>"
+  },
+  {
+   "jp": "なんじゃ。\n\n骨のない奴じゃのゥ。\n\n\n<PAUSE>\n見損なったわッ！\n<END>",
+   "en": "What's the matter.\n\nYou've got no backbone.\n\n\n<PAUSE>\nI'm disappointed in you!\n<END>"
+  },
+  {
+   "jp": "ヒャッヒャッヒャ〜。\n\n骨のある奴じゃァ。\n<CLEAR>\nわしの若い頃に、よう似ちょる。\n\n気に入ったぞォ！\n<CLEAR>\n茶飲み友達にしてやろうかいの。\n<END>",
+   "en": "Heh heh heh.\n\nYou've got guts.\n<CLEAR>\nJust like me back then.\n\nI like you!\n<CLEAR>\nBe my tea buddy?\n<END>"
+  },
+  {
+   "jp": "ヒャッヒャッヒャ〜。\n\n骨のある奴じゃァ。\n<CLEAR>\nわしの若い頃に、よう似ちょる。\n<END>",
+   "en": "Heh heh heh.\n\nYou've got guts.\n<CLEAR>\nJust like me back then.\n<END>"
+  },
+  {
+   "jp": "ぬかせ小僧！\n\n\n<PAUSE>\n調子に乗りおって！！\n<END>",
+   "en": "Shut up, kid!\n\n\n<PAUSE>\nDon't get cocky!!\n<END>"
+  },
+  {
+   "jp": "悪魔を殺しておいて、\n\n\n<DPAUSE>\nよくもまァ、\n<DPAUSE>\nのうのうと、\n\n\n<DPAUSE>\nほっつき回っておられるのゥ。\n<END>",
+   "en": "You go around killing demons \n<DPAUSE>\nand\n\nyet you still \n<DPAUSE>\ncasually \n<DPAUSE>\nwander about?\n<END>\n"
+  },
+  {
+   "jp": "悪魔を殺しても、何とも思わんのかァ。\n<END>",
+   "en": "Doesn't it bother you\nat all to kill demons?\n<END>"
+  },
+  {
+   "jp": "気がとがめる\n<END>",
+   "en": "I feel guilty\n<END>"
+  },
+  {
+   "jp": "何とも思わない\n<END>",
+   "en": "It doesn't bother me\n<END>"
+  },
+  {
+   "jp": "おぉ、\n<DPAUSE>\nおぉ。\n\n\n<DPAUSE>\nやはり、そう思うんかァ。\n\n\n<PAUSE>\nおまえさんなりに、悩んでおるんだのゥ。\n<END>",
+   "en": "Oh,\n<DPAUSE>\n oh. \n<DPAUSE>\nSo that's how you feel. \n<PAUSE>\nYou've\n\ngot your own struggles, don't you.\n<END>\n"
+  },
+  {
+   "jp": "はてさて、本心かどうか。\n\n\n<PAUSE>\n年寄りを簡単にだませると思うたら、\n\n\n<DPAUSE>\n大間違いじゃァ！！\n<END>",
+   "en": "Now, do you mean that? \n<PAUSE>\nIf you think\n\nan old man's easy to fool, \n<DPAUSE>\nthink again!!\n<END>\n"
+  },
+  {
+   "jp": "おまえさん、目がうそを言っちょる。\n\n\n<PAUSE>\nその目は、危険な目じゃけェ。\n<END>",
+   "en": "Your eyes are telling lies.\n\n\n<PAUSE>\nThose are dangerous eyes you've got.\n<END>"
+  },
+  {
+   "jp": "おぉ、\n<DPAUSE>\nおぉ。\n\n\n<PAUSE>\nジジィをいじめないでくれェ。\n<CLEAR>\n<$80><$14>を、くれてやろう。\n\n見逃しといてくれェ。\n\n\n<PAUSE>\nな、\n<DPAUSE>\nな。\n<END>",
+   "en": "Oh,\n<DPAUSE>\noh.\n\n\n<PAUSE>\nPlease don't bully this old man.\n<CLEAR>\nHere's some <$80><$14> for you.\n\nLet me go, won't you?\n\n\n<PAUSE>\nNn,\n<DPAUSE>\nnn.\n<END>"
+  },
+  {
+   "jp": "おォ？\n\nこいつァ、ゆかい。\n<CLEAR>\n当の悪魔を前にして、豪気な若もんじゃァ。\n\n\n<PAUSE>\nヒャッヒャッヒャ〜。\n<END>",
+   "en": "Oh?\n\nThis one's interesting.\n<CLEAR>\nBold, standing up to a demon.\n\n\n<PAUSE>\nHeh heh heh.\n<END>"
+  },
+  {
+   "jp": "そいつァ、ちと困ったのゥ。\n\n\n<PAUSE>\nおきゅうをすえてやらにゃァ、いかん。\n<END>",
+   "en": "Now that's a bit of a problem.\n\n\n<PAUSE>\nI should teach you a lesson.\n<END>"
+  },
+  {
+   "jp": "おまえさん。\n<END>",
+   "en": "Young one.\n<END>"
+  },
+  {
+   "jp": "悪魔召喚師っちゅう職業、どう思っちょる。\n<END>",
+   "en": "What do you think of\nbeing a Devil Summoner?\n<END>"
+  },
+  {
+   "jp": "おもしろい\n<END>",
+   "en": "It's interesting\n<END>"
+  },
+  {
+   "jp": "別になんとも\n<END>",
+   "en": "Not really anything\n<END>"
+  },
+  {
+   "jp": "もうやめたい\n<END>",
+   "en": "I want to quit\n<END>"
+  },
+  {
+   "jp": "そうじゃろ、そうじゃろ。\n<END>",
+   "en": "Right, right.\n<END>"
+  },
+  {
+   "jp": "そうじゃろ、そうじゃろ。\n\n\n<PAUSE>\n悪魔をこき使うのは、\n\nさぞかし痛快じゃろうなァ。\n<END>",
+   "en": "Right, right.\n\n\n<PAUSE>\nPutting demons to work like that\n\nmust be quite exhilarating.\n<END>"
+  },
+  {
+   "jp": "適当に、こなしてるってェ事かい。\n\n\n<PAUSE>\n仲魔にとっちゃァ、かなわんのゥ。\n<END>",
+   "en": "So you're just doing the\nbare minimum, huh.\n\n\n<PAUSE>\nYour allies must have it rough.\n<END>"
+  },
+  {
+   "jp": "適当に、こなしてるってェ事かい。\n\n\n<PAUSE>\n仲魔にとっちゃァ、かなわんのゥ。\n<END>",
+   "en": "So you're just doing the\nbare minimum, huh.\n\n\n<PAUSE>\nYour allies must have it rough.\n<END>"
+  },
+  {
+   "jp": "うむ、うむ。\n\n\n<PAUSE>\nもうちょいと、まっとうな職につきなされ。\n<CLEAR>\n<$80><$14>を、くれてやろう。\n\n元手にするがえェ。\n<END>",
+   "en": "Hmm, hmm.\n\n\n<PAUSE>\nWhy don't you find\nyourself a proper job.\n<CLEAR>\nHere's some <$80><$14> for you.\n\nUse it as capital.\n<END>"
+  },
+  {
+   "jp": "おぉ、\n<DPAUSE>\nおぉ。\n\nそうかい。\n\n\n<PAUSE>\nそれじゃァ、わしがやめさせてやろう！\n<END>",
+   "en": "Oh,\n<DPAUSE>\noh.\nIs that so.\n\n\n<PAUSE>\nThen I'll make you stop!\n<END>"
+  },
+  {
+   "jp": "おまえさんがァ、うわさの悪魔召喚師かい。\n<END>",
+   "en": "So you're the Devil Summoner\nI've been hearing about.\n<END>"
+  },
+  {
+   "jp": "そうだ\n<END>",
+   "en": "That's right\n<END>"
+  },
+  {
+   "jp": "違う\n<END>",
+   "en": "Wrong\n<END>"
+  },
+  {
+   "jp": "おぉ、\n<DPAUSE>\nおぉ。\n\nそうかい、そうかい。\n<END>",
+   "en": "Oh,\n<DPAUSE>\noh.\nI see, I see.\n<END>"
+  },
+  {
+   "jp": "おぉ、\n<DPAUSE>\nおぉ。\n\nそうかい、そうかい。\n<END>",
+   "en": "Oh,\n<DPAUSE>\noh.\nI see, I see.\n<END>"
+  },
+  {
+   "jp": "なんじゃ。\n\n違うんかい。\n<CLEAR>\nじゃあ、<$80><$14>をくれてやろう。\n\n\n<PAUSE>\n奴を見かけたら、知らせてくれィ。\n\n\n<PAUSE>\nおきゅうをすえてやらにゃァ、いかん。\n<END>",
+   "en": "What's the matter.\n\nNot you?\n<CLEAR>\nHere's some <$80><$14>.\n\n\n<PAUSE>\nIf you see him, let me know.\n\n\n<PAUSE>\nI'll teach him a lesson.\n<END>"
+  },
+  {
+   "jp": "なんじゃ。\n\n人違いかい。\n<END>",
+   "en": "My mistake.\n<END>"
+  },
+  {
+   "jp": "なんじゃ。\n\n人違いかい。\n<CLEAR>\nすまんかったのゥ。\n\n\n<PAUSE>\nさらばじゃ。\n<END>",
+   "en": "What's the matter.\n\nWrong person?\n<CLEAR>\nMy apologies.\n\n\n<PAUSE>\nFarewell.\n<END>"
+  },
+  {
+   "jp": "今日は、いい天気じゃのゥ。\n<END>",
+   "en": "Nice weather today.\n<END>"
+  },
+  {
+   "jp": "そうですね\n<END>",
+   "en": "It sure is\n<END>"
+  },
+  {
+   "jp": "そうですかね\n<END>",
+   "en": "Is it though\n<END>"
+  },
+  {
+   "jp": "何言ってるんだ\n<END>",
+   "en": "What are you talking about\n<END>"
+  },
+  {
+   "jp": "まったく、まったく。\n\n\n<PAUSE>\n街はこんなにも、乱れとるっちゅうに。\n<CLEAR>\nおまえさん、\n\n\n<DPAUSE>\nわしの力をォ、借りに来たんかァ。\n<END>",
+   "en": "Goodness, goodness.\n\n\n<PAUSE>\nThe town is in such disarray,\n\nand yet you...\n<CLEAR>\nYoung one,\n\n\n<DPAUSE>\ndid you come to borrow my power?\n<END>"
+  },
+  {
+   "jp": "ほんにィ、いい天気じゃァ。\n<END>",
+   "en": "Nice weather.\n<END>"
+  },
+  {
+   "jp": "街はこんなにも、乱れとるっちゅうに。\n<END>",
+   "en": "Town's a mess, and yet you...\n<END>"
+  },
+  {
+   "jp": "街はこんなにも、乱れとるっちゅうに。\n<END>",
+   "en": "Town's a mess, and yet you...\n<END>"
+  },
+  {
+   "jp": "若いくせに、耳が遠いんかァ。\n\n\n<PAUSE>\n今\n<DPAUSE>\n日\n<DPAUSE>\nは\n<DPAUSE>\nい\n<DPAUSE>\nい\n<DPAUSE>\n天\n<DPAUSE>\n気\n<DPAUSE>\nだ\n<DPAUSE>\n、\n<DPAUSE>\nと言うとるんじゃァ。\n<END>",
+   "en": "Hard of hearing, are you? \n<PAUSE>\n To\n<DPAUSE>\nday \n<DPAUSE>\nis\n\n\n<DPAUSE>\na \n<DPAUSE>\nbeau\n<DPAUSE>\ntiful \n<DPAUSE>\nday\n<DPAUSE>\n\n<DPAUSE>\n, \n<DPAUSE>\nthat's what I said.\n<END>\n"
+  },
+  {
+   "jp": "若いくせに、耳が遠いんかァ。\n\n\n<PAUSE>\n今\n<DPAUSE>\n日\n<DPAUSE>\nは\n<DPAUSE>\nい\n<DPAUSE>\nい\n<DPAUSE>\n天\n<DPAUSE>\n気\n<DPAUSE>\nだ\n<DPAUSE>\n、\n<DPAUSE>\nと言うとるんじゃァ。\n<END>",
+   "en": "Hard of hearing, are you? \n<PAUSE>\n To\n<DPAUSE>\nday \n<DPAUSE>\nis\n\n\n<DPAUSE>\na \n<DPAUSE>\nbeau\n<DPAUSE>\ntiful \n<DPAUSE>\nday\n<DPAUSE>\n\n<DPAUSE>\n, \n<DPAUSE>\nthat's what I said.\n<END>\n"
+  },
+  {
+   "jp": "若いの、はげんどるかァ〜。\n<END>",
+   "en": "Hustling, young one.\n<END>"
+  },
+  {
+   "jp": "ヒャッヒャッヒャ〜。\n<END>",
+   "en": "Heh heh heh.\n<END>"
+  },
+  {
+   "jp": "はげんでる\n<END>",
+   "en": "I am\n<END>"
+  },
+  {
+   "jp": "はげんでない\n<END>",
+   "en": "I'm not\n<END>"
+  },
+  {
+   "jp": "何をだ\n<END>",
+   "en": "What do you mean\n<END>"
+  },
+  {
+   "jp": "何を、はげんどるんじゃァ。\n\n\n<PAUSE>\nそういやァ、おまえさん。\n\nどっかで見た事があるのゥ。\n<END>",
+   "en": "What are you hustling for, anyway.\n\n\n<PAUSE>\nCome to think of it,\nI've seen you before.\n<END>"
+  },
+  {
+   "jp": "何を、はげんどるんじゃァ。\n\n\n<PAUSE>\n気になるのゥ。\n<CLEAR>\nまァ、なんでも若いうちが勝負じゃけェ。\n\n\n<PAUSE>\nヒャッヒャッヒャ〜。\n<END>",
+   "en": "What are you hustling for, anyway.\n\n\n<PAUSE>\nI'm curious.\n<CLEAR>\nWell, everything's a\ngame when you're young.\n\n\n<PAUSE>\nHeh heh heh.\n<END>"
+  },
+  {
+   "jp": "なんじゃァ。\n\n若さをもてあましとるんかァ。\n\n\n<PAUSE>\nどうやら、力の使い方を知らんらしい。\n<CLEAR>\nわしが、戦いのなんたるかを教えてやろう。\n<END>",
+   "en": "What's this. You've got energy\n\nbut no direction. \n<PAUSE>\nLooks like you\n\ndon't know how to use your power.\n<CLEAR>\nI'll teach you to fight.\n<END>\n"
+  },
+  {
+   "jp": "なんじゃァ。\n\n若さをもてあましとるんかァ。\n\n\n<PAUSE>\nどうやら、力の使い方を知らんらしい。\n<CLEAR>\nどうれ。\n\n\n<PAUSE>\nわしが、いっちょうもんでやるかァ。\n<END>",
+   "en": "What's this. You've got energy\n\nbut no direction. \n<PAUSE>\nLooks like you\n\ndon't know how to use your power.\n<CLEAR>\nWell then. \n<PAUSE>\nShall I teach you a lesson?\n<END>\n"
+  },
+  {
+   "jp": "何を言うちょる。\n\n\n<PAUSE>\nはげむと言うたら、\n<DPAUSE>\nあれしかないじゃろう。\n<CLEAR>\nわしも、おまえさんぐらいの頃にゃァ、\n\n\n<PAUSE>\n暴れんぼう<$80><$10>\n<DPAUSE>\nと、\n\n呼ばれとったもんじゃァ。\n<CLEAR>\nヒャッヒャッヒャ〜。\n<END>",
+   "en": "What are you talking about.\n\n\n<PAUSE>\nIf you want to hustle,\n<DPAUSE>\nthere's\nonly one way to do it.\n<CLEAR>\nWhen I was about your age,\n\n\n<PAUSE>\nI was known as the\n<DPAUSE>\nlittle rascal <$80><$10>.\n<CLEAR>\nHeh heh heh.\n<END>"
+  },
+  {
+   "jp": "何を言うちょる。\n\n\n<PAUSE>\nはげむと言うたら、\n<DPAUSE>\nあれしかないじゃろう。\n<CLEAR>\nわしも、おまえさんぐらいの頃にゃァ、\n\n\n<PAUSE>\n暴れんぼう<$80><$10>\n<DPAUSE>\nと、\n\n呼ばれとったもんじゃァ。\n<CLEAR>\nヒャッヒャッヒャ〜。\n<END>",
+   "en": "What are you talking about.\n\n\n<PAUSE>\nIf you want to hustle,\n<DPAUSE>\nthere's\nonly one way to do it.\n<CLEAR>\nWhen I was about your age,\n\n\n<PAUSE>\nI was known as the\n<DPAUSE>\nlittle rascal <$80><$10>.\n<CLEAR>\nHeh heh heh.\n<END>"
+  },
+  {
+   "jp": "それにしても、こんな所まで遠路はるばる。\n\n\n<PAUSE>\n働き者だのゥ。\n<END>",
+   "en": "You came a long way.\n\n\n<PAUSE>\nYou're quite the go-getter.\n<END>"
+  },
+  {
+   "jp": "自分で自分の事を、偉いなァと思うじゃろ。\n<END>",
+   "en": "Think you're great?\n<END>"
+  },
+  {
+   "jp": "思う\n<END>",
+   "en": "I do\n<END>"
+  },
+  {
+   "jp": "思わない\n<END>",
+   "en": "I don't\n<END>"
+  },
+  {
+   "jp": "ヒャッヒャッヒャ〜。\n\n豪気な若僧じゃァ。\n\n\n<PAUSE>\nわしの若い頃に、よう似ちょる。\n<CLEAR>\nおまえさんしだいじゃァ、\n\n力を貸してもえェかの。\n<END>",
+   "en": "Heh heh heh. A bold one.\n\n\n<PAUSE>\nJust like me back then.\n\n<CLEAR>\nIf you behave, lend me your strength.\n<END>"
+  },
+  {
+   "jp": "たわけッ。\n<END>",
+   "en": "You fool!\n<END>"
+  },
+  {
+   "jp": "そうじゃ、その態度じゃ。\n\n\n<PAUSE>\nつけ上がったら、人間おしまいじゃて。\n<CLEAR>\n<$80><$14>を、くれてやろう。\n\nこれからも、大いにはげめ。\n\n\n<PAUSE>\nヒャッヒャッヒャ〜。\n<END>",
+   "en": "That's it, that's the spirit.\n\n\n<PAUSE>\nIf you get too full of\nyourself, you're done for.\n<CLEAR>\nHere's some <$80><$14> for you.\n\nKeep up the good work.\n\n\n<PAUSE>\nHeh heh heh.\n<END>"
+  },
+  {
+   "jp": "そうじゃ、その態度じゃ。\n\n\n<PAUSE>\nつけ上がったら、人間おしまいじゃて。\n<END>",
+   "en": "That's it, that's the spirit.\n\n\n<PAUSE>\nIf you get too full of\nyourself, you're done for.\n<END>"
+  },
+  {
+   "jp": "はて。\n\n\n<PAUSE>\nはて\n<DPAUSE>\nさて\n<DPAUSE>\nはて。\n<END>",
+   "en": "Well now.\n\n\n<PAUSE>\nWell\n<DPAUSE>\nnow\n<DPAUSE>\nwell.\n<END>"
+  },
+  {
+   "jp": "何の話を、しとったかの。\n<END>",
+   "en": "What were we talking about again?\n<END>"
+  },
+  {
+   "jp": "鍛練\n<END>",
+   "en": "Training\n<END>"
+  },
+  {
+   "jp": "なんかくれ\n<END>",
+   "en": "Give me something\n<END>"
+  },
+  {
+   "jp": "年寄りのおせっかい\n<END>",
+   "en": "An old man's meddling\n<END>"
+  },
+  {
+   "jp": "話はない\n<END>",
+   "en": "Nothing to talk about\n<END>"
+  },
+  {
+   "jp": "はて。\n\nそうじゃったか。\n<CLEAR>\nわしに、何かくれるという話じゃった様なァ\n\n\n<DPAUSE>\n気がするのゥ。\n\n\n<PAUSE>\n仲魔になれとか、ならんとか。\n<END>",
+   "en": "Well now. Is that so.\n<CLEAR>\nYou said you'd give me something...\n\n\n<DPAUSE>\nor did I imagine that?\n\n\n<PAUSE>\nSomething about joining you...\n<END>\n"
+  },
+  {
+   "jp": "おぉ、\n<DPAUSE>\nおぉ。\n\nそうじゃったァ。\n<END>",
+   "en": "Oh,\n<DPAUSE>\noh.\nIs that so.\n<END>"
+  },
+  {
+   "jp": "おぉ、\n<DPAUSE>\nおぉ。\n\nそうじゃったァ。\n<CLEAR>\nわしに、何かくれるという話じゃったなァ。\n\n\n<PAUSE>\n仲魔になれとか、ならんとか。\n<END>",
+   "en": "Oh,\n<DPAUSE>\noh.\nIs that so.\n<CLEAR>\nI seem to remember you saying\n\nyou'd give me something.\n\n\n<PAUSE>\nSomething about joining me or not.\n<END>"
+  },
+  {
+   "jp": "はて。\n\n\n<PAUSE>\nおまえさんにやるもんなど、ないぞ。\n<END>",
+   "en": "Well now.\n\n\n<PAUSE>\nI don't have anything to give you.\n<END>"
+  },
+  {
+   "jp": "わしに、めんどうを見て欲しいと？\n\n\n<PAUSE>\nしかたがないのゥ。\n<END>",
+   "en": "You want me to look after you?\n\n\n<PAUSE>\nI suppose I have no choice.\n<END>"
+  },
+  {
+   "jp": "なんじゃァ。\n\n\n<PAUSE>\nわしと、話がしたいんかァ。\n<END>",
+   "en": "What's this.\n\n\n<PAUSE>\nYou want to talk with me?\n<END>"
+  },
+  {
+   "jp": "悲しいのゥ。\n\n年寄りは、邪魔者扱いかい。\n\n\n<PAUSE>\n歳は取りたくないもんじゃァ。\n<END>",
+   "en": "How sad.\nOld folks are nuisances, huh?\n\n\n<PAUSE>\nNobody wants to get old.\n<END>"
+  },
+  {
+   "jp": "おぉ、\n<DPAUSE>\nおぉ。\n\n\n<PAUSE>\n年寄りだと思うて、言ってくれるのゥ。\n<END>",
+   "en": "Oh,\n<DPAUSE>\noh.\n\n\n<PAUSE>\nYou think I'm just an\nold man, don't you.\n<END>"
+  },
+  {
+   "jp": "なんじゃァ。\n\n\n<PAUSE>\nこんな年寄り相手でも、\n\n銃を手放せないのかい。\n<END>",
+   "en": "What's this.\n\n\n<PAUSE>\nYou won't even put down your gun\n\nfor an old man like me?\n<END>"
+  },
+  {
+   "jp": "話にならんのゥ。\n<END>",
+   "en": "This won't do.\n<END>"
+  },
+  {
+   "jp": "ＧＵＮを外す\n<END>",
+   "en": "Holster your GUN\n<END>"
+  },
+  {
+   "jp": "外さない\n<END>",
+   "en": "Won't holster\n<END>"
+  },
+  {
+   "jp": "おぉ、\n<DPAUSE>\nおぉ。\n\nいい子じゃァ。\n\n\n<PAUSE>\nどれどれ、話を聞いてやるかァ。\n<END>",
+   "en": "Oh,\n<DPAUSE>\noh. What a good kid.\n\n\n<PAUSE>\nWell then, let me hear what you have\nto say.\n<END>"
+  },
+  {
+   "jp": "はてさて。\n\nどうしたもんかのゥ。\n<END>",
+   "en": "Well now.\n\nWhat can you do.\n<END>"
+  },
+  {
+   "jp": "さすがは、ハナタレ小僧だけの事はある。\n\n世の中というものを知らん。\n<END>",
+   "en": "You're a greenhorn.\nYou know nothing.\n<END>"
+  },
+  {
+   "jp": "はてさて。\n\n困った若僧じゃァ。\n<CLEAR>\nおよ。\n<DPAUSE>\nはて。\n\n\n<PAUSE>\nおまえさん、どっかで見た顔じゃのゥ。\n<END>",
+   "en": "Well now.\n\nWhat a troubled young man.\n<CLEAR>\nOh my.\n<DPAUSE>\nWell now.\n\n\n<PAUSE>\nYour face looks familiar.\n<END>"
+  },
+  {
+   "jp": "はてさて。\n\n困った若僧じゃァ。\n\n\n<PAUSE>\n話にならんのゥ。\n<END>",
+   "en": "Well now.\n\nWhat a troubled young man.\n\n\n<PAUSE>\nThis won't do.\n<END>"
+  },
+  {
+   "jp": "若僧がァ、いきがりおってェ。\n\n\n<PAUSE>\n年寄りをあなどるなァ。\n<END>",
+   "en": "The young man is acting tough.\n\n\n<PAUSE>\nDon't underestimate me.\n<END>"
+  },
+  {
+   "jp": "帰れェ！\n<END>",
+   "en": "Go home!\n<END>"
+  },
+  {
+   "jp": "逃げ出す\n<END>",
+   "en": "Run away\n<END>"
+  },
+  {
+   "jp": "無視\n<END>",
+   "en": "Ignore\n<END>"
+  },
+  {
+   "jp": "ハナタレめェ！\n\n二度と現われるなァ！\n\n\n<PAUSE>\n分かったかァ！！\n<END>",
+   "en": "You greenhorn!!\nNever show your face again!\n\n\n<PAUSE>\nGot it?!!\n<END>"
+  },
+  {
+   "jp": "くおらァ！\n\n話はまだ、終わっとらんぞォ！\n<CLEAR>\n逃げ出すたァ、何事じゃァ！\n<END>",
+   "en": "You!\n\nWe're not done!\n<CLEAR>\nRunning away?!\n<END>"
+  },
+  {
+   "jp": "いい度胸じゃァ。\n\n\n<PAUSE>\n話だけは、聞いてやろうかのゥ。\n<END>",
+   "en": "Now that's some nerve.\n\n\n<PAUSE>\nI'll at least hear you out.\n<END>"
+  },
+  {
+   "jp": "くおらァ！\n\n\n<PAUSE>\n目上の人間に、その態度はなんじゃァ！！\n\n\n<PAUSE>\nなっちょらんッ！\n<END>",
+   "en": "You!\n\n\n<PAUSE>\nIs that how you treat your elder?!\n\n\n<PAUSE>\nI won't let you get away with this!\n<END>"
+  },
+  {
+   "jp": "くおらァ！\n\n\n<PAUSE>\n目上の人間に、その態度はなんじゃァ！！\n\n\n<PAUSE>\nなっちょらんッ！\n<END>",
+   "en": "You!\n\n\n<PAUSE>\nIs that how you treat your elder?!\n\n\n<PAUSE>\nI won't let you get away with this!\n<END>"
+  },
+  {
+   "jp": "おぉ、\n<DPAUSE>\nおぉ。\n\n\n<PAUSE>\n<$80><$13>が、恐いィ。\n<END>",
+   "en": "Oh,\n<DPAUSE>\noh.\n\n\n<PAUSE>\nThat <$80><$13> scares me.\n<END>"
+  },
+  {
+   "jp": "<$80><$13>がァ。\n<END>",
+   "en": "<$80><$13>...\n<END>"
+  },
+  {
+   "jp": "渡す\n<END>",
+   "en": "Hand it over\n<END>"
+  },
+  {
+   "jp": "やめておく\n<END>",
+   "en": "Never mind\n<END>"
+  },
+  {
+   "jp": "おぉ！\n\n<$80><$13>じゃァ。\n\n\n<PAUSE>\nこれは、頂いておくぞォ。\n<CLEAR>\nまったく、気がきくのゥ。\n\nありがたやァ。\n\n\n<PAUSE>\n他にも、恐い物があるんじゃがのゥ。\n<CLEAR>\nま、えェわ。\n<END>",
+   "en": "Oh!\n\nIt's <$80><$13>.\n\n\n<PAUSE>\nI'll take this.\n<CLEAR>\nMy, how thoughtful.\n\nMuch appreciated.\n\n\n<PAUSE>\nScary things exist out there too.\n<CLEAR>\nOh well.\n<END>"
+  },
+  {
+   "jp": "おぉ！\n\n<$80><$13>じゃァ。\n\n\n<PAUSE>\nこれは、頂いておくぞォ。\n<CLEAR>\nまったく、気がきくのゥ。\n\nありがたやァ。\n\n\n<PAUSE>\n他にも、恐い物があるんじゃがのゥ。\n<END>",
+   "en": "Oh!\n\nIt's <$80><$13>.\n\n\n<PAUSE>\nI'll take this.\n<CLEAR>\nMy, how thoughtful.\n\nMuch appreciated.\n\n\n<PAUSE>\nScary things exist out there too.\n<END>"
+  },
+  {
+   "jp": "おぉ！　\n<DPAUSE>\nおぉ！\n\n\n<DPAUSE>\n恐ろしやァ。\n\n\n<PAUSE>\nこれは、頂いておくぞォ。\n<END>",
+   "en": "Oh! \n<DPAUSE>\nOh!\n\n\n<DPAUSE>\nHow terrifying.\n\n\n<PAUSE>\nI'll take this.\n<END>"
+  },
+  {
+   "jp": "なんじゃ。\n\nくれんのか。\n\n\n<PAUSE>\nつまらん。\n<END>",
+   "en": "You won't give it to me?\n\n\n<PAUSE>\nHow disappointing.\n<END>"
+  },
+  {
+   "jp": "なんじゃ。\n\nくれんのか。\n\n\n<PAUSE>\n気のきかん奴じゃのゥ。\n<CLEAR>\nならば、\n<DPAUSE>\n奪うまで。\n<END>",
+   "en": "You won't give it to me?\n\n\n<PAUSE>\nHow rude.\n<CLEAR>\nI'll just take it by force.\n<END>"
+  },
+  {
+   "jp": "おまえさんを見ちょると、\n\nわしの昔の頃を、思い出すのゥ。\n\n\n<PAUSE>\nどうじゃァ。\n<END>",
+   "en": "Looking at you reminds me\n\nof my younger days.\n\n\n<PAUSE>\nHow about it.\n<END>"
+  },
+  {
+   "jp": "わしと一緒に、やってみんかァ。\n<END>",
+   "en": "Want to try teaming up with me?\n<END>"
+  },
+  {
+   "jp": "よろこんで\n<END>",
+   "en": "With pleasure\n<END>"
+  },
+  {
+   "jp": "断る\n<END>",
+   "en": "Decline\n<END>"
+  },
+  {
+   "jp": "うれしい事を、言うてくれるのゥ。\n\n\n<PAUSE>\nどれ。\n\n共に暴れてやるかのゥ。\n<END>",
+   "en": "Nice words.\n\n\n<PAUSE>\nWell then.\n\nShall we go wild?\n<END>"
+  },
+  {
+   "jp": "うれしい事を、言うてくれるのゥ。\n<CLEAR>\nおまえさんの出方次第によっちゃァ、\n\n共に暴れてやらんでもないぞォ。\n<END>",
+   "en": "Nice words.\n<CLEAR>\nIf you behave, I might join you.\n<END>"
+  },
+  {
+   "jp": "うれしい事を、言うてくれるのゥ。\n<CLEAR>\nおまえさんの出方次第によっちゃァ、\n\n共に暴れてやらんでもないぞォ。\n<END>",
+   "en": "Nice words.\n<CLEAR>\nIf you behave, I might join you.\n<END>"
+  },
+  {
+   "jp": "なんじゃとォ！\n\n人がせっかく、誘っておるのに。\n<END>",
+   "en": "What!\n\nI'm inviting you.\n<END>"
+  },
+  {
+   "jp": "なんじゃとォ！\n\n人がせっかく、誘っておるのに。\n\n\n<PAUSE>\nけしからんッ！\n<END>",
+   "en": "What!\n\nI'm inviting you.\n\n\n<PAUSE>\nHow rude!\n<END>"
+  },
+  {
+   "jp": "若い衆といると、\n\n昔に戻った気分になるのゥ。\n\nぜひ、若い衆の話が聞きたいもんじゃァ。\n<END>",
+   "en": "Being with young folks\n\ntakes me back to the old days.\n\nI'd love to hear your stories.\n<END>"
+  },
+  {
+   "jp": "何かおもしろい話を、聞かせてくれい。\n<END>",
+   "en": "Tell me something interesting.\n<END>"
+  },
+  {
+   "jp": "女子大生の日常\n<END>",
+   "en": "College girl's daily life\n<END>"
+  },
+  {
+   "jp": "武勇談\n<END>",
+   "en": "Tales of valor\n<END>"
+  },
+  {
+   "jp": "海外ゲーム事情\n<END>",
+   "en": "Foreign game culture\n<END>"
+  },
+  {
+   "jp": "人生とは\n<END>",
+   "en": "Life is\n<END>"
+  },
+  {
+   "jp": "うば捨て山\n<END>",
+   "en": "Baby mountain\n<END>"
+  },
+  {
+   "jp": "おぉ！　\n<DPAUSE>\nおおぉ！！\n\n\n<PAUSE>\nこりゃァ、\n<DPAUSE>\nたまげたァ。\n<CLEAR>\n続きが気になるのゥ。\n\n\n<PAUSE>\n事と次第によっちゃァ、\n\n仲魔になってもいいかのゥ。\n<END>",
+   "en": "Oh! \n<DPAUSE>\nOh my!!\n\n\n<PAUSE>\nWell,\n<DPAUSE>\nthat's amazing.\n<CLEAR>\nTell me more.\n\n\n<PAUSE>\nDepending on what you say,\n\nI might just join you.\n<END>"
+  },
+  {
+   "jp": "おぉ！　\n<DPAUSE>\nおおぉ！！\n\n\n<PAUSE>\nこりゃァ、\n<DPAUSE>\nたまげたァ。\n<CLEAR>\n続きが気になるのゥ。\n<END>",
+   "en": "Oh! \n<DPAUSE>\nOh my!!\n\n\n<PAUSE>\nWell,\n<DPAUSE>\nthat's amazing.\n<CLEAR>\nTell me more.\n<END>"
+  },
+  {
+   "jp": "そいつァ、すごい。\n\n昔のわしの様じゃな。\n<CLEAR>\nいや、老いたとは言え、\n\nまだまだわしも、現役じゃァ。\n<CLEAR>\nいよォし。\n\n\n<PAUSE>\n若いの、共に暴れようではないかァ。\n<END>",
+   "en": "That's something.\n\nJust like me in the old days.\n<CLEAR>\nWell, even though I'm old,\n\nI'm still going strong.\n<CLEAR>\nAll right then.\n\n\n<PAUSE>\nYoung one, shall we go wild together?\n<END>"
+  },
+  {
+   "jp": "わしも同じ様に、倒す気かァ。\n\n\n<PAUSE>\nそうはさせん。\n<END>",
+   "en": "You want to defeat me too, eh?\n\n\n<PAUSE>\nI won't let you.\n<END>"
+  },
+  {
+   "jp": "おぉ、\n<DPAUSE>\nおぉ。\n\n\n<PAUSE>\nそうかい、そうかい。\n<CLEAR>\nわしゃァ長く生きちょるが、\n\nそいつァまだ、\n<DPAUSE>\n食った事がないのゥ。\n<END>",
+   "en": "Oh,\n<DPAUSE>\noh.\n\n\n<PAUSE>\nI see, I see.\n<CLEAR>\nI've lived a long time,\n\nbut I've\n<DPAUSE>\nnever tried that.\n<END>"
+  },
+  {
+   "jp": "おぉ！　\n<DPAUSE>\nおおぉ！！\n\n\n<PAUSE>\nついに、アレが発売かァ。\n\n\n<PAUSE>\nこうしては、おれんッ！\n<END>",
+   "en": "Oh! \n<DPAUSE>\nOh my!!\n\n\n<PAUSE>\nSo it's finally been released.\n\n\n<PAUSE>\nI can't resist!\n<END>"
+  },
+  {
+   "jp": "む、\n<DPAUSE>\nむむう。\n\n\n<PAUSE>\n重みのある言葉よのゥ。\n\nおまえさん、ただ者ではないな。\n<CLEAR>\n話を聞いてやろうかの。\n<END>",
+   "en": "Hmm,\n<DPAUSE>\nhmm hmm.\n\n\n<PAUSE>\nWeighty words.\n\nYou're no ordinary person.\n<CLEAR>\nI'll hear you out.\n<END>"
+  },
+  {
+   "jp": "たわけッ。\n\n\n<PAUSE>\nハナタレごときに、語られたくないわッ！\n\n\n<PAUSE>\n人生のきびしさを、教えてやるわい！！\n<END>",
+   "en": "You fool!\n\n\n<PAUSE>\nI won't be lectured by a greenhorn!\n\n\n<PAUSE>\nI'll teach you about life!!\n<END>"
+  },
+  {
+   "jp": "おまえさん、何が言いたいんじゃ。\n<END>",
+   "en": "What do you mean?\n<END>"
+  },
+  {
+   "jp": "何が言いたいんじゃ、小わっぱ！\n\n\n<PAUSE>\nわしを年寄りだと思うて、あなどるな！！\n<END>",
+   "en": "What are you trying to say, youngster?\n\n\n<PAUSE>\nDon't underestimate me!!\n<END>"
+  },
+  {
+   "jp": "は、\n<DPAUSE>\nさてェ。\n<END>",
+   "en": "Whe\n<DPAUSE>\nll.\n<END>"
+  },
+  {
+   "jp": "どんな話の、途中じゃったかの。\n<END>",
+   "en": "What were we talking about again?\n<END>"
+  },
+  {
+   "jp": "会いに来たという話\n<END>",
+   "en": "About coming to see you\n<END>"
+  },
+  {
+   "jp": "なんかくれという話\n<END>",
+   "en": "About wanting something\n<END>"
+  },
+  {
+   "jp": "暴れんぼうの話\n<END>",
+   "en": "About being a rascal\n<END>"
+  },
+  {
+   "jp": "骨がない奴の話\n<END>",
+   "en": "About having no backbone\n<END>"
+  },
+  {
+   "jp": "おぉ、\n<DPAUSE>\nおぉ。\n\n\n<PAUSE>\nそいつァようこそ、\n\nおこしくだすった。\n<CLEAR>\nわしを引き入れたいんかい。\n<END>",
+   "en": "Oh,\n<DPAUSE>\noh.\n\n\n<PAUSE>\nWell now, welcome.\n<CLEAR>\nYou want me to join you.\n<END>"
+  },
+  {
+   "jp": "おぉ、\n<DPAUSE>\nおぉ。\n\n\n<PAUSE>\nそいつァようこそ、\n\nおこしくだすった。\n<END>",
+   "en": "Oh,\n<DPAUSE>\noh.\n\n\n<PAUSE>\nWell now, welcome.\n<END>"
+  },
+  {
+   "jp": "おぉ、\n<DPAUSE>\nおぉ。\n\n\n<PAUSE>\n何をくれるんじゃァ？\n<END>",
+   "en": "Oh,\n<DPAUSE>\noh.\n\n\n<PAUSE>\nWhat will you give me?\n<END>"
+  },
+  {
+   "jp": "わしをくれ、\n<DPAUSE>\nじゃとォ？\n<CLEAR>\nはてさて。\n\n\n<PAUSE>\n若い衆の考えるこたァ、\n\nさっぱりわからんのゥ。\n<END>",
+   "en": "You want me,\n<DPAUSE>\nyou say?\n<CLEAR>\nWell now.\n\n\n<PAUSE>\nI just can't understand\n\nwhat young folks are thinking.\n<END>"
+  },
+  {
+   "jp": "おぉ、\n<DPAUSE>\nおぉ。\n\n\n<PAUSE>\nあれは、何かと金がかかるけェ。\n<CLEAR>\n<$80><$14>じゃ、\n<DPAUSE>\n持ってけェ。\n\n\n<PAUSE>\nはげめェ、若いのゥ！\n\n\n<PAUSE>\nヒャッヒャッヒャ〜。\n<END>",
+   "en": "Oh,\n<DPAUSE>\noh.\n\n\n<PAUSE>\nThat always costs money, you know.\n<CLEAR>\nHere's some <$80><$14>,\n<DPAUSE>\ntake it.\n\n\n<PAUSE>\nKeep hustling, young one!\n\n\n<PAUSE>\nHeh heh heh.\n<END>"
+  },
+  {
+   "jp": "わしゃ、まだまだ現役じゃァ！\n\n\n<PAUSE>\nヒャッヒャッヒャ〜。\n<END>",
+   "en": "Still going strong!\n\n\n<PAUSE>\nHeh heh heh.\n<END>"
+  },
+  {
+   "jp": "おぉ、\n<DPAUSE>\nおぉ。\n\n\n<PAUSE>\nあの、\n<DPAUSE>\nグゲグゲ言う奴の事かァ。\n<CLEAR>\nわしゃ、あのぶよぶよが大嫌いなんじゃ。\n<CLEAR>\nあの外道めを退治しに行くんなら、\n\n共に暴れてやろうじゃァないか。\n<END>",
+   "en": "Oh,\n<DPAUSE>\noh.\n\n\n<PAUSE>\nThat\n<DPAUSE>\ncomplaining fellow.\n<CLEAR>\nI can't stand that bloated one.\n<CLEAR>\nIf you fight that devil, count me in.\n<END>"
+  },
+  {
+   "jp": "おぉ、\n<DPAUSE>\nおぉ。\n\n\n<PAUSE>\nあの、\n<DPAUSE>\nグゲグゲ言う奴の事かァ。\n<CLEAR>\nスライディングだか、\n<DPAUSE>\nスラロームだか、\n\n\n<DPAUSE>\nそんな名前の。\n\n\n<PAUSE>\nありゃァ何と言ったかのゥ。\n<CLEAR>\nあんな奴にゃァ、喰われたくないのゥ。\n<END>",
+   "en": "Oh,\n<DPAUSE>\noh.\n\n\n<PAUSE>\nThat\n<DPAUSE>\ncomplaining fellow.\n<CLEAR>\nSliding or\n<DPAUSE>\nSlalom or whatever\n\n\n<DPAUSE>\nthat's called.\n\n\n<PAUSE>\nWhat was it again?\n<CLEAR>\nI wouldn't want to be\neaten by that thing.\n<END>"
+  },
+  {
+   "jp": "それが、<$80><$25>マイコン<$80><$20>っちゅう奴かァ。\n\n\n<PAUSE>\n小さいのゥ。\n<END>",
+   "en": "So that's what you call a <$80><$25>Mycon<$80><$20>.\n\n\n<PAUSE>\nHow small.\n<END>"
+  },
+  {
+   "jp": "それでメシが炊けると、聞いたんじゃが。\n<END>",
+   "en": "I heard it can cook rice.\n<END>"
+  },
+  {
+   "jp": "炊ける\n<END>",
+   "en": "It can\n<END>"
+  },
+  {
+   "jp": "炊けないと思う\n<END>",
+   "en": "I don't think so\n<END>"
+  },
+  {
+   "jp": "便利な世の中に、なったもんじゃのゥ。\n\n\n<PAUSE>\nおまえさん、それを使いこなすなんてェ、\n\nすごいのゥ。\n<CLEAR>\nおまえさんの出方次第によっちゃァ、\n\n共に暴れてやらんでもないぞォ。\n<END>",
+   "en": "What a world.\n\n\n<PAUSE>\nYou're amazing for\nbeing able to use one.\n<CLEAR>\nIf you behave, I might join you.\n<END>"
+  },
+  {
+   "jp": "便利な世の中に、なったもんじゃのゥ。\n\n\n<PAUSE>\nまったく、だまされている様じゃァ。\n<END>",
+   "en": "What a world.\n\n\n<PAUSE>\nIt seems like you're\nbeing tricked, though.\n<END>"
+  },
+  {
+   "jp": "便利な世の中に、なったもんじゃのゥ。\n\n\n<DPAUSE>\n…\n<DPAUSE>\n…\n<DPAUSE>\n…\n<DPAUSE>\n…たわけッ。\n<CLEAR>\n年寄りだと思うて、ばかにするでないッ！\n<END>",
+   "en": "What a world.\n\n\n<DPAUSE>\n...\n<DPAUSE>\n...\n<DPAUSE>\n...\n<DPAUSE>\n...You fool!\n<CLEAR>\nDon't mock me!\n<END>"
+  },
+  {
+   "jp": "ヒャッ\n<DPAUSE>\n！\n<DPAUSE>\n？\n\n\n<PAUSE>\nヒャッヒャッヒャ\n<DPAUSE>\n…\n<DPAUSE>\n…\n\nじょ、\n<DPAUSE>\nじょうだんじゃ、じょうだん。\n<END>",
+   "en": "Heh\n<DPAUSE>\n!\n<DPAUSE>\n?\n\n\n<PAUSE>\nHeh heh heh\n<DPAUSE>\n...\n<DPAUSE>\n...\n\nJus\n<DPAUSE>\nt kidding, just kidding.\n<END>"
+  },
+  {
+   "jp": "ヒャッ\n<DPAUSE>\n！\n<DPAUSE>\n？\n\n\n<PAUSE>\nヒャッヒャッヒャ\n<DPAUSE>\n…\n<DPAUSE>\n…\n\nじょ、\n<DPAUSE>\nじょうだんじゃ、じょうだん。\n<CLEAR>\nおぉ、\n<DPAUSE>\nおぉ。\n\n\n<PAUSE>\n用事を思い出したぞォ。\n<CLEAR>\n達者でなァ。\n<END>",
+   "en": "Heh\n<DPAUSE>\n!\n<DPAUSE>\n?\n\n\n<PAUSE>\nHeh heh heh\n<DPAUSE>\n...\n<DPAUSE>\n...\n\nJus\n<DPAUSE>\nt kidding, just kidding.\n<CLEAR>\nOh,\n<DPAUSE>\noh.\n\n\n<PAUSE>\nI just remembered\nsomething I need to do.\n<CLEAR>\nTake care now.\n<END>"
+  },
+  {
+   "jp": "なッ\n<DPAUSE>\nなにを。\n\n\n<PAUSE>\n知らん物について尋ねちゃァ、悪いんか。\n\n\n<PAUSE>\n失敬なッ。\n<END>",
+   "en": "Wh\n<DPAUSE>\n What nerve! \n<PAUSE>\nIs it so\n\nwrong to ask about something\n\nyou don't know? \n<PAUSE>\nHow rude.\n<END>\n"
+  },
+  {
+   "jp": "メシはァ、まだかのゥ。\n<END>",
+   "en": "Is it time to eat yet?\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "もうすぐですよ\n<END>",
+   "en": "It'll be ready soon\n<END>"
+  },
+  {
+   "jp": "さっき食べたでしょ\n<END>",
+   "en": "You just ate\n<END>"
+  },
+  {
+   "jp": "そうかァ。\n\nそりゃァ、なによりじゃァ。\n<CLEAR>\nおぉ、\n<DPAUSE>\nおぉ。\n\n\n<PAUSE>\nそうじゃった。\n\nおまえさん、わしに話があるんじゃろォ。\n<END>",
+   "en": "Is that so. That's the best news.\n<CLEAR>\nOh,\n<DPAUSE>\noh.\n\n\n<PAUSE>\nRight, right. You had something to tell\nme, didn't you.\n<END>"
+  },
+  {
+   "jp": "おぉ、\n<DPAUSE>\nおぉ。\n\n\n<PAUSE>\nそうかい、そうかい。\n<END>",
+   "en": "Oh,\n<DPAUSE>\noh.\n\n\n<PAUSE>\nI see, I see.\n<END>"
+  },
+  {
+   "jp": "はて\n<DPAUSE>\nさて。\n\n\n<DPAUSE>\nそうだったかのゥ。\n<END>",
+   "en": "Well\n<DPAUSE>\nnow.\n\n\n<DPAUSE>\nSo that's how it was.\n<END>"
+  },
+  {
+   "jp": "はて\n<DPAUSE>\nさて。\n\n\n<DPAUSE>\nそうだったかのゥ。\n<CLEAR>\nおや\n<DPAUSE>\nおや？\n\n\n<PAUSE>\nなんの話のォ、\n<DPAUSE>\n途中じゃったかのゥ。\n<END>",
+   "en": "Well\n<DPAUSE>\nnow.\n\n\n<DPAUSE>\nSo that's how it was.\n<CLEAR>\nOh my\n<DPAUSE>\noh my?\n\n\n<PAUSE>\nWhat were we\n<DPAUSE>\ntalking about again?\n<END>"
+  },
+  {
+   "jp": "まったく、最近の若い衆は。\n<END>",
+   "en": "Goodness, kids these days.\n<END>"
+  },
+  {
+   "jp": "ちょっと、こっち来て座りんさい。\n<END>",
+   "en": "Sit down.\n<END>"
+  },
+  {
+   "jp": "正座する\n<END>",
+   "en": "Sit properly\n<END>"
+  },
+  {
+   "jp": "座らない\n<END>",
+   "en": "Won't sit\n<END>"
+  },
+  {
+   "jp": "誰に言ってるんだ\n<END>",
+   "en": "Who do you think you're talking to?\n<END>"
+  },
+  {
+   "jp": "おぉ、\n<DPAUSE>\nおぉ。\n\n\n<PAUSE>\nなかなか、心得ちょるじゃァないか。\n<CLEAR>\nおまえさんの出方次第によっちゃァ、\n\n共に暴れてやらんでもない。\n<END>",
+   "en": "Oh,\n<DPAUSE>\noh.\n\n\n<PAUSE>\nQuite well-mannered, aren't you.\n<CLEAR>\nIf you behave, I might join you.\n<END>"
+  },
+  {
+   "jp": "感心、感心。\n<END>",
+   "en": "Impressive, impressive.\n<END>"
+  },
+  {
+   "jp": "なんじゃァ！\n\n\n<PAUSE>\nそれが、目上のもんに対する態度かァ！\n<END>",
+   "en": "What!\n\n\n<PAUSE>\nIs that how you address your elder?\n<END>"
+  },
+  {
+   "jp": "なんじゃァ！\n\n\n<PAUSE>\nいくら老いたりとは言え、\n\n<$80><$10>をばかにするとは！\n<CLEAR>\n覚悟せいッ！\n<END>",
+   "en": "What!\n\n\n<PAUSE>\nDon't mock me, <$80><$10>!\n<CLEAR>\nPrepare yourself!\n<END>"
+  },
+  {
+   "jp": "なんじゃァ！\n\n\n<PAUSE>\nそれが、目上のもんに対する態度かァ！\n<END>",
+   "en": "What!\n\n\n<PAUSE>\nIs that how you address your elder?\n<END>"
+  },
+  {
+   "jp": "なんじゃァ！\n\n\n<PAUSE>\nいくら老いたりとは言え、\n\n<$80><$10>をばかにするとは！\n<CLEAR>\n覚えておれッ！\n<END>",
+   "en": "What!\n\n\n<PAUSE>\nDon't mock me, <$80><$10>!\n<CLEAR>\nRemember this!\n<END>"
+  },
+  {
+   "jp": "それじゃァ、おまえさんが、\n<END>",
+   "en": "So you're the one\n<END>"
+  },
+  {
+   "jp": "うわさの悪魔召喚師っちゅう事かァ。\n<END>",
+   "en": "who's the rumored Devil Summoner.\n<END>"
+  },
+  {
+   "jp": "そうだ\n<END>",
+   "en": "That's right\n<END>"
+  },
+  {
+   "jp": "違う\n<END>",
+   "en": "Wrong\n<END>"
+  },
+  {
+   "jp": "おぉ、\n<DPAUSE>\nおぉ。\n\nそうかい、そうかい。\n<END>",
+   "en": "Oh,\n<DPAUSE>\noh.\nI see, I see.\n<END>"
+  },
+  {
+   "jp": "おぉ、\n<DPAUSE>\nおぉ。\n\nそうかい、そうかい。\n<END>",
+   "en": "Oh,\n<DPAUSE>\noh.\nI see, I see.\n<END>"
+  },
+  {
+   "jp": "なんじゃ。\n\n違うんかい。\n<CLEAR>\nじゃあ、<$80><$14>をくれてやろう。\n\n\n<PAUSE>\n奴を見かけたら、知らせてくれィ。\n\n\n<PAUSE>\nおきゅうをすえてやらにゃァ、いかん。\n<END>",
+   "en": "What's the matter.\n\nNot you?\n<CLEAR>\nHere's some <$80><$14>.\n\n\n<PAUSE>\nIf you see him, let me know.\n\n\n<PAUSE>\nI'll teach him a lesson.\n<END>"
+  },
+  {
+   "jp": "なんじゃ。\n\n人違いかい。\n<END>",
+   "en": "My mistake.\n<END>"
+  },
+  {
+   "jp": "なんじゃ。\n\n人違いかい。\n<CLEAR>\nすまんかったのゥ。\n\n\n<PAUSE>\nさらばじゃ。\n<END>",
+   "en": "What's the matter.\n\nWrong person?\n<CLEAR>\nMy apologies.\n\n\n<PAUSE>\nFarewell.\n<END>"
+  },
+  {
+   "jp": "誰じゃァ！\n\n\n<PAUSE>\nこんなハナタレ小僧に、\n\n刃物なんぞを持たせた奴はァ！！\n<CLEAR>\n危なっかしくて、見ておれん。\n<END>",
+   "en": "Who is it!\n\n\n<PAUSE>\nWho gave this greenhorn kid\n<CLEAR>\na weapon?! I can't bear to watch, it's\ntoo dangerous.\n<END>"
+  },
+  {
+   "jp": "外しなさいッ。\n<END>",
+   "en": "Put it down.\n<END>"
+  },
+  {
+   "jp": "外す\n<END>",
+   "en": "Put it down\n<END>"
+  },
+  {
+   "jp": "外さない\n<END>",
+   "en": "Won't put it down\n<END>"
+  },
+  {
+   "jp": "誰に言ってるんだ\n<END>",
+   "en": "Who do you think you're talking to?\n<END>"
+  },
+  {
+   "jp": "おぉ、\n<DPAUSE>\nおぉ。\n\nいい子じゃァ。\n\n\n<PAUSE>\nどれどれ、話を聞いてやるかァ。\n<END>",
+   "en": "Oh,\n<DPAUSE>\noh. What a good kid.\n\n\n<PAUSE>\nWell then, let me hear what you have\nto say.\n<END>"
+  },
+  {
+   "jp": "さすがは、ハナタレ小僧だけの事はある。\n\n世の中というものを知らん。\n<END>",
+   "en": "You're a greenhorn.\nYou know nothing.\n<END>"
+  },
+  {
+   "jp": "はてさて。\n\n困った若僧じゃァ。\n<CLEAR>\nおよ。\n<DPAUSE>\nはて。\n\n\n<PAUSE>\nおまえさん、どっかで見た顔じゃのゥ。\n<END>",
+   "en": "Well now.\n\nWhat a troubled young man.\n<CLEAR>\nOh my.\n<DPAUSE>\nWell now.\n\n\n<PAUSE>\nYour face looks familiar.\n<END>"
+  },
+  {
+   "jp": "はてさて。\n\n困った若僧じゃァ。\n\n\n<PAUSE>\n話にならんのゥ。\n<END>",
+   "en": "Well now.\n\nWhat a troubled young man.\n\n\n<PAUSE>\nThis won't do.\n<END>"
+  },
+  {
+   "jp": "おぉ、\n<DPAUSE>\nおぉ。\n\n\n<PAUSE>\n今のは、失言じゃけェ。\n\n怒らんでくれェ。\n<CLEAR>\n今は、持ち合わせがないんじゃァ。\n\nこの次会った時、何かやるから、\n\n見逃してくれんかのゥ。\n<END>",
+   "en": "Oh,\n<DPAUSE>\noh.\n\n\n<PAUSE>\nForget I said that.\n<CLEAR>\nI don't have anything on me right now.\nI'll give you something next time we\nmeet, so let me go, will you.\n<END>"
+  },
+  {
+   "jp": "おぉ、\n<DPAUSE>\nおぉ。\n\n\n<PAUSE>\nこんなジジィをいじめて、楽しいかァ。\n<END>",
+   "en": "Oh,\n<DPAUSE>\noh.\n\n\n<PAUSE>\nBullying an old man?\n<END>"
+  },
+  {
+   "jp": "こんな所で油を売ってる暇があったら、\n<END>",
+   "en": "If you've got time to waste,\n<END>"
+  },
+  {
+   "jp": "帰って、算術の宿題でもしておれ。\n<END>",
+   "en": "go do your math homework.\n<END>"
+  },
+  {
+   "jp": "はい\n<END>",
+   "en": "Fine\n<END>"
+  },
+  {
+   "jp": "宿題はない\n<END>",
+   "en": "No homework\n<END>"
+  },
+  {
+   "jp": "誰に言ってるんだ\n<END>",
+   "en": "Who do you think you're talking to?\n<END>"
+  },
+  {
+   "jp": "おぉ、\n<DPAUSE>\nおぉ。\n\nいい子じゃァ。\n\n\n<PAUSE>\nどれどれ、話を聞いてやるかァ。\n<END>",
+   "en": "Oh,\n<DPAUSE>\noh. What a good kid.\n\n\n<PAUSE>\nWell then, let me hear what you have\nto say.\n<END>"
+  },
+  {
+   "jp": "おぉ、\n<DPAUSE>\nおぉ。\n\n\n<PAUSE>\n分かったら、早く帰るがえェ。\n<END>",
+   "en": "Oh,\n<DPAUSE>\noh.\n\n\n<PAUSE>\nIf you understand, go home.\n<END>"
+  },
+  {
+   "jp": "ヘリクツを並べおって。\n<END>",
+   "en": "Talking nonsense.\n<END>"
+  },
+  {
+   "jp": "ヘリクツを並べおって。\n\nとっとと帰れェ！\n<END>",
+   "en": "Talking nonsense.\n\nNow scram!\n<END>"
+  },
+  {
+   "jp": "おぉ、\n<DPAUSE>\nおぉ。\n\n\n<PAUSE>\n今のは、失言じゃけェ。\n\n怒らんでくれェ。\n<CLEAR>\n今は、持ち合わせがないんじゃァ。\n\nこの次会った時、何かやるから、\n\n見逃してくれんかのゥ。\n<END>",
+   "en": "Oh,\n<DPAUSE>\noh.\n\n\n<PAUSE>\nForget I said that.\n<CLEAR>\nI don't have anything on me right now.\nI'll give you something next time we\nmeet, so let me go, will you.\n<END>"
+  },
+  {
+   "jp": "おぉ、\n<DPAUSE>\nおぉ。\n\n\n<PAUSE>\nこんなジジィをいじめて、楽しいかァ。\n<END>",
+   "en": "Oh,\n<DPAUSE>\noh.\n\n\n<PAUSE>\nBullying an old man?\n<END>"
+  },
+  {
+   "jp": "おぉ、\n<DPAUSE>\nおぉ。\n\n\n<PAUSE>\n<$80><$13>が、恐いィ。\n<END>",
+   "en": "Oh,\n<DPAUSE>\noh.\n\n\n<PAUSE>\nThat <$80><$13> scares me.\n<END>"
+  },
+  {
+   "jp": "<$80><$13>がァ。\n<END>",
+   "en": "<$80><$13>...\n<END>"
+  },
+  {
+   "jp": "渡す\n<END>",
+   "en": "Hand it over\n<END>"
+  },
+  {
+   "jp": "やめておく\n<END>",
+   "en": "Never mind\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "おぉ！\n\n<$80><$13>じゃァ。\n\n\n<PAUSE>\nこれは、頂いておくぞォ。\n<CLEAR>\nまったく、気がきくのゥ。\n\nありがたやァ。\n\n\n<PAUSE>\n他にも、恐い物があるんじゃがのゥ。\n<CLEAR>\nま、えェわ。\n<END>",
+   "en": "Oh!\n\nIt's <$80><$13>.\n\n\n<PAUSE>\nI'll take this.\n<CLEAR>\nMy, how thoughtful.\n\nMuch appreciated.\n\n\n<PAUSE>\nScary things exist out there too.\n<CLEAR>\nOh well.\n<END>"
+  },
+  {
+   "jp": "おぉ！\n\n<$80><$13>じゃァ。\n\n\n<PAUSE>\nこれは、頂いておくぞォ。\n<CLEAR>\nまったく、気がきくのゥ。\n\nありがたやァ。\n\n\n<PAUSE>\n他にも、恐い物があるんじゃがのゥ。\n<END>",
+   "en": "Oh!\n\nIt's <$80><$13>.\n\n\n<PAUSE>\nI'll take this.\n<CLEAR>\nMy, how thoughtful.\n\nMuch appreciated.\n\n\n<PAUSE>\nScary things exist out there too.\n<END>"
+  },
+  {
+   "jp": "おぉ！　\n<DPAUSE>\nおぉ！\n\n\n<DPAUSE>\n恐ろしやァ。\n\n\n<PAUSE>\nこれは、頂いておくぞォ。\n<END>",
+   "en": "Oh! \n<DPAUSE>\nOh!\n\n\n<DPAUSE>\nHow terrifying.\n\n\n<PAUSE>\nI'll take this.\n<END>"
+  },
+  {
+   "jp": "なんじゃ。\n\nくれんのか。\n\n\n<PAUSE>\nつまらん。\n<END>",
+   "en": "You won't give it to me?\n\n\n<PAUSE>\nHow disappointing.\n<END>"
+  },
+  {
+   "jp": "なんじゃ。\n\nくれんのか。\n\n\n<PAUSE>\n気のきかん奴じゃのゥ。\n<CLEAR>\nならば、\n<DPAUSE>\n奪うまで。\n<END>",
+   "en": "You won't give it to me?\n\n\n<PAUSE>\nHow rude.\n<CLEAR>\nI'll just take it by force.\n<END>"
+  },
+  {
+   "jp": "おぉ、\n<DPAUSE>\nおぉ。\n\n\n<PAUSE>\nおまえさんがァ、\n<END>",
+   "en": "Oh,\n<DPAUSE>\noh.\n\n\n<PAUSE>\nSo you're\n<END>"
+  },
+  {
+   "jp": "うわさの悪魔召喚師だったんかァ。\n<END>",
+   "en": "the rumored Devil Summoner.\n<END>"
+  },
+  {
+   "jp": "そうだ\n<END>",
+   "en": "That's right\n<END>"
+  },
+  {
+   "jp": "違う\n<END>",
+   "en": "Wrong\n<END>"
+  },
+  {
+   "jp": "おぉ、\n<DPAUSE>\nおぉ。\n\nそうかい、そうかい。\n<CLEAR>\nどうりで。\n\nおまえさん、いい目をしちょるのゥ。\n\n\n<PAUSE>\nわしの若い頃に、そっくりじゃァ。\n<CLEAR>\n他人の様な気がしないのゥ。\n\n\n<PAUSE>\nおまえさんの出方次第によっちゃァ、\n\n共に暴れてやらんでもないぞォ。\n<END>",
+   "en": "Oh,\n<DPAUSE>\noh.\nI see, I see.\n<CLEAR>\nNo wonder.\n\nYou've got a look in your eyes.\n\n\n<PAUSE>\nJust like me back then.\n<CLEAR>\nI feel like I've always known you.\n\n\n<PAUSE>\nIf you behave, I might join you.\n<END>"
+  },
+  {
+   "jp": "おぉ、\n<DPAUSE>\nおぉ。\n\nそうかい、そうかい。\n<CLEAR>\nおまえさん、なかなかいい顔をしちょる。\n\n\n<PAUSE>\nわしの若い頃の方が、\n\nハンサムじゃったがなァ。\n<CLEAR>\nヒャッヒャッヒャ〜。\n<CLEAR>\n他人の様な気がしないのゥ。\n\n\n<PAUSE>\nおまえさんの出方次第によっちゃァ、\n\n共に暴れてやらんでもないぞォ。\n<END>",
+   "en": "Oh,\n<DPAUSE>\noh.\nI see, I see.\n<CLEAR>\nYou've got quite the face.\n\n\n<PAUSE>\nI was better looking back then.\n<CLEAR>\nHeh heh heh.\n<CLEAR>\nI feel like I've always known you.\n\n\n<PAUSE>\nIf you behave, I might join you.\n<END>"
+  },
+  {
+   "jp": "なんじゃ。\n\n違うんかい。\n<CLEAR>\nじゃあ、<$80><$14>をくれてやろう。\n\n\n<PAUSE>\n奴を見かけたら、知らせてくれィ。\n\n\n<PAUSE>\nおきゅうをすえてやらにゃァ、いかん。\n<END>",
+   "en": "What's the matter.\n\nNot you?\n<CLEAR>\nHere's some <$80><$14>.\n\n\n<PAUSE>\nIf you see him, let me know.\n\n\n<PAUSE>\nI'll teach him a lesson.\n<END>"
+  },
+  {
+   "jp": "なんじゃ。\n\n人違いかい。\n<CLEAR>\nおまえさん、いい目をしちょるのゥ。\n\n\n<PAUSE>\nきっといつか、\n\nどえらい事をしでかす男じゃァ。\n<END>",
+   "en": "What's the matter.\n\nWrong person?\n<CLEAR>\nYou've got a look in your eyes.\n\n\n<PAUSE>\nSomeday, you're going to do\n\nsomething incredible.\n<END>"
+  },
+  {
+   "jp": "なんじゃ。\n\n人違いかい。\n<CLEAR>\nすまんかったのゥ。\n\n\n<PAUSE>\nさらばじゃ。\n<END>",
+   "en": "What's the matter.\n\nWrong person?\n<CLEAR>\nMy apologies.\n\n\n<PAUSE>\nFarewell.\n<END>"
+  },
+  {
+   "jp": "おまえさんを見ちょると、\n\n自分の孫の様での。\n\n\n<PAUSE>\nかわいくてならんのじゃァ。\n<END>",
+   "en": "Looking at you reminds me\n\nof my own grandchild.\n\n\n<PAUSE>\nI can't help but adore you.\n<END>"
+  },
+  {
+   "jp": "なんなりと、望みを言うてみィ。\n<END>",
+   "en": "Ask for whatever you wish.\n<END>"
+  },
+  {
+   "jp": "仲魔\n<END>",
+   "en": "Ally\n<END>"
+  },
+  {
+   "jp": "金\n<END>",
+   "en": "Money\n<END>"
+  },
+  {
+   "jp": "マグネタイト\n<END>",
+   "en": "Magnetite\n<END>"
+  },
+  {
+   "jp": "おぉ、\n<DPAUSE>\nおぉ。\n\nそうかい、そうかい。\n\n\n<PAUSE>\nお守をして、欲しいんかい。\n<CLEAR>\nよし、\n<DPAUSE>\nよし。\n<END>",
+   "en": "Oh,\n<DPAUSE>\noh.\nI see, I see.\n\n\n<PAUSE>\nBe my guardian?\n<CLEAR>\nAll right,\n<DPAUSE>\nall right.\n<END>"
+  },
+  {
+   "jp": "おぉ、\n<DPAUSE>\nおぉ。\n\nそうかい、そうかい。\n\n\n<PAUSE>\nお守をして、欲しいんかい。\n<END>",
+   "en": "Oh,\n<DPAUSE>\noh.\nI see, I see.\n\n\n<PAUSE>\nBe my guardian?\n<END>"
+  },
+  {
+   "jp": "おぉ、\n<DPAUSE>\nおぉ。\n\nそうかい、そうかい。\n<END>",
+   "en": "Oh,\n<DPAUSE>\noh.\nI see, I see.\n<END>"
+  },
+  {
+   "jp": "おぉ、\n<DPAUSE>\nおぉ。\n\n<$80><$14>で、足りるかァ。\n<CLEAR>\n足りなくても、\n\nわしはこれしか持っとらんで。\n\n\n<PAUSE>\nがまんせェ。\n<CLEAR>\nヒャッヒャッヒャ〜。\n<END>",
+   "en": "Oh,\n<DPAUSE>\noh.\nIs <$80><$14> enough.\n\n\n<CLEAR>\nEven if it's not, this is all I've got.\n\n\n<PAUSE>\nYou'll have to make do.\n<CLEAR>\nHeh heh heh.\n<END>"
+  },
+  {
+   "jp": "むむ。\n\n\n<PAUSE>\nすまんのゥ。\n\n今、持ち合わせがないんじゃァ。\n<CLEAR>\n今度にしてくれんかのゥ。\n\n\n<PAUSE>\nそれでは、それまで達者でなァ。\n<END>",
+   "en": "Hmm hmm.\n\n\n<PAUSE>\nSorry.\n\nI don't have any money right now.\n<CLEAR>\nCome back another time, will you.\n\n\n<PAUSE>\nUntil then, take care.\n<END>"
+  },
+  {
+   "jp": "おぉ、\n<DPAUSE>\nおぉ。\n\n<$80><$14>で、足りるかァ。\n<CLEAR>\n足りなくても、\n\nわしはこれしか持っとらんで。\n\n\n<PAUSE>\nがまんせェ。\n<CLEAR>\nヒャッヒャッヒャ〜。\n<END>",
+   "en": "Oh,\n<DPAUSE>\noh.\nIs <$80><$14> enough.\n\n\n<CLEAR>\nEven if it's not, this is all I've got.\n\n\n<PAUSE>\nYou'll have to make do.\n<CLEAR>\nHeh heh heh.\n<END>"
+  },
+  {
+   "jp": "むむ。\n\n\n<PAUSE>\nすまんのゥ。\n\nこれで、がまんしてくれんかのゥ。\n<CLEAR>\nほれ、<$80><$14>なんじゃが。\n<CLEAR>\n若いうちは、がまんも大切じゃて。\n\n\n<PAUSE>\nヒャッヒャッヒャ〜。\n<END>",
+   "en": "Hmm hmm.\n\n\n<PAUSE>\nSorry.\n\nThis is all I can spare.\n<CLEAR>\nHere, it's only <$80><$14>.\n<CLEAR>\nWhen you're young, patience is a virtue.\n\n\n<PAUSE>\nHeh heh heh.\n<END>"
+  },
+  {
+   "jp": "おまえさん、死にたくなかったら、\n\nこの辺で引き返しなされェ。\n<END>",
+   "en": "If you don't want to die, young one,\n\nturn back now.\n<END>"
+  },
+  {
+   "jp": "それが、身のためじゃて。\n<END>",
+   "en": "For your own good.\n<END>"
+  },
+  {
+   "jp": "助力を求める\n<END>",
+   "en": "Ask for help\n<END>"
+  },
+  {
+   "jp": "礼を言って去る\n<END>",
+   "en": "Thank and leave\n<END>"
+  },
+  {
+   "jp": "うれしい事を、言ってくれよる。\n\n\n<PAUSE>\nどれ。\n\n共に暴れてやろうかの。\n<END>",
+   "en": "You've said something nice.\n\n\n<PAUSE>\nWell then.\n\nShall we go wild?\n<END>"
+  },
+  {
+   "jp": "うれしい事を、言ってくれよる。\n<CLEAR>\nおまえさんの出方次第によっちゃァ、\n\n共に暴れてやらんでもないぞォ。\n<END>",
+   "en": "You've said something nice.\n<CLEAR>\nIf you behave, I might join you.\n<END>"
+  },
+  {
+   "jp": "申し出は、ありがたいんじゃがァ\n<DPAUSE>\n…\n<DPAUSE>\n…\n<DPAUSE>\n。\n<CLEAR>\nかわりにと言っちゃァ\n<DPAUSE>\nなんだが、\n\n\n<PAUSE>\n<$80><$14>を、くれてやろう。\n<CLEAR>\n達者でな、若いの。\n\n\n<PAUSE>\nヒャッヒャッヒャ〜。\n<END>",
+   "en": "Thanks, but...\n<CLEAR>\nI don't mean to be rude, but,\n\n\n<PAUSE>\nhere's some <$80><$14> for you.\n<CLEAR>\nTake care, young one.\n\n\n<PAUSE>\nHeh heh heh.\n<END>"
+  },
+  {
+   "jp": "申し出は、ありがたいんじゃがァ\n<DPAUSE>\n…\n<DPAUSE>\n…\n<DPAUSE>\n。\n<CLEAR>\nかわりにと言っちゃァ\n<DPAUSE>\nなんだが、\n\n\n<PAUSE>\n<$80><$14>を、くれてやろう。\n<CLEAR>\n達者でな、若いの。\n\n\n<PAUSE>\nヒャッヒャッヒャ〜。\n<END>",
+   "en": "Thanks, but...\n<CLEAR>\nI don't mean to be rude, but,\n\n\n<PAUSE>\nhere's some <$80><$14> for you.\n<CLEAR>\nTake care, young one.\n\n\n<PAUSE>\nHeh heh heh.\n<END>"
+  },
+  {
+   "jp": "こりゃ、こりゃ。\n\n\n<PAUSE>\nまだ、話は終わっておらん。\n\n気の早い奴めェ。\n<CLEAR>\n<$80><$14>じゃ、持って行けェい。\n\n\n<PAUSE>\n無茶をするでないぞォ。\n<END>",
+   "en": "Now, now.\n\n\n<PAUSE>\nWe're not done talking yet.\n\nYou're too hasty.\n<CLEAR>\nHere, take this <$80><$14>.\n\n\n<PAUSE>\nDon't be reckless.\n<END>"
+  },
+  {
+   "jp": "達者でな、若いの。\n\n今度は、武勇談でも語ってくれェい。\n<END>",
+   "en": "Take care, young one.\n\nNext time, tell me a tale of valor.\n<END>"
+  },
+  {
+   "jp": "わしが唯一気に入らんのは、\n\nおまえさんが\n<DPAUSE>\nいつまでたっても、\n\n\n<DPAUSE>\n銃を降ろそうとしない事じゃ。\n<END>",
+   "en": "The only thing I don't like about you\n\nis that you\n<DPAUSE>\nnever seem to want to\n\n\n<DPAUSE>\nput down your gun.\n<END>"
+  },
+  {
+   "jp": "分かるかのゥ。\n<END>",
+   "en": "Do you understand?\n<END>"
+  },
+  {
+   "jp": "ＧＵＮを外す\n<END>",
+   "en": "Holster your GUN\n<END>"
+  },
+  {
+   "jp": "外さない\n<END>",
+   "en": "Won't holster\n<END>"
+  },
+  {
+   "jp": "おぉ、\n<DPAUSE>\nおぉ。\n\nいい子じゃァ。\n\n\n<PAUSE>\nどれどれ、話を聞いてやるかァ。\n<END>",
+   "en": "Oh,\n<DPAUSE>\noh. What a good kid.\n\n\n<PAUSE>\nWell then, let me hear what you have\nto say.\n<END>"
+  },
+  {
+   "jp": "おぉ、\n<DPAUSE>\nおぉ。\n\nいい子じゃァ。\n\n\n<PAUSE>\nどれどれ、話を聞いてやるかァ。\n<END>",
+   "en": "Oh,\n<DPAUSE>\noh. What a good kid.\n\n\n<PAUSE>\nWell then, let me hear what you have\nto say.\n<END>"
+  },
+  {
+   "jp": "おぉ、\n<DPAUSE>\nおぉ。\n\nいい子じゃァ。\n<END>",
+   "en": "Oh,\n<DPAUSE>\noh.\n\nWhat a good kid.\n<END>"
+  },
+  {
+   "jp": "はてさて。\n\n困った若僧じゃァ。\n\n\n<PAUSE>\nしかたがないのゥ。\n<CLEAR>\n今日だけじゃぞォ。\n<END>",
+   "en": "Well now.\n\nWhat a troubled young man.\n\n\n<PAUSE>\nI suppose I have no choice.\n<CLEAR>\nBut only for today.\n<END>"
+  },
+  {
+   "jp": "はてさて。\n\n困った若僧じゃァ。\n\n\n<PAUSE>\n話にならんのゥ。\n<END>",
+   "en": "Well now.\n\nWhat a troubled young man.\n\n\n<PAUSE>\nThis won't do.\n<END>"
+  },
+  {
+   "jp": "天気はァ、不思議よのゥ。\n\n晴れたり、くもったり、泣き出したり。\n\n\n<PAUSE>\n人の心に、よう似ちょる。\n<END>",
+   "en": "The weather is quite mysterious. It\nclears up, gets cloudy, starts to rain.\n\n\n<PAUSE>\nJust like the human heart.\n<END>"
+  },
+  {
+   "jp": "おまえさんの心は、今どうじゃい。\n<END>",
+   "en": "How is your heart right now?\n<END>"
+  },
+  {
+   "jp": "晴れ\n<END>",
+   "en": "Clear\n<END>"
+  },
+  {
+   "jp": "くもり\n<END>",
+   "en": "Cloudy\n<END>"
+  },
+  {
+   "jp": "雨\n<END>",
+   "en": "Rain\n<END>"
+  },
+  {
+   "jp": "嵐\n<END>",
+   "en": "Storm\n<END>"
+  },
+  {
+   "jp": "おぉ、\n<DPAUSE>\nおぉ。\n\n前途ヨウヨウかァ。\n\n\n<PAUSE>\nそれはァ、\n<DPAUSE>\n何より。\n<CLEAR>\nはなむけじゃァ。\n\n<$80><$14>を、くれてやろう。\n\n\n<PAUSE>\n達者での。\n<END>",
+   "en": "Oh,\n<DPAUSE>\noh.\nA bright future lies ahead.\n\n\n<PAUSE>\nThat's\n<DPAUSE>\nthe best.\n<CLEAR>\nA parting gift.\n\nHere's some <$80><$14> for you.\n\n\n<PAUSE>\nTake care.\n<END>"
+  },
+  {
+   "jp": "おぉ、\n<DPAUSE>\nおぉ。\n\n前途ヨウヨウかァ。\n\n\n<PAUSE>\nそれはァ、\n<DPAUSE>\n何より。\n<CLEAR>\n達者での。\n<END>",
+   "en": "Oh,\n<DPAUSE>\noh.\nA bright future lies ahead.\n\n\n<PAUSE>\nThat's\n<DPAUSE>\nthe best.\n<CLEAR>\nTake care.\n<END>"
+  },
+  {
+   "jp": "不安が、あるんかァ。\n\n\n<PAUSE>\nそうかァ。\n<CLEAR>\n誰にでも、不安はあるもんじゃけェ。\n\n胸張ってェ、きばって行けやァ。\n<CLEAR>\nはなむけじゃァ。\n\n<$80><$14>を、くれてやろう。\n\n\n<PAUSE>\n達者での。\n<END>",
+   "en": "Worried?\n\n\n<PAUSE>\nI see.\n<CLEAR>\nEveryone has worries, you know.\n\nKeep your chin up and do your best.\n<CLEAR>\nA parting gift.\n\nHere's some <$80><$14> for you.\n\n\n<PAUSE>\nTake care.\n<END>"
+  },
+  {
+   "jp": "不安が、あるんかァ。\n\n\n<PAUSE>\nそうかァ。\n<CLEAR>\n誰にでも、不安はあるもんじゃけェ。\n\n胸張ってェ、きばって行けやァ。\n<END>",
+   "en": "Worried?\n\n\n<PAUSE>\nI see.\n<CLEAR>\nEveryone has worries, you know.\n\nKeep your chin up and do your best.\n<END>"
+  },
+  {
+   "jp": "何を悩んじょる。\n\n\n<PAUSE>\nそんなこっちゃァ、仲魔はついて来んぞォ。\n<CLEAR>\n不安なら、\n\nわしが力になってやらんでもない。\n<END>",
+   "en": "What are you worried about.\n\n\n<PAUSE>\nNo one will follow a leader like that.\n<CLEAR>\nIf you're worried,\n\nI could lend you a hand.\n<END>"
+  },
+  {
+   "jp": "何を悩んじょる。\n\n\n<PAUSE>\nそんなこっちゃァ、仲魔はついて来んぞォ。\n<END>",
+   "en": "What are you worried about.\n\n\n<PAUSE>\nNo one will follow a leader like that.\n<END>"
+  },
+  {
+   "jp": "嵐を呼ぶ男、\n<DPAUSE>\nかァ。\n\n\n<PAUSE>\nかっこえェのゥ。\n\n\n<PAUSE>\nわしゃ、ホレてしまいそうじゃァ。\n<CLEAR>\nヒャッヒャッヒャ〜。\n<CLEAR>\nどれ。\n\nおまえさんの出方次第によっちゃァ、\n\n共に暴れてやらんでもない。\n<END>",
+   "en": "A storm-bringer,\n<DPAUSE>\nhuh.\n\n\n<PAUSE>\nHow cool.\n\n\n<PAUSE>\nI'm about to fall for you.\n<CLEAR>\nHeh heh heh.\n<CLEAR>\nWell then.\n\nIf you behave, I might join you.\n<END>"
+  },
+  {
+   "jp": "心ゆくまで、暴れるがえェ。\n<CLEAR>\nたまにゃァ、発散せんとなァ。\n\n\n<PAUSE>\n若いうちはのゥ。\n\nヒャッヒャッヒャ〜。\n<CLEAR>\n巻きぞえを喰う前に、\n\nわしゃ、ドロンするけェ。\n\n\n<PAUSE>\n達者でなァ。\n<END>",
+   "en": "Go wild to your heart's content.\n<CLEAR>\nSometimes you need to let off steam.\n\n\n<PAUSE>\nWhen you're young.\n\nHeh heh heh.\n<CLEAR>\nBefore I get caught up in it,\n\nI'll slip away.\n\n\n<PAUSE>\nTake care.\n<END>"
+  },
+  {
+   "jp": "おぉ、\n<DPAUSE>\nおぉ。\n\n\n<PAUSE>\nひょっとしてェ、おまえさんがうわさの、\n<END>",
+   "en": "Oh,\n<DPAUSE>\noh.\n\n\n<PAUSE>\nCould it be that you're the\n<END>"
+  },
+  {
+   "jp": "悪魔召喚師だったんかのゥ。\n<END>",
+   "en": "Devil Summoner?\n<END>"
+  },
+  {
+   "jp": "そうだ\n<END>",
+   "en": "That's right\n<END>"
+  },
+  {
+   "jp": "違う\n<END>",
+   "en": "Wrong\n<END>"
+  },
+  {
+   "jp": "おぉ、\n<DPAUSE>\nおぉ。\n\nそうかい、そうかい。\n<CLEAR>\nどうりで。\n\nおまえさん、いい目をしちょるのゥ。\n\n\n<PAUSE>\nわしの若い頃に、そっくりじゃァ。\n<CLEAR>\nわしの力が必要なら、\n\n貸してやらんでもないぞォ。\n<END>",
+   "en": "Oh,\n<DPAUSE>\n oh. I see, I see.\n<CLEAR>\nNo wonder. You've got a look in\n\nyour eyes. \n<PAUSE>\nJust like me back then.\n<CLEAR>\nIf you need my strength,\n\nI won't say no.\n<END>\n"
+  },
+  {
+   "jp": "おぉ、\n<DPAUSE>\nおぉ。\n\nそうかい、そうかい。\n<CLEAR>\nおまえさん、なかなかいい顔をしちょる。\n\n\n<PAUSE>\nわしの若い頃の方が、\n\nハンサムじゃったがなァ。\n<CLEAR>\nわしの力が必要なら、\n\n貸してやらんでもない。\n<END>",
+   "en": "Oh,\n<DPAUSE>\noh.\nI see, I see.\n<CLEAR>\nYou've got quite the face.\n\n\n<PAUSE>\nI was better looking back then.\n<CLEAR>\nIf you need my strength,\n\nI won't say no.\n<END>"
+  },
+  {
+   "jp": "なんじゃ。\n\n違うんかい。\n<CLEAR>\nじゃあ、<$80><$14>をくれてやろう。\n\n\n<PAUSE>\n奴を見かけたら、知らせてくれィ。\n\n\n<PAUSE>\nおきゅうをすえてやらにゃァ、いかん。\n<END>",
+   "en": "What's the matter.\n\nNot you?\n<CLEAR>\nHere's some <$80><$14>.\n\n\n<PAUSE>\nIf you see him, let me know.\n\n\n<PAUSE>\nI'll teach him a lesson.\n<END>"
+  },
+  {
+   "jp": "なんじゃ。\n\n人違いかい。\n<CLEAR>\nおまえさん、いい目をしちょるのゥ。\n\n\n<PAUSE>\nきっといつか、\n\nどえらい事をしでかす男じゃァ。\n<CLEAR>\nおまえさんの出方次第によっちゃァ、\n\n共に暴れてやらんでもない。\n<END>",
+   "en": "What's the matter.\n\nWrong person?\n<CLEAR>\nYou've got a look in your eyes.\n\n\n<PAUSE>\nSomeday, you're going to do\n\nsomething incredible.\n<CLEAR>\nIf you behave, I might join you.\n<END>"
+  },
+  {
+   "jp": "なんじゃ。\n\n人違いかい。\n<CLEAR>\nすまんかったのゥ。\n\n\n<PAUSE>\nさらばじゃ。\n<END>",
+   "en": "What's the matter.\n\nWrong person?\n<CLEAR>\nMy apologies.\n\n\n<PAUSE>\nFarewell.\n<END>"
+  },
+  {
+   "jp": "おぉ、\n<DPAUSE>\nおぉ。\n\n\n<PAUSE>\nひょっとしてェ、おまえさんがうわさの、\n<END>",
+   "en": "Oh,\n<DPAUSE>\noh.\n\n\n<PAUSE>\nCould it be that you're the\n<END>"
+  },
+  {
+   "jp": "悪魔召喚師だったんかのゥ。\n<END>",
+   "en": "Devil Summoner?\n<END>"
+  },
+  {
+   "jp": "そうだ\n<END>",
+   "en": "That's right\n<END>"
+  },
+  {
+   "jp": "違う\n<END>",
+   "en": "Wrong\n<END>"
+  },
+  {
+   "jp": "おぉ、\n<DPAUSE>\nおぉ。\n\nそうかい、そうかい。\n<CLEAR>\nどうりで。\n\nおまえさん、いい目をしちょるのゥ。\n\n\n<PAUSE>\nわしの若い頃に、そっくりじゃァ。\n<CLEAR>\nわしの力が必要なら、\n\n貸してやらんでもない。\n<END>",
+   "en": "Oh,\n<DPAUSE>\n oh. I see, I see.\n<CLEAR>\nNo wonder. You've got a look in\n\nyour eyes. \n<PAUSE>\nJust like me back then.\n<CLEAR>\nIf you need my strength,\n\nI won't say no.\n<END>\n"
+  },
+  {
+   "jp": "おぉ、\n<DPAUSE>\nおぉ。\n\nそうかい、そうかい。\n<CLEAR>\nおまえさん、なかなかいい顔をしちょる。\n\n\n<PAUSE>\nわしの若い頃の方が、\n\nハンサムじゃったがなァ。\n<CLEAR>\nヒャッヒャッヒャ〜。\n<END>",
+   "en": "Oh,\n<DPAUSE>\noh.\nI see, I see.\n<CLEAR>\nYou've got quite the face.\n\n\n<PAUSE>\nI was better looking back then.\nHeh heh heh.\n<END>"
+  },
+  {
+   "jp": "なんじゃ。\n\n違うんかい。\n<CLEAR>\nじゃあ、<$80><$14>をくれてやろう。\n\n\n<PAUSE>\n奴を見かけたら、知らせてくれィ。\n\n\n<PAUSE>\nおきゅうをすえてやらにゃァ、いかん。\n<END>",
+   "en": "What's the matter.\n\nNot you?\n<CLEAR>\nHere's some <$80><$14>.\n\n\n<PAUSE>\nIf you see him, let me know.\n\n\n<PAUSE>\nI'll teach him a lesson.\n<END>"
+  },
+  {
+   "jp": "なんじゃ。\n\n人違いかい。\n<CLEAR>\nおまえさん、いい目をしちょるのゥ。\n\n\n<PAUSE>\nきっといつか、\n\nどえらい事をしでかす男じゃァ。\n<END>",
+   "en": "What's the matter.\n\nWrong person?\n<CLEAR>\nYou've got a look in your eyes.\n\n\n<PAUSE>\nSomeday, you're going to do\n\nsomething incredible.\n<END>"
+  },
+  {
+   "jp": "なんじゃ。\n\n人違いかい。\n<CLEAR>\nすまんかったのゥ。\n\n\n<PAUSE>\nさらばじゃ。\n<END>",
+   "en": "What's the matter.\n\nWrong person?\n<CLEAR>\nMy apologies.\n\n\n<PAUSE>\nFarewell.\n<END>"
+  },
+  {
+   "jp": "まったく、\n<DPAUSE>\nなっちょらんッ！！\n<END>",
+   "en": "Enough!\n<DPAUSE>\nI've had it!!\n<END>"
+  },
+  {
+   "jp": "ちょっと、そこに正座しなさい。\n<END>",
+   "en": "Come sit down.\n<END>"
+  },
+  {
+   "jp": "正座する\n<END>",
+   "en": "Sit properly\n<END>"
+  },
+  {
+   "jp": "しない\n<END>",
+   "en": "No\n<END>"
+  },
+  {
+   "jp": "おぉ、\n<DPAUSE>\nおぉ。\n\n反省しちょるわ。\n\n\n<PAUSE>\nよかろう。\n<CLEAR>\nわしの力が必要なら、\n\n貸してやらんでもない。\n<END>",
+   "en": "Oh,\n<DPAUSE>\noh.\n\nYou're reflecting.\n\n\n<PAUSE>\nGood.\n<CLEAR>\nIf you need my strength,\n\nI won't say no to lending it.\n<END>"
+  },
+  {
+   "jp": "なんじゃ。\n\n\n<PAUSE>\n意外と素直じゃのゥ。\n\n反省しちょるわ。\n<CLEAR>\nよし。\n\n<$80><$14>を、くれてやろう。\n<CLEAR>\nこれを見るたび、\n\n自分をいましめるんじゃぞ。\n<END>",
+   "en": "What's this.\n\n\n<PAUSE>\nHonest, are you.\n\nYou're reflecting.\n<CLEAR>\nAll right.\n\nHere's some <$80><$14> for you.\n<CLEAR>\nRemember this moment.\n<END>"
+  },
+  {
+   "jp": "形だけは、反省しちょる様じゃが。\n\n\n<PAUSE>\nわしゃ、だまされんッ！\n\nおきゅうをすえてやるわい！！\n<END>",
+   "en": "You may look like you're reflecting,\n\n\n<PAUSE>\nbut I won't be fooled!\n\nI'll teach you a lesson!\n<END>"
+  },
+  {
+   "jp": "なんじゃァ！\n\n\n<PAUSE>\nそれが、目上のもんに対する態度かァ！\n<END>",
+   "en": "What!\n\n\n<PAUSE>\nIs that how you address your elder?\n<END>"
+  },
+  {
+   "jp": "なんじゃァ！\n\n\n<PAUSE>\nいくら老いたりとは言え、\n\n<$80><$10>をばかにするとは！\n<CLEAR>\n覚悟せいッ！\n<END>",
+   "en": "What!\n\n\n<PAUSE>\nDon't mock me, <$80><$10>!\n<CLEAR>\nPrepare yourself!\n<END>"
+  },
+  {
+   "jp": "こっちへ来いッ！\n<END>",
+   "en": "Come here!\n<END>"
+  },
+  {
+   "jp": "おきゅうをすえてやるッ！！\n<END>",
+   "en": "I'll teach you a lesson!\n<END>"
+  },
+  {
+   "jp": "近づく\n<END>",
+   "en": "Approach\n<END>"
+  },
+  {
+   "jp": "近づかない\n<END>",
+   "en": "Don't approach\n<END>"
+  },
+  {
+   "jp": "攻撃\n<END>",
+   "en": "Attack\n<END>"
+  },
+  {
+   "jp": "おぉ、\n<DPAUSE>\nおぉ。\n<CLEAR>\nな、\n<DPAUSE>\nなんじゃァ、\n<DPAUSE>\nその態度はァ……\n\n\n<PAUSE>\nと、\n<DPAUSE>\n年寄りだと思うて、\n\n\n<PAUSE>\nあなどっ\n<DPAUSE>\n…\n<DPAUSE>\n…\n<DPAUSE>\nてはァ、\n<PAUSE>\nいけません。\n<CLEAR>\n…\n<DPAUSE>\n…\n<DPAUSE>\n仲魔になれとォ、\n<PAUSE>\nおっしゃいますかァ。\n\n\n<PAUSE>\nよ、\n<DPAUSE>\nよろこんでェ。\n<END>",
+   "en": "Oh, \n<DPAUSE>\n oh.\n<CLEAR>\nWh-\n<DPAUSE>\nwhat's \n<DPAUSE>\nthat attitude?\n\n\n<PAUSE>\n D-\n<DPAUSE>\ndon't think an old man...\n\n\n<PAUSE>\n can be \n<DPAUSE>\n...\n<DPAUSE>\n...\n<DPAUSE>\n underestimated! \n<PAUSE>\n Please.\n<CLEAR>\n...\n<DPAUSE>\n...\n<DPAUSE>\nYou want me to join you,\n\n\n<PAUSE>\n you say? \n<PAUSE>\n W-\n<DPAUSE>\nwith pleasure.\n<END>\n"
+  },
+  {
+   "jp": "まァだ、まだァ〜。\n\n\n<PAUSE>\n若い衆には、負けんぞォ！\n<END>",
+   "en": "Not yet, not yet!\n\n\n<PAUSE>\nI won't lose to the young folks!\n<END>"
+  },
+  {
+   "jp": "なんじゃ、なんじゃァ。\n\nこのジジィが恐いんかァ！\n<END>",
+   "en": "What's this.\nScared of this old man?\n<END>"
+  },
+  {
+   "jp": "なんじゃ、なんじゃァ。\n\nこのジジィが恐いんかァ！\n\n\n<PAUSE>\n行くぞ、ハナタレェ！！\n<END>",
+   "en": "What's this.\nScared of this old man?\n\n\n<PAUSE>\nLet's go, greenhorn!!\n<END>"
+  },
+  {
+   "jp": "老骨にムチ打つ事になるんじゃけェ、\n\n\n<PAUSE>\nそれなりのもんは、もらうがの。\n<END>",
+   "en": "If you're going to crack\nthe whip on old bones,\n\n\n<PAUSE>\nyou'd better pay me what I'm worth.\n<END>"
+  },
+  {
+   "jp": "<$80><$13>が、欲しいのゥ。\n<END>",
+   "en": "Give me that <$80><$13>.\n<END>"
+  },
+  {
+   "jp": "なんじゃ。\n\n持っとらんのかい。\n<END>",
+   "en": "You don't have it?\n<END>"
+  },
+  {
+   "jp": "あなどってもらっては、困るのゥ。\n<END>",
+   "en": "Don't look down on me.\n<END>"
+  },
+  {
+   "jp": "いや。\n\nまだじゃ、まだじゃ。\n<END>",
+   "en": "No.\n\nNot yet, not yet.\n<END>"
+  },
+  {
+   "jp": "おぉ、\n<DPAUSE>\nおぉ。\n\nそれじゃァ。\n<END>",
+   "en": "Oh,\n<DPAUSE>\noh.\n\nWell then.\n<END>"
+  },
+  {
+   "jp": "年寄りをあなどってはいかんぞォ！\n<END>",
+   "en": "Don't underestimate me!\n<END>"
+  },
+  {
+   "jp": "まァ、何かもらっても、バチは当たるまい。\n<END>",
+   "en": "Taking it wouldn't be a sin.\n<END>"
+  },
+  {
+   "jp": "なんじゃァ。\n\nびた一文、持っとらんではないか。\n<END>",
+   "en": "No coins?\n<END>"
+  },
+  {
+   "jp": "もうちょっと、欲張らしてもらおうかの。\n<END>",
+   "en": "A little more, please.\n<END>"
+  },
+  {
+   "jp": "なんじゃァ。\n\nばかにしとるんかァ！？\n<END>",
+   "en": "What's this.\n\nAre you making fun of me!?\n<END>"
+  },
+  {
+   "jp": "さすがは、ハナタレ。\n\n人に物を頼む時の、常識を知らん。\n<END>",
+   "en": "As expected of a greenhorn.\n\nYou don't know the basics\nof asking for a favor.\n<END>"
+  },
+  {
+   "jp": "よォし、いいじゃろッ！\n<CLEAR>\nクゥ〜〜〜！\n\n武者震いが止まらん。\n\n\n<PAUSE>\n昔を思い出すのゥ。\n<CLEAR>\nわしゃ、<$80><$12>の一族、\n\n<$80><$10>と申す者。\n\n頼りにしちょるぞ、若いの。\n<END>",
+   "en": "All right, fine!\n<CLEAR>\nI'm thrilled!\n\n\n<PAUSE>\nIt reminds me of the old days.\n<CLEAR>\nI am of the <$80><$12> clan, named <$80><$10>.\n\nI'm counting on you, young one.\n<END>"
+  },
+  {
+   "jp": "おぉ、\n<DPAUSE>\nおぉ。\n\n\n<PAUSE>\n<$80><$25>マイコン<$80><$20>の中が、悪魔でいっぱいじゃァ。\n<CLEAR>\nこんな所に、年寄りを押し込めるたァ、\n\n今時の若い衆はァ、恐ろしいのゥ。\n\n\n<PAUSE>\n整理してから、出直して来いッ！\n<END>",
+   "en": "Oh,\n<DPAUSE>\noh.\n\n\n<PAUSE>\nThis <$80><$25>Mycon<$80><$20> is packed with demons.\n<CLEAR>\nShoving an old man in here.\n\nKids these days.\n\n\n<PAUSE>\nSort yourself out and come back!\n<END>"
+  },
+  {
+   "jp": "親切な若い衆も、おるもんだのゥ。\n\nこんなにたくさん、頂いて。\n\n\n<PAUSE>\nわしも、もらってばかりじゃァ悪いで。\n<CLEAR>\n<$80><$14>じゃ、とっとけェ。\n<END>",
+   "en": "There are kind young\nfolks out there too.\n\nThank you for all of this.\n\n\n<PAUSE>\nI feel bad just taking.\n<CLEAR>\nHere, take this <$80><$14>.\n<END>"
+  },
+  {
+   "jp": "親切な若い衆も、おるもんだのゥ。\n\nこんなにたくさん、頂いて。\n\n\n<PAUSE>\nありがたい、\n<DPAUSE>\nありがたい。\n<END>",
+   "en": "There are kind young folks out there\ntoo. Thank you for all of this.\n\n\n<PAUSE>\nThank you,\n<DPAUSE>\nthank you.\n<END>"
+  },
+  {
+   "jp": "ハナタレめェ。\n\nけちけちするなァ。\n<CLEAR>\nわしが、\n<DPAUSE>\nぜェ〜んぶ\n<DPAUSE>\nもらってやるけェ〜！\n<END>",
+   "en": "You greenhorn.\n\nDon't be stingy.\n<CLEAR>\nI'm taking\n<DPAUSE>\neverything\n<DPAUSE>\nyou've got!\n<END>"
+  },
+  {
+   "jp": "話にならんのゥ。\n\n\n<PAUSE>\nつまらんのゥ。\n\n\n<PAUSE>\n帰ろうかのゥ。\n<END>",
+   "en": "This won't do.\n\n\n<PAUSE>\nHow boring.\n\n\n<PAUSE>\nI think I'll head home.\n<END>"
+  },
+  {
+   "jp": "年寄りをおろそかにした、罰じゃァ！\n<END>",
+   "en": "This is what you get for ignoring me!\n<END>"
+  },
+  {
+   "jp": "年寄りをおろそかにした、罰じゃァ！\n<END>",
+   "en": "This is what you get for ignoring me!\n<END>"
+  },
+  {
+   "jp": "帰れェ！\n\n\n<PAUSE>\n二度と出て来るなァ！！\n<END>",
+   "en": "Go home!\n\n\n<PAUSE>\nDon't ever show your face again!!\n<END>"
+  },
+  {
+   "jp": "渡す\n<END>",
+   "en": "Hand it over\n<END>"
+  },
+  {
+   "jp": "ことわる\n<END>",
+   "en": "Refuse\n<END>"
+  },
+  {
+   "jp": "おぉ、\n<DPAUSE>\nおぉ。\n\n\n<PAUSE>\n<$80><$25>マイコン<$80><$20>の中が、悪魔でいっぱいじゃァ。\n<CLEAR>\nこんな所に、年寄りを押し込めるたァ、\n\n今時の若い衆はァ、恐ろしいのゥ。\n\n\n<PAUSE>\n整理してから、出直して来いッ！\n<END>",
+   "en": "Oh,\n<DPAUSE>\noh.\n\n\n<PAUSE>\nThis <$80><$25>Mycon<$80><$20> is packed with demons.\n<CLEAR>\nShoving an old man in here.\n\nKids these days.\n\n\n<PAUSE>\nSort yourself out and come back!\n<END>"
+  },
+  {
+   "jp": "クゥ〜〜〜！\n\n武者震いが止まらん。\n\n昔を思い出すのゥ。\n<CLEAR>\nわしゃ、<$80><$12>の一族、\n\n<$80><$10>と申す者。\n\n頼りにしちょるぞ、若いの。\n<END>",
+   "en": "I'm thrilled!\n\nIt reminds me of the old days.\n<CLEAR>\nI am of the <$80><$12> clan, named <$80><$10>.\n\nI'm counting on you, young one.\n<END>"
+  },
+  {
+   "jp": "ヒャッヒャッヒャ〜。\n\n\n<PAUSE>\n本気で仲魔になるとでも、思うたかァ！\n<CLEAR>\n<$80><$12>が、\n\n人間に頭を下げたとあっちゃァ、\n\n末代までの恥じゃけェの。\n<CLEAR>\nまァ、これくらいはしてもええじゃろ。\n\nほれ、\n<DPAUSE>\n<$80><$14>じゃ。\n\n\n<DPAUSE>\nとっとけェ。\n<END>",
+   "en": "Heh heh heh.\n\n\n<PAUSE>\nDid you think I'd really join you?\n<CLEAR>\nIf <$80><$12>\n\nbowed its head to a human,\n\nit would be the shame of a lifetime.\n<CLEAR>\nWell, I guess I can do this much.\n\nHere,\n<DPAUSE>\nit's <$80><$14>.\n\n\n<DPAUSE>\nTake it.\n<END>"
+  },
+  {
+   "jp": "ヒャッヒャッヒャ〜。\n\n\n<PAUSE>\n本気で仲魔になるとでも、思うたかァ！\n<CLEAR>\n<$80><$12>が、\n\n人間に頭を下げたとあっちゃァ、\n\n末代までの恥じゃけェの。\n<CLEAR>\n人生、そんなに甘かァねえぞォ〜。\n<END>",
+   "en": "Heh heh heh.\n\n\n<PAUSE>\nDid you think I'd really join you?\n<CLEAR>\nIf <$80><$12>\n\nbowed its head to a human,\n\nit would be the shame of a lifetime.\n<CLEAR>\nLife isn't that sweet.\n<END>"
+  },
+  {
+   "jp": "おぉ、\n<DPAUSE>\nおぉ、満月かい。\n\n\n<PAUSE>\n風流だのゥ。\n<CLEAR>\nおまえさん、月にはうさぎが住んどるのを、\n\n知っちょるか？\n\n\n<PAUSE>\nあのうさぎたちゃァ、大変じゃのゥ。\n<END>",
+   "en": "Oh,\n<DPAUSE>\noh, a full moon.\n\n\n<PAUSE>\nHow elegant.\n<CLEAR>\nRabbits live on the moon.\n\n<PAUSE>\nThose poor rabbits.\n<END>"
+  },
+  {
+   "jp": "毎夜、もちをつき通しでのゥ。\n<END>",
+   "en": "Every night, they pound rice cakes.\n<END>"
+  },
+  {
+   "jp": "確かに\n<END>",
+   "en": "That's right\n<END>"
+  },
+  {
+   "jp": "月にうさぎはいない\n<END>",
+   "en": "There are no rabbits on the moon\n<END>"
+  },
+  {
+   "jp": "だからどうした\n<END>",
+   "en": "So what\n<END>"
+  },
+  {
+   "jp": "そうじゃろ、そうじゃろ。\n\n\n<PAUSE>\nよく見ればおまえさんも、\n\nつらそうな事をしておるのゥ。\n<CLEAR>\nどうれ。\n\n\n<PAUSE>\nわしが、いっちょう手伝ってやるか。\n<END>",
+   "en": "Right, right.\n\n\n<PAUSE>\nIf you look closely, you seem to be\n\ngoing through a hard time yourself.\n<CLEAR>\nWell then.\n\n\n<PAUSE>\nShall I lend you a hand?\n<END>"
+  },
+  {
+   "jp": "おまえさん、会った事があるんかァ！？\n\n\n<PAUSE>\nたわけッ！\n<CLEAR>\n見てもいないのに、\n\n見て来た様な事を言うでない！！\n<END>",
+   "en": "Have you ever met one!?\n\n\n<PAUSE>\nYou fool!\n<CLEAR>\nYou haven't even seen one,\n\nso don't pretend you have!!\n<END>"
+  },
+  {
+   "jp": "おまえさん、会った事があるんかァ！？\n\n\n<PAUSE>\nたわけッ！\n<CLEAR>\n見てもいないのに、\n\n見て来た様な事を言うでない！！\n<END>",
+   "en": "Have you ever met one!?\n\n\n<PAUSE>\nYou fool!\n<CLEAR>\nYou haven't even seen one,\n\nso don't pretend you have!!\n<END>"
+  },
+  {
+   "jp": "おまえさん、会った事があるんかァ！？\n\n\n<PAUSE>\nたわけッ！\n<CLEAR>\n見てもいないのに、\n\n見て来た様な事を言うでない！！\n<END>",
+   "en": "Have you ever met one!?\n\n\n<PAUSE>\nYou fool!\n<CLEAR>\nYou haven't even seen one,\n\nso don't pretend you have!!\n<END>"
+  },
+  {
+   "jp": "なんじゃ、だまされんか。\n\nもう、すっかり大人じゃのゥ。\n<CLEAR>\nならば、ついて行ってやってもいいかのゥ。\n<END>",
+   "en": "You won't be fooled.\nYou've grown.\n<CLEAR>\nI'll tag along then.\n<END>"
+  },
+  {
+   "jp": "なんちゅう事を！\n\n\n<PAUSE>\nこの、\n<DPAUSE>\nバチ当たりがァ！！\n<END>",
+   "en": "How dare you!\n\n\n<PAUSE>\nYou\n<DPAUSE>\nwretched thing!!\n<END>"
+  },
+  {
+   "jp": "なんちゅう事を！\n\n\n<PAUSE>\nこの、\n<DPAUSE>\nバチ当たりがァ！！\n<END>",
+   "en": "How dare you!\n\n\n<PAUSE>\nYou\n<DPAUSE>\nwretched thing!!\n<END>"
+  },
+  {
+   "jp": "なんちゅう事を！\n\n\n<PAUSE>\nこの、\n<DPAUSE>\nバチ当たりがァ！！\n<END>",
+   "en": "How dare you!\n\n\n<PAUSE>\nYou\n<DPAUSE>\nwretched thing!!\n<END>"
+  },
+  {
+   "jp": "おぉ、\n<DPAUSE>\nおぉ。\n\n\n<PAUSE>\n豪気な若もんじゃのゥ。\n\n\n<PAUSE>\nわしの若い頃に、そっくりじゃァ。\n<CLEAR>\nどうれ。\n\n\n<PAUSE>\nわしが、めんどう見てやろう。\n<END>",
+   "en": "Oh,\n<DPAUSE>\noh.\n\n\n<PAUSE>\nWhat a bold young one.\n\n\n<PAUSE>\nJust like me back then.\n<CLEAR>\nWell then.\n\n\n<PAUSE>\nI'll look after you.\n<END>"
+  },
+  {
+   "jp": "たわけッ。\n\nそれが、目上のもんに口をきく態度かァ！\n\n\n<PAUSE>\n年寄りの言う事は、聞くもんじゃァ！！\n<END>",
+   "en": "You fool!\n\nIs that how you treat your elder?\n\n\n<PAUSE>\nListen to what your elders say!!\n<END>"
+  },
+  {
+   "jp": "たわけッ。\n\nそれが、目上のもんに口をきく態度かァ！\n\n\n<PAUSE>\n年寄りの言う事は、聞くもんじゃァ！！\n<END>",
+   "en": "You fool!\n\nIs that how you treat your elder?\n\n\n<PAUSE>\nListen to what your elders say!!\n<END>"
+  },
+  {
+   "jp": "たわけッ。\n\nそれが、目上のもんに口をきく態度かァ！\n\n\n<PAUSE>\n年寄りの言う事は、聞くもんじゃァ！！\n<END>",
+   "en": "You fool!\n\nIs that how you treat your elder?\n\n\n<PAUSE>\nListen to what your elders say!!\n<END>"
+  },
+  {
+   "jp": "おぉ、\n<DPAUSE>\nおぉ、\n<DPAUSE>\n満月かい。\n\n\n<PAUSE>\n風流じゃのゥ。\n\n月見としゃれこもうかのゥ。\n<END>",
+   "en": "Oh,\n<DPAUSE>\noh,\n<DPAUSE>\na full moon.\n\n\n<PAUSE>\nHow elegant.\n\nShall we have a moon-viewing party?\n<END>"
+  },
+  {
+   "jp": "これ若いの、\n<DPAUSE>\nこっち来てダンゴでも食え。\n<END>",
+   "en": "Hey young one,\n<DPAUSE>\nhave some dango.\n<END>"
+  },
+  {
+   "jp": "お言葉に甘える\n<END>",
+   "en": "Accept the offer\n<END>"
+  },
+  {
+   "jp": "断る\n<END>",
+   "en": "Decline\n<END>"
+  },
+  {
+   "jp": "おぉ、\n<DPAUSE>\nおぉ。\n\n\n<PAUSE>\nわびさびのわかる奴じゃァ。\n<CLEAR>\nついて行ってやるのも、一興かのゥ。\n<END>",
+   "en": "Oh,\n<DPAUSE>\noh.\n\n\n<PAUSE>\nYou've got good taste.\n<CLEAR>\nIt would be an honor to accompany\nyou.\n<END>"
+  },
+  {
+   "jp": "ばかめェ。\n\n\n<PAUSE>\nわしの笑いダンゴを喰ろうて、\n\n正気でいた奴はおらん！\n<CLEAR>\n行くぞォ、\n<DPAUSE>\nハナタレェ！！\n<END>",
+   "en": "You fool!\n\n\n<PAUSE>\nNo one's survived my laughing dango!\n<CLEAR>\nLet's go,\n<DPAUSE>\ngreenhorn!!\n<END>"
+  },
+  {
+   "jp": "ばかめェ。\n\n\n<PAUSE>\nわしの眠りダンゴを喰ろうて、\n\n正気でいた奴はおらん！\n<CLEAR>\n行くぞォ、\n<DPAUSE>\nハナタレェ！！\n<END>",
+   "en": "You fool!\n\n\n<PAUSE>\nNo one's survived my sleeping dango!\n<CLEAR>\nLet's go,\n<DPAUSE>\ngreenhorn!!\n<END>"
+  },
+  {
+   "jp": "ばかめェ。\n\n\n<PAUSE>\nわしのシビレダンゴを喰ろうて、\n\n正気でいた奴はおらん！\n<CLEAR>\n行くぞォ、\n<DPAUSE>\nハナタレェ！！\n<END>",
+   "en": "You fool!\n\n\n<PAUSE>\nNo one's survived my paralyzing dango!\n<CLEAR>\nLet's go,\n<DPAUSE>\ngreenhorn!!\n<END>"
+  },
+  {
+   "jp": "なんじゃ。\n\n甘いもんは、嫌いか？\n\n\n<PAUSE>\nなら、これでカレーでも食べんしゃい。\n<CLEAR>\n<$80><$14>じゃァ。\n\n気が変わらんうちに、とっとけェ。\n<END>",
+   "en": "What's this.\n\nYou don't like sweets?\n\n\n<PAUSE>\nThen have some curry instead.\n<CLEAR>\nIt's <$80><$14>.\n\nTake it before I change my mind.\n<END>"
+  },
+  {
+   "jp": "なんじゃァ！\n\nわしのダンゴが食えんっちゅうのは、\n\nその口かァ！\n<CLEAR>\nその口なのかァ！！\n<END>",
+   "en": "What! You won't eat my dango? With\nthat mouth! With that mouth!!\n<END>"
+  },
+  {
+   "jp": "なんじゃァ！\n\nわしのダンゴが食えんっちゅうのは、\n\nその口かァ！\n<CLEAR>\nその口なのかァ！！\n<END>",
+   "en": "What! You won't eat my dango? With\nthat mouth! With that mouth!!\n<END>"
+  },
+  {
+   "jp": "なんじゃァ！\n\nわしのダンゴが食えんっちゅうのは、\n\nその口かァ！\n<CLEAR>\nその口なのかァ！！\n<END>",
+   "en": "What! You won't eat my dango? With\nthat mouth! With that mouth!!\n<END>"
+  },
+  {
+   "jp": "物騒な格好をして歩いちょるのゥ。\n\n恐ろしいものよのゥ。\n<END>",
+   "en": "Dressed like that?\nHow terrifying.\n<END>"
+  },
+  {
+   "jp": "それでわしを殺そうっちゅうんかァ？\n<END>",
+   "en": "You want to kill me?\n<END>"
+  },
+  {
+   "jp": "そうだ\n<END>",
+   "en": "That's right\n<END>"
+  },
+  {
+   "jp": "誤解だ\n<END>",
+   "en": "It's a misunderstanding\n<END>"
+  },
+  {
+   "jp": "ひえぇぇぇ……\n\nくわばら、くわばら。\n<CLEAR>\n仲魔にでもなんでも、なるけェ。\n\nお茶くみでもなんでも、するけェ。\n\n\n<PAUSE>\n助けてくれェ。\n<END>",
+   "en": "Eeeeeek......\n\nTouch wood.\n<CLEAR>\nI'll do anything! I'll\neven pour your tea!\n\n\n<PAUSE>\nPlease spare me.\n<END>"
+  },
+  {
+   "jp": "月よ、わしに味方せい！\n\n\n<PAUSE>\nこの小わっぱ、\n\n\n<DPAUSE>\n生かしておいては、世のためにならんッ！！\n<END>",
+   "en": "Moon, lend me your power!\n\n\n<PAUSE>\nThis youngster\n<DPAUSE>\n\n\nmust be stopped!!\n<END>"
+  },
+  {
+   "jp": "月よ、わしに味方せい！\n\n\n<PAUSE>\nこの小わっぱ、\n\n\n<DPAUSE>\n生かしておいては、世のためにならんッ！！\n<END>",
+   "en": "Moon, lend me your power!\n\n\n<PAUSE>\nThis youngster\n<DPAUSE>\n\n\nmust be stopped!!\n<END>"
+  },
+  {
+   "jp": "月よ、わしに味方せい！\n\n\n<PAUSE>\nこの小わっぱ、\n\n\n<DPAUSE>\n生かしておいては、世のためにならんッ！！\n<END>",
+   "en": "Moon, lend me your power!\n\n\n<PAUSE>\nThis youngster\n<DPAUSE>\n\n\nmust be stopped!!\n<END>"
+  },
+  {
+   "jp": "おぉ、\n<DPAUSE>\nおぉ。\n\n\n<PAUSE>\nそれじゃあ、\n\n悪いもんを倒すための、備えかい。\n<CLEAR>\nかっこええのゥ。\n\n\n<PAUSE>\nよしッ、\n<DPAUSE>\nわしも一緒に暴れちゃる！！\n<END>",
+   "en": "Oh,\n<DPAUSE>\noh.\n\n\n<PAUSE>\nSo you're preparing\n\nto defeat the forces of evil.\n<CLEAR>\nHow cool.\n\n\n<PAUSE>\nAll right,\n<DPAUSE>\nI'll join the fight!!\n<END>"
+  },
+  {
+   "jp": "年寄りをあなどるでない。\n\nお見通しじゃァ！\n<CLEAR>\nこの目で、悪魔を殺しちょるのを、\n\n見たけんのゥ。\n<CLEAR>\n月よ、わしに味方せい！\n\n\n<PAUSE>\nこの小わっぱ、\n\n\n<DPAUSE>\n生かしておいては、世のためにならんッ！！\n<END>",
+   "en": "Don't underestimate me. I see all!\n<CLEAR>\nI saw you kill demons.\n<CLEAR>\nMoon, lend me your power!\n\n\n<PAUSE>\nThis youngster\n<DPAUSE>\n\n\nmust be stopped!!\n<END>"
+  },
+  {
+   "jp": "年寄りをあなどるでない。\n\nお見通しじゃァ！\n<CLEAR>\nこの目で、悪魔を殺しちょるのを、\n\n見たけんのゥ。\n<CLEAR>\n月よ、わしに味方せい！\n\n\n<PAUSE>\nこの小わっぱ、\n\n\n<DPAUSE>\n生かしておいては、世のためにならんッ！！\n<END>",
+   "en": "Don't underestimate me. I see all!\n<CLEAR>\nI saw you kill demons.\n<CLEAR>\nMoon, lend me your power!\n\n\n<PAUSE>\nThis youngster\n<DPAUSE>\n\n\nmust be stopped!!\n<END>"
+  },
+  {
+   "jp": "年寄りをあなどるでない。\n\nお見通しじゃァ！\n<CLEAR>\nこの目で、悪魔を殺しちょるのを、\n\n見たけんのゥ。\n<CLEAR>\n月よ、わしに味方せい！\n\n\n<PAUSE>\nこの小わっぱ、\n\n\n<DPAUSE>\n生かしておいては、世のためにならんッ！！\n<END>",
+   "en": "Don't underestimate me. I see all!\n<CLEAR>\nI saw you kill demons.\n<CLEAR>\nMoon, lend me your power!\n\n\n<PAUSE>\nThis youngster\n<DPAUSE>\n\n\nmust be stopped!!\n<END>"
+  },
+  {
+   "jp": "くおらァ、ハナタレェ！！\n<CLEAR>\nわしの寝ぐらで悪さをするのは、\n\nその手かァ！？\n<END>",
+   "en": "You greenhorn!!\n<CLEAR>\nCausing trouble in my neighborhood,\n\nis that your game?!\n<END>"
+  },
+  {
+   "jp": "その手なのかァ！？\n<END>",
+   "en": "Your game?!\n<END>"
+  },
+  {
+   "jp": "そうだ\n<END>",
+   "en": "That's right\n<END>"
+  },
+  {
+   "jp": "違う\n<END>",
+   "en": "Wrong\n<END>"
+  },
+  {
+   "jp": "なんか文句あるか\n<END>",
+   "en": "Got a problem with that\n<END>"
+  },
+  {
+   "jp": "おぉ、\n<DPAUSE>\nおぉ。\n\n\n<PAUSE>\nちと態度はでかいが、反省しちょるわ。\n\n人間、素直がいちばんじゃァ。\n<CLEAR>\nもう悪さをせんように、\n\nお守をしてやろうかのゥ。\n<END>",
+   "en": "Oh,\n<DPAUSE>\noh.\n\n\n<PAUSE>\nBrash, but reflecting.\n\nHonesty is best.\n<CLEAR>\nI'll be your guardian\n\nso you stay out of trouble.\n<END>"
+  },
+  {
+   "jp": "月よ、わしに味方せい！\n\n\n<PAUSE>\nこの小わっぱ、\n\n\n<DPAUSE>\n生かしておいては、世のためにならんッ！！\n<END>",
+   "en": "Moon, lend me your power!\n\n\n<PAUSE>\nThis youngster\n<DPAUSE>\n\n\nmust be stopped!!\n<END>"
+  },
+  {
+   "jp": "月よ、わしに味方せい！\n\n\n<PAUSE>\nこの小わっぱ、\n\n\n<DPAUSE>\n生かしておいては、世のためにならんッ！！\n<END>",
+   "en": "Moon, lend me your power!\n\n\n<PAUSE>\nThis youngster\n<DPAUSE>\n\n\nmust be stopped!!\n<END>"
+  },
+  {
+   "jp": "月よ、わしに味方せい！\n\n\n<PAUSE>\nこの小わっぱ、\n\n\n<DPAUSE>\n生かしておいては、世のためにならんッ！！\n<END>",
+   "en": "Moon, lend me your power!\n\n\n<PAUSE>\nThis youngster\n<DPAUSE>\n\n\nmust be stopped!!\n<END>"
+  },
+  {
+   "jp": "なんじゃ。\n\n悪さをする奴を、\n\nこらしめる人だったんかァ。\n<CLEAR>\nかっこええのゥ。\n\n\n<PAUSE>\nよっしゃ。\n\n\n<PAUSE>\nわしも一緒に暴れちゃる。\n<END>",
+   "en": "What's this.\n\nSo you're someone who punishes\n\nthose who do wrong.\n<CLEAR>\nHow cool.\n\n\n<PAUSE>\nAll right.\n\n\n<PAUSE>\nI'll join the fight too.\n<END>"
+  },
+  {
+   "jp": "年寄りをあなどるでない。\n\nお見通しじゃァ！\n<CLEAR>\nこの目で、悪魔を殺しちょるのを、\n\n見たけんのゥ。\n<CLEAR>\n月よ、わしに味方せい！\n\n\n<PAUSE>\nこの小わっぱ、\n\n\n<DPAUSE>\n生かしておいては、世のためにならんッ！！\n<END>",
+   "en": "Don't underestimate me. I see all!\n<CLEAR>\nI saw you kill demons.\n<CLEAR>\nMoon, lend me your power!\n\n\n<PAUSE>\nThis youngster\n<DPAUSE>\n\n\nmust be stopped!!\n<END>"
+  },
+  {
+   "jp": "年寄りをあなどるでない。\n\nお見通しじゃァ！\n<CLEAR>\nこの目で、悪魔を殺しちょるのを、\n\n見たけんのゥ。\n<CLEAR>\n月よ、わしに味方せい！\n\n\n<PAUSE>\nこの小わっぱ、\n\n\n<DPAUSE>\n生かしておいては、世のためにならんッ！！\n<END>",
+   "en": "Don't underestimate me. I see all!\n<CLEAR>\nI saw you kill demons.\n<CLEAR>\nMoon, lend me your power!\n\n\n<PAUSE>\nThis youngster\n<DPAUSE>\n\n\nmust be stopped!!\n<END>"
+  },
+  {
+   "jp": "年寄りをあなどるでない。\n\nお見通しじゃァ！\n<CLEAR>\nこの目で、悪魔を殺しちょるのを、\n\n見たけんのゥ。\n<CLEAR>\n月よ、わしに味方せい！\n\n\n<PAUSE>\nこの小わっぱ、\n\n\n<DPAUSE>\n生かしておいては、世のためにならんッ！！\n<END>",
+   "en": "Don't underestimate me. I see all!\n<CLEAR>\nI saw you kill demons.\n<CLEAR>\nMoon, lend me your power!\n\n\n<PAUSE>\nThis youngster\n<DPAUSE>\n\n\nmust be stopped!!\n<END>"
+  },
+  {
+   "jp": "！\n<DPAUSE>\n！\n\n\n<PAUSE>\nありません。\n<CLEAR>\nひえぇぇぇ……\n\nくわばら、くわばら。\n<CLEAR>\n仲魔にでもなんでも、なるけェ。\n\nお茶くみでもなんでも、するけェ。\n\n\n<PAUSE>\n助けてくれェ。\n<END>",
+   "en": "!\n<DPAUSE>\n!\n\n\n<PAUSE>\nI don't.\n<CLEAR>\nEeeeeek......\n\nTouch wood.\n<CLEAR>\nI'll do anything! I'll\neven pour your tea!\n\n\n<PAUSE>\nPlease spare me.\n<END>"
+  },
+  {
+   "jp": "なんちゅう事を！\n\n\n<PAUSE>\nこの、\n<DPAUSE>\nバチ当たりがァ！！\n<END>",
+   "en": "How dare you!\n\n\n<PAUSE>\nYou\n<DPAUSE>\nwretched thing!!\n<END>"
+  },
+  {
+   "jp": "なんちゅう事を！\n\n\n<PAUSE>\nこの、\n<DPAUSE>\nバチ当たりがァ！！\n<END>",
+   "en": "How dare you!\n\n\n<PAUSE>\nYou\n<DPAUSE>\nwretched thing!!\n<END>"
+  },
+  {
+   "jp": "なんちゅう事を！\n\n\n<PAUSE>\nこの、\n<DPAUSE>\nバチ当たりがァ！！\n<END>",
+   "en": "How dare you!\n\n\n<PAUSE>\nYou\n<DPAUSE>\nwretched thing!!\n<END>"
+  },
+  {
+   "jp": "困ったのゥ。\n\n\n<PAUSE>\n仲魔になってやりたいのは、\n\nやまやまなんじゃが。\n<CLEAR>\n仲魔の方々と、ソリが合わんようじゃァ。\n\n\n<PAUSE>\nかんにんしとくれェ。\n<CLEAR>\n<$80><$14>を、やるけェ。\n\n\n<PAUSE>\n達者でのゥ。\n<END>",
+   "en": "This is a problem.\n\n\n<PAUSE>\nI'd love to join you.\n<CLEAR>\nBut I don't get along\nwith your other allies.\n\n\n<PAUSE>\nPlease forgive me.\n<CLEAR>\nHere's some <$80><$14> for you.\n\n\n<PAUSE>\nTake care, now.\n<END>"
+  },
+  {
+   "jp": "困ったのゥ。\n\n\n<PAUSE>\n仲魔になってやりたいのは、\n\nやまやまなんじゃが。\n<CLEAR>\n仲魔の方々と、ソリが合わんようじゃァ。\n\nかんにんしとくれェ。\n\n\n<PAUSE>\n達者でのゥ。\n<END>",
+   "en": "This is a problem.\n\n\n<PAUSE>\nI'd love to join you.\n<CLEAR>\nBut I don't get along with your other\nallies. Please forgive me.\n\n\n<PAUSE>\nTake care, now.\n<END>"
+  },
+  {
+   "jp": "むゥ、\n<DPAUSE>\nやはりやめておこうかのゥ。\n\n\n<PAUSE>\nここでわしが力を貸したら、\n\nおまえさんが、楽をしてしまう。\n<CLEAR>\n「おんぶにだっこ」になりかねんからの。\n\n若いうちは、苦労せにゃァ。\n<CLEAR>\n<$80><$14>を、やるけェ。\n\n\n<PAUSE>\nもうちっと修行を積んでから、\n\nまた声をかけてくれェ。\n<END>",
+   "en": "Hmm,\n<DPAUSE>\nI think I'll pass after all.\n\n\n<PAUSE>\nIf I lend you my strength here,\n\nyou'll take the easy way out.\n<CLEAR>\nI don't want you relying on me too much.\n\nYou need to struggle when you're young.\n<CLEAR>\nHere's some <$80><$14> for you.\n\n\n<PAUSE>\nTrain a bit more,\n\nthen come see me again.\n<END>"
+  },
+  {
+   "jp": "むゥ、\n<DPAUSE>\nやはりやめておこうかのゥ。\n\n\n<PAUSE>\nここでわしが力を貸したら、\n\nおまえさんが、楽をしてしまう。\n<CLEAR>\n「おんぶにだっこ」になりかねんからの。\n\n若いうちは、苦労せにゃァ。\n<CLEAR>\nもうちっと修行を積んでから、\n\nまた声をかけてくれェ。\n<END>",
+   "en": "Hmm,\n<DPAUSE>\nI think I'll pass after all.\n\n\n<PAUSE>\nIf I lend you my strength here, you'll\ntake the easy way out.\n<CLEAR>\nI don't want you relying on me too\nmuch. You need to struggle when\nyou're young.\n<CLEAR>\nTrain a bit more, then come see me\nagain.\n<END>"
+  },
+  {
+   "jp": "オォオォ　満月かい　風流じゃのゥ\n<END>",
+   "en": "Oh oh, a full moon, how elegant\n<END>"
+  },
+  {
+   "jp": "ぶぇ〜〜〜\n<DPAUSE>\nっくしょん！！\n\nちきしょうめェ！\n\n\n<PAUSE>\nいや、\n<DPAUSE>\nこりゃァ失礼したァ。\n<END>",
+   "en": "Beeeeee\n<DPAUSE>\nACHOO!!\n\nYou darn kid!\n\n\n<PAUSE>\nWell,\n<DPAUSE>\npardon me for that.\n<END>"
+  },
+  {
+   "jp": "おぉ、\n<DPAUSE>\nおぉ。\n\n\n<PAUSE>\nこんなジジィをいじめて、楽しいかィ。\n\n無駄な殺生はァ、するもんじゃねェぞ。\n<CLEAR>\n<$80><$14>を、やるけェ。\n\n\n<PAUSE>\nなッ、\n<DPAUSE>\nなッ。\n<END>",
+   "en": "Oh,\n<DPAUSE>\noh.\n\n\n<PAUSE>\nBullying an old man?\n\nNeedless killing is\n<CLEAR>\nsomething you shouldn't do.\n\nHere's some <$80><$14> for you.\n\n\n<PAUSE>\nNn,\n<DPAUSE>\nnn.\n<END>"
+  }
+ ]
+}

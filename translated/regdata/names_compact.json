@@ -1,0 +1,2751 @@
+{
+ "schema": "regdata-compact-names/1",
+ "source": "regdata section 18 @ 0x2C052",
+ "source_extraction": "game-data/text/regdata/regdata_names.txt",
+ "encoding": "0x0C-0x25=A-Z, 0x26-0x3F=a-z, 0x40=space, 0x80=terminator",
+ "_note": [
+  "`source` is the retail spelling from the untouched extraction; `en` is",
+  "the translated one. Bytes with no glyph mapping stay inline as <$XX>.",
+  "The two extractions' headers disagree over whether m/n are swapped in",
+  "0x26-0x3F; 11 entries differ by exactly that swap, none of them in the",
+  "spell range patch_demon_analysis.py cross-checks."
+ ],
+ "entries": [
+  {
+   "index": 0,
+   "ptr": "0x0050",
+   "value": "0x0001",
+   "text": "0x084F",
+   "terminated": true,
+   "source": "Dragon ATM",
+   "en": "Dragon ATM"
+  },
+  {
+   "index": 1,
+   "ptr": "0x0052",
+   "value": "0x000C",
+   "text": "0x085A",
+   "terminated": true,
+   "source": "Stinger",
+   "en": "Stinger"
+  },
+  {
+   "index": 2,
+   "ptr": "0x0054",
+   "value": "0x0014",
+   "text": "0x0862",
+   "terminated": true,
+   "source": "PZ Faust",
+   "en": "PZ Faust"
+  },
+  {
+   "index": 3,
+   "ptr": "0x0056",
+   "value": "0x001D",
+   "text": "0x086B",
+   "terminated": true,
+   "source": "Ryukaku",
+   "en": "Ryukaku"
+  },
+  {
+   "index": 4,
+   "ptr": "0x0058",
+   "value": "0x0025",
+   "text": "0x0873",
+   "terminated": true,
+   "source": "G Horn",
+   "en": "G Horm"
+  },
+  {
+   "index": 5,
+   "ptr": "0x005A",
+   "value": "0x002C",
+   "text": "0x087A",
+   "terminated": true,
+   "source": "Tenketusin",
+   "en": "Temketusim"
+  },
+  {
+   "index": 6,
+   "ptr": "0x005C",
+   "value": "0x0037",
+   "text": "0x0885",
+   "terminated": true,
+   "source": "Potion",
+   "en": "Potion"
+  },
+  {
+   "index": 7,
+   "ptr": "0x005E",
+   "value": "0x003E",
+   "text": "0x088C",
+   "terminated": true,
+   "source": "A Kingyo",
+   "en": "A Kimgyo"
+  },
+  {
+   "index": 8,
+   "ptr": "0x0060",
+   "value": "0x0047",
+   "text": "0x0895",
+   "terminated": true,
+   "source": "A Kakusei",
+   "en": "A Kakusei"
+  },
+  {
+   "index": 9,
+   "ptr": "0x0062",
+   "value": "0x0051",
+   "text": "0x089F",
+   "terminated": true,
+   "source": "Dis STONE",
+   "en": "Dis-STONE"
+  },
+  {
+   "index": 10,
+   "ptr": "0x0064",
+   "value": "0x005B",
+   "text": "0x08A9",
+   "terminated": true,
+   "source": "Dis PALYZE",
+   "en": "Dis-PALYZE"
+  },
+  {
+   "index": 11,
+   "ptr": "0x0066",
+   "value": "0x0066",
+   "text": "0x08B4",
+   "terminated": true,
+   "source": "Dis POISON",
+   "en": "Dis-POISON"
+  },
+  {
+   "index": 12,
+   "ptr": "0x0068",
+   "value": "0x0071",
+   "text": "0x08BF",
+   "terminated": true,
+   "source": "Dis CHARM",
+   "en": "Dis-CHARM"
+  },
+  {
+   "index": 13,
+   "ptr": "0x006A",
+   "value": "0x007B",
+   "text": "0x08C9",
+   "terminated": true,
+   "source": "A Chinsin",
+   "en": "A Chimsim"
+  },
+  {
+   "index": 16,
+   "ptr": "0x0070",
+   "value": "0x0087",
+   "text": "0x08D5",
+   "terminated": true,
+   "source": "Final Guard",
+   "en": "Final Guard"
+  },
+  {
+   "index": 17,
+   "ptr": "0x0072",
+   "value": "0x0093",
+   "text": "0x08E1",
+   "terminated": true,
+   "source": "A Chinkai",
+   "en": "A Chimkai"
+  },
+  {
+   "index": 20,
+   "ptr": "0x0078",
+   "value": "0x009F",
+   "text": "0x08ED",
+   "terminated": true,
+   "source": "Picture",
+   "en": "Picture"
+  },
+  {
+   "index": 21,
+   "ptr": "0x007A",
+   "value": "0x00A7",
+   "text": "0x08F5",
+   "terminated": true,
+   "source": "Statue",
+   "en": "Statue"
+  },
+  {
+   "index": 22,
+   "ptr": "0x007C",
+   "value": "0x00AE",
+   "text": "0x08FC",
+   "terminated": true,
+   "source": "Pot",
+   "en": "Pot"
+  },
+  {
+   "index": 23,
+   "ptr": "0x007E",
+   "value": "0x00B2",
+   "text": "0x0900",
+   "terminated": true,
+   "source": "Orb",
+   "en": "Orb"
+  },
+  {
+   "index": 24,
+   "ptr": "0x0080",
+   "value": "0x00B6",
+   "text": "0x0904",
+   "terminated": true,
+   "source": "Mana Stone",
+   "en": "Mana Stone"
+  },
+  {
+   "index": 25,
+   "ptr": "0x0082",
+   "value": "0x00C1",
+   "text": "0x090F",
+   "terminated": true,
+   "source": "Cakra Drop",
+   "en": "Cakra Drop"
+  },
+  {
+   "index": 26,
+   "ptr": "0x0084",
+   "value": "0x00CC",
+   "text": "0x091A",
+   "terminated": true,
+   "source": "Cakra Chip",
+   "en": "Cakra Chip"
+  },
+  {
+   "index": 27,
+   "ptr": "0x0086",
+   "value": "0x00D7",
+   "text": "0x0925",
+   "terminated": true,
+   "source": "Cakra Pot",
+   "en": "Cakra Pot"
+  },
+  {
+   "index": 28,
+   "ptr": "0x0088",
+   "value": "0x00E1",
+   "text": "0x092F",
+   "terminated": true,
+   "source": "Soma",
+   "en": "Soma"
+  },
+  {
+   "index": 29,
+   "ptr": "0x008A",
+   "value": "0x00E6",
+   "text": "0x0934",
+   "terminated": true,
+   "source": "Hangon Ko",
+   "en": "Hamgom Ko"
+  },
+  {
+   "index": 30,
+   "ptr": "0x008C",
+   "value": "0x00F0",
+   "text": "0x093E",
+   "terminated": true,
+   "source": "Kin tan",
+   "en": "Kim tam"
+  },
+  {
+   "index": 31,
+   "ptr": "0x008E",
+   "value": "0x00F8",
+   "text": "0x0946",
+   "terminated": true,
+   "source": "S High",
+   "en": "S High"
+  },
+  {
+   "index": 40,
+   "ptr": "0x00A0",
+   "value": "0x0107",
+   "text": "0x0955",
+   "terminated": true,
+   "source": "A Kinju",
+   "en": "A Kimju"
+  },
+  {
+   "index": 41,
+   "ptr": "0x00A2",
+   "value": "0x010F",
+   "text": "0x095D",
+   "terminated": true,
+   "source": "Gleipnir",
+   "en": "Gleipmir"
+  },
+  {
+   "index": 42,
+   "ptr": "0x00A4",
+   "value": "0x0118",
+   "text": "0x0966",
+   "terminated": true,
+   "source": "A Sikai",
+   "en": "A Sikai"
+  },
+  {
+   "index": 43,
+   "ptr": "0x00A6",
+   "value": "0x0120",
+   "text": "0x096E",
+   "terminated": true,
+   "source": "Stun Grenade",
+   "en": "Stun Grenade"
+  },
+  {
+   "index": 48,
+   "ptr": "0x00B0",
+   "value": "0x0131",
+   "text": "0x097F",
+   "terminated": true,
+   "source": "AGI",
+   "en": "Agi"
+  },
+  {
+   "index": 49,
+   "ptr": "0x00B2",
+   "value": "0x0135",
+   "text": "0x0983",
+   "terminated": true,
+   "source": "AGIRAO",
+   "en": "Agilao"
+  },
+  {
+   "index": 50,
+   "ptr": "0x00B4",
+   "value": "0x013C",
+   "text": "0x098A",
+   "terminated": true,
+   "source": "Maha AGI",
+   "en": "Maragi"
+  },
+  {
+   "index": 51,
+   "ptr": "0x00B6",
+   "value": "0x0145",
+   "text": "0x0993",
+   "terminated": true,
+   "source": "Maha AGION",
+   "en": "Maragion"
+  },
+  {
+   "index": 52,
+   "ptr": "0x00B8",
+   "value": "0x0150",
+   "text": "0x099E",
+   "terminated": true,
+   "source": "BUFU",
+   "en": "Bufu"
+  },
+  {
+   "index": 53,
+   "ptr": "0x00BA",
+   "value": "0x0155",
+   "text": "0x09A3",
+   "terminated": true,
+   "source": "BUFULA",
+   "en": "Bufula"
+  },
+  {
+   "index": 54,
+   "ptr": "0x00BC",
+   "value": "0x015C",
+   "text": "0x09AA",
+   "terminated": true,
+   "source": "Maha BUFU",
+   "en": "Mabufu"
+  },
+  {
+   "index": 55,
+   "ptr": "0x00BE",
+   "value": "0x0166",
+   "text": "0x09B4",
+   "terminated": true,
+   "source": "Maha BUFULA",
+   "en": "Mabufula"
+  },
+  {
+   "index": 56,
+   "ptr": "0x00C0",
+   "value": "0x0172",
+   "text": "0x09C0",
+   "terminated": true,
+   "source": "ZIO",
+   "en": "Zio"
+  },
+  {
+   "index": 57,
+   "ptr": "0x00C2",
+   "value": "0x0176",
+   "text": "0x09C4",
+   "terminated": true,
+   "source": "ZIONGA",
+   "en": "Zionga"
+  },
+  {
+   "index": 58,
+   "ptr": "0x00C4",
+   "value": "0x017D",
+   "text": "0x09CB",
+   "terminated": true,
+   "source": "Maha ZIO",
+   "en": "Mazio"
+  },
+  {
+   "index": 59,
+   "ptr": "0x00C6",
+   "value": "0x0186",
+   "text": "0x09D4",
+   "terminated": true,
+   "source": "Maha ZIONGA",
+   "en": "Mazionga"
+  },
+  {
+   "index": 60,
+   "ptr": "0x00C8",
+   "value": "0x0192",
+   "text": "0x09E0",
+   "terminated": true,
+   "source": "ZAN",
+   "en": "Zan"
+  },
+  {
+   "index": 61,
+   "ptr": "0x00CA",
+   "value": "0x0196",
+   "text": "0x09E4",
+   "terminated": true,
+   "source": "ZANMA",
+   "en": "Zanma"
+  },
+  {
+   "index": 62,
+   "ptr": "0x00CC",
+   "value": "0x019C",
+   "text": "0x09EA",
+   "terminated": true,
+   "source": "Maha ZAN",
+   "en": "Mazan"
+  },
+  {
+   "index": 63,
+   "ptr": "0x00CE",
+   "value": "0x01A5",
+   "text": "0x09F3",
+   "terminated": true,
+   "source": "Maha ZANMA",
+   "en": "Mazanma"
+  },
+  {
+   "index": 64,
+   "ptr": "0x00D0",
+   "value": "0x01B0",
+   "text": "0x09FE",
+   "terminated": true,
+   "source": "PSY",
+   "en": "Psy"
+  },
+  {
+   "index": 65,
+   "ptr": "0x00D2",
+   "value": "0x01B4",
+   "text": "0x0A02",
+   "terminated": true,
+   "source": "PSYO",
+   "en": "Psyo"
+  },
+  {
+   "index": 66,
+   "ptr": "0x00D4",
+   "value": "0x01B9",
+   "text": "0x0A07",
+   "terminated": true,
+   "source": "Maha PSY",
+   "en": "Mapsy"
+  },
+  {
+   "index": 67,
+   "ptr": "0x00D6",
+   "value": "0x01C2",
+   "text": "0x0A10",
+   "terminated": true,
+   "source": "Maha PSYO",
+   "en": "Mapsyo"
+  },
+  {
+   "index": 68,
+   "ptr": "0x00D8",
+   "value": "0x01CC",
+   "text": "0x0A1A",
+   "terminated": true,
+   "source": "HAMA",
+   "en": "Hama"
+  },
+  {
+   "index": 69,
+   "ptr": "0x00DA",
+   "value": "0x01D1",
+   "text": "0x0A1F",
+   "terminated": true,
+   "source": "HANMA",
+   "en": "Hanma"
+  },
+  {
+   "index": 70,
+   "ptr": "0x00DC",
+   "value": "0x01D7",
+   "text": "0x0A25",
+   "terminated": true,
+   "source": "HAMAON",
+   "en": "Hamaon"
+  },
+  {
+   "index": 71,
+   "ptr": "0x00DE",
+   "value": "0x01DE",
+   "text": "0x0A2C",
+   "terminated": true,
+   "source": "MUDO",
+   "en": "Mudo"
+  },
+  {
+   "index": 72,
+   "ptr": "0x00E0",
+   "value": "0x01E3",
+   "text": "0x0A31",
+   "terminated": true,
+   "source": "MUDORA",
+   "en": "Mudora"
+  },
+  {
+   "index": 73,
+   "ptr": "0x00E2",
+   "value": "0x01EA",
+   "text": "0x0A38",
+   "terminated": true,
+   "source": "MUDO ON",
+   "en": "Mudoon"
+  },
+  {
+   "index": 74,
+   "ptr": "0x00E4",
+   "value": "0x01F2",
+   "text": "0x0A40",
+   "terminated": true,
+   "source": "MEGIDO",
+   "en": "Megido"
+  },
+  {
+   "index": 75,
+   "ptr": "0x00E6",
+   "value": "0x01F9",
+   "text": "0x0A47",
+   "terminated": true,
+   "source": "MEGIDORA",
+   "en": "Megidola"
+  },
+  {
+   "index": 76,
+   "ptr": "0x00E8",
+   "value": "0x0202",
+   "text": "0x0A50",
+   "terminated": true,
+   "source": "MEGIDORAON",
+   "en": "Megidolaon"
+  },
+  {
+   "index": 77,
+   "ptr": "0x00EA",
+   "value": "0x020D",
+   "text": "0x0A5B",
+   "terminated": true,
+   "source": "DOLUMINER",
+   "en": "Doluminer"
+  },
+  {
+   "index": 78,
+   "ptr": "0x00EC",
+   "value": "0x0217",
+   "text": "0x0A65",
+   "terminated": true,
+   "source": "MARIN KARIN",
+   "en": "Marin Karin"
+  },
+  {
+   "index": 79,
+   "ptr": "0x00EE",
+   "value": "0x0223",
+   "text": "0x0A71",
+   "terminated": true,
+   "source": "SIBABU",
+   "en": "Sibabu"
+  },
+  {
+   "index": 80,
+   "ptr": "0x00F0",
+   "value": "0x022A",
+   "text": "0x0A78",
+   "terminated": true,
+   "source": "SHUFF",
+   "en": "Shuff"
+  },
+  {
+   "index": 81,
+   "ptr": "0x00F2",
+   "value": "0x0230",
+   "text": "0x0A7E",
+   "terminated": true,
+   "source": "SHUFFLE",
+   "en": "Shuffle"
+  },
+  {
+   "index": 82,
+   "ptr": "0x00F4",
+   "value": "0x0238",
+   "text": "0x0A86",
+   "terminated": true,
+   "source": "SHUFFLER",
+   "en": "Shuffler"
+  },
+  {
+   "index": 83,
+   "ptr": "0x00F6",
+   "value": "0x0241",
+   "text": "0x0A8F",
+   "terminated": true,
+   "source": "KYO",
+   "en": "Kyo"
+  },
+  {
+   "index": 84,
+   "ptr": "0x00F8",
+   "value": "0x0245",
+   "text": "0x0A93",
+   "terminated": true,
+   "source": "HA KYO",
+   "en": "Ha Kyo"
+  },
+  {
+   "index": 85,
+   "ptr": "0x00FA",
+   "value": "0x024C",
+   "text": "0x0A9A",
+   "terminated": true,
+   "source": "SI KYO",
+   "en": "Si Kyo"
+  },
+  {
+   "index": 86,
+   "ptr": "0x00FC",
+   "value": "0x0253",
+   "text": "0x0AA1",
+   "terminated": true,
+   "source": "SIPANI",
+   "en": "Sipani"
+  },
+  {
+   "index": 87,
+   "ptr": "0x00FE",
+   "value": "0x025A",
+   "text": "0x0AA8",
+   "terminated": true,
+   "source": "HAPIRUMA",
+   "en": "Hapiruma"
+  },
+  {
+   "index": 88,
+   "ptr": "0x0100",
+   "value": "0x0263",
+   "text": "0x0AB1",
+   "terminated": true,
+   "source": "MAKA FUJI",
+   "en": "Maka Fuji"
+  },
+  {
+   "index": 89,
+   "ptr": "0x0102",
+   "value": "0x026D",
+   "text": "0x0ABB",
+   "terminated": true,
+   "source": "TARU Nda",
+   "en": "Tarunda"
+  },
+  {
+   "index": 90,
+   "ptr": "0x0104",
+   "value": "0x0276",
+   "text": "0x0AC4",
+   "terminated": true,
+   "source": "RAKU Nda",
+   "en": "Rakunda"
+  },
+  {
+   "index": 91,
+   "ptr": "0x0106",
+   "value": "0x027F",
+   "text": "0x0ACD",
+   "terminated": true,
+   "source": "SUKU Nda",
+   "en": "Sukunda"
+  },
+  {
+   "index": 92,
+   "ptr": "0x0108",
+   "value": "0x0288",
+   "text": "0x0AD6",
+   "terminated": true,
+   "source": "DE Kaja",
+   "en": "Dekaja"
+  },
+  {
+   "index": 93,
+   "ptr": "0x010A",
+   "value": "0x0290",
+   "text": "0x0ADE",
+   "terminated": true,
+   "source": "DIA",
+   "en": "Dia"
+  },
+  {
+   "index": 94,
+   "ptr": "0x010C",
+   "value": "0x0294",
+   "text": "0x0AE2",
+   "terminated": true,
+   "source": "DIA RAMA",
+   "en": "Diarama"
+  },
+  {
+   "index": 95,
+   "ptr": "0x010E",
+   "value": "0x029D",
+   "text": "0x0AEB",
+   "terminated": true,
+   "source": "DIA RAHAN",
+   "en": "Diarahan"
+  },
+  {
+   "index": 96,
+   "ptr": "0x0110",
+   "value": "0x02A7",
+   "text": "0x0AF5",
+   "terminated": true,
+   "source": "Me DIA",
+   "en": "Media"
+  },
+  {
+   "index": 97,
+   "ptr": "0x0112",
+   "value": "0x02AE",
+   "text": "0x0AFC",
+   "terminated": true,
+   "source": "Me DIARAMA",
+   "en": "Mediarama"
+  },
+  {
+   "index": 98,
+   "ptr": "0x0114",
+   "value": "0x02B9",
+   "text": "0x0B07",
+   "terminated": true,
+   "source": "Me DIARAHAN",
+   "en": "Mediarahan"
+  },
+  {
+   "index": 99,
+   "ptr": "0x0116",
+   "value": "0x02C5",
+   "text": "0x0B13",
+   "terminated": true,
+   "source": "POSM Di",
+   "en": "Posmudi"
+  },
+  {
+   "index": 100,
+   "ptr": "0x0118",
+   "value": "0x02CD",
+   "text": "0x0B1B",
+   "terminated": true,
+   "source": "PHAS Di",
+   "en": "Phasudi"
+  },
+  {
+   "index": 101,
+   "ptr": "0x011A",
+   "value": "0x02D5",
+   "text": "0x0B23",
+   "terminated": true,
+   "source": "CARM Di",
+   "en": "Carmdi"
+  },
+  {
+   "index": 102,
+   "ptr": "0x011C",
+   "value": "0x02DD",
+   "text": "0x0B2B",
+   "terminated": true,
+   "source": "PETRA Di",
+   "en": "Petradi"
+  },
+  {
+   "index": 103,
+   "ptr": "0x011E",
+   "value": "0x02E6",
+   "text": "0x0B34",
+   "terminated": true,
+   "source": "CLOS Di",
+   "en": "Closdi"
+  },
+  {
+   "index": 104,
+   "ptr": "0x0120",
+   "value": "0x02EE",
+   "text": "0x0B3C",
+   "terminated": true,
+   "source": "PALYLA Di",
+   "en": "Palyladi"
+  },
+  {
+   "index": 105,
+   "ptr": "0x0122",
+   "value": "0x02F8",
+   "text": "0x0B46",
+   "terminated": true,
+   "source": "METAMO Di",
+   "en": "Metamodi"
+  },
+  {
+   "index": 106,
+   "ptr": "0x0124",
+   "value": "0x0302",
+   "text": "0x0B50",
+   "terminated": true,
+   "source": "PATORA",
+   "en": "Patora"
+  },
+  {
+   "index": 107,
+   "ptr": "0x0126",
+   "value": "0x0309",
+   "text": "0x0B57",
+   "terminated": true,
+   "source": "Me PATORA",
+   "en": "Mepatora"
+  },
+  {
+   "index": 108,
+   "ptr": "0x0128",
+   "value": "0x0313",
+   "text": "0x0B61",
+   "terminated": true,
+   "source": "RECARM",
+   "en": "Recarm"
+  },
+  {
+   "index": 109,
+   "ptr": "0x012A",
+   "value": "0x031A",
+   "text": "0x0B68",
+   "terminated": true,
+   "source": "Sama RECARM",
+   "en": "Samrecarm"
+  },
+  {
+   "index": 110,
+   "ptr": "0x012C",
+   "value": "0x0326",
+   "text": "0x0B74",
+   "terminated": true,
+   "source": "RECARM Dora",
+   "en": "Recarmdora"
+  },
+  {
+   "index": 111,
+   "ptr": "0x012E",
+   "value": "0x0332",
+   "text": "0x0B80",
+   "terminated": true,
+   "source": "TETRAJA",
+   "en": "Tetraja"
+  },
+  {
+   "index": 112,
+   "ptr": "0x0130",
+   "value": "0x033A",
+   "text": "0x0B88",
+   "terminated": true,
+   "source": "TETRA Karn",
+   "en": "Tetrakarn"
+  },
+  {
+   "index": 113,
+   "ptr": "0x0132",
+   "value": "0x0345",
+   "text": "0x0B93",
+   "terminated": true,
+   "source": "MAKARA Karn",
+   "en": "Makarakarn"
+  },
+  {
+   "index": 114,
+   "ptr": "0x0134",
+   "value": "0x0351",
+   "text": "0x0B9F",
+   "terminated": true,
+   "source": "TARU Kaja",
+   "en": "Tarukaja"
+  },
+  {
+   "index": 115,
+   "ptr": "0x0136",
+   "value": "0x035B",
+   "text": "0x0BA9",
+   "terminated": true,
+   "source": "RAKU Kaja",
+   "en": "Rakukaja"
+  },
+  {
+   "index": 116,
+   "ptr": "0x0138",
+   "value": "0x0365",
+   "text": "0x0BB3",
+   "terminated": true,
+   "source": "SUKU Kaja",
+   "en": "Sukukaja"
+  },
+  {
+   "index": 117,
+   "ptr": "0x013A",
+   "value": "0x036F",
+   "text": "0x0BBD",
+   "terminated": true,
+   "source": "MAKA Kaja",
+   "en": "Makakaja"
+  },
+  {
+   "index": 118,
+   "ptr": "0x013C",
+   "value": "0x0379",
+   "text": "0x0BC7",
+   "terminated": true,
+   "source": "DE Kunda",
+   "en": "Dekunda"
+  },
+  {
+   "index": 119,
+   "ptr": "0x013E",
+   "value": "0x0382",
+   "text": "0x0BD0",
+   "terminated": true,
+   "source": "NECROMA",
+   "en": "Necroma"
+  },
+  {
+   "index": 120,
+   "ptr": "0x0140",
+   "value": "0x038A",
+   "text": "0x0BD8",
+   "terminated": true,
+   "source": "SABBATH",
+   "en": "Sabbath"
+  },
+  {
+   "index": 127,
+   "ptr": "0x014E",
+   "value": "0x0398",
+   "text": "0x0BE6",
+   "terminated": true,
+   "source": "FIRE BREATH",
+   "en": "Fire Breath"
+  },
+  {
+   "index": 128,
+   "ptr": "0x0150",
+   "value": "0x03A4",
+   "text": "0x0BF2",
+   "terminated": true,
+   "source": "HELLISH FLAME",
+   "en": "Hellish Flame"
+  },
+  {
+   "index": 129,
+   "ptr": "0x0152",
+   "value": "0x03B2",
+   "text": "0x0C00",
+   "terminated": true,
+   "source": "BLIZZARD BREATH",
+   "en": "Blizzard Breath"
+  },
+  {
+   "index": 130,
+   "ptr": "0x0154",
+   "value": "0x03C2",
+   "text": "0x0C10",
+   "terminated": true,
+   "source": "ABSOLUTELY ZERO",
+   "en": "Absolute Zero"
+  },
+  {
+   "index": 131,
+   "ptr": "0x0156",
+   "value": "0x03D2",
+   "text": "0x0C20",
+   "terminated": true,
+   "source": "SWING THUNDER",
+   "en": "Swing Thunder"
+  },
+  {
+   "index": 132,
+   "ptr": "0x0158",
+   "value": "0x03E0",
+   "text": "0x0C2E",
+   "terminated": true,
+   "source": "THUNDER BREAK",
+   "en": "Thunder Break"
+  },
+  {
+   "index": 133,
+   "ptr": "0x015A",
+   "value": "0x03EE",
+   "text": "0x0C3C",
+   "terminated": true,
+   "source": "BRAIN BURST",
+   "en": "Brain Burst"
+  },
+  {
+   "index": 134,
+   "ptr": "0x015C",
+   "value": "0x03FA",
+   "text": "0x0C48",
+   "terminated": true,
+   "source": "OUTSIDER'S LAW",
+   "en": "Outsider's Law"
+  },
+  {
+   "index": 135,
+   "ptr": "0x015E",
+   "value": "0x0409",
+   "text": "0x0C57",
+   "terminated": true,
+   "source": "VENOM FLASH",
+   "en": "Venom Flash"
+  },
+  {
+   "index": 136,
+   "ptr": "0x0160",
+   "value": "0x0415",
+   "text": "0x0C63",
+   "terminated": true,
+   "source": "BRAHMA SUTRA",
+   "en": "Brahma-sutra"
+  },
+  {
+   "index": 137,
+   "ptr": "0x0162",
+   "value": "0x0422",
+   "text": "0x0C70",
+   "terminated": true,
+   "source": "BIND VOICE",
+   "en": "Bind Voice"
+  },
+  {
+   "index": 138,
+   "ptr": "0x0164",
+   "value": "0x042D",
+   "text": "0x0C7B",
+   "terminated": true,
+   "source": "MAGNETIC STORM",
+   "en": "Magnetic Storm"
+  },
+  {
+   "index": 139,
+   "ptr": "0x0166",
+   "value": "0x043C",
+   "text": "0x0C8A",
+   "terminated": true,
+   "source": "PANIC VOICE",
+   "en": "Panic Voice"
+  },
+  {
+   "index": 140,
+   "ptr": "0x0168",
+   "value": "0x0448",
+   "text": "0x0C96",
+   "terminated": true,
+   "source": "HAPPY DANCE",
+   "en": "Happy Dance"
+  },
+  {
+   "index": 141,
+   "ptr": "0x016A",
+   "value": "0x0454",
+   "text": "0x0CA2",
+   "terminated": true,
+   "source": "LAUGHING YAKUSI",
+   "en": "Laughing Yakusi"
+  },
+  {
+   "index": 142,
+   "ptr": "0x016C",
+   "value": "0x0464",
+   "text": "0x0CB2",
+   "terminated": true,
+   "source": "VENOM BREATH",
+   "en": "Venom Breath"
+  },
+  {
+   "index": 143,
+   "ptr": "0x016E",
+   "value": "0x0471",
+   "text": "0x0CBF",
+   "terminated": true,
+   "source": "INSANITY EYE",
+   "en": "Insanity Eye"
+  },
+  {
+   "index": 144,
+   "ptr": "0x0170",
+   "value": "0x047E",
+   "text": "0x0CCC",
+   "terminated": true,
+   "source": "SEXY DANCE",
+   "en": "Sexy Dance"
+  },
+  {
+   "index": 145,
+   "ptr": "0x0172",
+   "value": "0x0489",
+   "text": "0x0CD7",
+   "terminated": true,
+   "source": "CRADLE SONG",
+   "en": "Cradle Song"
+  },
+  {
+   "index": 146,
+   "ptr": "0x0174",
+   "value": "0x0495",
+   "text": "0x0CE3",
+   "terminated": true,
+   "source": "PALYZE EYE",
+   "en": "Palyze Eye"
+  },
+  {
+   "index": 147,
+   "ptr": "0x0176",
+   "value": "0x04A0",
+   "text": "0x0CEE",
+   "terminated": true,
+   "source": "ARACHNO WIRE",
+   "en": "Arachno Wire"
+  },
+  {
+   "index": 148,
+   "ptr": "0x0178",
+   "value": "0x04AD",
+   "text": "0x0CFB",
+   "terminated": true,
+   "source": "PETRA EYE",
+   "en": "Petra Eye"
+  },
+  {
+   "index": 149,
+   "ptr": "0x017A",
+   "value": "0x04B7",
+   "text": "0x0D05",
+   "terminated": true,
+   "source": "NURSE",
+   "en": "Nurse"
+  },
+  {
+   "index": 150,
+   "ptr": "0x017C",
+   "value": "0x04BD",
+   "text": "0x0D0B",
+   "terminated": true,
+   "source": "SAINT SONG",
+   "en": "Saint Song"
+  },
+  {
+   "index": 151,
+   "ptr": "0x017E",
+   "value": "0x04C8",
+   "text": "0x0D16",
+   "terminated": true,
+   "source": "HOLD IN MY ARMS",
+   "en": "Hold in my Arms"
+  },
+  {
+   "index": 152,
+   "ptr": "0x0180",
+   "value": "0x04D8",
+   "text": "0x0D26",
+   "terminated": true,
+   "source": "UNTOUCHED ZONE",
+   "en": "Untouched Zone"
+  },
+  {
+   "index": 153,
+   "ptr": "0x0182",
+   "value": "0x04E7",
+   "text": "0x0D35",
+   "terminated": true,
+   "source": "GAEA WALL",
+   "en": "Gaea Wall"
+  },
+  {
+   "index": 154,
+   "ptr": "0x0184",
+   "value": "0x04F1",
+   "text": "0x0D3F",
+   "terminated": true,
+   "source": "PENTA WALL",
+   "en": "Penta Wall"
+  },
+  {
+   "index": 155,
+   "ptr": "0x0186",
+   "value": "0x04FC",
+   "text": "0x0D4A",
+   "terminated": true,
+   "source": "BLOOD SUCKER",
+   "en": "Blood Sucker"
+  },
+  {
+   "index": 156,
+   "ptr": "0x0188",
+   "value": "0x0509",
+   "text": "0x0D57",
+   "terminated": true,
+   "source": "MIRROR PRISON",
+   "en": "Mirror Prison"
+  },
+  {
+   "index": 157,
+   "ptr": "0x018A",
+   "value": "0x0517",
+   "text": "0x0D65",
+   "terminated": true,
+   "source": "PHOTO'N SHOT",
+   "en": "Photon Shot"
+  },
+  {
+   "index": 158,
+   "ptr": "0x018C",
+   "value": "0x0524",
+   "text": "0x0D72",
+   "terminated": true,
+   "source": "FIORE SPLENDIDO",
+   "en": "Fiore Splendido"
+  },
+  {
+   "index": 159,
+   "ptr": "0x018E",
+   "value": "0x0534",
+   "text": "0x0D82",
+   "terminated": true,
+   "source": "EVIL EYE",
+   "en": "Evil Eye"
+  },
+  {
+   "index": 160,
+   "ptr": "0x0190",
+   "value": "0x053D",
+   "text": "0x0D8B",
+   "terminated": true,
+   "source": "DEATH RING",
+   "en": "Death Ring"
+  },
+  {
+   "index": 161,
+   "ptr": "0x0192",
+   "value": "0x0548",
+   "text": "0x0D96",
+   "terminated": true,
+   "source": "DEMON'S LURE",
+   "en": "Demon's Lure"
+  },
+  {
+   "index": 162,
+   "ptr": "0x0194",
+   "value": "0x0555",
+   "text": "0x0DA3",
+   "terminated": true,
+   "source": "SPITE SHOUT",
+   "en": "Spite Shout"
+  },
+  {
+   "index": 163,
+   "ptr": "0x0196",
+   "value": "0x0561",
+   "text": "0x0DAF",
+   "terminated": true,
+   "source": "AQUA WALL",
+   "en": "Aqua Wall"
+  },
+  {
+   "index": 164,
+   "ptr": "0x0198",
+   "value": "0x056B",
+   "text": "0x0DB9",
+   "terminated": true,
+   "source": "FLAME WALL",
+   "en": "Flame Wall"
+  },
+  {
+   "index": 165,
+   "ptr": "0x019A",
+   "value": "0x0576",
+   "text": "0x0DC4",
+   "terminated": true,
+   "source": "PSYCHO BARRIER",
+   "en": "Psycho Barrier"
+  },
+  {
+   "index": 166,
+   "ptr": "0x019C",
+   "value": "0x0585",
+   "text": "0x0DD3",
+   "terminated": true,
+   "source": "JUDGMENT",
+   "en": "JUDGMENT"
+  },
+  {
+   "index": 167,
+   "ptr": "0x019E",
+   "value": "0x058E",
+   "text": "0x0DDC",
+   "terminated": true,
+   "source": "JUSTICE HEAVEN",
+   "en": "Justice Heaven"
+  },
+  {
+   "index": 168,
+   "ptr": "0x01A0",
+   "value": "0x059D",
+   "text": "0x0DEB",
+   "terminated": true,
+   "source": "VAMPIRE KISS",
+   "en": "Vampire Kiss"
+  },
+  {
+   "index": 169,
+   "ptr": "0x01A2",
+   "value": "0x05AA",
+   "text": "0x0DF8",
+   "terminated": true,
+   "source": "SOUL JACK",
+   "en": "Soul Jack"
+  },
+  {
+   "index": 170,
+   "ptr": "0x01A4",
+   "value": "0x05B4",
+   "text": "0x0E02",
+   "terminated": true,
+   "source": "DEMON'S LURE",
+   "en": "Demon's Lure"
+  },
+  {
+   "index": 171,
+   "ptr": "0x01A6",
+   "value": "0x05C1",
+   "text": "0x0E0F",
+   "terminated": true,
+   "source": "VOLCANICKER",
+   "en": "Volcanicker"
+  },
+  {
+   "index": 173,
+   "ptr": "0x01AA",
+   "value": "0x05CE",
+   "text": "0x0E1C",
+   "terminated": true,
+   "source": "CRYING SCREAM",
+   "en": "Crying Scream"
+  },
+  {
+   "index": 175,
+   "ptr": "0x01AE",
+   "value": "0x05DD",
+   "text": "0x0E2B",
+   "terminated": true,
+   "source": "MAGIC BULLET",
+   "en": "Magic Bullet"
+  },
+  {
+   "index": 177,
+   "ptr": "0x01B2",
+   "value": "0x05EB",
+   "text": "0x0E39",
+   "terminated": true,
+   "source": "ANGEL'S KISS",
+   "en": "Angel's Kiss"
+  },
+  {
+   "index": 178,
+   "ptr": "0x01B4",
+   "value": "0x05F8",
+   "text": "0x0E46",
+   "terminated": true,
+   "source": "DEMON'S KISS",
+   "en": "Demon's Kiss"
+  },
+  {
+   "index": 179,
+   "ptr": "0x01B6",
+   "value": "0x0605",
+   "text": "0x0E53",
+   "terminated": true,
+   "source": "VIRGIN PRAY",
+   "en": "Virgin Pray"
+  },
+  {
+   "index": 180,
+   "ptr": "0x01B8",
+   "value": "0x0611",
+   "text": "0x0E5F",
+   "terminated": true,
+   "source": "PSYCHO BRUST",
+   "en": "Psycho Burst"
+  },
+  {
+   "index": 181,
+   "ptr": "0x01BA",
+   "value": "0x061E",
+   "text": "0x0E6C",
+   "terminated": true,
+   "source": "LUCKY STEP",
+   "en": "Lucky Step"
+  },
+  {
+   "index": 182,
+   "ptr": "0x01BC",
+   "value": "0x0629",
+   "text": "0x0E77",
+   "terminated": true,
+   "source": "SONIC BOOM",
+   "en": "Sonic Boom"
+  },
+  {
+   "index": 183,
+   "ptr": "0x01BE",
+   "value": "0x0634",
+   "text": "0x0E82",
+   "terminated": true,
+   "source": "HEY HEY HEY",
+   "en": "Hey Hey Hey"
+  },
+  {
+   "index": 184,
+   "ptr": "0x01C0",
+   "value": "0x0640",
+   "text": "0x0E8E",
+   "terminated": true,
+   "source": "ORA ORA ORA",
+   "en": "Ora Ora Ora"
+  },
+  {
+   "index": 185,
+   "ptr": "0x01C2",
+   "value": "0x064C",
+   "text": "0x0E9A",
+   "terminated": true,
+   "source": "ACTIVE SONG",
+   "en": "Active Song"
+  },
+  {
+   "index": 186,
+   "ptr": "0x01C4",
+   "value": "0x0658",
+   "text": "0x0EA6",
+   "terminated": true,
+   "source": "DIE HARD",
+   "en": "DIE HARD"
+  },
+  {
+   "index": 187,
+   "ptr": "0x01C6",
+   "value": "0x0661",
+   "text": "0x0EAF",
+   "terminated": true,
+   "source": "VICE GOSPEL",
+   "en": "Vice Gospel"
+  },
+  {
+   "index": 189,
+   "ptr": "0x01CA",
+   "value": "0x066E",
+   "text": "0x0EBC",
+   "terminated": true,
+   "source": "SHOOTING <$09>STARS",
+   "en": "Shooting <$09>Stars"
+  },
+  {
+   "index": 190,
+   "ptr": "0x01CC",
+   "value": "0x067E",
+   "text": "0x0ECC",
+   "terminated": true,
+   "source": "BRIGHTEN <$08>STARS",
+   "en": "Brighten <$08>Stars"
+  },
+  {
+   "index": 207,
+   "ptr": "0x01EE",
+   "value": "0x069E",
+   "text": "0x0EEC",
+   "terminated": true,
+   "source": "CUTTING EDGE",
+   "en": "Cutting Edge"
+  },
+  {
+   "index": 208,
+   "ptr": "0x01F0",
+   "value": "0x06AB",
+   "text": "0x0EF9",
+   "terminated": true,
+   "source": "DEADLY GO ROUND",
+   "en": "Deadly Go Round"
+  },
+  {
+   "index": 209,
+   "ptr": "0x01F2",
+   "value": "0x06BB",
+   "text": "0x0F09",
+   "terminated": true,
+   "source": "SKULL CLACK",
+   "en": "Skull Clack"
+  },
+  {
+   "index": 210,
+   "ptr": "0x01F4",
+   "value": "0x06C7",
+   "text": "0x0F15",
+   "terminated": true,
+   "source": "DEATH BOUND",
+   "en": "Deathbound"
+  },
+  {
+   "index": 211,
+   "ptr": "0x01F6",
+   "value": "0x06D3",
+   "text": "0x0F21",
+   "terminated": true,
+   "source": "VENOM ZAPPER",
+   "en": "Venom Zapper"
+  },
+  {
+   "index": 212,
+   "ptr": "0x01F8",
+   "value": "0x06E0",
+   "text": "0x0F2E",
+   "terminated": true,
+   "source": "SCHNEIDEN AXT",
+   "en": "Schneiden Axe"
+  },
+  {
+   "index": 213,
+   "ptr": "0x01FA",
+   "value": "0x06EE",
+   "text": "0x0F3C",
+   "terminated": true,
+   "source": "MACH STRIKE",
+   "en": "Mach Strike"
+  },
+  {
+   "index": 214,
+   "ptr": "0x01FC",
+   "value": "0x06FA",
+   "text": "0x0F48",
+   "terminated": true,
+   "source": "BARBECUE",
+   "en": "Barbecue"
+  },
+  {
+   "index": 215,
+   "ptr": "0x01FE",
+   "value": "0x0703",
+   "text": "0x0F51",
+   "terminated": true,
+   "source": "MINCE MASTER",
+   "en": "Mince Master"
+  },
+  {
+   "index": 216,
+   "ptr": "0x0200",
+   "value": "0x0710",
+   "text": "0x0F5E",
+   "terminated": true,
+   "source": "MISTY BLADE",
+   "en": "Misty Blade"
+  },
+  {
+   "index": 217,
+   "ptr": "0x0202",
+   "value": "0x071C",
+   "text": "0x0F6A",
+   "terminated": true,
+   "source": "LIGHTNING BLADE",
+   "en": "Lightning Blade"
+  },
+  {
+   "index": 218,
+   "ptr": "0x0204",
+   "value": "0x072C",
+   "text": "0x0F7A",
+   "terminated": true,
+   "source": "QUICK MURDER",
+   "en": "Quick Murder"
+  },
+  {
+   "index": 219,
+   "ptr": "0x0206",
+   "value": "0x0739",
+   "text": "0x0F87",
+   "terminated": true,
+   "source": "MASS GENOCIDE",
+   "en": "Mass Genocide"
+  },
+  {
+   "index": 220,
+   "ptr": "0x0208",
+   "value": "0x0747",
+   "text": "0x0F95",
+   "terminated": true,
+   "source": "PHANTOM EDGE",
+   "en": "Phantom Edge"
+  },
+  {
+   "index": 221,
+   "ptr": "0x020A",
+   "value": "0x0754",
+   "text": "0x0FA2",
+   "terminated": true,
+   "source": "JAMPING KNEE",
+   "en": "Jamping Knee"
+  },
+  {
+   "index": 222,
+   "ptr": "0x020C",
+   "value": "0x0761",
+   "text": "0x0FAF",
+   "terminated": true,
+   "source": "VULCAN KICK",
+   "en": "Vulcan Kick"
+  },
+  {
+   "index": 223,
+   "ptr": "0x020E",
+   "value": "0x076D",
+   "text": "0x0FBB",
+   "terminated": true,
+   "source": "STUN CRASH",
+   "en": "Stun Crash"
+  },
+  {
+   "index": 224,
+   "ptr": "0x0210",
+   "value": "0x0778",
+   "text": "0x0FC6",
+   "terminated": true,
+   "source": "FLYING KNEE",
+   "en": "Flying Knee"
+  },
+  {
+   "index": 225,
+   "ptr": "0x0212",
+   "value": "0x0784",
+   "text": "0x0FD2",
+   "terminated": true,
+   "source": "METEOR FIST",
+   "en": "Meteor Fist"
+  },
+  {
+   "index": 226,
+   "ptr": "0x0214",
+   "value": "0x0790",
+   "text": "0x0FDE",
+   "terminated": true,
+   "source": "WOLF CLAW",
+   "en": "Wolf Claw"
+  },
+  {
+   "index": 227,
+   "ptr": "0x0216",
+   "value": "0x079A",
+   "text": "0x0FE8",
+   "terminated": true,
+   "source": "MORTAL BLOW",
+   "en": "Mortal Blow"
+  },
+  {
+   "index": 228,
+   "ptr": "0x0218",
+   "value": "0x07A6",
+   "text": "0x0FF4",
+   "terminated": true,
+   "source": "INNGA",
+   "en": "Innga"
+  },
+  {
+   "index": 229,
+   "ptr": "0x021A",
+   "value": "0x07AC",
+   "text": "0x0FFA",
+   "terminated": true,
+   "source": "RASEN",
+   "en": "Rasen"
+  },
+  {
+   "index": 230,
+   "ptr": "0x021C",
+   "value": "0x07B2",
+   "text": "0x1000",
+   "terminated": true,
+   "source": "SCATTER",
+   "en": "Scatter"
+  },
+  {
+   "index": 231,
+   "ptr": "0x021E",
+   "value": "0x07BA",
+   "text": "0x1008",
+   "terminated": true,
+   "source": "VENOM CLAW",
+   "en": "Venom Claw"
+  },
+  {
+   "index": 232,
+   "ptr": "0x0220",
+   "value": "0x07C5",
+   "text": "0x1013",
+   "terminated": true,
+   "source": "PALYZE CLAW",
+   "en": "Palyze Claw"
+  },
+  {
+   "index": 233,
+   "ptr": "0x0222",
+   "value": "0x07D1",
+   "text": "0x101F",
+   "terminated": true,
+   "source": "FLAP WINGS",
+   "en": "Flap Wings"
+  },
+  {
+   "index": 234,
+   "ptr": "0x0224",
+   "value": "0x07DC",
+   "text": "0x102A",
+   "terminated": true,
+   "source": "VENOM NEEDLE",
+   "en": "Venom Needle"
+  },
+  {
+   "index": 235,
+   "ptr": "0x0226",
+   "value": "0x07E9",
+   "text": "0x1037",
+   "terminated": true,
+   "source": "PALYZE NEEDLE",
+   "en": "Palyze Needle"
+  },
+  {
+   "index": 236,
+   "ptr": "0x0228",
+   "value": "0x07F7",
+   "text": "0x1045",
+   "terminated": true,
+   "source": "MINCE NEEDLE",
+   "en": "Mince Needle"
+  },
+  {
+   "index": 237,
+   "ptr": "0x022A",
+   "value": "0x0804",
+   "text": "0x1052",
+   "terminated": true,
+   "source": "SNIPE",
+   "en": "Snipe"
+  },
+  {
+   "index": 238,
+   "ptr": "0x022C",
+   "value": "0x080A",
+   "text": "0x1058",
+   "terminated": true,
+   "source": "HAPPY TRIGGER",
+   "en": "Happy Trigger"
+  },
+  {
+   "index": 239,
+   "ptr": "0x022E",
+   "value": "0x0818",
+   "text": "0x1066",
+   "terminated": true,
+   "source": "LUCKY TRIGGER",
+   "en": "Lucky Trigger"
+  },
+  {
+   "index": 240,
+   "ptr": "0x0230",
+   "value": "0x0826",
+   "text": "0x1074",
+   "terminated": true,
+   "source": "PICKING",
+   "en": "Picking"
+  },
+  {
+   "index": 241,
+   "ptr": "0x0232",
+   "value": "0x082E",
+   "text": "0x107C",
+   "terminated": true,
+   "source": "BIRD GIMLET",
+   "en": "Bird Gimlet"
+  },
+  {
+   "index": 242,
+   "ptr": "0x0234",
+   "value": "0x083A",
+   "text": "0x1088",
+   "terminated": true,
+   "source": "CHEWING",
+   "en": "Chewing"
+  },
+  {
+   "index": 243,
+   "ptr": "0x0236",
+   "value": "0x0842",
+   "text": "0x1090",
+   "terminated": true,
+   "source": "SPIRAL BITE",
+   "en": "Spiral Bite"
+  },
+  {
+   "index": 244,
+   "ptr": "0x0238",
+   "value": "0x084E",
+   "text": "0x109C",
+   "terminated": true,
+   "source": "TACKLE",
+   "en": "Tackle"
+  },
+  {
+   "index": 245,
+   "ptr": "0x023A",
+   "value": "0x0855",
+   "text": "0x10A3",
+   "terminated": true,
+   "source": "LARIAT",
+   "en": "Lariat"
+  },
+  {
+   "index": 246,
+   "ptr": "0x023C",
+   "value": "0x085C",
+   "text": "0x10AA",
+   "terminated": true,
+   "source": "GUILLOTINE HEEL",
+   "en": "Guillotine Heel"
+  },
+  {
+   "index": 247,
+   "ptr": "0x023E",
+   "value": "0x086C",
+   "text": "0x10BA",
+   "terminated": true,
+   "source": "VENOM BITE",
+   "en": "Venom Bite"
+  },
+  {
+   "index": 248,
+   "ptr": "0x0240",
+   "value": "0x0877",
+   "text": "0x10C5",
+   "terminated": true,
+   "source": "CHARM BITE",
+   "en": "Charm Bite"
+  },
+  {
+   "index": 249,
+   "ptr": "0x0242",
+   "value": "0x0882",
+   "text": "0x10D0",
+   "terminated": true,
+   "source": "PETRA BITE",
+   "en": "Petra Bite"
+  },
+  {
+   "index": 250,
+   "ptr": "0x0244",
+   "value": "0x088D",
+   "text": "0x10DB",
+   "terminated": true,
+   "source": "ETHER MACE",
+   "en": "Ether Mace"
+  },
+  {
+   "index": 251,
+   "ptr": "0x0246",
+   "value": "0x0898",
+   "text": "0x10E6",
+   "terminated": true,
+   "source": "FLARE RUSH",
+   "en": "Flare Rush"
+  },
+  {
+   "index": 252,
+   "ptr": "0x0248",
+   "value": "0x08A3",
+   "text": "0x10F1",
+   "terminated": true,
+   "source": "RUMBLE RUSH",
+   "en": "Rumble Rush"
+  },
+  {
+   "index": 253,
+   "ptr": "0x024A",
+   "value": "0x08AF",
+   "text": "0x10FD",
+   "terminated": true,
+   "source": "BLOODY FESTA",
+   "en": "Blood Fiesta"
+  },
+  {
+   "index": 254,
+   "ptr": "0x024C",
+   "value": "0x08BC",
+   "text": "0x110A",
+   "terminated": true,
+   "source": "FIRE FIST AMEN",
+   "en": "Fire Fist Amen"
+  },
+  {
+   "index": 255,
+   "ptr": "0x024E",
+   "value": "0x08CB",
+   "text": "0x1119",
+   "terminated": true,
+   "source": "HORSE SHOE",
+   "en": "Horseshoe"
+  },
+  {
+   "index": 256,
+   "ptr": "0x0250",
+   "value": "0x08D6",
+   "text": "0x1124",
+   "terminated": true,
+   "source": "KARATAKE",
+   "en": "Karatake"
+  },
+  {
+   "index": 257,
+   "ptr": "0x0252",
+   "value": "0x08DF",
+   "text": "0x112D",
+   "terminated": true,
+   "source": "CRITICAL SLASH",
+   "en": "Critical Slash"
+  },
+  {
+   "index": 258,
+   "ptr": "0x0254",
+   "value": "0x08EE",
+   "text": "0x113C",
+   "terminated": true,
+   "source": "CHIN LOCK",
+   "en": "Chin Lock"
+  },
+  {
+   "index": 259,
+   "ptr": "0x0256",
+   "value": "0x08F8",
+   "text": "0x1146",
+   "terminated": true,
+   "source": "KILLING STEP",
+   "en": "Killing Step"
+  },
+  {
+   "index": 260,
+   "ptr": "0x0258",
+   "value": "0x0905",
+   "text": "0x1153",
+   "terminated": true,
+   "source": "HASSO BEAT",
+   "en": "Hasso Beat"
+  },
+  {
+   "index": 261,
+   "ptr": "0x025A",
+   "value": "0x0910",
+   "text": "0x115E",
+   "terminated": true,
+   "source": "AMAZING GNAW",
+   "en": "Amazing Gnaw"
+  },
+  {
+   "index": 262,
+   "ptr": "0x025C",
+   "value": "0x091D",
+   "text": "0x116B",
+   "terminated": true,
+   "source": "FANATIC EATER",
+   "en": "Fanatic Eater"
+  },
+  {
+   "index": 263,
+   "ptr": "0x025E",
+   "value": "0x092B",
+   "text": "0x1179",
+   "terminated": true,
+   "source": "DIABLE DE CORPS",
+   "en": "Diable de Corps"
+  },
+  {
+   "index": 264,
+   "ptr": "0x0260",
+   "value": "0x093B",
+   "text": "0x1189",
+   "terminated": true,
+   "source": "MASH FLESH",
+   "en": "Mash Flesh"
+  },
+  {
+   "index": 265,
+   "ptr": "0x0262",
+   "value": "0x0946",
+   "text": "0x1194",
+   "terminated": true,
+   "source": "KAMIKAZE",
+   "en": "Kamikaze"
+  },
+  {
+   "index": 266,
+   "ptr": "0x0264",
+   "value": "0x094F",
+   "text": "0x119D",
+   "terminated": true,
+   "source": "CHERRY BLOSSOM",
+   "en": "Cherry Blossom"
+  },
+  {
+   "index": 267,
+   "ptr": "0x0266",
+   "value": "0x095E",
+   "text": "0x11AC",
+   "terminated": true,
+   "source": "TATAMI SHIELD",
+   "en": "Tatami Shield"
+  },
+  {
+   "index": 268,
+   "ptr": "0x0268",
+   "value": "0x096C",
+   "text": "0x11BA",
+   "terminated": true,
+   "source": "FURI FURI WALL",
+   "en": "Fury Fury Wall"
+  },
+  {
+   "index": 270,
+   "ptr": "0x026C",
+   "value": "0x097C",
+   "text": "0x11CA",
+   "terminated": true,
+   "source": "RUN AWAY",
+   "en": "Run Away"
+  },
+  {
+   "index": 271,
+   "ptr": "0x026E",
+   "value": "0x0985",
+   "text": "0x11D3",
+   "terminated": true,
+   "source": "GENOCIDE FIST",
+   "en": "Genocide Fist"
+  },
+  {
+   "index": 273,
+   "ptr": "0x0272",
+   "value": "0x0994",
+   "text": "0x11E2",
+   "terminated": true,
+   "source": "MISS COLD HEART",
+   "en": "Miss Cold Heart"
+  },
+  {
+   "index": 274,
+   "ptr": "0x0274",
+   "value": "0x09A4",
+   "text": "0x11F2",
+   "terminated": true,
+   "source": "REST",
+   "en": "REST"
+  },
+  {
+   "index": 275,
+   "ptr": "0x0276",
+   "value": "0x09A9",
+   "text": "0x11F7",
+   "terminated": true,
+   "source": "DEAD",
+   "en": "DEAD"
+  },
+  {
+   "index": 276,
+   "ptr": "0x0278",
+   "value": "0x09AE",
+   "text": "0x11FC",
+   "terminated": true,
+   "source": "UNDEAD",
+   "en": "UNDEAD"
+  },
+  {
+   "index": 277,
+   "ptr": "0x027A",
+   "value": "0x09B5",
+   "text": "0x1203",
+   "terminated": true,
+   "source": "STONE",
+   "en": "STONE"
+  },
+  {
+   "index": 278,
+   "ptr": "0x027C",
+   "value": "0x09BB",
+   "text": "0x1209",
+   "terminated": true,
+   "source": "PALYZE",
+   "en": "PALYZE"
+  },
+  {
+   "index": 279,
+   "ptr": "0x027E",
+   "value": "0x09C2",
+   "text": "0x1210",
+   "terminated": true,
+   "source": "VAMP",
+   "en": "VAMP"
+  },
+  {
+   "index": 280,
+   "ptr": "0x0280",
+   "value": "0x09C7",
+   "text": "0x1215",
+   "terminated": true,
+   "source": "MIRROR",
+   "en": "MIRROR"
+  },
+  {
+   "index": 281,
+   "ptr": "0x0282",
+   "value": "0x09CE",
+   "text": "0x121C",
+   "terminated": true,
+   "source": "CARD",
+   "en": "CARD"
+  },
+  {
+   "index": 282,
+   "ptr": "0x0284",
+   "value": "0x09D3",
+   "text": "0x1221",
+   "terminated": true,
+   "source": "CHARM",
+   "en": "CHARM"
+  },
+  {
+   "index": 283,
+   "ptr": "0x0286",
+   "value": "0x09D9",
+   "text": "0x1227",
+   "terminated": true,
+   "source": "FREEZE",
+   "en": "FREEZE"
+  },
+  {
+   "index": 284,
+   "ptr": "0x0288",
+   "value": "0x09E0",
+   "text": "0x122E",
+   "terminated": true,
+   "source": "SHOCK",
+   "en": "SHOCK"
+  },
+  {
+   "index": 285,
+   "ptr": "0x028A",
+   "value": "0x09E6",
+   "text": "0x1234",
+   "terminated": true,
+   "source": "SLEEP",
+   "en": "SLEEP"
+  },
+  {
+   "index": 286,
+   "ptr": "0x028C",
+   "value": "0x09EC",
+   "text": "0x123A",
+   "terminated": true,
+   "source": "BIND",
+   "en": "BIND"
+  },
+  {
+   "index": 287,
+   "ptr": "0x028E",
+   "value": "0x09F1",
+   "text": "0x123F",
+   "terminated": true,
+   "source": "PANIC",
+   "en": "PANIC"
+  },
+  {
+   "index": 288,
+   "ptr": "0x0290",
+   "value": "0x09F7",
+   "text": "0x1245",
+   "terminated": true,
+   "source": "HAPPY",
+   "en": "HAPPY"
+  },
+  {
+   "index": 289,
+   "ptr": "0x0292",
+   "value": "0x09FD",
+   "text": "0x124B",
+   "terminated": true,
+   "source": "POISON",
+   "en": "POISON"
+  },
+  {
+   "index": 290,
+   "ptr": "0x0294",
+   "value": "0x0A04",
+   "text": "0x1252",
+   "terminated": true,
+   "source": "CLOSE",
+   "en": "CLOSE"
+  },
+  {
+   "index": 291,
+   "ptr": "0x0296",
+   "value": "0x0A0A",
+   "text": "0x1258",
+   "terminated": true,
+   "source": "HP",
+   "en": "HP"
+  },
+  {
+   "index": 292,
+   "ptr": "0x0298",
+   "value": "0x0A0D",
+   "text": "0x125B",
+   "terminated": true,
+   "source": "MP",
+   "en": "MP"
+  },
+  {
+   "index": 293,
+   "ptr": "0x029A",
+   "value": "0x0A10",
+   "text": "0x125E",
+   "terminated": true,
+   "source": "HP<$44>MP",
+   "en": "HP<$44>MP"
+  },
+  {
+   "index": 294,
+   "ptr": "0x029C",
+   "value": "0x0A16",
+   "text": "0x1264",
+   "terminated": true,
+   "source": "MAX<$41>HP",
+   "en": "MAX<$41>HP"
+  },
+  {
+   "index": 295,
+   "ptr": "0x029E",
+   "value": "0x0A1D",
+   "text": "0x126B",
+   "terminated": true,
+   "source": "<$60><$61><$62>",
+   "en": "<$60><$61><$62>"
+  },
+  {
+   "index": 296,
+   "ptr": "0x02A0",
+   "value": "0x0A21",
+   "text": "0x126F",
+   "terminated": true,
+   "source": "()<$62>",
+   "en": "()<$62>"
+  },
+  {
+   "index": 297,
+   "ptr": "0x02A2",
+   "value": "0x0A25",
+   "text": "0x1273",
+   "terminated": true,
+   "source": "<$63><$64><$62>",
+   "en": "<$63><$64><$62>"
+  },
+  {
+   "index": 298,
+   "ptr": "0x02A4",
+   "value": "0x0A29",
+   "text": "0x1277",
+   "terminated": true,
+   "source": "<$65><$76><$75><$62>",
+   "en": "<$65><$76><$75><$62>"
+  },
+  {
+   "index": 299,
+   "ptr": "0x02A6",
+   "value": "0x0A2E",
+   "text": "0x127C",
+   "terminated": true,
+   "source": "Level",
+   "en": "Level"
+  },
+  {
+   "index": 300,
+   "ptr": "0x02A8",
+   "value": "0x0A34",
+   "text": "0x1282",
+   "terminated": true,
+   "source": "Now<$41>in<$41><$A3><$A0>",
+   "en": "Now<$41>im<$41><$A3><$A0>"
+  },
+  {
+   "index": 301,
+   "ptr": "0x02AA",
+   "value": "0x0A3E",
+   "text": "0x128C",
+   "terminated": true,
+   "source": "SWORD<$A0>",
+   "en": "SWORD<$A0>"
+  },
+  {
+   "index": 302,
+   "ptr": "0x02AC",
+   "value": "0x0A45",
+   "text": "0x1293",
+   "terminated": true,
+   "source": "GUN<$A0>",
+   "en": "GUN<$A0>"
+  },
+  {
+   "index": 303,
+   "ptr": "0x02AE",
+   "value": "0x0A4A",
+   "text": "0x1298",
+   "terminated": true,
+   "source": "<$A2><$A0>",
+   "en": "<$A2><$A0>"
+  },
+  {
+   "index": 304,
+   "ptr": "0x02B0",
+   "value": "0x0A4D",
+   "text": "0x129B",
+   "terminated": true,
+   "source": "<$45><$A1><$46><$A0>",
+   "en": "<$45><$A1><$46><$A0>"
+  },
+  {
+   "index": 305,
+   "ptr": "0x02B2",
+   "value": "0x0A52",
+   "text": "0x12A0",
+   "terminated": true,
+   "source": "COMP<$A0>",
+   "en": "COMP<$A0>"
+  },
+  {
+   "index": 306,
+   "ptr": "0x02B4",
+   "value": "0x0A58",
+   "text": "0x12A6",
+   "terminated": true,
+   "source": "GUARD<$A0>",
+   "en": "GUARD<$A0>"
+  },
+  {
+   "index": 307,
+   "ptr": "0x02B6",
+   "value": "0x0A5F",
+   "text": "0x12AD",
+   "terminated": true,
+   "source": "MOVE<$A0>",
+   "en": "MOVE<$A0>"
+  },
+  {
+   "index": 308,
+   "ptr": "0x02B8",
+   "value": "0x0A65",
+   "text": "0x12B3",
+   "terminated": true,
+   "source": "RETURN<$A0>",
+   "en": "RETURN<$A0>"
+  },
+  {
+   "index": 309,
+   "ptr": "0x02BA",
+   "value": "0x0A6D",
+   "text": "0x12BB",
+   "terminated": true,
+   "source": "ESCAPE<$A0>",
+   "en": "ESCAPE<$A0>"
+  },
+  {
+   "index": 310,
+   "ptr": "0x02BC",
+   "value": "0x0A75",
+   "text": "0x12C3",
+   "terminated": true,
+   "source": "GUARD<$A0>",
+   "en": "GUARD<$A0>"
+  },
+  {
+   "index": 311,
+   "ptr": "0x02BE",
+   "value": "0x0A7C",
+   "text": "0x12CA",
+   "terminated": true,
+   "source": "ATTACK<$A0>",
+   "en": "ATTACK<$A0>"
+  },
+  {
+   "index": 312,
+   "ptr": "0x02C0",
+   "value": "0x0A84",
+   "text": "0x12D2",
+   "terminated": true,
+   "source": "Boycott<$A0>",
+   "en": "Boycott<$A0>"
+  },
+  {
+   "index": 313,
+   "ptr": "0x02C2",
+   "value": "0x0A8D",
+   "text": "0x12DB",
+   "terminated": true,
+   "source": "GO<$A0>",
+   "en": "GO<$A0>"
+  },
+  {
+   "index": 314,
+   "ptr": "0x02C4",
+   "value": "0x0A91",
+   "text": "0x12DF",
+   "terminated": true,
+   "source": "OFFENSE<$A0>",
+   "en": "OFFENSE<$A0>"
+  },
+  {
+   "index": 315,
+   "ptr": "0x02C6",
+   "value": "0x0A9A",
+   "text": "0x12E8",
+   "terminated": true,
+   "source": "DEFENSE<$A0>",
+   "en": "DEFENSE<$A0>"
+  },
+  {
+   "index": 316,
+   "ptr": "0x02C8",
+   "value": "0x0AA3",
+   "text": "0x12F1",
+   "terminated": true,
+   "source": "<$41>MAGIC<$A0>",
+   "en": "<$41>MAGIC<$A0>"
+  },
+  {
+   "index": 317,
+   "ptr": "0x02CA",
+   "value": "0x0AAB",
+   "text": "0x12F9",
+   "terminated": true,
+   "source": "<$41>EXTRA<$A0>",
+   "en": "<$41>EXTRA<$A0>"
+  },
+  {
+   "index": 318,
+   "ptr": "0x02CC",
+   "value": "0x0AB3",
+   "text": "0x1301",
+   "terminated": true,
+   "source": "-. <$A0>",
+   "en": "-. <$A0>"
+  },
+  {
+   "index": 319,
+   "ptr": "0x02CE",
+   "value": "0x0AB9",
+   "text": "0x1307",
+   "terminated": true,
+   "source": ",/ <$A0>",
+   "en": ",/ <$A0>"
+  },
+  {
+   "index": 320,
+   "ptr": "0x02D0",
+   "value": "0x0ABF",
+   "text": "0x130D",
+   "terminated": true,
+   "source": ":? <$A0>",
+   "en": ":? <$A0>"
+  },
+  {
+   "index": 321,
+   "ptr": "0x02D2",
+   "value": "0x0AC5",
+   "text": "0x1313",
+   "terminated": true,
+   "source": "<$79><$7A>:? <$A0>",
+   "en": "<$79><$7A>:? <$A0>"
+  },
+  {
+   "index": 322,
+   "ptr": "0x02D4",
+   "value": "0x0ACD",
+   "text": "0x131B",
+   "terminated": true,
+   "source": "<$65><$76>:? <$A0>",
+   "en": "<$65><$76>:? <$A0>"
+  },
+  {
+   "index": 323,
+   "ptr": "0x02D6",
+   "value": "0x0AD5",
+   "text": "0x1323",
+   "terminated": true,
+   "source": "<$A2> <$A0>",
+   "en": "<$A2> <$A0>"
+  },
+  {
+   "index": 324,
+   "ptr": "0x02D8",
+   "value": "0x0ADA",
+   "text": "0x1328",
+   "terminated": true,
+   "source": "<$77>/() <$A0>",
+   "en": "<$77>/() <$A0>"
+  },
+  {
+   "index": 325,
+   "ptr": "0x02DA",
+   "value": "0x0AE2",
+   "text": "0x1330",
+   "terminated": true,
+   "source": "!&<$A0>",
+   "en": "!&<$A0>"
+  },
+  {
+   "index": 326,
+   "ptr": "0x02DC",
+   "value": "0x0AE6",
+   "text": "0x1334",
+   "terminated": true,
+   "source": "Damage<$41><$A5><$A0>",
+   "en": "Damage<$41><$A5><$A0>"
+  },
+  {
+   "index": 327,
+   "ptr": "0x02DE",
+   "value": "0x0AF0",
+   "text": "0x133E",
+   "terminated": true,
+   "source": "+*<$55><$A0>",
+   "en": "+*<$55><$A0>"
+  },
+  {
+   "index": 328,
+   "ptr": "0x02E0",
+   "value": "0x0AF5",
+   "text": "0x1343",
+   "terminated": true,
+   "source": "*<$55><$71><$6E><$64> +* <$A0>",
+   "en": "*<$55><$71><$6E><$64> +* <$A0>"
+  },
+  {
+   "index": 329,
+   "ptr": "0x02E2",
+   "value": "0x0B00",
+   "text": "0x134E",
+   "terminated": true,
+   "source": "<$56><$57><$A0>",
+   "en": "<$56><$57><$A0>"
+  },
+  {
+   "index": 330,
+   "ptr": "0x02E4",
+   "value": "0x0B04",
+   "text": "0x1352",
+   "terminated": true,
+   "source": "<$6C><$6D><$A0>",
+   "en": "<$6C><$6D><$A0>"
+  },
+  {
+   "index": 331,
+   "ptr": "0x02E6",
+   "value": "0x0B08",
+   "text": "0x1356",
+   "terminated": true,
+   "source": "<$60><$61><$58><$59><$5A><$A0>",
+   "en": "<$60><$61><$58><$59><$5A><$A0>"
+  },
+  {
+   "index": 332,
+   "ptr": "0x02E8",
+   "value": "0x0B0F",
+   "text": "0x135D",
+   "terminated": true,
+   "source": "<$A4><$41><$5B>+<$A0>",
+   "en": "<$A4><$41><$5B>+<$A0>"
+  },
+  {
+   "index": 333,
+   "ptr": "0x02EA",
+   "value": "0x0B15",
+   "text": "0x1363",
+   "terminated": true,
+   "source": "<$A4><$41><$5C><$5D><$A0>",
+   "en": "<$A4><$41><$5C><$5D><$A0>"
+  },
+  {
+   "index": 334,
+   "ptr": "0x02EC",
+   "value": "0x0B1B",
+   "text": "0x1369",
+   "terminated": true,
+   "source": "<$A4><$41><$56><$5E><$A0>",
+   "en": "<$A4><$41><$56><$5E><$A0>"
+  },
+  {
+   "index": 335,
+   "ptr": "0x02EE",
+   "value": "0x0B21",
+   "text": "0x136F",
+   "terminated": true,
+   "source": "<$A3><$41><$56><$5E><$A0>",
+   "en": "<$A3><$41><$56><$5E><$A0>"
+  },
+  {
+   "index": 336,
+   "ptr": "0x02F0",
+   "value": "0x0B27",
+   "text": "0x1375",
+   "terminated": true,
+   "source": "<$72><$73><$74><$56><$A0>",
+   "en": "<$72><$73><$74><$56><$A0>"
+  },
+  {
+   "index": 337,
+   "ptr": "0x02F2",
+   "value": "0x0B2D",
+   "text": "0x137B",
+   "terminated": true,
+   "source": "<$5E><$5F><$A0>",
+   "en": "<$5E><$5F><$A0>"
+  },
+  {
+   "index": 338,
+   "ptr": "0x02F4",
+   "value": "0x0B31",
+   "text": "0x137F",
+   "terminated": true,
+   "source": "<$A4><$41>UP<$42><$A0>",
+   "en": "<$A4><$41>UP<$42><$A0>"
+  },
+  {
+   "index": 339,
+   "ptr": "0x02F6",
+   "value": "0x0B38",
+   "text": "0x1386",
+   "terminated": true,
+   "source": "<$A4><$41>DOWN<$43><$A0>",
+   "en": "<$A4><$41>DOWN<$43><$A0>"
+  },
+  {
+   "index": 340,
+   "ptr": "0x02F8",
+   "value": "0x0B41",
+   "text": "0x138F",
+   "terminated": true,
+   "source": "()%<$41><$66><$67><$A0>",
+   "en": "()%<$41><$66><$67><$A0>"
+  },
+  {
+   "index": 341,
+   "ptr": "0x02FA",
+   "value": "0x0B49",
+   "text": "0x1397",
+   "terminated": true,
+   "source": ":?%<$41><$66><$67><$A0>",
+   "en": ":?%<$41><$66><$67><$A0>"
+  },
+  {
+   "index": 342,
+   "ptr": "0x02FC",
+   "value": "0x0B51",
+   "text": "0x139F",
+   "terminated": true,
+   "source": "Kaja<$41><$68><$69><$A0>",
+   "en": "Kaja<$41><$68><$69><$A0>"
+  },
+  {
+   "index": 343,
+   "ptr": "0x02FE",
+   "value": "0x0B5A",
+   "text": "0x13A8",
+   "terminated": true,
+   "source": "Kunda<$41><$68><$69><$A0>",
+   "en": "Kumda<$41><$68><$69><$A0>"
+  },
+  {
+   "index": 344,
+   "ptr": "0x0300",
+   "value": "0x0B64",
+   "text": "0x13B2",
+   "terminated": true,
+   "source": "Protect<$A0>",
+   "en": "Protect<$A0>"
+  },
+  {
+   "index": 345,
+   "ptr": "0x0302",
+   "value": "0x0B6D",
+   "text": "0x13BB",
+   "terminated": true,
+   "source": "<$45>A Sikai<$46><$41><$6F><$70><$A0>",
+   "en": "<$45>A Sikai<$46><$41><$6F><$70><$A0>"
+  },
+  {
+   "index": 346,
+   "ptr": "0x0304",
+   "value": "0x0B7B",
+   "text": "0x13C9",
+   "terminated": true,
+   "source": "<$6A><$6B> <$A0>",
+   "en": "<$6A><$6B> <$A0>"
+  },
+  {
+   "index": 347,
+   "ptr": "0x0306",
+   "value": "0x0B81",
+   "text": "0x13CF",
+   "terminated": false,
+   "source": "EXTERMINATE",
+   "en": "TERMINATED"
+  }
+ ]
+}

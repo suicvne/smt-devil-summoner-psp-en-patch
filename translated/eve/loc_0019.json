@@ -1,0 +1,1543 @@
+{
+ "schema": "eve-dialogue/1",
+ "source": "flwdat/eve_files.bin",
+ "location": 19,
+ "entries": [
+  {
+   "jp": "グゲグゲグゲゲェ\n\n\n<PAUSE>\nおでノながま　ダイジニ\n<DPAUSE>\nジジジジ\n<DPAUSE>\nジデグレェ\n<END>",
+   "en": "Grrrgh\n\n\n<PAUSE>\ntake care of my ally\n<DPAUSE>\nplease\n<DPAUSE>\ndo it\n<END>"
+  },
+  {
+   "jp": "グゲグゲグゲゲェ\n\n<$80><$14>　ヤロウ\n<DPAUSE>\nヤロウヤロウ\n<CLEAR>\nおでノながま　ダイジニ\n<DPAUSE>\nジジジジ\n<DPAUSE>\nジデグレェ\n<END>",
+   "en": "Grrrgh\n\n<$80><$14> give\n<DPAUSE>\ngive give\n<CLEAR>\ntake care of my ally\n<DPAUSE>\nplease\n<DPAUSE>\ndo it\n<END>"
+  },
+  {
+   "jp": "グゲグゲグゲゲェ\n\n<$80><$14>　ヤロウ\n<DPAUSE>\nヤロウヤロウ\n<CLEAR>\nおでノながま　ダイジニ\n<DPAUSE>\nジジジジ\n<DPAUSE>\nジデグレェ\n<END>",
+   "en": "Grrrgh\n\n<$80><$14> give\n<DPAUSE>\ngive give\n<CLEAR>\ntake care of my ally\n<DPAUSE>\nplease\n<DPAUSE>\ndo it\n<END>"
+  },
+  {
+   "jp": "グゲグゲグゲゲェ\n\n愛愛愛\n<DPAUSE>\n愛用ジデル　傷薬ヲ　ヤロウ\n<DPAUSE>\nヤロウゥ\n<CLEAR>\nおでガァ　ヌッデヤル\n<DPAUSE>\nルルルゥ\n\n\n<PAUSE>\nエンリョォ　ズルズルズル\n<DPAUSE>\nズルナァ\n<END>",
+   "en": "Grrrgh\n\nLove\n<DPAUSE>\nfavorite Medicine, take it\n<DPAUSE>\ngive\n<CLEAR>\nI do it\n<DPAUSE>\nrururuu\n\n\n<PAUSE>\ndo not hold back\n<DPAUSE>\ndo not\n<END>"
+  },
+  {
+   "jp": "ゾゾゾゾ\n<DPAUSE>\nゾノガワリィ　\n\nおでノながま　ダイジニジジジジ\n<DPAUSE>\nジデグレェ\n<END>",
+   "en": "zozozozo\n<DPAUSE>\ninstead\n\ntake care of my ally\n<DPAUSE>\ndo it\n<END>"
+  },
+  {
+   "jp": "グゲグゲグゲゲェ\n\n\n<PAUSE>\nゲ元元元\n<DPAUSE>\n元気ガァ？\n\n\n<PAUSE>\nおでバ　元気\n<DPAUSE>\n気気気気ガァ\n<CLEAR>\nグゲグゲグゲゲェ\n<END>",
+   "en": "Grrrgh\n\n\n<PAUSE>\nfeeling good\n<DPAUSE>\nfeeling good?\n\n\n<PAUSE>\nI am fine\n<DPAUSE>\nfeeling fine\n<CLEAR>\nGrrrgh\n<END>"
+  },
+  {
+   "jp": "グゲグゲグゲゲェ\n\n\n<PAUSE>\n来デヤッダゾ\n<DPAUSE>\nゾゾゾォ\n<END>",
+   "en": "Grrrgh\n\n\n<PAUSE>\ncame here\n<DPAUSE>\nzozo\n<END>"
+  },
+  {
+   "jp": "マダマダ\n<DPAUSE>\nマダ　ながまニナッデ欲ジイガ\n<DPAUSE>\nガァ\n<END>",
+   "en": "not yet\n<DPAUSE>\nstill want you as ally\n<DPAUSE>\ngaa\n<END>"
+  },
+  {
+   "jp": "なって欲しい\n<END>",
+   "en": "Join me\n<END>"
+  },
+  {
+   "jp": "断る\n<END>",
+   "en": "Refuse\n<END>"
+  },
+  {
+   "jp": "ヨジヨジィ\n\n\n<PAUSE>\nゾッヂニ行ッデヤロウヤロウ\n<DPAUSE>\nヤロウ\n<END>",
+   "en": "all right\n\n\n<PAUSE>\nI will go there\n<DPAUSE>\ngive\n<END>"
+  },
+  {
+   "jp": "ヨジヨジィ\n\nゾレジャ\n<DPAUSE>\nジャジャアァ\n<END>",
+   "en": "all right then\n<DPAUSE>\nsee ya\n<END>"
+  },
+  {
+   "jp": "おでおでおで\n<DPAUSE>\nおでガァ\n\nミニミニミニ\n<DPAUSE>\nミニグイガラガァ！？\n<CLEAR>\nアアアアアァ！！\n<END>",
+   "en": "I-I-I... \n<DPAUSE>\n Is it because...\n\n\n<DPAUSE>\n because I'm ugly?!\n<CLEAR>\nAaaaaa!!\n<END>\n"
+  },
+  {
+   "jp": "おでおでおで\n<DPAUSE>\nおでガァ\n\nミニミニミニ\n<DPAUSE>\nミニグイガラガァ！\n<CLEAR>\nアアアアアァ！！\n<END>",
+   "en": "I-I-I... \n<DPAUSE>\n Is it because...\n\n\n<DPAUSE>\n because I'm ugly!\n<CLEAR>\nAaaaaa!!\n<END>\n"
+  },
+  {
+   "jp": "おばええええぇ\n\n見ヅゲ\n<DPAUSE>\nヅゲヅゲヅゲダゾォ\n<END>",
+   "en": "Youuuu found you\n<DPAUSE>\nI found you\n<END>"
+  },
+  {
+   "jp": "ウラミ\n<DPAUSE>\nミミミ　バラザデ　オグベギガァ\n<END>",
+   "en": "grudge\n<DPAUSE>\ngrudge must be settled\n<END>"
+  },
+  {
+   "jp": "返り討ちにしてやる\n<END>",
+   "en": "I will beat you down\n<END>"
+  },
+  {
+   "jp": "なんの話だ？\n<END>",
+   "en": "What are you talking about?\n<END>"
+  },
+  {
+   "jp": "グゲェ\n\nでびるざばなぁ\n<DPAUSE>\nざばなぁ　オオ\n<DPAUSE>\nオゾルベジィ\n<CLEAR>\nオオオオ\n<DPAUSE>\nオボエデロ\n<DPAUSE>\nデロデロデロォ！\n<END>",
+   "en": "Grr\n\nDevil Summoner\n<DPAUSE>\nSummoner, oo\n<DPAUSE>\nfearsome\n<CLEAR>\noooo\n<DPAUSE>\nremember this\n<DPAUSE>\nremember!!\n<END>"
+  },
+  {
+   "jp": "ウガアアアア\n<DPAUSE>\nアァ！！\n<END>",
+   "en": "Ugaaaa\n<DPAUSE>\nAa!!\n<END>"
+  },
+  {
+   "jp": "ウ？\n\n\n<PAUSE>\nナ\n<DPAUSE>\nナ\n<DPAUSE>\nナンノ話ダッダッゲェ？\n<CLEAR>\nアアアアアアァ！\n\nオボオボオボ\n<DPAUSE>\nオボエデネェ！！\n<CLEAR>\nヂギジョォ　ヂギジョ\n<DPAUSE>\nジョォ！！\n<END>",
+   "en": "Huh?\n\n\n<PAUSE>\nna\n<DPAUSE>\nna\n<DPAUSE>\nwhat was I saying?\n<CLEAR>\naaaaaaa!\n\nobooboobo\n<DPAUSE>\noboedenee!!\n<CLEAR>\njigijiyoo jigijiyo\n<DPAUSE>\njiyoo!!\n<END>"
+  },
+  {
+   "jp": "ジジジジ\n<DPAUSE>\nジラバッグレルガァ！\n\n\n<PAUSE>\n許ザザ\n<DPAUSE>\nザザザネェ！！\n<END>",
+   "en": "please\n<DPAUSE>\njirabagurerugaa!\n\n\n<PAUSE>\nforgive\n<DPAUSE>\nzazazanee!!\n<END>"
+  },
+  {
+   "jp": "おばええええぇ\n<END>",
+   "en": "Youuuu\n<END>"
+  },
+  {
+   "jp": "おばえニヤルモノ　取ッデ来ダ\n<DPAUSE>\nダダダゾォ\n<END>",
+   "en": "brought you something\n<DPAUSE>\ndadadazoo\n<END>"
+  },
+  {
+   "jp": "ありがとう\n<END>",
+   "en": "Thanks\n<END>"
+  },
+  {
+   "jp": "いらない\n<END>",
+   "en": "No thanks\n<END>"
+  },
+  {
+   "jp": "<$80><$14>　ガアアアアァ\n\nヨロヨロ\n<DPAUSE>\nヨロゴベェ！\n<END>",
+   "en": "<$80><$14> gaaaaaa yoroyoro\n<DPAUSE>\nyorogobee!\n<END>"
+  },
+  {
+   "jp": "<$80><$14>　ガアアアアァ\n\nヨロヨロ\n<DPAUSE>\nヨロゴベェ！\n<END>",
+   "en": "<$80><$14> gaaaaaa yoroyoro\n<DPAUSE>\nyorogobee!\n<END>"
+  },
+  {
+   "jp": "おばええええぇ\n<CLEAR>\n人ノ好好好好\n<DPAUSE>\n好意バァ\n\n素直ニ　受ゲロゲロォ\n<CLEAR>\n<$80><$14>　ガアアアアァ\n\nヨロヨロ\n<DPAUSE>\nヨロゴベェ！\n<END>",
+   "en": "Youuuu\n<CLEAR>\nhuman kindness\n<DPAUSE>\nkindness accept it\n<CLEAR>\n<$80><$14> gaaaaaa yoroyoro\n<DPAUSE>\nyorogobee!\n<END>"
+  },
+  {
+   "jp": "おでおでおで\n<DPAUSE>\nおでガァ\n\nミニミニミニ\n<DPAUSE>\nミニグイガラガァ！\n<CLEAR>\nミニミニミニ\n<DPAUSE>\nミニグイ奴ノォ\n\nオグリモノ\n<DPAUSE>\nモノモノバァ\n\n受ゲラレ\n<DPAUSE>\nラレラレネエノガァ！！\n<CLEAR>\nアアアアアァ！！\n<END>",
+   "en": "I-I-I... \n<DPAUSE>\n Is it because...\n\n\n<DPAUSE>\n because I'm ugly!\n<CLEAR>\nUg-ug-ug... \n<DPAUSE>\n Too ugly for you\n\nto take my gift... \n<DPAUSE>\n my gift...\n\nYou can't... \n<DPAUSE>\n can't take it?!!\n<CLEAR>\nAaaaaa!!\n<END>\n"
+  },
+  {
+   "jp": "オオオオオォ\n\nおでノ\n<DPAUSE>\nダダ\n<DPAUSE>\n魂ノ叫ビヲ　\n<DPAUSE>\nギギギ\n<DPAUSE>\n聞イデグレェ\n<END>",
+   "en": "oooooo my\n<DPAUSE>\ndada\n<DPAUSE>\nsoul cry\n<DPAUSE>\ngigigi\n<DPAUSE>\nlisten\n<END>"
+  },
+  {
+   "jp": "グゲグゲグゲゲェ\n<END>",
+   "en": "Grrrgh\n<END>"
+  },
+  {
+   "jp": "おばえ\n<DPAUSE>\nええええぇ！\n\n無無無無\n<DPAUSE>\n無視ズルナ\n<DPAUSE>\nナァ！！\n<END>",
+   "en": "you\n<DPAUSE>\nhey!\n\nhuman\n<DPAUSE>\ndo not ignore me\n<DPAUSE>\nnaa!!\n<END>"
+  },
+  {
+   "jp": "アアアアアァ\n\n痛痛痛痛\n<DPAUSE>\n痛エヨォ\n\n壊レル\n<DPAUSE>\nレルルルルゥ\n<END>",
+   "en": "aaaaaa\n\npain pain pain\n<DPAUSE>\nit hurts\n\nbreaking\n<DPAUSE>\nbreaking\n<END>"
+  },
+  {
+   "jp": "アアアアアァ\n\n\n<PAUSE>\nゲゲゲゲ\n<DPAUSE>\n消ザナイデグレェ\n<END>",
+   "en": "aaaaaa\n\n\n<PAUSE>\ngegegege\n<DPAUSE>\ndo not erase me\n<END>"
+  },
+  {
+   "jp": "助ゲデ\n<DPAUSE>\nゲデゲデゲデグレェ\n<END>",
+   "en": "help\n<DPAUSE>\nplease help me\n<END>"
+  },
+  {
+   "jp": "攻撃をやめる\n<END>",
+   "en": "Stop attacking\n<END>"
+  },
+  {
+   "jp": "問答無用\n<END>",
+   "en": "No mercy\n<END>"
+  },
+  {
+   "jp": "グゲェ\n\nアアアア\n<DPAUSE>\nアリガダヤァ\n<CLEAR>\nオ礼ガ\n<DPAUSE>\nガガガガ　ジダイィ\n\n\n<PAUSE>\nおばえド　契約\n<DPAUSE>\n約約約約ジヨウゥ\n<END>",
+   "en": "Grr aaaa\n<DPAUSE>\nthank you\n<CLEAR>\nwhat?\n<DPAUSE>\nwant to thank you\n\n\n<PAUSE>\nmake contract with you\n<DPAUSE>\nmake a contract\n<END>"
+  },
+  {
+   "jp": "グゲェ\n\nアアアア\n<DPAUSE>\nアリガダヤァ\n<CLEAR>\nオ礼ガ\n<DPAUSE>\nガガガガ　ジダイィ\n<CLEAR>\nナニガ　取ッデ来ル\n<DPAUSE>\nルルルガラ\n\nゴノ辺ニ　イデグレ\n<DPAUSE>\nグレグレグレェ\n<END>",
+   "en": "Grr\n\naaaa\n<DPAUSE>\nthank you\n<CLEAR>\nwhat?\n<DPAUSE>\nwant to thank you\n<CLEAR>\nwhat should I bring\n<DPAUSE>\nI will return\n\nstay around here\n<DPAUSE>\nwait for me\n<END>"
+  },
+  {
+   "jp": "グゲェ\n\nアアアア\n<DPAUSE>\nアリガダヤァ\n<CLEAR>\nオ礼ガ\n<DPAUSE>\nガガガガ　ジダイィ\n\n\n<PAUSE>\nおばえニ　アノ世世世\n<DPAUSE>\n世ヲォ\n\n見ゼデヤロ\n<DPAUSE>\nヤロヤロヤロウゥ！！\n<END>",
+   "en": "Grr\n\naaaa\n<DPAUSE>\nthank you\n<CLEAR>\nwhat?\n<DPAUSE>\nwant to thank you\n\n\n<PAUSE>\nI will show you\n<DPAUSE>\nthe next world\n\nshow you\n<DPAUSE>\nI will do it!!\n<END>"
+  },
+  {
+   "jp": "おばええええぇ\n\nゾウ　悲悲悲\n<DPAUSE>\n悲悲ジイゴド　言ウナァ\n<CLEAR>\nゴゴゴ\n<DPAUSE>\nゴンナおでデモォ\n\nおばえノ役ニィ　立デ\n<DPAUSE>\n立デ立デルゾォ\n\n契約\n<DPAUSE>\n約約約約ズルガァ\n<END>",
+   "en": "Youuuu\n\nso sad\n<DPAUSE>\ndo not say sad things\n<CLEAR>\ngogogo\n<DPAUSE>\neven me\n\ncan help you\n<DPAUSE>\ncan help\n\ncontract\n<DPAUSE>\nmake a contract?\n<END>"
+  },
+  {
+   "jp": "アアアアアァ\n\n痛痛痛痛\n<DPAUSE>\n痛エヨォ\n\n壊レル\n<DPAUSE>\nレルルルルゥ\n<END>",
+   "en": "aaaaaa\n\npain pain pain\n<DPAUSE>\nit hurts\n\nbreaking\n<DPAUSE>\nbreaking\n<END>"
+  },
+  {
+   "jp": "アアアアアァ\n\n痛痛痛痛\n<DPAUSE>\n痛エヨォ\n\n壊レル\n<DPAUSE>\nレルルルルゥ\n<END>",
+   "en": "aaaaaa\n\npain pain pain\n<DPAUSE>\nit hurts\n\nbreaking\n<DPAUSE>\nbreaking\n<END>"
+  },
+  {
+   "jp": "エエエエエェ\n\nおばえ　ダグザン\n<DPAUSE>\nダグザンダグザン\n<DPAUSE>\nンン\n\n\n<DPAUSE>\n持ッデルジャネエエエエエガァ\n<CLEAR>\nゾレ以上バ　イライライラ\n<DPAUSE>\nイラネエダロォ\n\nおで　持ッデ帰\n<DPAUSE>\nルルルルルゥ\n<END>",
+   "en": "eeeeee\n\nyou daguzan\n<DPAUSE>\ndaguzandaguzan\n<DPAUSE>\nnn\n\n\n<DPAUSE>\nyou have plenty\n<CLEAR>\nmore than that irairaira\n<DPAUSE>\nyou do not need\n\nI take it back\n<DPAUSE>\nrururururuu\n<END>"
+  },
+  {
+   "jp": "アアアアアァ\n\n持持持\n<DPAUSE>\n持ッデネエジャ　ネエガァ\n<END>",
+   "en": "aaaaaa human\n<DPAUSE>\nyou do not have it\n<END>"
+  },
+  {
+   "jp": "ガガガガ\n<DPAUSE>\n確認ジドゲェ\n<END>",
+   "en": "gagagaga\n<DPAUSE>\ncheck it\n<END>"
+  },
+  {
+   "jp": "ウゾヲ　ヅグヤツ\n<DPAUSE>\nヤツヤツヤツバァ\n\nジゴグニ　オオオオ\n<DPAUSE>\n落ヂロォ\n<END>",
+   "en": "liar\n<DPAUSE>\nyatsuyatsuyatsubaa to hell oooo\n<DPAUSE>\nfall\n<END>"
+  },
+  {
+   "jp": "でででで\n<DPAUSE>\nでびるざばなぁ\n\nオオオオ\n<DPAUSE>\nオゾロジヤァ\n<END>",
+   "en": "dededede\n<DPAUSE>\nDevil Summoner oooo\n<DPAUSE>\nscary\n<END>"
+  },
+  {
+   "jp": "何ガ　\n<DPAUSE>\n用ガ用ガァ　\n<DPAUSE>\n用ナノガァ？\n<END>",
+   "en": "what\n<DPAUSE>\nbusiness\n<DPAUSE>\nwant?\n<END>"
+  },
+  {
+   "jp": "仲魔になれ\n<END>",
+   "en": "Join me\n<END>"
+  },
+  {
+   "jp": "なんかくれ\n<END>",
+   "en": "Give me something\n<END>"
+  },
+  {
+   "jp": "話がある\n<END>",
+   "en": "I want to talk\n<END>"
+  },
+  {
+   "jp": "消えてくれ\n<END>",
+   "en": "Go away\n<END>"
+  },
+  {
+   "jp": "ボボボボ\n<DPAUSE>\n欲ジイィ\n<END>",
+   "en": "bobobobo\n<DPAUSE>\nwant\n<END>"
+  },
+  {
+   "jp": "ググググ\n<DPAUSE>\n苦ジイィ\n\nおでノ話ヲ\n<DPAUSE>\n話ヲォ\n\nギギギギ\n<DPAUSE>\n聞イデグレェ\n<END>",
+   "en": "Grrr\n<DPAUSE>\nit hurts my story\n<DPAUSE>\ntalk gigigigi\n<DPAUSE>\nlisten\n<END>"
+  },
+  {
+   "jp": "ギョギョギョギョ\n<DPAUSE>\n今日バァ\n\nギゲギゲ\n<DPAUSE>\n機嫌ガ　イイ\n<DPAUSE>\nイイィ\n<CLEAR>\nおおおお\n<DPAUSE>\nおばえニィ\n\n<$80><$14>　ヤロウ\n<DPAUSE>\nヤロウ\n<END>",
+   "en": "giyogiyogiyogiyo\n<DPAUSE>\ntoday\n\ngigegige\n<DPAUSE>\nfeeling good\n<DPAUSE>\nfine\n<CLEAR>\noooo\n<DPAUSE>\nto youi\n\n<$80><$14> give\n<DPAUSE>\ngive\n<END>"
+  },
+  {
+   "jp": "ググググ\n<DPAUSE>\n苦ジイィ\n\nおでノ話ヲ\n<DPAUSE>\n話ヲォ\n\nギギギギ\n<DPAUSE>\n聞イデグレェ\n<END>",
+   "en": "Grrr\n<DPAUSE>\nit hurts my story\n<DPAUSE>\ntalk gigigigi\n<DPAUSE>\nlisten\n<END>"
+  },
+  {
+   "jp": "アアアアアァ\n\n話ガ話ガ\n<DPAUSE>\nガガガガァ\n<END>",
+   "en": "aaaaaa talk\n<DPAUSE>\ngagagagaa\n<END>"
+  },
+  {
+   "jp": "おおおお\n<DPAUSE>\nおでモォ\n\n話ガ話ガ\n<DPAUSE>\nガガガガァ\n\nジジジジ\n<DPAUSE>\nジダイィ\n<END>",
+   "en": "oooo\n<DPAUSE>\nme too talk\n<DPAUSE>\ngagagagaa please\n<DPAUSE>\nwant\n<END>"
+  },
+  {
+   "jp": "でででで\n<DPAUSE>\nでびるざばなぁ\n\nオオオオ\n<DPAUSE>\nオゾロジヤァ\n<END>",
+   "en": "dededede\n<DPAUSE>\nDevil Summoner oooo\n<DPAUSE>\nscary\n<END>"
+  },
+  {
+   "jp": "アアアアアァ\n\n人人人人\n<DPAUSE>\n人間ガ\n<DPAUSE>\nガァ\n\n寄ッデ\n<DPAUSE>\n寄ッデ来ルゥ\n<END>",
+   "en": "aaaaaa\n\nhuman\n<DPAUSE>\nhumans\n<DPAUSE>\ngaa\n\ncome here\n<DPAUSE>\ncome near\n<END>"
+  },
+  {
+   "jp": "何ジニ　来来来来\n<DPAUSE>\n来ルゥ？\n<END>",
+   "en": "why come here\n<DPAUSE>\ncome?\n<END>"
+  },
+  {
+   "jp": "仲魔探し\n<END>",
+   "en": "Looking for allies\n<END>"
+  },
+  {
+   "jp": "鍛練\n<END>",
+   "en": "Training\n<END>"
+  },
+  {
+   "jp": "悪魔退治\n<END>",
+   "en": "Demon hunting\n<END>"
+  },
+  {
+   "jp": "よけいなお世話\n<END>",
+   "en": "None of your business\n<END>"
+  },
+  {
+   "jp": "なななな\n<DPAUSE>\nながまダドォ？\n\nナリデェ\n<DPAUSE>\nナリデェヨォ\n\nなななな\n<DPAUSE>\nながまぁ\n<END>",
+   "en": "wha-wha\n<DPAUSE>\nally?\n\nwant to be\n<DPAUSE>\nwant to be wha-wha\n<DPAUSE>\nally\n<END>"
+  },
+  {
+   "jp": "なななな\n<DPAUSE>\nながまダドォ？\n\nナリデェ\n<DPAUSE>\nナリデェヨォ\n\nなななな\n<DPAUSE>\nながまぁ\n<END>",
+   "en": "wha-wha\n<DPAUSE>\nally?\n\nwant to be\n<DPAUSE>\nwant to be wha-wha\n<DPAUSE>\nally\n<END>"
+  },
+  {
+   "jp": "鍛練ヲ\n<DPAUSE>\n鍛練ヲォ\n\nオオオオ\n<DPAUSE>\nオゾロジヤァ\n\nダダダ\n<DPAUSE>\n倒ザ\n<DPAUSE>\n倒ザレルゥ\n<END>",
+   "en": "training\n<DPAUSE>\ntraining\n\noooo\n<DPAUSE>\nscary\n\ndadada\n<DPAUSE>\nbeat\n<DPAUSE>\nbe beaten\n<END>"
+  },
+  {
+   "jp": "ああああ\n<DPAUSE>\nあぐまヲォ\n\n殺ズ\n<DPAUSE>\n殺ズ殺ズノガァ？\n\nあぐまバァ　ヅヅ\n<DPAUSE>\n強エゾォ\n<END>",
+   "en": "aaaa\n<DPAUSE>\ndemons kill\n<DPAUSE>\nkill?\n\ndemons zuzu\n<DPAUSE>\nstrong\n<END>"
+  },
+  {
+   "jp": "オオオオ\n<DPAUSE>\nオゾロジヤァ\n\n<$80><$14>ヤルガラ\n<DPAUSE>\nヤルガラァ\n\nニニニニ\n<DPAUSE>\n逃ガジデグレェ\n<END>",
+   "en": "oooo\n<DPAUSE>\nscary\n\n<$80><$14>I will give\n<DPAUSE>\nI will give now\n<DPAUSE>\nlet me go\n<END>"
+  },
+  {
+   "jp": "オオオオ\n<DPAUSE>\nオゾロジヤァ\n\n痛ェ\n<DPAUSE>\n痛ェダ\n<DPAUSE>\nダロウナァ\n\nヅライ\n<DPAUSE>\nヅライダダダ\n<DPAUSE>\nダロウナァ\n<END>",
+   "en": "oooo\n<DPAUSE>\nscary hurts\n<DPAUSE>\nhurts\n<DPAUSE>\nright?\n\nhard\n<DPAUSE>\nhard\n<DPAUSE>\nright?\n<END>"
+  },
+  {
+   "jp": "ナナナナ\n<DPAUSE>\n何言ウガァ\n\nおで　バガ\n<DPAUSE>\nバガバガバガニジダガァ\n<END>",
+   "en": "wha-wha\n<DPAUSE>\nwhat are you saying\n\nI fool\n<DPAUSE>\nmade fool of me\n<END>"
+  },
+  {
+   "jp": "ナナナナ\n<DPAUSE>\n何言ウガァ\n\nおで　バガ\n<DPAUSE>\nバガバガバガニジダガァ\n\n許ザ\n<DPAUSE>\nザザネェ\n<END>",
+   "en": "wha-wha\n<DPAUSE>\nwhat are you saying\n\nI fool\n<DPAUSE>\nmade fool of me\n\nforgive\n<DPAUSE>\nzazanee\n<END>"
+  },
+  {
+   "jp": "ナナナナ\n<DPAUSE>\nナンダァ　人間\n<DPAUSE>\n間間間間\n<END>",
+   "en": "wha-wha\n<DPAUSE>\nwhat, human\n<DPAUSE>\nhuman\n<END>"
+  },
+  {
+   "jp": "何ガ　\n<DPAUSE>\n用ガ用ガァ　\n<DPAUSE>\n用ナノガァ？\n<END>",
+   "en": "what\n<DPAUSE>\nbusiness\n<DPAUSE>\nwant?\n<END>"
+  },
+  {
+   "jp": "仲魔になれ\n<END>",
+   "en": "Join me\n<END>"
+  },
+  {
+   "jp": "なんかくれ\n<END>",
+   "en": "Give me something\n<END>"
+  },
+  {
+   "jp": "話がある\n<END>",
+   "en": "I want to talk\n<END>"
+  },
+  {
+   "jp": "消えてくれ\n<END>",
+   "en": "Go away\n<END>"
+  },
+  {
+   "jp": "ミミミミ\n<DPAUSE>\nミヅゲェ\n<END>",
+   "en": "found\n<DPAUSE>\nfound\n<END>"
+  },
+  {
+   "jp": "グゲグゲゲェ\n\n\n<PAUSE>\nタダ\n<DPAUSE>\nタダタダジャ　\n<DPAUSE>\nダメダメダァ\n<END>",
+   "en": "Grrgh\n\n\n<PAUSE>\nfree\n<DPAUSE>\nfree\n<DPAUSE>\nno good\n<END>"
+  },
+  {
+   "jp": "タダ\n<DPAUSE>\nタダタダジャ　\n<DPAUSE>\nダメダメダァ\n<END>",
+   "en": "free\n<DPAUSE>\nfree\n<DPAUSE>\nno good\n<END>"
+  },
+  {
+   "jp": "おおおお\n<DPAUSE>\nおばえニィ\n\nグレデヤル　モノ\n<DPAUSE>\nモノモノモノバァ\n\nナナナナ\n<DPAUSE>\nナイィ\n<END>",
+   "en": "oooo\n<DPAUSE>\nto youi\n\nwhat to give\n<DPAUSE>\nwhats\n\nwha-wha\n<DPAUSE>\nnone\n<END>"
+  },
+  {
+   "jp": "おおおお\n<DPAUSE>\nおでモォ\n\n話ガ\n<DPAUSE>\n話ガァ\n\nジジジジ\n<DPAUSE>\nジダイィ\n<END>",
+   "en": "oooo\n<DPAUSE>\nme too talk\n<DPAUSE>\ntalk please\n<DPAUSE>\nwant\n<END>"
+  },
+  {
+   "jp": "グゲグゲゲェ\n\n\n<PAUSE>\nダダダダ\n<DPAUSE>\n助ゲデグレェ\n<END>",
+   "en": "Grrgh\n\n\n<PAUSE>\nda-da-da\n<DPAUSE>\nhelp me\n<END>"
+  },
+  {
+   "jp": "オオオオ\n<DPAUSE>\nオゾロジヤァ\n\n消エ\n<DPAUSE>\n消エダグナナ\n<DPAUSE>\nナイィ\n<END>",
+   "en": "oooo\n<DPAUSE>\nscary\n\nvanish\n<DPAUSE>\ndo not want to vanish\n<DPAUSE>\nnone\n<END>"
+  },
+  {
+   "jp": "ググググ\n<DPAUSE>\n苦ジイィ\n\nおばえニ　分ガルノガ\n<DPAUSE>\nノガァ？\n\nゴノ　痛痛痛痛\n<DPAUSE>\n痛ザガァ\n<END>",
+   "en": "Grrr... \n<DPAUSE>\n It hurts...\n\nDo you understand... \n<DPAUSE>\n do you?!\n\nThis pain, pain, pain... \n<DPAUSE>\n pain...\n<END>\n"
+  },
+  {
+   "jp": "おばえぇ　何者\n<DPAUSE>\n者者ダダアァ\n<END>",
+   "en": "you, who are you\n<DPAUSE>\nwho\n<END>"
+  },
+  {
+   "jp": "何ジデ\n<DPAUSE>\n何ジデ　イイ\n<DPAUSE>\nイルゥ\n<END>",
+   "en": "What... \n<DPAUSE>\n what are you... \n<DPAUSE>\n doooing?\n<END>\n"
+  },
+  {
+   "jp": "仲魔探し\n<END>",
+   "en": "Looking for allies\n<END>"
+  },
+  {
+   "jp": "鍛練\n<END>",
+   "en": "Training\n<END>"
+  },
+  {
+   "jp": "悪魔退治\n<END>",
+   "en": "Demon hunting\n<END>"
+  },
+  {
+   "jp": "よけいなお世話\n<END>",
+   "en": "None of your business\n<END>"
+  },
+  {
+   "jp": "おでモ　ながま\n<DPAUSE>\nながまヲォ\n\nザザザザ\n<DPAUSE>\n探ジデルンガァ\n<END>",
+   "en": "me too ally\n<DPAUSE>\nally za-za-za\n<DPAUSE>\nsearching\n<END>"
+  },
+  {
+   "jp": "おでモ　ながま\n<DPAUSE>\nながまヲォ\n\nザザザザ\n<DPAUSE>\n探ジデルンガァ\n<END>",
+   "en": "me too ally\n<DPAUSE>\nally za-za-za\n<DPAUSE>\nsearching\n<END>"
+  },
+  {
+   "jp": "ダダダダ\n<DPAUSE>\n鍛練ガァ\n\nあぐま殺ズ殺ズ\n<DPAUSE>\n殺ズノガァ？\n\n倒ズノガ\n<DPAUSE>\nガァ？\n<END>",
+   "en": "da-da-da\n<DPAUSE>\nwhat?\n\nkilling demons\n<DPAUSE>\nkill??\n\nkill?\n<DPAUSE>\ngaa?\n<END>"
+  },
+  {
+   "jp": "ああああ\n<DPAUSE>\nあぐまヲォ\n\n殺ズ殺ズ\n<DPAUSE>\n殺ズノガァ？\n\nあぐまバァ　ヅヅ\n<DPAUSE>\n強エゾォ\n<END>",
+   "en": "aaaa\n<DPAUSE>\ndemons kill\n<DPAUSE>\nkill??\n\ndemons zuzu\n<DPAUSE>\nstrong\n<END>"
+  },
+  {
+   "jp": "おでヲ　助ゲ\n<DPAUSE>\n助ゲ助ゲ助ゲデグレェ\n\nダダダダ\n<DPAUSE>\nダノムゥ\n<END>",
+   "en": "me help\n<DPAUSE>\nhelp me da-da-da\n<DPAUSE>\nplease\n<END>"
+  },
+  {
+   "jp": "グゲグゲゲェ\n<END>",
+   "en": "Grrgh\n<END>"
+  },
+  {
+   "jp": "ナナナナ\n<DPAUSE>\n何言ウガァ\n\n\n<PAUSE>\nグゲグゲゲェ\n<END>",
+   "en": "wha-wha\n<DPAUSE>\nwhat are you saying\n\n\n<PAUSE>\nGrrgh\n<END>"
+  },
+  {
+   "jp": "ナナナナ\n<DPAUSE>\n何言ウガァ\n\nおで　バガ\n<DPAUSE>\nバガバガニズルナァ\n<END>",
+   "en": "wha-wha\n<DPAUSE>\nwhat are you saying\n\nI fool\n<DPAUSE>\nfool not mock me\n<END>"
+  },
+  {
+   "jp": "何ガ用ガ\n<DPAUSE>\n用ガァ？\n\nググググ\n<DPAUSE>\n苦ジイィ\n<END>",
+   "en": "what do you want\n<DPAUSE>\nwhat?\n\nGrrr\n<DPAUSE>\nit hurts\n<END>"
+  },
+  {
+   "jp": "ハハハハ\n<DPAUSE>\n早グ　言エェ\n<END>",
+   "en": "hahahaha\n<DPAUSE>\nhurry and speak\n<END>"
+  },
+  {
+   "jp": "仲魔になれ\n<END>",
+   "en": "Join me\n<END>"
+  },
+  {
+   "jp": "なんかくれ\n<END>",
+   "en": "Give me something\n<END>"
+  },
+  {
+   "jp": "話がある\n<END>",
+   "en": "I want to talk\n<END>"
+  },
+  {
+   "jp": "消えてくれ\n<END>",
+   "en": "Go away\n<END>"
+  },
+  {
+   "jp": "ヨゴヨゴ\n<DPAUSE>\nヨゴゼェ\n<END>",
+   "en": "yogoyogo\n<DPAUSE>\nyogozee\n<END>"
+  },
+  {
+   "jp": "おでモ　ながま\n<DPAUSE>\nながまガ欲ジイィ\n\nググググ\n<DPAUSE>\n苦ジミヲォ\n\n分ゲデ\n<DPAUSE>\n分ゲ分ゲデ\n<DPAUSE>\nヤルゥ\n<END>",
+   "en": "me too ally\n<DPAUSE>\nwant ally\n\nGrrr\n<DPAUSE>\npain\n\nshare\n<DPAUSE>\nshare\n<DPAUSE>\nyaruu\n<END>"
+  },
+  {
+   "jp": "ゴノ　ググググ\n<DPAUSE>\n苦ジミヲォ\n\nグレデヤロウ\n<DPAUSE>\nヤロウガァ\n<END>",
+   "en": "this Grrr\n<DPAUSE>\npain guredegive\n<DPAUSE>\nfor you\n<END>"
+  },
+  {
+   "jp": "ゴノ　ググググ\n<DPAUSE>\n苦ジミヲォ\n\nグレデヤル\n<DPAUSE>\nヤルヤルヤルゥ\n<END>",
+   "en": "this Grrr\n<DPAUSE>\npain give you\n<DPAUSE>\nyaruyaruyaruu\n<END>"
+  },
+  {
+   "jp": "おおおお\n<DPAUSE>\nおでモォ\n\n話ガ\n<DPAUSE>\n話ガァ\n\nジジジジ\n<DPAUSE>\nジダイィ\n<END>",
+   "en": "oooo\n<DPAUSE>\nme too talk\n<DPAUSE>\ntalk please\n<DPAUSE>\nwant\n<END>"
+  },
+  {
+   "jp": "グゲグゲゲェ\n<END>",
+   "en": "Grrgh\n<END>"
+  },
+  {
+   "jp": "イヤ\n<DPAUSE>\nイヤイヤダァ\n\n消エダグ\n<DPAUSE>\nダグダグナイィ\n<END>",
+   "en": "no\n<DPAUSE>\nnonodaa vanish\n<DPAUSE>\ndagudagunone\n<END>"
+  },
+  {
+   "jp": "グゲグゲゲェ\n<END>",
+   "en": "Grrgh\n<END>"
+  },
+  {
+   "jp": "おばえ　何者\n<DPAUSE>\n者者者ダァ\n<END>",
+   "en": "you who are you\n<DPAUSE>\nwho\n<END>"
+  },
+  {
+   "jp": "何ジデ\n<DPAUSE>\n何ジデ　イイ\n<DPAUSE>\nイルゥ\n<END>",
+   "en": "What... \n<DPAUSE>\n what are you... \n<DPAUSE>\n doooing?\n<END>\n"
+  },
+  {
+   "jp": "仲魔探し\n<END>",
+   "en": "Looking for allies\n<END>"
+  },
+  {
+   "jp": "鍛練\n<END>",
+   "en": "Training\n<END>"
+  },
+  {
+   "jp": "悪魔退治\n<END>",
+   "en": "Demon hunting\n<END>"
+  },
+  {
+   "jp": "よけいなお世話\n<END>",
+   "en": "None of your business\n<END>"
+  },
+  {
+   "jp": "おでモ　ながま\n<DPAUSE>\nながまガ　欲ジイィ\n\n痛痛\n<DPAUSE>\n痛グネェガラァ\n\nおばえモ　ゴッヂノゼゼゼ\n<DPAUSE>\n世界ヘ来イィ\n<END>",
+   "en": "me too ally\n<DPAUSE>\nwant ally\n\npainpain\n<DPAUSE>\nit will not hurt\n\nyoumo gojinozezeze\n<DPAUSE>\ncome to this side\n<END>"
+  },
+  {
+   "jp": "おでモ　ながま\n<DPAUSE>\nながまガ　欲ジイィ\n\n痛痛\n<DPAUSE>\n痛グネェガラァ\n\nおばえモ　ゴッヂノゼゼゼ\n<DPAUSE>\n世界ヘ来イィ\n<END>",
+   "en": "me too ally\n<DPAUSE>\nwant ally\n\npainpain\n<DPAUSE>\nit will not hurt\n\nyoumo gojinozezeze\n<DPAUSE>\ncome to this side\n<END>"
+  },
+  {
+   "jp": "ああああ\n<DPAUSE>\nあぐまヲォ\n\n殺ズ殺ズ\n<DPAUSE>\n殺ズノガァ\n\nあぐまバァ　ヅヅ\n<DPAUSE>\n強エゾォ\n<END>",
+   "en": "aaaa\n<DPAUSE>\ndemons kill\n<DPAUSE>\nkill?\n\ndemons zuzu\n<DPAUSE>\nstrong\n<END>"
+  },
+  {
+   "jp": "ああああ\n<DPAUSE>\nあぐまヲォ\n\n殺ズ殺ズ\n<DPAUSE>\n殺ズノガァ\n\nあぐまバァ　ヅヅ\n<DPAUSE>\n強エゾォ\n<END>",
+   "en": "aaaa\n<DPAUSE>\ndemons kill\n<DPAUSE>\nkill?\n\ndemons zuzu\n<DPAUSE>\nstrong\n<END>"
+  },
+  {
+   "jp": "おでヲ　助ゲ\n<DPAUSE>\n助ゲ助ゲデグレェ\n\nオオオオ\n<DPAUSE>\nオネゲエダァ\n<END>",
+   "en": "me help\n<DPAUSE>\nhelp me oooo\n<DPAUSE>\nonegeedaa\n<END>"
+  },
+  {
+   "jp": "グゲグゲゲェ\n<END>",
+   "en": "Grrgh\n<END>"
+  },
+  {
+   "jp": "ナナナナ\n<DPAUSE>\n何言ウガァ\n<END>",
+   "en": "wha-wha\n<DPAUSE>\nwhat are you saying\n<END>"
+  },
+  {
+   "jp": "グヂゴダエ　ズル\n<DPAUSE>\nズルズルナァ\n<END>",
+   "en": "answer me\n<DPAUSE>\nzurudo not\n<END>"
+  },
+  {
+   "jp": "グガアアアアァ\n\n痛痛痛痛\n<DPAUSE>\n痛ェヨォ\n<END>",
+   "en": "gUgaaaaa pain pain pain\n<DPAUSE>\nit hurts\n<END>"
+  },
+  {
+   "jp": "おばえニ　ゴノ痛痛痛痛\n<DPAUSE>\n痛ザ　分ガルガァ\n<END>",
+   "en": "to you thispain pain\npain\n<DPAUSE>\npainza understand?\n<END>"
+  },
+  {
+   "jp": "わかる\n<END>",
+   "en": "I understand\n<END>"
+  },
+  {
+   "jp": "わからない\n<END>",
+   "en": "I do not\n<END>"
+  },
+  {
+   "jp": "わかりたくない\n<END>",
+   "en": "I do not want to\n<END>"
+  },
+  {
+   "jp": "アアアアアァ\n\n分ガッデグレ\n<DPAUSE>\nグレグレルノガァ\n<END>",
+   "en": "aaaaaa understand\n<DPAUSE>\nguregurerunogaa\n<END>"
+  },
+  {
+   "jp": "ジャジャジャ\n<DPAUSE>\nジャアァ\n\nおばえモ　ながまニジデヤル\n<DPAUSE>\nヤルヤルゥ\n<END>",
+   "en": "jnojnojno\n<DPAUSE>\njnoaa\n\nyoumo allyjideyaru\n<DPAUSE>\nyaruyaruu\n<END>"
+  },
+  {
+   "jp": "アアアアアァ\n\n分分分\n<DPAUSE>\n分ガッデグレェ\n<END>",
+   "en": "aaaaaa understand\n<DPAUSE>\nunderstand\n<END>"
+  },
+  {
+   "jp": "おおおお\n<DPAUSE>\nおばえモォ\n\n同ジ　痛痛痛痛\n<DPAUSE>\n痛ミィ\n\n味ワウガイイ\n<DPAUSE>\nイイイィ\n<END>",
+   "en": "Y-y-y... \n<DPAUSE>\n You too... Feel this pain,\n\npain, pain... \n<DPAUSE>\n pain! \n<DPAUSE>\n Feeeel it!\n<END>\n"
+  },
+  {
+   "jp": "ゾゾゾゾ\n<DPAUSE>\nゾレデモォ\n\nでびるさばなぁ\n<DPAUSE>\nざばなぁガァ\n<CLEAR>\nあぐまノ気持ヂ\n<DPAUSE>\nヂヂヂ　分ガッデグレェ\n\nながま\n<DPAUSE>\nがまがま　ナッデグレェ\n<END>",
+   "en": "zozozozo\n<DPAUSE>\nzoredemoo\n\nDevil Summoner\n<DPAUSE>\nSummoner\n<CLEAR>\na demon heart\n<DPAUSE>\njijiji understand\n\nally\n<DPAUSE>\nbe ally\n<END>"
+  },
+  {
+   "jp": "ゾゾゾゾ\n<DPAUSE>\nゾレデモォ\n\nでびるさばなぁ\n<DPAUSE>\nざばなぁガァ\n<CLEAR>\nあぐまノ気持ヂ\n<DPAUSE>\nヂヂヂ　分ガレゼデヤルゥ\n<END>",
+   "en": "zozozozo\n<DPAUSE>\nzoredemoo\n\nDevil Summoner\n<DPAUSE>\nSummoner\n<CLEAR>\na demon heart\n<DPAUSE>\njijiji make you understand\n<END>"
+  },
+  {
+   "jp": "おばえ\n<DPAUSE>\nええええぇ\n\nあぐま見デ　ドドドド\n<DPAUSE>\nドウ思ウゥ\n<END>",
+   "en": "You... \n<DPAUSE>\n eeeeh... Demons... Wh-wh-wh...\n\n\n<DPAUSE>\n what do you think of them?\n<END>\n"
+  },
+  {
+   "jp": "あぐま　美美美\n<DPAUSE>\n美ジイダロガァ\n<END>",
+   "en": "demon beauty\n<DPAUSE>\nbeautiful, right?\n<END>"
+  },
+  {
+   "jp": "美しい\n<END>",
+   "en": "Beautiful\n<END>"
+  },
+  {
+   "jp": "種類による\n<END>",
+   "en": "Depends on the demon\n<END>"
+  },
+  {
+   "jp": "グゲグゲグゲゲェ\n\n\n<PAUSE>\nジョジョジョ\n<DPAUSE>\n正直ナ奴ガァ\n\n気ニ入ッ\n<DPAUSE>\nッッッダァ\n<CLEAR>\n<$80><$14>　ヤロウ\n<DPAUSE>\nヤロウゥ\n\nジジ\n<DPAUSE>\nジマッドゲェ\n<END>",
+   "en": "Grrrgh\n\n\n<PAUSE>\njiyojiyojiyo\n<DPAUSE>\nhonest one I like\n<DPAUSE>\ndaa\n<CLEAR>\n<$80><$14> give\n<DPAUSE>\ngive jiji\n<DPAUSE>\njimadogee\n<END>"
+  },
+  {
+   "jp": "アアアアアァ\n\n美美美\n<DPAUSE>\n美ジイィ\n<END>",
+   "en": "aaaaaa beauty\n<DPAUSE>\nbeautiful\n<END>"
+  },
+  {
+   "jp": "グゲグゲグゲゲェ\n\n\n<PAUSE>\nジョジョジョ\n<DPAUSE>\n正直ナ奴ガァ\n<END>",
+   "en": "Grrrgh\n\n\n<PAUSE>\njiyojiyojiyo\n<DPAUSE>\nhonest one\n<END>"
+  },
+  {
+   "jp": "おおおお\n<DPAUSE>\nおでノゴドヲォ\n\nミニミニミニ\n<DPAUSE>\nミニグイド　言ウノガァ\n<END>",
+   "en": "oooo\n<DPAUSE>\nme ugly ugly\n<DPAUSE>\ncall me ugly?\n<END>"
+  },
+  {
+   "jp": "ググググ\n<DPAUSE>\n苦ジイィ\n\n助ゲデ\n<DPAUSE>\nゲデゲデグレェ\n<END>",
+   "en": "Grrr\n<DPAUSE>\nit hurts help\n<DPAUSE>\ngedegedeguree\n<END>"
+  },
+  {
+   "jp": "助助\n<DPAUSE>\n助ゲデグレェ\n<END>",
+   "en": "what\n<DPAUSE>\nhelp me\n<END>"
+  },
+  {
+   "jp": "苦痛を終わらせる\n<END>",
+   "en": "End its pain\n<END>"
+  },
+  {
+   "jp": "後ずさる\n<END>",
+   "en": "Step back\n<END>"
+  },
+  {
+   "jp": "見守る\n<END>",
+   "en": "Watch\n<END>"
+  },
+  {
+   "jp": "早グ\n<DPAUSE>\nグググゥ\n<END>",
+   "en": "hurry\n<DPAUSE>\nguguguu\n<END>"
+  },
+  {
+   "jp": "グゲグゲグゲゲェ\n<END>",
+   "en": "Grrrgh\n<END>"
+  },
+  {
+   "jp": "グゲグゲゲェ\n<CLEAR>\n逃ゲ\n<DPAUSE>\n逃ゲナイデグレェ\n\nアアアアアァ\n<END>",
+   "en": "Grrgh\n<CLEAR>\nrun\n<DPAUSE>\ndo not run aaaaaa\n<END>"
+  },
+  {
+   "jp": "逃ゲ\n<DPAUSE>\n逃ゲナイデグレェ\n<END>",
+   "en": "run\n<DPAUSE>\ndo not run\n<END>"
+  },
+  {
+   "jp": "アアアアアァ\n<END>",
+   "en": "aaaaaa\n<END>"
+  },
+  {
+   "jp": "グゲグゲグゲゲェ\n\n\n<PAUSE>\n止止止\n<DPAUSE>\n止マッダァ\n\n苦ジイ\n<DPAUSE>\n苦ジイノ　止マッダァ\n<CLEAR>\nおばえガ　アダダ\n<DPAUSE>\nダダダガグゥ\n\n見デイデ　グレダ\n<DPAUSE>\nダダダダガラダァ\n<CLEAR>\nながま\n<DPAUSE>\nがまがま　ナッデヤッデモイイゾォ\n<END>",
+   "en": "Grrrgh\n\n\n<PAUSE>\nstop\n<DPAUSE>\nstopped\n\nhurts\n<DPAUSE>\nthe pain stopped\n<CLEAR>\nyoHuh? adada\n<DPAUSE>\ndadadagaguu\n\nwatched me\n<DPAUSE>\nda-da-dagaradaa\n<CLEAR>\nally\n<DPAUSE>\nI may join you\n<END>"
+  },
+  {
+   "jp": "あぐま倒ジデ　ヘェヘェヘェ\n<DPAUSE>\n平気ナノガァ\n<END>",
+   "en": "beat demons heeheehee\n<DPAUSE>\nwhat is it?\n<END>"
+  },
+  {
+   "jp": "平気\n<END>",
+   "en": "I am fine\n<END>"
+  },
+  {
+   "jp": "気がとがめる\n<END>",
+   "en": "It bothers me\n<END>"
+  },
+  {
+   "jp": "でびるさばなぁ\n<DPAUSE>\nざばなぁ\n\nオオオオ\n<DPAUSE>\nオゾロジヤァ\n\n<$80><$14>　ヤロウ\n<DPAUSE>\nヤロウ\n<END>",
+   "en": "Devil Summoner\n<DPAUSE>\nSummoner oooo\n<DPAUSE>\nscary\n\n<$80><$14> give\n<DPAUSE>\ngive\n<END>"
+  },
+  {
+   "jp": "オオオオオォ\n\nアアアアアァ\n<END>",
+   "en": "oooooo aaaaaa\n<END>"
+  },
+  {
+   "jp": "ゾゾゾゾ\n<DPAUSE>\nゾウガァ\n\n\n<PAUSE>\nグゲグゲグゲゲェ\n<END>",
+   "en": "zozozozo\n<DPAUSE>\nzougaa\n\n\n<PAUSE>\nGrrrgh\n<END>"
+  },
+  {
+   "jp": "ウウウウ\n<DPAUSE>\nウゾヲ　ヅグナァ\n\nおでだぢノ　痛痛痛\n<DPAUSE>\n痛ミヲォ\n\n分ガラゼデ　ヤル\n<DPAUSE>\nヤルヤルゥ\n<END>",
+   "en": "uuuu\n<DPAUSE>\ndo not lie\n\nusno pain\n<DPAUSE>\npain\n\nmake you understand\n<DPAUSE>\nyaruyaruu\n<END>"
+  },
+  {
+   "jp": "グゴブガガェ\n\nンゾベギミ　バ□ジォ\n<END>",
+   "en": "gugobugagae nzobegimi ba?jio\n<END>"
+  },
+  {
+   "jp": "ゲゴロギビ　ゲバンォ？\n<END>",
+   "en": "gegorogibi gebano?\n<END>"
+  },
+  {
+   "jp": "はい\n<END>",
+   "en": "Yes\n<END>"
+  },
+  {
+   "jp": "いいえ\n<END>",
+   "en": "No\n<END>"
+  },
+  {
+   "jp": "？？\n<END>",
+   "en": "??\n<END>"
+  },
+  {
+   "jp": "ゾゾゾゾ\n<DPAUSE>\nゾウガァ\n\nおばえ　ナガナガ\n<DPAUSE>\nナガナガ見ドゴロアルガァ\n\n気ニ入ッ\n<DPAUSE>\nッッダァ\n<CLEAR>\n<$80><$14>　ヤロウ\n<DPAUSE>\nヤロウ\n\n\n<PAUSE>\nグゲグゲゲェ\n<END>",
+   "en": "zozozozo\n<DPAUSE>\nzougaa\n\nyou pretty\n<DPAUSE>\nprettywhatdogoroarugaa\n\nI like\n<DPAUSE>\ndaa\n<CLEAR>\n<$80><$14> give\n<DPAUSE>\ngive\n\n\n<PAUSE>\nGrrgh\n<END>"
+  },
+  {
+   "jp": "ゾゾゾゾ\n<DPAUSE>\nゾウガァ\n\nおばえ　ナガナガ\n<DPAUSE>\nナガナガ見ドゴロアルガァ\n\n気ニ入ッ\n<DPAUSE>\nッッダァ\n<END>",
+   "en": "zozozozo\n<DPAUSE>\nzougaa\n\nyou pretty\n<DPAUSE>\nprettywhatdogoroarugaa\n\nI like\n<DPAUSE>\ndaa\n<END>"
+  },
+  {
+   "jp": "アアアアアァ\n\nオオオオオォ\n\nナンナンナン\n<DPAUSE>\nナンデェ　ゴドダァ\n<CLEAR>\nオゾロジヤ\n<DPAUSE>\nヤヤヤァ\n<END>",
+   "en": "aaaaaa\n\noooooo\n\nnannannan\n<DPAUSE>\nnandee gododaa\n<CLEAR>\nscary\n<DPAUSE>\nyayayaa\n<END>"
+  },
+  {
+   "jp": "アアアアアァ\n\nオオオオオォ\n\nナンナンナン\n<DPAUSE>\nナンデェ　ゴドダァ\n<END>",
+   "en": "aaaaaa\n\noooooo\n\nnannannan\n<DPAUSE>\nnandee gododaa\n<END>"
+  },
+  {
+   "jp": "ゾゾゾゾ\n<DPAUSE>\nゾウガァ\n\nおばえガ　言ウナラ\n<DPAUSE>\n言ウナラァ\n\nジガダナイ\n<DPAUSE>\nイイイイィ\n<CLEAR>\nながまニ　ナッデヤロウ\n<DPAUSE>\nヤロウゥ\n<END>",
+   "en": "zozozozo\n<DPAUSE>\nzougaa\n\nyoHuh? whatunara\n<DPAUSE>\nwhatunaraa\n\njigadanai\n<DPAUSE>\nfine\n<CLEAR>\nI will be your ally\n<DPAUSE>\ngive\n<END>"
+  },
+  {
+   "jp": "ゾゾゾゾ\n<DPAUSE>\nゾウガァ\n\nおばえガ　言ウナラ\n<DPAUSE>\n言ウナラァ\n\nジガダナイ\n<DPAUSE>\nイイイイィ\n<CLEAR>\nながまニ　ナッデヤロウ\n<DPAUSE>\nヤロウゥ\n<END>",
+   "en": "zozozozo\n<DPAUSE>\nzougaa\n\nyoHuh? whatunara\n<DPAUSE>\nwhatunaraa\n\njigadanai\n<DPAUSE>\nfine\n<CLEAR>\nI will be your ally\n<DPAUSE>\ngive\n<END>"
+  },
+  {
+   "jp": "グゲグゲグゲゲェ\n\n\n<PAUSE>\nオボジロイ奴\n<DPAUSE>\n奴奴奴ガァ\n<END>",
+   "en": "Grrrgh\n\n\n<PAUSE>\nobojiroiwhat\n<DPAUSE>\nhumangaa\n<END>"
+  },
+  {
+   "jp": "オオオオオォ\n\nアアアアアァ\n\nオボオボ\n<DPAUSE>\nオボエデロォ\n<END>",
+   "en": "oooooo aaaaaa oboobo\n<DPAUSE>\nremember thiso\n<END>"
+  },
+  {
+   "jp": "分ガラナイ\n<DPAUSE>\n分ガラナイダドォ？\n<CLEAR>\nグゲグゲグゲゲェ\n\n\n<PAUSE>\nジガダ\n<DPAUSE>\nジガダナイィ\n<END>",
+   "en": "Don't understand...\n\n\n<DPAUSE>\n You don't understand?!\n<CLEAR>\nGrrrgh... \n<PAUSE>\n Can't... \n<DPAUSE>\n can't be helped...\n<END>\n"
+  },
+  {
+   "jp": "アアアアアァ\n\nエエエエエェ\n\nバガバガバガ\n<DPAUSE>\nバガニジダナァ\n<END>",
+   "en": "aaaaaa eeeeee fool\n<DPAUSE>\nmade a fool\n<END>"
+  },
+  {
+   "jp": "ギョンゴレベニェ\n\nベニベベニベェ\n<END>",
+   "en": "giyongorebenie benibebenibee\n<END>"
+  },
+  {
+   "jp": "何ガ　ヤッデグレ\n<DPAUSE>\nヤッデグレェ\n<END>",
+   "en": "what yadegure\n<DPAUSE>\nyadeguree\n<END>"
+  },
+  {
+   "jp": "苦ジミヲ　忘レザゼデ\n<DPAUSE>\nザゼデグレェ\n<END>",
+   "en": "make me forget pain\n<DPAUSE>\nzazedeguree\n<END>"
+  },
+  {
+   "jp": "うたう\n<END>",
+   "en": "Sing\n<END>"
+  },
+  {
+   "jp": "早口ことば\n<END>",
+   "en": "Tongue twister\n<END>"
+  },
+  {
+   "jp": "苦痛を終わらせる\n<END>",
+   "en": "End its pain\n<END>"
+  },
+  {
+   "jp": "アアアアアァ\n\n美美美\n<DPAUSE>\n美ジイィ\n\n今ノおでニ　ピッダピッダ\n<DPAUSE>\nピッダリダ\n<DPAUSE>\nダァ\n<CLEAR>\nオレイ\n<DPAUSE>\nオレイニィ\n\n<$80><$14>　ヤロウヤロウゥ\n<END>",
+   "en": "aaaaaa\n\nbeauty\n<DPAUSE>\nbeautiful\n\nwhatnoto me pidapida\n<DPAUSE>\npidarida\n<DPAUSE>\ndaa\n<CLEAR>\norei\n<DPAUSE>\noreinii\n\n<$80><$14> give giveu\n<END>"
+  },
+  {
+   "jp": "アアアアアァ\n\n美美美\n<DPAUSE>\n美ジイィ\n\n今ノおでニ　ピッダピッダ\n<DPAUSE>\nピッダリダ\n<DPAUSE>\nダァ\n<CLEAR>\nジャジャ\n<DPAUSE>\nジャア　今度バァ\n\nおでノウダヲ　聞イデグレェ\n\n\n<PAUSE>\n聞グノガァ\n<CLEAR>\n<$80><$25>グゲグゲグゲゲェ\n\n\n<PAUSE>\nボゲボゲゲエエエェ<$80><$20>\n<CLEAR>\nグゲ？\n\n\n<PAUSE>\nナンガァ　ゾンナニ\n<DPAUSE>\nニィ　緊張ズルナヨ\n<DPAUSE>\nヨォ\n<END>",
+   "en": "aaaaaa\n\nbeauty\n<DPAUSE>\nbeautiful\n\nwhatnoto me pidapida\n<DPAUSE>\npidarida\n<DPAUSE>\ndaa\n<CLEAR>\njnojno\n<DPAUSE>\nthen what\n\nmyudao listen\n\n\n<PAUSE>\nwill you listen?\n<CLEAR>\n<$80><$25>Grrrgh\n\n\n<PAUSE>\nbogebogegeeeee<$80><$20>\n<CLEAR>\nguge?\n\n\n<PAUSE>\nnangaa zonnani\n<DPAUSE>\ndo not worry\n<DPAUSE>\nyoo\n<END>"
+  },
+  {
+   "jp": "ガガグギ　\n<DPAUSE>\nガガゴゲェ\n\n\n<DPAUSE>\nガガガガゴォ\n\n\n<PAUSE>\nグゲグゲゲェ\n<CLEAR>\nおで　ウマイ\n<DPAUSE>\nウマイガァ？\n<END>",
+   "en": "gagagugi\n<DPAUSE>\ngagagogee\n\n\n<DPAUSE>\ngagagagagoo\n\n\n<PAUSE>\nGrrgh\n<CLEAR>\nI umai\n<DPAUSE>\numaigaa?\n<END>"
+  },
+  {
+   "jp": "ゴガギノギャグガァ\n\n\n<DPAUSE>\nヨグ　ガギ喰ウ　\n<DPAUSE>\nギャグガァ\n\nアアアアアァ\n<CLEAR>\n言エネエェ　言エエエ\n<DPAUSE>\nエネエエエェ\n<END>",
+   "en": "gogaginognogugaa\n\n\n<DPAUSE>\nyogu gagiwhatu\n<DPAUSE>\ngnogugaa aaaaaa\n<CLEAR>\nwhateneee whateee\n<DPAUSE>\neneeeee\n<END>"
+  },
+  {
+   "jp": "早早早\n<DPAUSE>\n早グ　ヤッデグレェ\n<END>",
+   "en": "human\n<DPAUSE>\nhurry yadeguree\n<END>"
+  },
+  {
+   "jp": "アアアアアァ\n\nゾウヂャネエ\n<DPAUSE>\nネエェ\n<END>",
+   "en": "aaaaaa zoujnonee\n<DPAUSE>\nneee\n<END>"
+  },
+  {
+   "jp": "おばえモ　おでノながまニ\n<DPAUSE>\nながまニ　ナレェ\n<END>",
+   "en": "youmo myally\n<DPAUSE>\nally naree\n<END>"
+  },
+  {
+   "jp": "なる\n<END>",
+   "en": "Join\n<END>"
+  },
+  {
+   "jp": "ならない\n<END>",
+   "en": "Do not join\n<END>"
+  },
+  {
+   "jp": "グゲグゲグゲゲェ\n\n\n<PAUSE>\nながまニ\n<DPAUSE>\nながまニ　入デデデデデ\n<DPAUSE>\nヤルゥ\n<END>",
+   "en": "Grrrgh\n\n\n<PAUSE>\nally\n<DPAUSE>\nally let me in\n<DPAUSE>\nyaruu\n<END>"
+  },
+  {
+   "jp": "グゲグゲグゲゲェ\n\n\n<PAUSE>\nミヅゲ\n<DPAUSE>\nミヅゲェ\n<END>",
+   "en": "Grrrgh\n\n\n<PAUSE>\nfound\n<DPAUSE>\nfound\n<END>"
+  },
+  {
+   "jp": "ナンダド\n<DPAUSE>\nナンダドォ\n\nゾレジャ\n<DPAUSE>\nジャジャジャアァ\n<END>",
+   "en": "nandado\n<DPAUSE>\nnandadoo then\n<DPAUSE>\njnosee ya\n<END>"
+  },
+  {
+   "jp": "イーガラ　ながまニナナナナ\n<DPAUSE>\nナレェ\n<END>",
+   "en": "i-gara allywha-wha\n<DPAUSE>\nnaree\n<END>"
+  },
+  {
+   "jp": "おばえノ　ガガガ\n<DPAUSE>\n体ァ\n\nヨゴゼェ\n<END>",
+   "en": "youno gagaga\n<DPAUSE>\nbody yogozee\n<END>"
+  },
+  {
+   "jp": "おでノ体ドォ　交換ジヨウゥ\n<END>",
+   "en": "trade with my body\n<END>"
+  },
+  {
+   "jp": "交換してもいい\n<END>",
+   "en": "Trade bodies\n<END>"
+  },
+  {
+   "jp": "嫌だ\n<END>",
+   "en": "No way\n<END>"
+  },
+  {
+   "jp": "アアアア\n<DPAUSE>\nアリガデェ\n\nマズバ\n<DPAUSE>\nマズバ　おばえヲォ\n\nゾノ体ガラ　追イ\n<DPAUSE>\n追イ追イ出ズガァ\n<END>",
+   "en": "aaaa\n<DPAUSE>\narigadee mazuba\n<DPAUSE>\nmazuba youoo\n\ndrive you from that body\n<DPAUSE>\ndrive you out\n<END>"
+  },
+  {
+   "jp": "アアアア\n<DPAUSE>\nアリガデェ\n\nマズバ\n<DPAUSE>\nマズバ　おばえヲォ\n\nゾノ体ガラ　追イ\n<DPAUSE>\n追イ追イ出ズガァ\n<END>",
+   "en": "aaaa\n<DPAUSE>\narigadee mazuba\n<DPAUSE>\nmazuba youoo\n\ndrive you from that body\n<DPAUSE>\ndrive you out\n<END>"
+  },
+  {
+   "jp": "ナンダドォ\n<END>",
+   "en": "nandadoo\n<END>"
+  },
+  {
+   "jp": "ウバッデヤル\n<DPAUSE>\nヤルヤルゥ\n<END>",
+   "en": "take it\n<DPAUSE>\nyaruyaruu\n<END>"
+  },
+  {
+   "jp": "ゴッヂニ　来イ\n<DPAUSE>\n来イ来イィ\n<END>",
+   "en": "gojini come\n<DPAUSE>\ncome here\n<END>"
+  },
+  {
+   "jp": "近づく\n<END>",
+   "en": "Move closer\n<END>"
+  },
+  {
+   "jp": "近づかない\n<END>",
+   "en": "Stay back\n<END>"
+  },
+  {
+   "jp": "グゲグゲゲェ\n<CLEAR>\nイイ根性　ジデル\n<DPAUSE>\nジデルナ　おばえぇ\n\n早死ニ\n<DPAUSE>\n死ニ　ズルゾォ\n<END>",
+   "en": "Grrgh\n<CLEAR>\nyou have guts\n<DPAUSE>\nyou have guts\n\ndie young\n<DPAUSE>\nwill die\n<END>"
+  },
+  {
+   "jp": "グゲグゲゲェ\n<CLEAR>\nイイ根性　ジデル\n<DPAUSE>\nジデルナ　おばえぇ\n\n早死ニ\n<DPAUSE>\n死ニ　ズルゾォ\n<END>",
+   "en": "Grrgh\n<CLEAR>\nyou have guts\n<DPAUSE>\nyou have guts\n\ndie young\n<DPAUSE>\nwill die\n<END>"
+  },
+  {
+   "jp": "グゲグゲゲェ\n<CLEAR>\nおでガ\n<DPAUSE>\nガガァ　オゾロジイガァ\n\nオゾロジイノガ\n<DPAUSE>\nガガァ\n<END>",
+   "en": "Grrgh\n<CLEAR>\nI\n<DPAUSE>\ngagaa scary?\n\nscary?\n<DPAUSE>\ngagaa\n<END>"
+  },
+  {
+   "jp": "おでガ\n<DPAUSE>\nガガァ　オゾロジイガァ\n\nオゾロジイノバ　ゴレガラダ\n<DPAUSE>\nダダァ\n<END>",
+   "en": "I\n<DPAUSE>\ngagaa scary?\n\nthe scary part starts now\n<DPAUSE>\ndadaa\n<END>"
+  },
+  {
+   "jp": "おばえ　ジャマママママ\n<DPAUSE>\nダァ\n<END>",
+   "en": "you in the way\n<DPAUSE>\ndaa\n<END>"
+  },
+  {
+   "jp": "ザッザド　消エロ消エロォ\n<END>",
+   "en": "quickly vanish\n<END>"
+  },
+  {
+   "jp": "立ち去る\n<END>",
+   "en": "Leave\n<END>"
+  },
+  {
+   "jp": "去らない\n<END>",
+   "en": "Stay\n<END>"
+  },
+  {
+   "jp": "オオオオオォ？\n<CLEAR>\nおばえ　ナガナガ\n<DPAUSE>\nナガナガ　イイ奴ガァ\n\nバナバナ\n<DPAUSE>\n話ノ分ガル　男ガァ\n<CLEAR>\nヂョッド　待待待\n<DPAUSE>\n待デェ\n<END>",
+   "en": "oooooo?\n<CLEAR>\nyou pretty\n<DPAUSE>\npretty good one\n\ntalk\n<DPAUSE>\ndo you understand?\n<CLEAR>\nwait a little\n<DPAUSE>\nwait\n<END>"
+  },
+  {
+   "jp": "グゲグゲゲェ\n\n\n<PAUSE>\nイイ気味味味味味ダ\n<DPAUSE>\nダァ\n<END>",
+   "en": "Grrgh\n\n\n<PAUSE>\nserves you right\n<DPAUSE>\ndaa\n<END>"
+  },
+  {
+   "jp": "ナナナナ\n<DPAUSE>\n何ガ　用ナノガァ？\n<CLEAR>\nながま\n<DPAUSE>\nがまがまニィ　ジデグレルノガ\n<DPAUSE>\nガァ？\n<END>",
+   "en": "wha-wha\n<DPAUSE>\nwhat do you want?\n<CLEAR>\nally\n<DPAUSE>\nmake me ally?\n<DPAUSE>\ngaa?\n<END>"
+  },
+  {
+   "jp": "グガガガガガァ\n\n口惜ジヤ\n<DPAUSE>\n口惜ジヤァ\n<END>",
+   "en": "gugagagagagaa regret\n<DPAUSE>\nregret\n<END>"
+  },
+  {
+   "jp": "おでバ　救救\n<DPAUSE>\n救ワレナイノガァ？\n\nダダダダ\n<DPAUSE>\n誰モ　おでヲォ\n\nゴノ苦ジミガラ\n<DPAUSE>\nラララァ\n<END>",
+   "en": "I am save\n<DPAUSE>\ncannot be saved?\n\nda-da-da\n<DPAUSE>\nnobody will save me\n\nfrom this pain\n<DPAUSE>\nrararaa\n<END>"
+  },
+  {
+   "jp": "救救\n<DPAUSE>\n救ッデ　グレナイノガァ？\n<END>",
+   "en": "save\n<DPAUSE>\nwill no one save me?\n<END>"
+  },
+  {
+   "jp": "そうだ\n<END>",
+   "en": "That is right\n<END>"
+  },
+  {
+   "jp": "そんなことはない\n<END>",
+   "en": "Not true\n<END>"
+  },
+  {
+   "jp": "わからない\n<END>",
+   "en": "I do not\n<END>"
+  },
+  {
+   "jp": "アアアアアァ\n\n痛痛痛ェ\n<END>",
+   "en": "aaaaaa pain\n<END>"
+  },
+  {
+   "jp": "アアアアアァ\n\nおばえニモ　味味味\n<DPAUSE>\n味アワゼデヤルゥ\n<END>",
+   "en": "aaaaaa you too will\n<DPAUSE>\nmake you taste it\n<END>"
+  },
+  {
+   "jp": "おばえガ　救ッデ\n<DPAUSE>\n救ッデグレルノガァ？\n<END>",
+   "en": "you will save me\n<DPAUSE>\nwill you save me?\n<END>"
+  },
+  {
+   "jp": "ウロヅギ回ッデ\n<DPAUSE>\n回ッデイレバァ\n\n助ゲデグレル奴ニ\n<DPAUSE>\n奴ニ　出会エルガァ？\n<CLEAR>\n分ガッダ\n<DPAUSE>\nダダダァ\n<END>",
+   "en": "wander\n<DPAUSE>\nif I wander\n\none who helps\n<DPAUSE>\ncan I meet one?\n<CLEAR>\nI get it\n<DPAUSE>\ndadadaa\n<END>"
+  },
+  {
+   "jp": "ゾウガァ\n\nおばえ　ジョジョ\n<DPAUSE>\n正直ナ奴ガァ\n<CLEAR>\n<$80><$14>　ヤロウ\n<DPAUSE>\nヤロウ\n<END>",
+   "en": "zougaa you are honest\n<DPAUSE>\nhonest one\n<CLEAR>\n<$80><$14> give\n<DPAUSE>\ngive\n<END>"
+  },
+  {
+   "jp": "ゾウガァ\n\nおでバ　永遠ニ\n<DPAUSE>\n永遠ニィ\n\nゴンナ　ズズズズ\n<DPAUSE>\n姿デェ\n<CLEAR>\nイヤ\n<DPAUSE>\nヤヤヤヤガァ\n<END>",
+   "en": "zougaa\n\nI am forever\n<DPAUSE>\nforever\n\nin this awful\n<DPAUSE>\nform\n<CLEAR>\nno\n<DPAUSE>\nno way\n<END>"
+  },
+  {
+   "jp": "おでバ　美美美\n<DPAUSE>\n美ジイガァ\n\n\n<PAUSE>\nゾノ女女\n<DPAUSE>\n女ド　比ベデェ\n<END>",
+   "en": "I am beauty\n<DPAUSE>\nbeautiful?\n\n\n<PAUSE>\nzonowoman\n<DPAUSE>\ncompare with her\n<END>"
+  },
+  {
+   "jp": "ドッヂガ　美\n<DPAUSE>\n美美ジイガァ\n<END>",
+   "en": "which beauty\n<DPAUSE>\nbeautiful?\n<END>"
+  },
+  {
+   "jp": "<$80><$10>\n<END>",
+   "en": "<$80><$10>\n<END>"
+  },
+  {
+   "jp": "<$80><$17>\n<END>",
+   "en": "<$80><$17>\n<END>"
+  },
+  {
+   "jp": "ノーコメント\n<END>",
+   "en": "No comment\n<END>"
+  },
+  {
+   "jp": "グゲグゲグゲゲェ\n\n\n<PAUSE>\nゾウダロ\n<DPAUSE>\nゾウダロォ\n\n<$80><$14>　ヤロウ\n<DPAUSE>\nヤロウ\n<CLEAR>\n<$80><$17>：なによ、そんなもの！\n\nこうしてやる！！\n<CLEAR>\n<$80><$25>バキャッ！！<$80><$20>\n<CLEAR>\nアアアアアァ\n\n\n<DPAUSE>\nナンデェゴドヲォ　ゴノ\n<DPAUSE>\n女女女女ァ\n<END>",
+   "en": "Grrrgh\n\n\n<PAUSE>\nzoudaro\n<DPAUSE>\nzoudaroo\n\n<$80><$14> give\n<DPAUSE>\ngive\n<CLEAR>\n<$80><$17>:What is this junk!\n\nTake this!!\n<CLEAR>\n<$80><$25>Crack!!<$80><$20>\n<CLEAR>\naaaaaa\n\n\n<DPAUSE>\nnandeegodooo this\n<DPAUSE>\nwoman\n<END>"
+  },
+  {
+   "jp": "おばえええええぇ\n\n目ガ\n<DPAUSE>\n目ガ目ガァ\n\n笑ッデルガ\n<DPAUSE>\nガガガァ\n<END>",
+   "en": "Youuuu eyes\n<DPAUSE>\neyes laughing\n<DPAUSE>\ngagagaa\n<END>"
+  },
+  {
+   "jp": "オオオオオォ\n<CLEAR>\n<$80><$17>：叫んだって、\n\nきれいになれないよ。\n<CLEAR>\nアアアアアァ\n\nジャジャ\n<DPAUSE>\nジャアァ\n\nドウズレバ　美美\n<DPAUSE>\n美ジグナレルンガァ\n<CLEAR>\nグゾォ　オボエ\n<DPAUSE>\nオボエデロォ\n<END>",
+   "en": "oooooo\n<CLEAR>\n<$80><$17>:Screaming will not\n\nmake you pretty.\n<CLEAR>\naaaaaa\n\njnojno\n<DPAUSE>\njnoaa\n\nhow beauty\n<DPAUSE>\nbecome beautiful?\n<CLEAR>\nguzoo oboe\n<DPAUSE>\nremember thiso\n<END>"
+  },
+  {
+   "jp": "オオオオオォ\n\nゾンナ女ニニ\n<DPAUSE>\nニィ\n\n負ゲル\n<DPAUSE>\n負ゲル　ワゲガナイィ\n<END>",
+   "en": "oooooo\n\nto a woman like that\n<DPAUSE>\nnii\n\nlose\n<DPAUSE>\ncannot lose\n<END>"
+  },
+  {
+   "jp": "アアアアアァ\n\nおばえガ　イヂバン美\n<DPAUSE>\n美美美ジイドォ\n\n言ウノガ\n<DPAUSE>\nノガガァ？\n<END>",
+   "en": "aaaaaa\n\nyoHuh? ijibanbeauty\n<DPAUSE>\nbeautiful\n\nsay\n<DPAUSE>\nnogagaa?\n<END>"
+  },
+  {
+   "jp": "ドウゼ　おでおで\n<DPAUSE>\nおでガァ\n\nミニミニ\n<DPAUSE>\nミニグイッデ　言イダインダロォ\n\nヂグジョ\n<DPAUSE>\nジョジョォ\n<END>",
+   "en": "douze II\n<DPAUSE>\nI\n\nugly\n<DPAUSE>\nwant to call me ugly\n\njigujiyo\n<DPAUSE>\njiyojiyoo\n<END>"
+  },
+  {
+   "jp": "おでヲながまニ\n<DPAUSE>\nながまニ　ジダイノガァ？\n<END>",
+   "en": "meally\n<DPAUSE>\nally jidaican yoHuh?\n<END>"
+  },
+  {
+   "jp": "そうだ\n<END>",
+   "en": "That is right\n<END>"
+  },
+  {
+   "jp": "違う\n<END>",
+   "en": "No\n<END>"
+  },
+  {
+   "jp": "かなり違う\n<END>",
+   "en": "Not even close\n<END>"
+  },
+  {
+   "jp": "オオオオオォ\n<END>",
+   "en": "oooooo\n<END>"
+  },
+  {
+   "jp": "グゲグゲグゲゲェ\n<END>",
+   "en": "Grrrgh\n<END>"
+  },
+  {
+   "jp": "嫌ヨ嫌ヨモ　好ギ\n<DPAUSE>\n好ギ好ギノウヂガァ？\n<END>",
+   "en": "no means yes\n<DPAUSE>\nyou like it?\n<END>"
+  },
+  {
+   "jp": "ンンンンンァ\n\nおでガ　ミニミニ\n<DPAUSE>\nミニグイガラガァ\n\n許\n<DPAUSE>\n許許ザネェ\n<END>",
+   "en": "nnnnna\n\nI ugly\n<DPAUSE>\nbecause I am ugly\n\nforgive\n<DPAUSE>\nforgivewill not forgive\n<END>"
+  },
+  {
+   "jp": "グゲグゲグゲゲェ\n\n\n<PAUSE>\n美\n<DPAUSE>\n美美ジイモノガラァ\n\n目ヲ　ゾラゾラ\n<DPAUSE>\nゾラズナァ\n<END>",
+   "en": "Grrrgh\n\n\n<PAUSE>\nbeauty\n<DPAUSE>\nbeautiful whats\n\nlook away\n<DPAUSE>\nzorazunaa\n<END>"
+  },
+  {
+   "jp": "ナゼ\n<DPAUSE>\nナナゼナゼ　バッギリ言ウゥ\n\nおで　ゾンナニ　ミニミニ\n<DPAUSE>\nミニグイガァ？\n\n許ザザザ\n<DPAUSE>\nザザネエェ\n<END>",
+   "en": "naze\n<DPAUSE>\nwhy say it so clearly\n\nI zonnani ugly\n<DPAUSE>\nugly?\n\nwill not forgive\n<DPAUSE>\nzazaneee\n<END>"
+  },
+  {
+   "jp": "グゲグゲグゲゲェ\n\n\n<PAUSE>\n嫌ガレバ嫌嫌\n<DPAUSE>\n嫌ガルボドォ\n\nおで　モエデグル\n<DPAUSE>\nルルルゥ\n<END>",
+   "en": "Grrrgh\n\n\n<PAUSE>\nthe more you hate it\n<DPAUSE>\nthe more you resist\n\nI gets me excited\n<DPAUSE>\nrururuu\n<END>"
+  },
+  {
+   "jp": "おでヲ　連連連\n<DPAUSE>\n連レデッデグレェ\n\n悪イゴド　少ジモヤラ\n<DPAUSE>\nヤラヤラネエガラァ\n<END>",
+   "en": "take me along\n<DPAUSE>\ntake me along\n\nwill do nowhat bad\n<DPAUSE>\nwill not do it\n<END>"
+  },
+  {
+   "jp": "連レ\n<DPAUSE>\n連レ出ジデグレェ\n<END>",
+   "en": "take\n<DPAUSE>\ntake me out\n<END>"
+  },
+  {
+   "jp": "連れて行く\n<END>",
+   "en": "Take along\n<END>"
+  },
+  {
+   "jp": "断る\n<END>",
+   "en": "Refuse\n<END>"
+  },
+  {
+   "jp": "グゲグゲグゲゲェ\n\n\n<PAUSE>\nマズバ　おばえノ目目\n<DPAUSE>\n目ザワリナながまヲォ\n\n殺ズ\n<DPAUSE>\n殺ズ殺ズノダァ\n<END>",
+   "en": "Grrrgh\n\n\n<PAUSE>\nfirst, your eyesore ally\n<DPAUSE>\nannoying ally\n\nkill\n<DPAUSE>\nkill\n<END>"
+  },
+  {
+   "jp": "グゲグゲグゲゲェ\n\n\n<PAUSE>\nジャア　おばえノ体ヲ\n<DPAUSE>\n体ヲォ\n\n借リルゾゾォ\n<CLEAR>\n痛痛\n<DPAUSE>\n痛グネエガラ　動動\n<DPAUSE>\n動グナヨォ\n<END>",
+   "en": "Grrrgh\n\n\n<PAUSE>\njnoa younobody\n<DPAUSE>\nbody borrow it\n<CLEAR>\npainpain\n<DPAUSE>\nit will not hurt, do not\n<DPAUSE>\nmove\n<END>"
+  },
+  {
+   "jp": "オオオオオァ\n\n痛\n<DPAUSE>\n痛痛エヨォ　苦ジ\n<DPAUSE>\nジジイヨォ\n\nおでヲ　フビンニ思ワ\n<DPAUSE>\n思ワネエノガァ\n<END>",
+   "en": "oooooa\n\npain\n<DPAUSE>\nit hurts, it hurts\n<DPAUSE>\njijiiyoo\n\ndo you not pity me\n<DPAUSE>\ndo you not think so\n<END>"
+  },
+  {
+   "jp": "オオオオオォ\n\n痛\n<DPAUSE>\n痛痛エヨォ　苦ジ\n<DPAUSE>\nジジイヨォ\n\nおでヲ　フビンニ思ワ\n<DPAUSE>\n思ワネエノガァ\n<END>",
+   "en": "oooooo\n\npain\n<DPAUSE>\nit hurts, it hurts\n<DPAUSE>\njijiiyoo\n\ndo you not pity me\n<DPAUSE>\ndo you not think so\n<END>"
+  },
+  {
+   "jp": "置イデゲ\n<DPAUSE>\nエエエエェ\n<END>",
+   "en": "leave it\n<DPAUSE>\neeeee\n<END>"
+  },
+  {
+   "jp": "<$80><$13>　置イデゲ\n<DPAUSE>\nデゲデゲェ\n<END>",
+   "en": "<$80><$13> leave it\n<DPAUSE>\ndegedegee\n<END>"
+  },
+  {
+   "jp": "要求をのむ\n<END>",
+   "en": "Accept demand\n<END>"
+  },
+  {
+   "jp": "無視する\n<END>",
+   "en": "Ignore\n<END>"
+  },
+  {
+   "jp": "マダマダマダマ\n<DPAUSE>\nダダァ\n<END>",
+   "en": "not yetstillma\n<DPAUSE>\ndadaa\n<END>"
+  },
+  {
+   "jp": "マダマダマダマ\n<DPAUSE>\nダダァ\n\nおばえノ　イイイイ\n<DPAUSE>\n命　置イデゲデゲェ\n<END>",
+   "en": "not yetstillma\n<DPAUSE>\ndadaa\n\nyouno finefine\n<DPAUSE>\nleave your life\n<END>"
+  },
+  {
+   "jp": "おばえええええぇ\n\nビビ\n<DPAUSE>\n人ノ話ヲ　聞ゲ聞ゲ\n<DPAUSE>\n聞ゲェ\n<END>",
+   "en": "Youuuu bibi\n<DPAUSE>\nwhat people say listen\n<DPAUSE>\nlisten\n<END>"
+  },
+  {
+   "jp": "ジャジャ\n<DPAUSE>\nジャアァ\n\nおばえノ　イイイイ\n<DPAUSE>\n命　置イデゲデゲェ\n<END>",
+   "en": "jnojno\n<DPAUSE>\njnoaa\n\nyouno finefine\n<DPAUSE>\nleave your life\n<END>"
+  },
+  {
+   "jp": "美ジ\n<DPAUSE>\n美ジイ　ネエヂャンドォ\n\nガガガガ\n<DPAUSE>\n合体合体　\n<DPAUSE>\nザゼデグレェ\n<END>",
+   "en": "beauty\n<DPAUSE>\nbeautiful sister\n\ngagagaga\n<DPAUSE>\nfusion\n<DPAUSE>\nzazedeguree\n<END>"
+  },
+  {
+   "jp": "ガガガガ\n<DPAUSE>\n合体合体　\n<DPAUSE>\nザゼデグレルガァ？\n<END>",
+   "en": "gagagaga\n<DPAUSE>\nfusion\n<DPAUSE>\nwill you let me?\n<END>"
+  },
+  {
+   "jp": "約束する\n<END>",
+   "en": "Promise\n<END>"
+  },
+  {
+   "jp": "却下\n<END>",
+   "en": "Reject\n<END>"
+  },
+  {
+   "jp": "グゲグゲグゲゲェ\n\n\n<PAUSE>\nボボボボ\n<DPAUSE>\n本当ガァ\n\n早グ美ジグ　ナリ\n<DPAUSE>\nナリナリナリデェ\n<END>",
+   "en": "Grrrgh \n<PAUSE>\nbobobobo\n<DPAUSE>\n really? I wanna be\n\nbeautiful... w-wanna\n<DPAUSE>\n wanna be beautiful!\n<END>\n"
+  },
+  {
+   "jp": "グゲグゲグゲゲェ\n\n\n<PAUSE>\nオオオオオゥ\n\n合体\n<DPAUSE>\n合体合体ガァ\n<END>",
+   "en": "Grrrgh\n\n\n<PAUSE>\nooooou fusion\n<DPAUSE>\nfusiongaa\n<END>"
+  },
+  {
+   "jp": "おでガ　ミニミニ\n<DPAUSE>\nミニグイガラガァ\n\nナッドグ　イガネエ\n<DPAUSE>\nイガネエェ\n<END>",
+   "en": "I ugly\n<DPAUSE>\nbecause I am ugly\n\nnot satisfied\n<DPAUSE>\niganeee\n<END>"
+  },
+  {
+   "jp": "おでガ　ミニミニ\n<DPAUSE>\nミニグイガラガァ\n\nユユユユ\n<DPAUSE>\n許ザネ\n<DPAUSE>\nネネェ\n<END>",
+   "en": "I ugly\n<DPAUSE>\nbecause I am ugly\n\nyuyuyuyu\n<DPAUSE>\nwill not forgive\n<DPAUSE>\nnenee\n<END>"
+  },
+  {
+   "jp": "おでノ魂ノ　ザザザザ\n<DPAUSE>\n叫ビヲォ\n\n聞イデグレ\n<DPAUSE>\nグレグレェ\n<END>",
+   "en": "mysoul\n<DPAUSE>\ncry listen\n<DPAUSE>\ngureguree\n<END>"
+  },
+  {
+   "jp": "行グゼ\n<DPAUSE>\nゼゼゼゼェ\n<END>",
+   "en": "here goes\n<DPAUSE>\nzezezezee\n<END>"
+  },
+  {
+   "jp": "聞いてやる\n<END>",
+   "en": "Hear it out\n<END>"
+  },
+  {
+   "jp": "黙らせる\n<END>",
+   "en": "Shut it up\n<END>"
+  },
+  {
+   "jp": "始末する\n<END>",
+   "en": "Finish it\n<END>"
+  },
+  {
+   "jp": "好ギ\n<DPAUSE>\nダダダァ\n\nダダダダ大好ギダァ\n\n\n<PAUSE>\nおでヲながま\n<DPAUSE>\nながまニ　ジデグレェ\n<CLEAR>\n連レ出ジデグレ\n<DPAUSE>\nグレグレェ\n<END>",
+   "en": "like\n<DPAUSE>\ndadadaa love it\n\n\n<PAUSE>\nmeally\n<DPAUSE>\nmake me your ally\n<CLEAR>\ntake me out\n<DPAUSE>\ngureguree\n<END>"
+  },
+  {
+   "jp": "←→→\n<DPAUSE>\nＰ＋Ｋェ　ＰＰＰィＫェ\n\nＰＰＰィ\n<DPAUSE>\n→Ｋェェェ\n\n\n<PAUSE>\n↑↑↓↓←→←→\n<DPAUSE>\nイイイィ\n<DPAUSE>\nエエエエェ\n<END>",
+   "en": "L R R \n<DPAUSE>\n P and K, P P P K, P P P \n<DPAUSE>\n R\n\nK \n<PAUSE>\n U U D D L R L R \n<DPAUSE>\n Iiii \n<DPAUSE>\n eeeee!\n<END>\n"
+  },
+  {
+   "jp": "好ギ\n<DPAUSE>\nダダダァ\n\nダダダダ大好ギダァ\n\n\n<PAUSE>\nおでノながま\n<DPAUSE>\nながまニ　ナッデグレェ\n<END>",
+   "en": "like\n<DPAUSE>\ndadadaa love it\n\n\n<PAUSE>\nmyally\n<DPAUSE>\nbe my ally\n<END>"
+  },
+  {
+   "jp": "←→→\n<DPAUSE>\nＰ＋Ｋェ　ＰＰＰィＫェ\n\nＰＰＰィ\n<DPAUSE>\n→Ｋェェェ\n\n\n<PAUSE>\n↑↑↓↓←→←→\n<DPAUSE>\nイイイィ\n<DPAUSE>\nエエエエェ\n<END>",
+   "en": "L R R \n<DPAUSE>\n P and K, P P P K, P P P \n<DPAUSE>\n R\n\nK \n<PAUSE>\n U U D D L R L R \n<DPAUSE>\n Iiii \n<DPAUSE>\n eeeee!\n<END>\n"
+  },
+  {
+   "jp": "ウウウウウゥ\n\n聞ギダグナイノガ\n<DPAUSE>\nナイノガァ\n\nジガダナ\n<DPAUSE>\nナナナナイィ\n<END>",
+   "en": "uuuuuu\n\ndo you not want to hear it\n<DPAUSE>\nnainogaa\n\njigadana\n<DPAUSE>\nnanananone\n<END>"
+  },
+  {
+   "jp": "←←Ｇィィ\n<CLEAR>\nアアアアアァ\n\nダメダメダメダァ\n<END>",
+   "en": "Left Left G\n<CLEAR>\nAaaaaa! No, no, no gooood!\n<END>\n"
+  },
+  {
+   "jp": "アアアアアァ\n\nオダオダオダ\n<DPAUSE>\nオ助ゲェ\n<END>",
+   "en": "aaaaaa odaodaoda\n<DPAUSE>\nhelp\n<END>"
+  },
+  {
+   "jp": "置イデゲ\n<DPAUSE>\nエエエエェ\n<END>",
+   "en": "leave it\n<DPAUSE>\neeeee\n<END>"
+  },
+  {
+   "jp": "ゾゴノ　オオオ\n<DPAUSE>\n女　置イデゲ\n<DPAUSE>\nデゲデゲェ\n<END>",
+   "en": "that\n<DPAUSE>\nleave the woman\n<DPAUSE>\ndegedegee\n<END>"
+  },
+  {
+   "jp": "置いてく\n<END>",
+   "en": "Leave her\n<END>"
+  },
+  {
+   "jp": "とんでもない\n<END>",
+   "en": "No way\n<END>"
+  },
+  {
+   "jp": "グゲグゲグゲゲェ\n<CLEAR>\n<$80><$17>：ちょ、ちょっと！\n\n置いてくって、どういうことよ！！\n<CLEAR>\n好ギ\n<DPAUSE>\nダダダァ\n\nダダダダ大好ギダァ\n<CLEAR>\n<$80><$17>：やめてー！\n<END>",
+   "en": "Grrrgh\n<CLEAR>\n<$80><$17>:H-hey!\n\nWhat do you mean, leave me!!\n<CLEAR>\nlike\n<DPAUSE>\ndadadaa love it\n<CLEAR>\n<$80><$17>:Stop it!\n<END>"
+  },
+  {
+   "jp": "女バ女バ　モラッダゾォ\n<CLEAR>\n女ァ　\n<DPAUSE>\nおでノ子子子子\n<DPAUSE>\n子ヲ　産ンデグレェ\n<CLEAR>\n<$80><$17>：ちょっと。\n\n２人とも、なに勝手なこと言ってんのよ！\n\n\n<DPAUSE>\nあっ！\n<CLEAR>\n本当に置いてかないでよ。\n\n\n<DPAUSE>\nちょっとー！！\n<END>",
+   "en": "I got the woman\n<CLEAR>\nwoman\n<DPAUSE>\nmy child\n<DPAUSE>\nbear my child\n<CLEAR>\n<$80><$17>:Hey.\n\nBoth of you, stop deciding this!\n\n\n<DPAUSE>\nAh!\n<CLEAR>\nDo not actually leave me.\n\n\n<DPAUSE>\nHey!!\n<END>"
+  },
+  {
+   "jp": "アアアアアァ\n\nおでガ　ミニミニ\n<DPAUSE>\nミニグイガラガァ？\n\nゾウナノ\n<DPAUSE>\nナノナノガァ？\n<CLEAR>\n<$80><$17>：分かってるじゃない。\n<CLEAR>\nオアオアアァ\n<END>",
+   "en": "aaaaaa I ugly\n<DPAUSE>\nbecause I am ugly?\n\nzounano\n<DPAUSE>\nnanonacan yoHuh?\n<CLEAR>\n<$80><$17>:So you do get it.\n<CLEAR>\noaoaaa\n<END>"
+  },
+  {
+   "jp": "アアアアアァ\n\nおでガ　ミニミニ\n<DPAUSE>\nミニグイガラガァ？\n\nゾウナノ\n<DPAUSE>\nナノナノガァ？\n<CLEAR>\n<$80><$17>：分かってるじゃない。\n<CLEAR>\nオアオアアァ\n<END>",
+   "en": "aaaaaa I ugly\n<DPAUSE>\nbecause I am ugly?\n\nzounano\n<DPAUSE>\nnanonacan yoHuh?\n<CLEAR>\n<$80><$17>:So you do get it.\n<CLEAR>\noaoaaa\n<END>"
+  },
+  {
+   "jp": "ＳＳＳＳ\n<DPAUSE>\nＳＷＯＲＤヲ　外ゼェ\n\n話バ　ゾレガラ\n<DPAUSE>\nゾレガラダァ\n<END>",
+   "en": "SWORD\n<DPAUSE>\nremove SWORD\n\nthen we talk\n<DPAUSE>\nafter that\n<END>"
+  },
+  {
+   "jp": "外ズズズ\n<DPAUSE>\nズノダァ\n<END>",
+   "en": "remove it\n<DPAUSE>\nzunodaa\n<END>"
+  },
+  {
+   "jp": "外す\n<END>",
+   "en": "Remove it\n<END>"
+  },
+  {
+   "jp": "外さない\n<END>",
+   "en": "Do not remove it\n<END>"
+  },
+  {
+   "jp": "イイ\n<DPAUSE>\nイイイイダロウゥ\n<END>",
+   "en": "fine\n<DPAUSE>\nfine\n<END>"
+  },
+  {
+   "jp": "イイ\n<DPAUSE>\nイイイイダロウゥ\n\nモウ　オゾロジイモノ\n<DPAUSE>\nモノモノバ　ナイィ\n<END>",
+   "en": "fine\n<DPAUSE>\nfine nothing scary now\n<DPAUSE>\nnothing left\n<END>"
+  },
+  {
+   "jp": "アアアアアァ\n\nオゾロジヤ\n<DPAUSE>\nヤヤヤァ\n\nＳＳＳＳ\n<DPAUSE>\nＳＷＯＲＤ　オゾロジヤァ\n<CLEAR>\n<$80><$14>　ヤル\n<DPAUSE>\nヤルヤルガラァ\n\n逃\n<DPAUSE>\n逃ガジデグレレェ\n<END>",
+   "en": "aaaaaa\n\nscary\n<DPAUSE>\nyayayaa\n\nSWORD\n<DPAUSE>\nSWORD is scary\n<CLEAR>\n<$80><$14> yaru\n<DPAUSE>\nI will give\n\nwhat\n<DPAUSE>\nlet me go\n<END>"
+  },
+  {
+   "jp": "アアアアアァ\n\nオゾロジヤ\n<DPAUSE>\nヤヤヤァ\n\nＳＳＳＳ\n<DPAUSE>\nＳＷＯＲＤ　オゾロジヤァ\n<END>",
+   "en": "aaaaaa\n\nscary\n<DPAUSE>\nyayayaa\n\nSWORD\n<DPAUSE>\nSWORD is scary\n<END>"
+  },
+  {
+   "jp": "アアアアアァ\n\nおばえガ　憎イイイ\n<DPAUSE>\nイィ\n<END>",
+   "en": "aaaaaa I hate you\n<DPAUSE>\nii\n<END>"
+  },
+  {
+   "jp": "おばえガガ\n<DPAUSE>\nガガガァ\n<END>",
+   "en": "you\n<DPAUSE>\ngagagaa\n<END>"
+  },
+  {
+   "jp": "おばえガ　憎イイイ\n<DPAUSE>\nイィ\n<END>",
+   "en": "I hate you\n<DPAUSE>\nii\n<END>"
+  },
+  {
+   "jp": "あやまる\n<END>",
+   "en": "Apologize\n<END>"
+  },
+  {
+   "jp": "理由を聞く\n<END>",
+   "en": "Ask why\n<END>"
+  },
+  {
+   "jp": "ガンを飛ばす\n<END>",
+   "en": "Glare back\n<END>"
+  },
+  {
+   "jp": "グゲグゲグゲゲェ\n\n\n<PAUSE>\nオバエ　ゲッゴウ　イ\n<DPAUSE>\nイイイイ奴ガァ\n\nおでガ　守ッデ　ヤロウガ\n<DPAUSE>\nヤロウガァ\n<END>",
+   "en": "Grrrgh\n\n\n<PAUSE>\nyou are fairly\n<DPAUSE>\ngood one\n\nI will protect you\n<DPAUSE>\nfor you\n<END>"
+  },
+  {
+   "jp": "アアアアアァ\n\nアヤマッ\n<DPAUSE>\nッッデモ　おばえガ頭下ゲ\n<DPAUSE>\nゲデモォ\n\nおでノダダダダ\n<DPAUSE>\n魂バ　救ワレネェ\n<END>",
+   "en": "aaaaaa\n\napologize\n<DPAUSE>\neven if you bow\n<DPAUSE>\ngedemoo\n\nmy\n<DPAUSE>\nsoul cannot be saved\n<END>"
+  },
+  {
+   "jp": "おばえノダダダダ\n<DPAUSE>\n魂ィ\n\n美ジ\n<DPAUSE>\n美ジイガラダ\n<DPAUSE>\nダァ\n\nアアアアアァ\n<END>",
+   "en": "your\n<DPAUSE>\nsoul beauty\n<DPAUSE>\nis beautiful\n<DPAUSE>\ndaa aaaaaa\n<END>"
+  },
+  {
+   "jp": "おばえニ　分分\n<DPAUSE>\n分ガッデ\n\nダマルガガガ\n<DPAUSE>\nガァ\n<END>",
+   "en": "you understand\n<DPAUSE>\nunderstand be quiet\n<DPAUSE>\ngaa\n<END>"
+  },
+  {
+   "jp": "ざざざざ\n<DPAUSE>\nざばなぁメェ\n\nオゾロジオゾロジ\n<DPAUSE>\nオゾロジヤァ\n\n次バ\n<DPAUSE>\nババ　ダダジャ　オガ\n<DPAUSE>\nオガネェ\n<END>",
+   "en": "human\n<DPAUSE>\nSummoner\n\nscary scary\n<DPAUSE>\nscary\n\nnext time\n<DPAUSE>\nwill not just end\n<DPAUSE>\nwill not end\n<END>"
+  },
+  {
+   "jp": "憎イイイイィ\n\n魂ヨゴゼゼゼゼェ\n<END>",
+   "en": "fine give me your soul\n<END>"
+  },
+  {
+   "jp": "ググゲグゲェ\n<END>",
+   "en": "gugugeGrr\n<END>"
+  },
+  {
+   "jp": "<$80><$13>　ヨヨヨ\n<DPAUSE>\nヨゴゼェ\n<END>",
+   "en": "<$80><$13> yoyoyo\n<DPAUSE>\nyogozee\n<END>"
+  },
+  {
+   "jp": "オアアアアァ\n\n持ッデナナナ\n<DPAUSE>\nナイノガァ\n<END>",
+   "en": "oaaaaa do not have\n<DPAUSE>\nnainogaa\n<END>"
+  },
+  {
+   "jp": "おでヲ　バガバガバガ\n<DPAUSE>\nバガニズルナァ\n\n帰ルゥ　帰ルノノノノノ\n<DPAUSE>\nダァ\n<END>",
+   "en": "me fool\n<DPAUSE>\ndo not mock me\n\ngo home go home\n<DPAUSE>\ndaa\n<END>"
+  },
+  {
+   "jp": "マダ\n<DPAUSE>\nマダマダマダマダ　欲ジイィ\n<END>",
+   "en": "still\n<DPAUSE>\nnot yetnot yet want\n<END>"
+  },
+  {
+   "jp": "ゾゾゾゾ\n<DPAUSE>\nゾレジャ\n<DPAUSE>\nジャアァ\n<END>",
+   "en": "zozozozo\n<DPAUSE>\nthen\n<DPAUSE>\njnoaa\n<END>"
+  },
+  {
+   "jp": "オオオオオォ\n\nアアアアアァ\n<END>",
+   "en": "oooooo aaaaaa\n<END>"
+  },
+  {
+   "jp": "何ガァ　ヨゴヨゴ\n<DPAUSE>\nヨゴゼェ\n<END>",
+   "en": "whata yogoyogo\n<DPAUSE>\nyogozee\n<END>"
+  },
+  {
+   "jp": "オアアアアァ？\n\n何モ　ナイジャ\n<DPAUSE>\nジャジャ　ネエガァ\n<END>",
+   "en": "oaaaaa?\n\nnowhat here\n<DPAUSE>\njnojno neegaa\n<END>"
+  },
+  {
+   "jp": "マダ\n<DPAUSE>\nマダマダマダマダ　欲ジイィ\n<END>",
+   "en": "still\n<DPAUSE>\nnot yetnot yet want\n<END>"
+  },
+  {
+   "jp": "アアアアアァ\n\nモウ　イイ\n<DPAUSE>\nイイイイィ\n<END>",
+   "en": "aaaaaa mou fine\n<DPAUSE>\nfine\n<END>"
+  },
+  {
+   "jp": "おでヲ　バガバガバガ\n<DPAUSE>\nバガニズルナァ\n\nオオオオオォ\n<END>",
+   "en": "me fool\n<DPAUSE>\ndo not mock me oooooo\n<END>"
+  },
+  {
+   "jp": "グゲグゲグゲゲェ\n<CLEAR>\nおでバ　<$80><$12>　ノノノノノォ\n\n<$80><$10>　ダダダダダァ\n\nヂガラニ　ナッデヤルヤル\n<DPAUSE>\nヤルゥ\n<END>",
+   "en": "Grrrgh\n<CLEAR>\nI am <$80><$12> nononononoo\n\n<$80><$10> da-da-dadaa\n\njigarani nadeyaruyaru\n<DPAUSE>\nyaruu\n<END>"
+  },
+  {
+   "jp": "グゲグゲグゲゲェ\n<CLEAR>\nマダ今度ニズルガァ\n<DPAUSE>\nガァガァ\n\nながまバ　ゾノ時\n<DPAUSE>\n時時時ダ\n<DPAUSE>\nダァ\n\nジャジャジャ\n<DPAUSE>\nジャアナァ\n<END>",
+   "en": "Grrrgh\n<CLEAR>\nI will wait until next time\n<DPAUSE>\ngaagaa\n\nally is for then\n<DPAUSE>\nthat time\n<DPAUSE>\ndaa\n\njnojnojno\n<DPAUSE>\njnoanaa\n<END>"
+  },
+  {
+   "jp": "ググゲグゲェ\n\n\n<PAUSE>\nゴレデ　満\n<DPAUSE>\n満満満満足ガァ\n<CLEAR>\nガワリニ\n<DPAUSE>\nニニニィ\n\n<$80><$14>　ヤロウ\n<DPAUSE>\nヤロウゥ\n<END>",
+   "en": "gugugeGrr\n\n\n<PAUSE>\ngorede satisfied\n<DPAUSE>\nsatisfied?\n<CLEAR>\nin return\n<DPAUSE>\nnininii\n\n<$80><$14> give\n<DPAUSE>\ngive\n<END>"
+  },
+  {
+   "jp": "ググゲグゲェ\n\n\n<PAUSE>\nゴレデ　満\n<DPAUSE>\n満満満満足ガァ\n<CLEAR>\n満足足足\n<DPAUSE>\n足ガァ\n<END>",
+   "en": "gugugeGrr\n\n\n<PAUSE>\ngorede satisfied\n<DPAUSE>\nsatisfied?\n<CLEAR>\nsatisfied\n<DPAUSE>\nwhatgaa\n<END>"
+  },
+  {
+   "jp": "マダマダマダマダ　\n<DPAUSE>\nガグジデルダロウゥ\n\n\n<PAUSE>\n見ゼデミミミミ\n<DPAUSE>\nミロォ\n<END>",
+   "en": "not yetnot yet\n<DPAUSE>\nhiding it\n\n\n<PAUSE>\nshow me\n<DPAUSE>\nmiroo\n<END>"
+  },
+  {
+   "jp": "アアアアアァ\n\n苦\n<DPAUSE>\n苦苦苦ジイヨオォ\n\n痛痛痛\n<DPAUSE>\n痛エヨオォ\n<CLEAR>\n交渉ドコロ\n<DPAUSE>\nドコロジャネエェ\n<END>",
+   "en": "aaaaaa what\n<DPAUSE>\nit hurts pain\n<DPAUSE>\nit hurts\n<CLEAR>\nnegotiation\n<DPAUSE>\nno time\n<END>"
+  },
+  {
+   "jp": "オアアアアァ\n<END>",
+   "en": "oaaaaa\n<END>"
+  },
+  {
+   "jp": "グゲグゲグゲゲェ\n<END>",
+   "en": "Grrrgh\n<END>"
+  },
+  {
+   "jp": "オアアアアァ\n\nウエエエエエエェ\n<CLEAR>\nおばえガ　憎イ\n<DPAUSE>\nイイィ\n\nおでノ前ニ出デ出デ出デ\n<DPAUSE>\n出デグルナァ\n\n壊壊壊ズゾ\n<DPAUSE>\nゾォ\n<END>",
+   "en": "oaaaaa\n\nueeeeeee\n<CLEAR>\nI hate you\n<DPAUSE>\nfine\n\nappear before me\n<DPAUSE>\ndo not appear\n\nI will smash you\n<DPAUSE>\nzoo\n<END>"
+  },
+  {
+   "jp": "渡す\n<END>",
+   "en": "Hand it over\n<END>"
+  },
+  {
+   "jp": "ことわる\n<END>",
+   "en": "Refuse\n<END>"
+  },
+  {
+   "jp": "マダ今度ニズルガァ\n<DPAUSE>\nガァガァ\n\nながまバ　ゾノ時\n<DPAUSE>\n時時時ダ\n<DPAUSE>\nダァ\n<CLEAR>\nジャジャジャ\n<DPAUSE>\nジャアナァ\n<END>",
+   "en": "I will wait until next time\n<DPAUSE>\ngaagaa\n\nally is for then\n<DPAUSE>\nthat time\n<DPAUSE>\ndaa\n<CLEAR>\njnojnojno\n<DPAUSE>\njnoanaa\n<END>"
+  },
+  {
+   "jp": "おでバ　<$80><$12>　ノノノノノォ\n\n<$80><$10>　ダダダダダァ\n\nヂガラニ　ナッデヤルヤル\n<DPAUSE>\nヤルゥ\n<END>",
+   "en": "I am <$80><$12> nononononoo\n\n<$80><$10> da-da-dadaa\n\njigarani nadeyaruyaru\n<DPAUSE>\nyaruu\n<END>"
+  },
+  {
+   "jp": "ア\n\nアア\n\n\n<PAUSE>\nアアアアアアアアアアアエアエアアアァ\n<CLEAR>\n光光光\n<DPAUSE>\n光光ガァ！\n\n\n<PAUSE>\n苦\n<DPAUSE>\n苦苦苦ジイイイイイィ\n<CLEAR>\nながま\n<DPAUSE>\nがまがまぁ　ナリデェノニィ\n\nおばえノ　ゾバニ\n<DPAUSE>\nニニニィ\n\n行ゲ行ゲ\n<DPAUSE>\n行ゲネェ\n<CLEAR>\nガワリニ\n<DPAUSE>\nニニニニィ\n\n<$80><$14>　置イデグ\n<DPAUSE>\nデグゥ\n<CLEAR>\nおでダド思ッデ　大\n<DPAUSE>\n大切大切ニ　ジデグレェ\n<END>",
+   "en": "a\n\naa\n\n\n<PAUSE>\naaaaaaaaaaaeaeaaaa\n<CLEAR>\nlight\n<DPAUSE>\nthe light!\n\n\n<PAUSE>\nwhat\n<DPAUSE>\nit hurts\n<CLEAR>\nally\n<DPAUSE>\nwant to be ally\n\nbeside you\n<DPAUSE>\nnininii\n\ngo\n<DPAUSE>\ncannot go\n<CLEAR>\nin return\n<DPAUSE>\nnowi\n\n<$80><$14> leaving this\n<DPAUSE>\ndeguu\n<CLEAR>\nthink of it as me and\n<DPAUSE>\ntake care of it\n<END>"
+  },
+  {
+   "jp": "ア\n\nアア\n\n\n<PAUSE>\nアアアアアアアアアアアエアエアアアァ\n<CLEAR>\n光光光\n<DPAUSE>\n光光ガァ！\n\n\n<PAUSE>\n苦\n<DPAUSE>\n苦苦苦ジイイイイイィ\n<CLEAR>\nながま\n<DPAUSE>\nがまがまぁ　ナリデェノニィ\n\nおばえノ　ゾバニ\n<DPAUSE>\nニニニィ\n\n行ゲ行ゲ\n<DPAUSE>\n行ゲネェ\n<CLEAR>\nおでニ　何\n<DPAUSE>\n何何何ヲジダァ\n\nオゾロ\n<DPAUSE>\nオゾロジヤァ\n<END>",
+   "en": "A... Aa... \n<PAUSE>\n Aaaaaaaaaaaeaeaaaa!\n<CLEAR>\nThe light... \n<DPAUSE>\n the light!\n\n\n<PAUSE>\n It... \n<DPAUSE>\n it huuurts!\n<CLEAR>\nJoin... \n<DPAUSE>\n wanna join you... Be by your\n\nside... \n<DPAUSE>\n s-side... C-can... \n<DPAUSE>\n can't go!\n<CLEAR>\nWhat did you... \n<DPAUSE>\n what did you\n\ndo to me?! So sc-sc... \n<DPAUSE>\n scary!\n<END>\n"
+  },
+  {
+   "jp": "グゲェ\n<CLEAR>\n丸丸丸丸丸丸丸丸丸丸\n<DPAUSE>\n丸ゥ\n\nイイイイイイイイイイ\n<DPAUSE>\nイィ\n\n月月月月月月月月月月\n<DPAUSE>\n月ィ\n<END>",
+   "en": "Grr\n<CLEAR>\nround round round\n<DPAUSE>\nround\n\nfinefinefinefinefine\n<DPAUSE>\nii\n\nmoon moon moon\n<DPAUSE>\nmoon\n<END>"
+  },
+  {
+   "jp": "ドド\n<DPAUSE>\nドウダァ　縦ニモ読メダ\n<DPAUSE>\nダダダロウゥ\n<END>",
+   "en": "dodo\n<DPAUSE>\n see, it reads downward\n\ntoo\n<DPAUSE>\n d-don't you see?\n<END>\n"
+  },
+  {
+   "jp": "読めた\n<END>",
+   "en": "I read it\n<END>"
+  },
+  {
+   "jp": "なんのことだ\n<END>",
+   "en": "What?\n<END>"
+  },
+  {
+   "jp": "ヨヨヨヨ\n<DPAUSE>\nヨグ読メダナアァ\n\nボウビ\n<DPAUSE>\nビビビビダアァ\n<CLEAR>\n<$80><$14>　グレデヤル\n<DPAUSE>\nルルゥ\n<END>",
+   "en": "yoyoyoyo\n<DPAUSE>\nyou read it well\n\nreward\n<DPAUSE>\nbibibibidaaa\n<CLEAR>\n<$80><$14> give you\n<DPAUSE>\nruruu\n<END>"
+  },
+  {
+   "jp": "デデデデ\n<DPAUSE>\nデモォ\n\n横横\n<DPAUSE>\n横ニバァ　読メネェ\n\n\n<PAUSE>\nグゲェ\n<END>",
+   "en": "dededede\n<DPAUSE>\ndemoo\n\nwhat\n<DPAUSE>\ncannot read sideways\n\n\n<PAUSE>\nGrr\n<END>"
+  },
+  {
+   "jp": "以以以以\n<DPAUSE>\n以上ゥ\n<END>",
+   "en": "human\n<DPAUSE>\nthat is all\n<END>"
+  },
+  {
+   "jp": "ジョウガネ\n<DPAUSE>\nネネネェ\n<CLEAR>\nザイジョガラ　ヤッデ\n<DPAUSE>\nヤッデヤルガァ\n<END>",
+   "en": "no help\n<DPAUSE>\nnenenee\n<CLEAR>\nstart over\n<DPAUSE>\nyadeyarugaa\n<END>"
+  },
+  {
+   "jp": "おばえええええぇ！\n<CLEAR>\n人ノ話バァ　耳ノアナ\n<DPAUSE>\nアナアナアナァ\n\nガッボジッデ　ヨグ　聞イドゲ\n<DPAUSE>\nゲゲゲェ\n<END>",
+   "en": "Youuuu!\n<CLEAR>\nopen your ears\n<DPAUSE>\nanaanaanaa\n\nand listen well\n<DPAUSE>\ngegegee\n<END>"
+  },
+  {
+   "jp": "おばえええええぇ！\n<CLEAR>\n体ヲ　張ッダ\n<DPAUSE>\nダダァ\n\n笑笑笑笑\n<DPAUSE>\n笑イヲォ！！\n<END>",
+   "en": "Youuuu!\n<CLEAR>\nbody on the line\n<DPAUSE>\ndadaa human\n<DPAUSE>\nlaugh!!\n<END>"
+  },
+  {
+   "jp": "グゲェ\n<CLEAR>\n丸丸丸丸丸丸丸丸丸丸\n<DPAUSE>\n丸ゥ\n\nイイイイイイイイイイ\n<DPAUSE>\nイィ\n\n月月月月月月月月月月\n<DPAUSE>\n月ィ\n<CLEAR>\nザザ\n<DPAUSE>\nザデェ\n<END>",
+   "en": "Grr\n<CLEAR>\nround round round\n<DPAUSE>\nround\n\nfinefinefinefinefine\n<DPAUSE>\nii\n\nmoon moon moon\n<DPAUSE>\nmoon\n<CLEAR>\nzaza\n<DPAUSE>\nzadee\n<END>"
+  },
+  {
+   "jp": "おでバァ　何回\n<DPAUSE>\n回回回<$80><$22>月<$80><$20>ド　言ッダガナァ？\n<END>",
+   "en": "I am how many times\n<DPAUSE>\ntimes did I say <$80><$22>moon<$80><$20>?\n<END>"
+  },
+  {
+   "jp": "　７回\n<END>",
+   "en": "7 times\n<END>"
+  },
+  {
+   "jp": "　９回\n<END>",
+   "en": "9 times\n<END>"
+  },
+  {
+   "jp": "１１回\n<END>",
+   "en": "11 times\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "グゲェ\n\n\n<PAUSE>\n話ニ　ナラナラ\n<DPAUSE>\nナラネエガァ\n<END>",
+   "en": "Grr\n\n\n<PAUSE>\nnot even close\n<DPAUSE>\nnaraneegaa\n<END>"
+  },
+  {
+   "jp": "おばえええええぇ！\n<CLEAR>\n人ノ話バァ　耳ノアナ\n<DPAUSE>\nアナアナアナァ\n\nガッボジッデ　ヨグ　聞イドゲ\n<DPAUSE>\nゲゲゲェ\n<END>",
+   "en": "Youuuu!\n<CLEAR>\nopen your ears\n<DPAUSE>\nanaanaanaa\n\nand listen well\n<DPAUSE>\ngegegee\n<END>"
+  },
+  {
+   "jp": "グゲェ\n\n\n<PAUSE>\n話ニ　ナラナラ\n<DPAUSE>\nナラネエガァ\n<END>",
+   "en": "Grr\n\n\n<PAUSE>\nnot even close\n<DPAUSE>\nnaraneegaa\n<END>"
+  },
+  {
+   "jp": "おばえええええぇ！\n<CLEAR>\n人ノ話バァ　耳ノアナ\n<DPAUSE>\nアナアナアナァ\n\nガッボジッデ　ヨグ　聞イドゲ\n<DPAUSE>\nゲゲゲェ\n<END>",
+   "en": "Youuuu!\n<CLEAR>\nopen your ears\n<DPAUSE>\nanaanaanaa\n\nand listen well\n<DPAUSE>\ngegegee\n<END>"
+  },
+  {
+   "jp": "ヲヲヲヲヲォ\n\n\n<PAUSE>\nズゲエナァ　おばええええぇ\n<CLEAR>\nジョウギン　<$80><$14>\n\nグレデヤロ\n<DPAUSE>\nロロロウゥ\n<CLEAR>\nザラバ\n<DPAUSE>\nバァ\n<END>",
+   "en": "oooooo\n\n\n<PAUSE>\namazing Youuuu\n<CLEAR>\nprize <$80><$14>\n\nguredeyaro\n<DPAUSE>\nrororouu\n<CLEAR>\nfarewell\n<DPAUSE>\nbaa\n<END>"
+  },
+  {
+   "jp": "ヲヲヲヲヲォ\n\n\n<PAUSE>\nズゲエナァ　おばええええぇ\n<CLEAR>\nおでガ　ながま\n<DPAUSE>\nながまニィ\n\nナッデ　ヤロウ\n<DPAUSE>\nヤロウゥ\n<END>",
+   "en": "oooooo\n\n\n<PAUSE>\namazing Youuuu\n<CLEAR>\nI ally\n<DPAUSE>\nally nade give\n<DPAUSE>\ngive\n<END>"
+  },
+  {
+   "jp": "ザザザザ\n<DPAUSE>\n最近\n\nおでノ　マネヲ　ジデル\n\n奴奴奴\n<DPAUSE>\n奴ガイルッデ　聞イダガァ\n<END>",
+   "en": "za-za-za\n<DPAUSE>\nlately\n\nmy imitating me\n\nhuman\n<DPAUSE>\nheard someone does\n<END>"
+  },
+  {
+   "jp": "おばえガ\n<DPAUSE>\nガガガァ！？\n<END>",
+   "en": "yoHuh?\n<DPAUSE>\ngagagaa!?\n<END>"
+  },
+  {
+   "jp": "そうだ\n<END>",
+   "en": "That is right\n<END>"
+  },
+  {
+   "jp": "違う\n<END>",
+   "en": "No\n<END>"
+  },
+  {
+   "jp": "おばえええええぇ！\n\n\n<PAUSE>\nおでノ　ファン\n<DPAUSE>\nファンファンガァ？\n<CLEAR>\n<$80><$14>　グレデヤル\n<DPAUSE>\nヤルヤルゥ\n<CLEAR>\nゴレガラモ　おでノドゴヘェ\n\nヂョグヂョグ　遊ビニ\n<DPAUSE>\nビニビニ　来イィ\n<END>",
+   "en": "Youuuu!\n\n\n<PAUSE>\nmy fan\n<DPAUSE>\nfan?\n<CLEAR>\n<$80><$14> give you\n<DPAUSE>\nyaruyaruu\n<CLEAR>\nfrom now on to my place\n\njiyogujiyogu to visit\n<DPAUSE>\nbinibini come\n<END>"
+  },
+  {
+   "jp": "おばえええええぇ！\n\n\n<PAUSE>\nおでノ　ファン\n<DPAUSE>\nファンファンガァ？\n<CLEAR>\nながま\n<DPAUSE>\nながま　ナッデヤルゥ\n<END>",
+   "en": "Youuuu!\n\n\n<PAUSE>\nmy fan\n<DPAUSE>\nfan?\n<CLEAR>\nally\n<DPAUSE>\nI will join\n<END>"
+  },
+  {
+   "jp": "おばえええええぇ！\n\n\n<PAUSE>\nおでノ　ファン\n<DPAUSE>\nファンファンガァ？\n<CLEAR>\nおでドォ　合体\n<DPAUSE>\n合体合体ジヨオォ！！\n<END>",
+   "en": "Youuuu!\n\n\n<PAUSE>\nmy fan\n<DPAUSE>\nfan?\n<CLEAR>\nwith me fusion\n<DPAUSE>\nfuse with me!!\n<END>"
+  },
+  {
+   "jp": "おばえジャ\n<DPAUSE>\nジャジャジャアァ　ネエノガァ\n\n\n<PAUSE>\nヅバラネ\n<DPAUSE>\nラネラネェ\n<END>",
+   "en": "not you\n<DPAUSE>\njnosee ya neenogaa\n\n\n<PAUSE>\nboring\n<DPAUSE>\nraneranee\n<END>"
+  },
+  {
+   "jp": "ドゴ\n<DPAUSE>\nドゴドゴダアァ\n\n\n<PAUSE>\nドゴニ　イル\n<DPAUSE>\nイルルゥ\n<END>",
+   "en": "dogo\n<DPAUSE>\ndogodogodaaa\n\n\n<PAUSE>\nwhere are you\n<DPAUSE>\niruruu\n<END>"
+  },
+  {
+   "jp": "おばえええええぇ！！\n<CLEAR>\nおでノ　ファン\n<DPAUSE>\nファンファンジャ\n\nネエノガ\n<DPAUSE>\nガガガァ！\n\n\n<PAUSE>\n許ザザネネェ！！\n<END>",
+   "en": "Youuuu!!\n<CLEAR>\nmy fan\n<DPAUSE>\nnot a fan neenoga\n<DPAUSE>\ngagagaa!\n\n\n<PAUSE>\nwill not forgive!!\n<END>"
+  },
+  {
+   "jp": "グゲェ　丸イ月月月　美美美美ジイィ\n<END>",
+   "en": "Grr round moon is beautiful\n<END>"
+  },
+  {
+   "jp": "オオオオオォ\n\nおでノ\n<DPAUSE>\nダダ\n<DPAUSE>\n魂ノ叫ビヲ　\n<DPAUSE>\nギギギ\n<DPAUSE>\n聞イデグレェ\n<END>",
+   "en": "oooooo my\n<DPAUSE>\ndada\n<DPAUSE>\nsoul cry\n<DPAUSE>\ngigigi\n<DPAUSE>\nlisten\n<END>"
+  },
+  {
+   "jp": "アアアアアァ\n\n\n<PAUSE>\nゲゲゲゲ\n<DPAUSE>\n消ザナイデグレェ\n<CLEAR>\n助ゲデ\n<DPAUSE>\nゲデゲデゲデグレェ\n\n<$80><$14>置イデグガラ\n<DPAUSE>\nラララァ\n<END>",
+   "en": "aaaaaa\n\n\n<PAUSE>\ngegegege\n<DPAUSE>\ndo not erase me\n<CLEAR>\nhelp\n<DPAUSE>\nplease help me\n\n<$80><$14>leaving this\n<DPAUSE>\nrararaa\n<END>"
+  }
+ ]
+}

@@ -1,0 +1,1323 @@
+{
+ "schema": "eve-dialogue/1",
+ "source": "flwdat/eve_files.bin",
+ "location": 2,
+ "entries": [
+  {
+   "jp": "山歩き愛好家：笠置山は、山歩きにちょうど\n\nいいので、気に入ってるんだ。\n<PAUSE>\n\n<CLEAR>\nでも、近ごろ山の奥に行けないんだ。\n\n道に迷うはずも、道順を忘れるはずも\n\nないんだが……\n<PAUSE>\n\n<END>",
+   "en": "Hiker: Mount Kasagi is just right for\nwalking, so I like it.\n<PAUSE>\n\n<CLEAR>\nBut lately I cannot go deep into the\nmountain. I should not be getting lost,\nand I have not forgotten the paths...\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "山歩き愛好家：山に入っちゃいけない。\n\nこれ以上奥に入ると、本当に迷って\n\n出られなくなる。\n<PAUSE>\n\n<CLEAR>\n山全体の様子がおかしいんだ。\n<PAUSE>\n\n<END>",
+   "en": "Hiker: Do not go into the mountain. If\nyou go any farther in, you really will\nget lost and never come out.\n<PAUSE>\n\n<CLEAR>\nThe whole mountain feels wrong.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "吾妻教授：葛葉くんか。私は、当分ここに\n\nかくれているつもりだ……。\n<PAUSE>\n\n<CLEAR>\nところで、<CITY>にかくされていた\n\n真実の話をまた聞きたいのかね？\n<END>",
+   "en": "Professor Azuma: Kuzunoha? I plan to\nhide here for a while...\n<PAUSE>\n\n<CLEAR>\nBy the way, do you want to hear again\nabout the truth hidden in <CITY>?\n<END>"
+  },
+  {
+   "jp": "吾妻教授：だっ、誰だ！？\n<PAUSE>\n\n<END>",
+   "en": "Professor Azuma: W-who is there!?\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "……た、頼む。命だけは、命だけは、\n\n助けてくれ。私には、やり残した研究が\n\nまだまだたくさんあるんだ。\n<PAUSE>\n\n<CLEAR>\nお、おねがいだ……命だけは……。\n\nき、君は、探偵の葛葉くんじゃないか！？\n\n生きていたのか。\n<PAUSE>\n\n<CLEAR>\nまさか、君が生きていたとは……、\n\nよかった……。\n<PAUSE>\n\n<CLEAR>\n君が殺されたと聞いて、怖くなって\n\nすぐに身をかくしたんだよ。\n<PAUSE>\n\n<CLEAR>\n君に、私のボディガードを依頼しておいて\n\n何の知らせもせず、すまなかった。\n\nだが、君が殺されたと思いこんでいたので\n<PAUSE>\n\n<CLEAR>\n次は、自分の番だと思い、\n\nずっと逃げ回っていたんだ。\n<PAUSE>\n\n<CLEAR>\n君が約束通り、私の家に来てくれても\n\nずっと留守にしていて、すまなかった。\n<PAUSE>\n\n<END>",
+   "en": "...P-please. Spare my life.\nI still have so much research to do.\n<PAUSE>\n\n<CLEAR>\nPlease... wait, you are Detective\nKuzunoha! You are alive?\n<PAUSE>\n\n<CLEAR>\nI thought you were dead. I was so \nscared I hid at once.\n<PAUSE>\n\n<CLEAR>\nI hired you as my bodyguard, \nthen you vanished without a word. \nPlease, forgive me!!\n<PAUSE>\n\n<CLEAR>\nI thought I would be next, so I kept\nrunning.\n<PAUSE>\n\n<CLEAR>\nEven if you came to\nmy house as promised,\nI was gone. I am sorry.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "レイ：でも、先生。自分の家にいたら\n\n命はなかったわよ。\n<PAUSE>\n\n<CLEAR>\n先生のボロ家は、あとかたもなく\n\n爆破されちゃったから。\n<PAUSE>\n\n<END>",
+   "en": "Rei: Professor, if you had stayed home,\nyou would be dead.\n<PAUSE>\n\n<CLEAR>\nYour old place was blown to pieces.\nNothing was left.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "吾妻教授：な、なんだって！？\n<PAUSE>\n\n<CLEAR>\nあ、あの家には……私が集めた……、\n\n貴重な古文書……まだ未研究のものが、\n\nまだ手もつけていない……。\n<PAUSE>\n\n<CLEAR>\n私の命の次に大切な……ああ……、\n\nなんてことだ……。\n<PAUSE>\n\n<END>",
+   "en": "Professor Azuma: \nWh-what did you say!?\n<PAUSE>\n\n<CLEAR>\nIn that house were... my collected...\nprecious ancient texts... so many I had\nnot even began to study...\n<PAUSE>\n\n<CLEAR>\nThey were second only to my life...\nAhh... how could this happen...\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "レイ：まあ、命までなくしたら研究どころ\n\nじゃないんだから……。\n<PAUSE>\n\n<END>",
+   "en": "Rei: Well, if you had lost your life,\nyou would not be doing any research.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "吾妻教授：そうだ！！今のうちに\n\n君たちへ話しておこう。私の長年の研究から\n\nわかった真実を！！\n<PAUSE>\n\n<CLEAR>\n私が死んでしまったら、\n\n誰にも知られずに、真実は失われ、\n\n私の研究は、すべて無に帰してしまう。\n<PAUSE>\n\n<CLEAR>\n私がこの世に、\n\n生を受けた意味が、生を成した意義が、\n\nすべて失われてしまう。\n<PAUSE>\n\n<CLEAR>\n葛葉くん、レイくん、聞いてくれたまえ。\n<PAUSE>\n\n<END>",
+   "en": "Professor Azuma: Yes! While I still can,\nI must tell you what years of research\nhave revealed to me!\n<PAUSE>\n\n<CLEAR>\nIf I die, the truth will be lost without\nanyone ever knowing it, and all my \nwork will come to nothing.\n<PAUSE>\n\n<CLEAR>\nThe meaning of my birth, the proof \nthat my life had purpose, \nwould all vanish...\n<PAUSE>\n\n<CLEAR>\nKuzunoha, Rei, please listen.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "この、<CITY>市一帯には、今まで知られて\n\nいなかった、古代史上の事件があったのだ。\n<PAUSE>\n\n<CLEAR>\n古代日本において、大和王朝による統一が\n\n進んでいたころ、各地に存在していた国々は\n\n２つの選択を突きつけられていた。\n<PAUSE>\n\n<CLEAR>\nすなわち、大和王朝の強大な武力の前に\n\n戦わずして服従し、生き長らえるか。\n<PAUSE>\n\n<CLEAR>\nあるいは、屈することをいさぎよしとせず、\n\n最後の一人まで、戦いぬいて滅びるか。\n<PAUSE>\n\n<END>",
+   "en": "Around this city of <CITY>, an incident\nunknown to ancient history took place.\n<PAUSE>\n\n<CLEAR>\nIn ancient Japan, while the Yamato \ncourt was unifying the land, local \nnations were given two choices.\n<PAUSE>\n\n<CLEAR>\nThey could submit without battle to\nYamato's overwhelming military power \nand be allowed to survive.\n<PAUSE>\n\n<CLEAR>\nOr they could refuse to bow, \nfight till their last, and perish.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "<CITY>の地には、戦うことを選択した\n\n小さな国があった。\n<PAUSE>\n\n<CLEAR>\nこの国を開いたのは、大陸からやって来た\n\n秦氏の一部だとも、伝えられている。\n<PAUSE>\n\n<CLEAR>\nこの名も知らぬ国こそ、私が説いた古代に\n\n存在した魔法の国だったのだ。\n\nその力によって、大軍を苦しめたらしい。\n<PAUSE>\n\n<CLEAR>\n使ったのは、魔法ばかりではなく\n\n後の世に言う、悪魔を使い戦わせていた。\n<PAUSE>\n\n<CLEAR>\nさらに、驚くべきことには、\n\n自分たちで悪魔を造り出していた、\n\nというのだ。\n<PAUSE>\n\n<CLEAR>\n……「日本古代文明論」を発表した時、\n\n私は、あたかも正気ではないような言われ方\n\nさえした。\n<PAUSE>\n\n<CLEAR>\n今、君たちに話している内容を公にしたら、\n\nそれこそ学会から追放されるだろうな……。\n<PAUSE>\n\n<END>",
+   "en": "In <CITY>, one small country chose to\nfight.\n<PAUSE>\n\n<CLEAR>\nSome say it was founded by a branch \nof the Hata clan from the continent.\n<PAUSE>\n\n<CLEAR>\nThis nameless country was the ancient\nmagical kingdom I described. Its power\nheld back a vast army.\n<PAUSE>\n\n<CLEAR>\nThey used not only magic, but demons.\nThey are even said to have created \ndemons of their very own.\n<PAUSE>\n\n<CLEAR>\nWhen I published \"Ancient Japanese\nCivilization,\" I was treated as mad.\n<PAUSE>\n\n<CLEAR>\nIf I made this public, academia would\nsurely cast me out...\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "さて、大軍に囲まれ、国は最後を迎える。\n\nそして、女王の娘である一人の姫が\n\nとらわれの身となった。\n<PAUSE>\n\n<CLEAR>\n姫は、言うもはばかられる無残な方法で\n\n処刑された。\n<PAUSE>\n\n<END>",
+   "en": "At last, surrounded by a great army,\nthe country met its end. One princess,\ndaughter of the queen, was captured.\n<PAUSE>\n\n<CLEAR>\nThe princess was executed in a way \nmuch too cruel to speak of.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "だが、姫の無念の思いが怨霊として、\n\nこの地に残った。そのため、封印をほどこし\n\n怨霊をしずめた、という。\n<PAUSE>\n\n<END>",
+   "en": "Her bitter regret remained in this land\nas a vengeful spirit. Seals were placed\nto calm that spirit.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "私が知ったのは、ここまでだ。\n\nこの地に、ほどこされた封印について\n\n調べようとした所で、身の危険を感じた。\n<PAUSE>\n\n<CLEAR>\nだが、私のような異端の学者をねらって\n\nどうしようというのだ。\n\nさっぱりわからん……。\n<PAUSE>\n\n<CLEAR>\n封印については、メモを残しておいたが、\n\n今、手元にないので思い出せない。\n<PAUSE>\n\n<CLEAR>\nメモは確か、私の「日本古代文明論」の本に\n\nはさんでおいたはずだが……そのまま、\n\n図書館に返してしまったかもしれん。\n<PAUSE>\n\n<CLEAR>\n私の本は、異端扱いされたあげく\n\nすぐ絶版になり、数が非常に少ない。\n\n私でさえ、自分で持ってないほどだ。\n<PAUSE>\n\n<CLEAR>\n確か、私のゼミの学生……秦野久美子が\n\n図書館から借りた、と言っていたが。\n<PAUSE>\n\n<END>",
+   "en": "That is as much as I know. When I \ntried to study the seals here, \nI sensed danger.\n<PAUSE>\n\n<CLEAR>\nBut why target a heretical scholar like\nme? I have no idea...\n<PAUSE>\n\n<CLEAR>\nI left notes on the seals, but I do not\nhave them and cannot recall the details.\n<PAUSE>\n\n<CLEAR>\nI think I put the notes in my book,\n\"Ancient Japanese Civilization,\" then\nreturned it to the library.\n<PAUSE>\n\n<CLEAR>\nThe book was called heresy and went \nout of print. \n\nVery few copies exist.\n<PAUSE>\n\n<CLEAR>\nMy student Kumiko Hatano said she had\nborrowed one from the library.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "レイ：何、ぐずぐずしているのよ！？\n\n次にねらわれるのは、その秦野って学生\n\nでしょ。\n<PAUSE>\n\n<CLEAR>\n吾妻先生、秦野久美子の家はどこ？\n<PAUSE>\n\n<END>",
+   "en": "Rei: What are we waiting for!?\nThe next target is that student Hatano,\nright?\n<PAUSE>\n\n<CLEAR>\nProfessor Azuma, where\ndoes Kumiko Hatano live?\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "吾妻教授：確か、雲雀ヶ丘の高級住宅地に\n\n住んでいたはず……。\n<PAUSE>\n\n<END>",
+   "en": "Professor Azuma: I believe she lives in\nthe high-class residential area of\nHibarigaoka...\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "レイ：さあ、雲雀ヶ丘に行くわよ。\n<PAUSE>\n\n<END>",
+   "en": "Rei: Then we are going to Hibarigaoka.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "＞誰もいない……。\n<PAUSE>\n\n<END>",
+   "en": ">No one is here...\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "マンションの住人：近くに大学があって\n\n静かで住みやすいところだよ。\n\nたまに、学生が騒がしい時はあるけどね。\n<PAUSE>\n\n<END>",
+   "en": "Apartment Resident: There is a college\nnearby, so it is quiet and easy to live\nhere. Students get noisy sometimes.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "声：オレの写真は、芸術だ！！\n\nオレは、写真家にして芸術家なのだ！！\n\n\n<PAUSE>\n\n<CLEAR>\nなのに、どいつもこいつも、シノハラだ、\n\nアラキだと、この天才のオレを認めようと\n\nせん！！\n<PAUSE>\n\n<END>",
+   "en": "Voice: My photographs are art!\nI am a photographer and an artist!\n<PAUSE>\n\n<CLEAR>\nYet every fool talks about Shinohara or\nAraki and refuses to\nrecognize my genius!\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "カシヤマ：芸術のわからん愚か者どもには、\n\n死あるのみ！！\n<PAUSE>\n\n<END>",
+   "en": "Kashiyama: Fools who do not \nunderstand art deserve only death!\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "カシヤマ：もっと、いい写真をとりたかった\n\n…………オレは天才写真家……。\n<PAUSE>\n\n<END>",
+   "en": "Kashiyama: I wanted to take better\npictures... I am a\ngenius photographer...\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ストリゲス：この家にいる、久美子とかいう\n\n女をさらってくれば、いいんだよねぇ。\n<PAUSE>\n\n<CLEAR>\nシド様にしては、楽な仕事を\n\nお言いつけだねぇ。\n<PAUSE>\n\n<CLEAR>\nストリゴイイ：誰だ？おまえは？\n\nさては、シド様の邪魔するデビルサマナー\n\nとは、おまえのことか？\n<PAUSE>\n\n<CLEAR>\nシド様は、邪魔するものは殺せと言われた。\n\nおまえは、邪魔者だ。殺す。\n<PAUSE>\n\n<CLEAR>\nストリゲス：あたしたちが、戦ってる間に\n\n他の者が女をさらっていくからねぇ。\n<PAUSE>\n\n<END>",
+   "en": "Striges: We just have to kidnap the girl\nKumiko who lives here, right?\n<PAUSE>\n\n<CLEAR>\nFor Lord Sid, this is an easy job.\n<PAUSE>\n\n<CLEAR>\nStrigoii: Who are you? Are you the \nDevil Summoner trying to interfere \nwith Lord Sid?\n<PAUSE>\n\n<CLEAR>\nLord Sid ordered us to kill anyone who\ngets in the way. You are in the way.\nPrepare to die!\n<PAUSE>\n\n<CLEAR>\nStriges: While we fight, the others will\ncarry the girl off.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "久美子の父：たっ、大変だ！！\n<PAUSE>\n\n<END>",
+   "en": "Kumiko's Father: Th-this is terrible!\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "久美子が！私の娘がさらわれた！！\n\n化け物が、家に飛びこんで来て\n\n娘をさらっていった！！\n<PAUSE>\n\n<END>",
+   "en": "Kumiko! My daughter has been \nkidnapped! Monsters burst into the\nhouse and carried her away!\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "久美子の母：あなた、落ち着いて！\n\n今、警察に電話しましたから。\n<PAUSE>\n\n<END>",
+   "en": "Kumiko's Mother: Dear, calm down!\nI just called the police.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "声：ガタガタ騒ぐな！\n<PAUSE>\n\n<END>",
+   "en": "Voice: Stop making such a racket!\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "タカシ：あんたらの娘は、無事だ。\n<PAUSE>\n\n<END>",
+   "en": "Takashi: Your daughter is safe.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "この、タカシ様が助けてやったぜ。\n\nありがたく思いな。\n<PAUSE>\n\n<END>",
+   "en": "The great Takashi saved her.\nYou ought to be grateful.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ほらよ、娘は確かに返したぜ。\n\nあばよ。\n<PAUSE>\n\n<END>",
+   "en": "Here. Your daughter is back.\nSee you around.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "レイ：あれは……まさか……。\n<PAUSE>\n\n<END>",
+   "en": "Rei: That was... no way...\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "今のヤツ、何かの霊に取りつかれて動いてる\n\nみたいだった……。\n\nもしかすると、本物のキョウジの……。\n<PAUSE>\n\n<CLEAR>\nちょっと、気になるわ。ヤツを追ってみる。\n\nあんたのオフィスで待ってて。\n\n何か分かったら、行くから。\n<PAUSE>\n\n<END>",
+   "en": "That guy looked like he was being \nmoved by some spirit...\n<PAUSE>\n\n<CLEAR>\nCould it be the real Kyouji's...?\n<PAUSE>\n\n<CLEAR>\nI need to check this out. I must follow\nhim. Wait at your office. I will come by\nif I learn anything.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "百地警部：このクズ野郎！！\n\nまた、きさまがいやがる。\n<PAUSE>\n\n<END>",
+   "en": "Inspector Momochi: You worthless punk!\nYou are here again!\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "<$11><$18>致事件の通報を受けて来たら、これだ。\n\nなんで、きさまは事件ある所に\n\n必ずいるんだ！！\n<PAUSE>\n\n<CLEAR>\nだが、今度はきさまが犯人じゃないらしい。\n\nガイ者も無事に戻っているし、\n\nおれの仕事じゃないな。\n<PAUSE>\n\n<CLEAR>\n……Ｔシャツ、帰るぞ。\n<PAUSE>\n\n<END>",
+   "en": "I answer a report of a kidnapping case,\nand here you are. Why are you always\nwherever there is trouble!?\n<PAUSE>\n\n<CLEAR>\nBut this time it seems you are not the\nculprit. The victim came back safe, so\nthis is not my job.\n<PAUSE>\n\n<CLEAR>\n...T-Shirt, we are leaving.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "磯野刑事：はいっ！警部！\n<PAUSE>\n\n<END>",
+   "en": "Detective Isono: Yes, Inspector!\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "＞秦野久美子の家。\n<PAUSE>\n\n<END>",
+   "en": ">Kumiko Hatano's house.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "チャイムのボタンを押しますか？\n<END>",
+   "en": "Press the doorbell?\n<END>"
+  },
+  {
+   "jp": "女の声：……どなたですか？\n<END>",
+   "en": "Woman's Voice: ...Who is it?\n<END>"
+  },
+  {
+   "jp": "<FNAME><LNAME>\n<END>",
+   "en": "<FNAME><LNAME>\n<END>"
+  },
+  {
+   "jp": "葛葉キョウジ\n<END>",
+   "en": "Kyouji Kuzunoha\n<END>"
+  },
+  {
+   "jp": "<FNAME><LNAME>さん……？\n\n久美子のお友だちの方ですか。\n<PAUSE>\n\n<CLEAR>\n意識不明のままで、臨海病院に\n\n運びこまれている方ですね。\n<PAUSE>\n\n<CLEAR>\n<FNAME>さんのことで、うちの久美子は、\n\nとても悲しい思いをしています。\n\n悪いイタズラはやめてください。\n<PAUSE>\n\n<END>",
+   "en": "Mr. <FNAME><LNAME>...?\nAre you one of Kumiko's friends?\n<PAUSE>\n\n<CLEAR>\nYou are the one lying unconscious in\nRinkai Hospital, are you not?\n<PAUSE>\n\n<CLEAR>\nKumiko has been terribly sad about you,\n<FNAME>. Please stop this cruel prank.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "存じ上げませんわ。お引き取りください。\n<PAUSE>\n\n<END>",
+   "en": "I do not know you. Please leave.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "久美子：あなたは……？\n<PAUSE>\n\n<END>",
+   "en": "Kumiko: Who are you...?\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "確か、探偵の葛葉キョウジさんですね。\n\nあなたは、臨海病院で生き返られた\n\nそうですね。\n<PAUSE>\n\n<CLEAR>\n……<FNAME>くんは、全然意識が戻らない……\n<PAUSE>\n\n<CLEAR>\n葛葉さん、あなたとは、ずっと前から\n\n知り合いだったような気がします。\n\n不思議ですね。なぜかしら？\n<PAUSE>\n\n<END>",
+   "en": "You are Detective Kyouji Kuzunoha,\naren't you? I heard you came back to\nlife at Rinkai Hospital.\n<PAUSE>\n\n<CLEAR>\n... <FNAME> still has not regained\nconsciousness...\n<PAUSE>\n\n<CLEAR>\nMr. Kuzunoha, I feel as if I have known\nyou for a very long time. It is strange.\nI wonder why?\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "老婆：せっかく、ごりやくがあるって言うで\n\n遠くからお参りに来ただに、工事中だで\n\n入れんだってぇ。どうにかしてくりょ。\n<PAUSE>\n\n<END>",
+   "en": "Old Woman: I came all this way to pray\nbecause they said it works, but now \nthey say construction keeps folks out.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "現場監督：ああ、参ったなあ。\n\n工事が進まねえ……。\n<PAUSE>\n\n<END>",
+   "en": "Foreman: Ah, what a mess.\nThe work just will not move forward...\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "実は、この神社の移転工事をしてんだけど、\n\n立て続けに、事故が起きてねぇ。\n<CLEAR>\n誰かが　りだって言い出したら、\n\n作業員がみんなブルって、\n\n仕事してくれねぇのよ。\n<PAUSE>\n\n<CLEAR>\nおかしなことに、神社の森に入るとなぜか\n\n境内に行けねぇんだ。\n<PAUSE>\n\n<CLEAR>\nあんた、中に入るのかい？\n\nやめた方がいいよ。化け物が出るっていうぜ\n\nほんとかどうかは、知らんがな。\n<PAUSE>\n\n<END>",
+   "en": "We are relocating this shrine, but there\nhas been accident after accident.\n<CLEAR>\nOnce someone called it a curse, all the\nworkers got scared and just \nstopped working.\n<PAUSE>\n\n<CLEAR>\nThe weird thing is, when you enter the\nshrine woods, you somehow cannot \nreach the grounds.\n<PAUSE>\n\n<CLEAR>\nYou going in there? I wouldn't. \nThey say monsters are inside. \nNo idea if that's true, though.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "現場監督：やっぱり、こわくて中に入れねぇ\n\nあんた、こわくねぇのか？\n<PAUSE>\n\n<END>",
+   "en": "Foreman: I still cannot make myself go\ninside. Aren't you scared?\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "＞氷川神社は、その封印としての力を\n\n失っている。\n<PAUSE>\n\n<END>",
+   "en": ">Hikawa Shrine has lost its power as a\nseal.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "＞久美子がいる。声をかけるか？\n<END>",
+   "en": ">Kumiko is here. Speak to her?\n<END>"
+  },
+  {
+   "jp": "久美子：……………………。\n<PAUSE>\n\n<END>",
+   "en": "Kumiko: ................\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "＞もう一度、声をかけるか？\n<END>",
+   "en": ">Speak to her again?\n<END>"
+  },
+  {
+   "jp": "久美子：……はっ、ここは……\n\nわたし、こんな所で何をしてたのかしら。\n<PAUSE>\n\n<END>",
+   "en": "Kumiko: ...Huh? Where am I...?\nWhat was I doing in a place like this?\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "＞久美子は、あわてて立ち去っていった。\n<PAUSE>\n\n<END>",
+   "en": ">Kumiko hurried away.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "レイ：あの子、おかしいんじゃない？\n\nまるで、何かに魅入られたようね。\n<PAUSE>\n\n<END>",
+   "en": "Rei: Is something wrong with that girl?\nIt was like she was possessed.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "男：ここまで、たどり着けたのは、誰だ？\n<PAUSE>\n\n<END>",
+   "en": "Man: ...\nWho has managed to reach this far?\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "おれは、スサノオ。\n\n一応、この氷川神社の祭神ということに\n\nなっている。\n<PAUSE>\n\n<CLEAR>\nスサノオ：ほう、おまえが\n\nデビルサマナーか。なるほど、すばらしい\n\n力を持っているようだが……。\n<PAUSE>\n\n<CLEAR>\nそれにしては、心のほうがあまりに\n\n弱々しいのは、なぜだ？\n<PAUSE>\n\n<CLEAR>\nまるで、自分の身体と心が別もののようだ。\n\n自分を自分と思っていないようだな。\n<PAUSE>\n\n<CLEAR>\nまあいい、人間とは、取るに足らぬことを\n\nくよくよと思い悩むものだからな。\n<PAUSE>\n\n<CLEAR>\nところで、今度のたたり騒ぎは、\n\n人間に警告を発するため起こした。\n<PAUSE>\n\n<CLEAR>\nおまえも悪魔召喚師なら知っていよう、\n\nおまえたちが、<CITY>と呼ぶ、この地に\n\n近ごろ、悪魔があふれだしてきたことを。\n<PAUSE>\n\n<CLEAR>\nそれは、この地にほどこされた封印が\n\n次々と壊され、異界のものを封じる力が\n\n弱まっているせいだ。\n<PAUSE>\n\n<CLEAR>\n封印が壊され、おれの力は、すでに弱り\n\nもう何もできない。せいぜい、たたり騒ぎを\n\n起こして警告するぐらいだ。\n<PAUSE>\n\n<CLEAR>\nいいか、封印が壊されれば、恐ろしいことが\n\n起こる。それだけは、何としても防ぐのだ。\n\nおれに言えることは…………\n<PAUSE>\n\n<CLEAR>\n……………………\n<PAUSE>\n\n<END>",
+   "en": "I am Susano-o, the deity enshrined at\nHikawa Shrine.\n<PAUSE>\n\n<CLEAR>\nSusano-o: So you are the \nDevil Summoner.\nYou hold impressive power...\n<PAUSE>\n\n<CLEAR>\nYet your heart is oddly weak.\n<PAUSE>\n\n<CLEAR>\nIt is as if your body and heart are not\none, as if you do not see yourself as\nyourself.\n<PAUSE>\n\n<CLEAR>\nNo matter. Humans worry over \nthe smallest of things.\n<PAUSE>\n\n<CLEAR>\nI caused these curses to warn mankind.\n<PAUSE>\n\n<CLEAR>\nYou must know demons now flood the\nland you call <CITY>.\n<PAUSE>\n\n<CLEAR>\nThe seals here are being broken one by\none, weakening the power that bars the\nother world.\n<PAUSE>\n\n<CLEAR>\nWith the seals broken, my power has \nfaded. I can only raise a curse \nas warning....\n<PAUSE>\n\n<CLEAR>\nIf the seals fall, disaster will come.\nPrevent it at any cost. That is all...\n<PAUSE>\n\n<CLEAR>\n................\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "＞<CITY>市立博物館\n<PAUSE>\n\n<END>",
+   "en": "><CITY> Municipal Museum\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "＞「閉館中」\n\n　　　　　　　　　　　<CITY>市立博物館\n<PAUSE>\n\n<END>",
+   "en": ">\"Closed\"\n                       <CITY> Museum\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "セキュリティがかかっていて、\n\n入り口は、開きそうにない。\n<PAUSE>\n\n<END>",
+   "en": "Security is active.\nThe entrance does not look like it will\nopen.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "久美子：こっちは、博物館よ。\n\n図書館は、向かいの海側の建物でしょう。\n<PAUSE>\n\n<END>",
+   "en": "Kumiko: This is the museum.\nThe library is the seaside building\nacross the way, isn't it?\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "久美子：わたし、学校へ行く用があるの。\n\n笠置山に行きましょ。\n<PAUSE>\n\n<END>",
+   "en": "Kumiko: I need to go to school.\nLet's go to Mount Kasagi.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "＞博物館の所蔵品が展示されていたが、\n\n持ち去られた。\n<PAUSE>\n\n<END>",
+   "en": ">Museum exhibits were displayed here,\nbut they have been taken away.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "＞博物館の所蔵品、<$80><$18>\n\nが展示されている。\n<PAUSE>\n\n<CLEAR>\n展示されている物を取りますか？\n<END>",
+   "en": ">The museum exhibit, <$80><$18>, is on display.\n<PAUSE>\n\n<CLEAR>\nTake the displayed item?\n<END>"
+  },
+  {
+   "jp": "<$80><$18>を手に入れた。\n<PAUSE>\n\n<END>",
+   "en": ">Obtained <$80><$18>.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "アイテムが一杯なので、何か捨てなければ\n\n手に入れられない。\n<END>",
+   "en": "Your inventory is full. You cannot take\nit unless you discard something.\n<END>"
+  },
+  {
+   "jp": "珍しいツボを手に入れた。\n<PAUSE>\n\n<END>",
+   "en": "Obtained a rare jar.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "美しい絵を手に入れた。\n<PAUSE>\n\n<END>",
+   "en": "Obtained a beautiful painting.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "高価な像を手に入れた。\n<PAUSE>\n\n<END>",
+   "en": "Obtained an expensive statue.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "＞博物館の所蔵品、珍しいツボが\n\n展示されている。\n<PAUSE>\n\n<CLEAR>\n展示されている物を取りますか？\n<END>",
+   "en": ">A rare jar from the\nmuseum collection is on display.\n<PAUSE>\n\n<CLEAR>\nTake the displayed item?\n<END>"
+  },
+  {
+   "jp": "＞博物館の所蔵品、美しい絵が\n\n展示されている。\n<PAUSE>\n\n<CLEAR>\n展示されている物を取りますか？\n<END>",
+   "en": ">A beautiful painting from the museum\ncollection is on display.\n<PAUSE>\n\n<CLEAR>\nTake the displayed item?\n<END>"
+  },
+  {
+   "jp": "＞博物館の所蔵品、高価な像が\n\n展示されている。\n<PAUSE>\n\n<CLEAR>\n展示されている物を取りますか？\n<END>",
+   "en": ">An expensive statue from the museum\ncollection is on display.\n<PAUSE>\n\n<CLEAR>\nTake the displayed item?\n<END>"
+  },
+  {
+   "jp": "レイ：気をつけて！何かが……\n<PAUSE>\n\n<END>",
+   "en": "Rei: Watch out! Something is...\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ああっ！！\n<PAUSE>\n\n<END>",
+   "en": "Aah!\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "＞レイが、ブロンズ像になってしまった。\n<PAUSE>\n\n<END>",
+   "en": ">Rei has been turned\ninto a bronze statue.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "悪魔：見事にワナにかかったな。\n\n美しい像が出来たぞ。\n<PAUSE>\n\n<CLEAR>\nこのダンタリアン様のコレクションが\n\nまた一つ増えたぞ。\n<PAUSE>\n\n<CLEAR>\nこの美しい像も、展示してやろう。\n<PAUSE>\n\n<END>",
+   "en": "Demon: You fell neatly into my trap.\nWhat a lovely statue.\n<PAUSE>\n\n<CLEAR>\nLord Dantalion's collection has gained\nanother piece.\n<PAUSE>\n\n<CLEAR>\nI shall put this beautiful statue on\ndisplay too.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "＞博物館に取りついていた、\n\n堕天使ダンタリアンがいた部屋。\n<PAUSE>\n\n<END>",
+   "en": ">The room where the fallen angel\nDantalion, who haunted the museum, \nwas found.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ダンタリアン：ここへ来るまでに、\n\nじゅうぶん見て来ただろう。\n<PAUSE>\n\n<CLEAR>\nどうだね、この博物館すべてが、\n\n私のコレクションだ。\n<PAUSE>\n\n<CLEAR>\nだが、私が求めているのは物自体ではない。\n\n物に取りつかれた、愚かな人間の魂だ。\n<PAUSE>\n\n<CLEAR>\nこの博物館の物は、多くの人間の魂を\n\n捕らえて来たものばかり。とらわれの魂の\n\n無念の想いこそ、私のエナジーなのだ。\n<PAUSE>\n\n<CLEAR>\n君に同行していた女は、いいコレクションに\n\nなったぞ。\n<PAUSE>\n\n<CLEAR>\nでは、君もここに倒れ、無念の想いと化して\n\n私のエナジーとなるがよい。\n<PAUSE>\n\n<END>",
+   "en": "Dantalion: You saw enough on the way.\nThis entire museum is my collection.\n<PAUSE>\n\n<CLEAR>\nBut I seek not objects, but the souls of\nfools possessed by them.\n<PAUSE>\n\n<CLEAR>\nThese exhibits have captured many \nsouls. Their regrets are my energy.\n<PAUSE>\n\n<CLEAR>\nThe woman with you became a \nfine piece...\n<PAUSE>\n\n<CLEAR>\nNow fall here!\nBecome my energy too!\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ダンタリアン：せ、せっかく……\n\n……いいコレクションを……\n\n手に入れたというのに……\n<PAUSE>\n\n<END>",
+   "en": "Dantalion: A-after I finally...\n...obtained such a fine collection...\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "＞<$80><$18>を手に入れた。\n<PAUSE>\n\n<END>",
+   "en": ">Obtained <$80><$18>.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "レイ：ブロンズ像にされていた間って、\n\nとても苦しかったのよ。\n<PAUSE>\n\n<CLEAR>\nここに来るのは、\n\nあまりいい気分じゃないわね。\n<PAUSE>\n\n<END>",
+   "en": "Rei: Being turned into a bronze statue\nwas awful.\n<PAUSE>\n\n<CLEAR>\nI do not feel very\ngood about coming back here.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "＞ブロンズ像にされたレイを\n\n元に戻しますか？\n<END>",
+   "en": ">Return bronze-statue Rei to normal?\n<END>"
+  },
+  {
+   "jp": "ペトラノンを使った。\n<PAUSE>\n\n<END>",
+   "en": "Used Petranon.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "レイ：……助けてくれたのね。\n\nありがとう……本当に……。\n<PAUSE>\n\n<CLEAR>\n以前のキョウジだったら、こんな時は、\n\n私を見捨てて、絶対に助けてはくれなかった\n\nはずだわ。\n<PAUSE>\n\n<CLEAR>\n……今まで、あなたを疑ってたけど、\n\nあなたが、本当にキョウジなのか誰なのか\n\nもうどうでもいいわ。\n<PAUSE>\n\n<CLEAR>\n私を助けてくれた、この借りを返したいし\n\n……それに、あなたが以前のキョウジ以上\n\nに信頼できる人物だって分かった。\n<PAUSE>\n\n<CLEAR>\nあらためて、これからもパートナーとして\n\n協力させてもらうわ。\n<PAUSE>\n\n<CLEAR>\nありがとう、キョウジ。\n<PAUSE>\n\n<END>",
+   "en": "Rei: ...You saved me.\nThank you... truly.\n<PAUSE>\n\n<CLEAR>\nThe old Kyouji would have just \nabandoned me. \nHe never would have saved me.\n<PAUSE>\n\n<CLEAR>\nI doubted you, but now I don't care \nif you're Kyouji or someone else.\n<PAUSE>\n\n<CLEAR>\nI want to repay you, and I know I can\ntrust you more than the old Kyouji.\n<PAUSE>\n\n<CLEAR>\nPlease, \nlet me keep helping as your partner!\n<PAUSE>\n\n<CLEAR>\nThank you, Kyouji.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "＞レイのブロンズ像がある。\n\nレイの思念が伝わってくる…………。\n<PAUSE>\n\n<CLEAR>\nレイ：……た、助けて…………\n\nダンタリアンを倒せば……助かる……。\n<PAUSE>\n\n<END>",
+   "en": ">Rei's bronze statue is here.\nRei's thoughts are reaching you...\n<PAUSE>\n\n<CLEAR>\nRei: ...H-help me...\nIf you defeat Dantalion... I can be\nsaved...\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "レイ：……は、早く……\n\n……た、助けて…………\n<PAUSE>\n\n<END>",
+   "en": "Rei: ...H-hurry...\n...h-help me...\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "＞展示室には、封印のために建てられた\n\nはずの<$11><$17>が、置かれている。\n<PAUSE>\n\n<END>",
+   "en": ">The exhibit hall contains a shrine\nthat should have been erected as a seal.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "レイ：……なぜ、こんなところに\n\nこんなものが……ねえ、見て。\n<PAUSE>\n\n<CLEAR>\nここに展示されてるのを……\n<PAUSE>\n\n<END>",
+   "en": "Rei: ...Why is something like this here?\nHey, look at the display...\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "＞「この<$11><$17>が、何の目的で建てられたかは、\n\n明らかではありません。形状から、奈良時代\n\n以前の古いものと考えられます。」\n<PAUSE>\n\n<CLEAR>\nと、書かれている。\n<PAUSE>\n\n<END>",
+   "en": ">\"The purpose for which this shrine was\nerected is unknown. Its form suggests it\npredates the Nara period.\"\n<PAUSE>\n\n<CLEAR>\nThat is what the sign says.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "レイ：この<$11><$17>は、なにかを封じるために\n\n建てられるものよ。建てられる場所は、\n\n風水の術に基づいて決められるはず。\n<PAUSE>\n\n<CLEAR>\n本来の場所から動かされたら、封印の\n\n効力は失われるし、こんな不特定多数の人が\n\n訪れる場所に置かれたら、\n<PAUSE>\n\n<CLEAR>\n封印の力は、ますます弱まってしまう。\n\nこれは、どう考えても意図してやっていると\n\nしか思えないわ。\n<PAUSE>\n\n<END>",
+   "en": "Rei: This shrine is built to seal \nsomething. Its location should be chosen\nby the arts of feng shui.\n<PAUSE>\n\n<CLEAR>\nIf it is moved from its proper site, the\nseal loses power. If it is put where\ncountless people come and go,\n<PAUSE>\n\n<CLEAR>\nthe seal grows even weaker. \nThere is no way this was anything but \ndeliberate!\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "＞展示室に<$11><$17>が展示されている。\n<PAUSE>\n\n<CLEAR>\n<$11><$17>を見ていきますか？\n<END>",
+   "en": ">A shrine is displayed in the exhibit\nhall.\n<PAUSE>\n\n<CLEAR>\nLook at the shrine?\n<END>"
+  },
+  {
+   "jp": "ＴＶ局員：こちらは、東亜テレビです。\n\n関係者以外の方は、局内には入れません。\n<PAUSE>\n\n<END>",
+   "en": "TV Station Staff: This is Toa TV.\nOnly authorized personnel may \nenter the station.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ユリア：わたし、絶対アイドル！\n\nスーパーアイドル！！永遠にアイドルよ！！\n<PAUSE>\n\n<CLEAR>\nスピーディー：おれのギターテクは世界一！\n\nおれは、スーパースター！！\n\n誰にも負けないぜ！！\n<PAUSE>\n\n<CLEAR>\nオルゴンゴースト様のエナジーで\n\nおれたちは、永遠にスーパースターだ！！\n\n邪魔するヤツは、皆殺しだぜぇ！！\n<PAUSE>\n\n<CLEAR>\nミキヤ：……………………。\n<PAUSE>\n\n<END>",
+   "en": "Yulia: I am an idol forever!\nA super idol! An eternal idol!\n<PAUSE>\n\n<CLEAR>\nSpeedy: My guitar technique is the best\nin the world! I am a superstar!\nNo one can beat me!\n<PAUSE>\n\n<CLEAR>\nWith Lord Orgone Ghost's energy, \nwe will be superstars forever!\nAnyone who gets in our way dies!\n<PAUSE>\n\n<CLEAR>\nMikiya: ................\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ユリア：……いやぁああああ！！\n\nアイドルはＴＶに出なくちゃああああ……\n<PAUSE>\n\n<CLEAR>\nスピーディー：……やはり、天才は\n\n死ななきゃいけないのか…………\n<PAUSE>\n\n<CLEAR>\nミキヤ：……………………。\n<PAUSE>\n\n<CLEAR>\n＞動力室の機能は、止まった。\n<PAUSE>\n\n<END>",
+   "en": "Yulia: ...Nooooo!\nAn idol has to be on TV...\n<PAUSE>\n\n<CLEAR>\nSpeedy: ...So even a\ngenius has to die...\n<PAUSE>\n\n<CLEAR>\nMikiya: ................\n<PAUSE>\n\n<CLEAR>\n>The power room has malfunctioned.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "＞動力室は、機能を止めている。\n<PAUSE>\n\n<END>\n\n\n\n\n１９２ＴＶ局舎屋上矢来ＴＶ局",
+   "en": ">The power room has malfunctioned.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "＞電波塔へ行きますか？\n<END>",
+   "en": ">Go to the broadcast tower?\n<END>"
+  },
+  {
+   "jp": "＞ＴＶ局内へ行きますか？\n<END>",
+   "en": ">Go inside the TV station?\n<END>"
+  },
+  {
+   "jp": "オルゴンゴースト：ぅおおおおおお……\n\n動力室の３人組は、どうした…………\n\nエナジーが全然集まってこんぞぉ……。\n<PAUSE>\n\n<END>",
+   "en": "Orgone Ghost: Uoooooooh...\nWhat happened to the three in the \npower room...? No energy is coming in...\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "オルゴンゴースト：ぅぉぉぉぉぉぉ……\n\n……エ、エナジーがなければ……\n\n……勝てん……。\n<PAUSE>\n\n<END>",
+   "en": "Orgone Ghost: Uoooooooh...\n...Without energy... I cannot win...\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "オルゴンゴースト：ぐおおおおおおおおお！\n\nエナジーが、みなぎるみなぎる！\n\n電波が電気が怨念が、集まる集まる！\n<PAUSE>\n\n<CLEAR>\n気持ちいいぞぉおおおおおおおおおおおお！\n\nおまえも、おれのエナジーにしてやるぜぇ！\n<PAUSE>\n\n<END>",
+   "en": "Orgone Ghost: Guooooooooo!\nEnergy fills me, fills me!\nWaves, electricity, grudges all gather!\n<PAUSE>\n\n<CLEAR>\nIt feels so gooooood!\nYou will become my energy too!\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "オルゴンゴースト：ぐあああああああ……\n\nエナジーが、出て行く出て行く……。\n<PAUSE>\n\n<END>",
+   "en": "Orgone Ghost: Guaaaaaah...\nThe energy is leaving me...\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "磯野刑事：ひええええっ！！\n\n命ばかりは、お助けをっ！！\n\nおれは、食べてもうまくないっス！！\n<PAUSE>\n\n<END>",
+   "en": "Detective Isono: Hieeeee!\nSpare my life!\nI would not taste good at all!\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "……な、なんだ、葛葉か……。\n<PAUSE>\n\n<CLEAR>\nなんで、おれがここにいるかというとだな、\n\n百地警部が、不当に監禁されてしまったので\n\n救出に向かうところなのだ。\n<PAUSE>\n\n<CLEAR>\nところが、署内は化け物がウロウロして、\n\n警部の所在も分からず、手が出せないのだ。\n\n……ば、化け物が怖いわけじゃないぞ。\n<PAUSE>\n\n<CLEAR>\nで、化け物退治の専門家、デビルサマナー\n\nなる者がいるというので、署内の化け物退治\n\nを依頼したのだ。\n<PAUSE>\n\n<CLEAR>\nデビルサマナーの代理人マリーには、\n\n￥１００００００．も取られたが、\n\n尊敬する百地警部を助けるためだ。\n<PAUSE>\n\n<CLEAR>\n金には、かえられん。\n\n……かえられんが、ヘソクリがパーだ……。\n\nせっかく、ダービー当てたのに……。\n<PAUSE>\n\n<CLEAR>\n……ま、まさか、葛葉、おまえが\n\nデビルサマナーなのか？\n<PAUSE>\n\n<END>",
+   "en": "...W-wait, it is you, Kuzunoha...\n<PAUSE>\n\n<CLEAR>\nWhy am I here? \nInspector Momochi was unjustly jailed, \nso I came to rescue him.\n<PAUSE>\n\n<CLEAR>\nBut, monsters roam the\nstation, and I don't know where he is.\nI'm not scared.\n<PAUSE>\n\n<CLEAR>\nSo I hired a Devil Summoner through\nhis agent Marie to clear them out.\n<PAUSE>\n\n<CLEAR>\nMarie charged 1000000 yen, but it is to\nsave my respected inspector.\n<PAUSE>\n\n<CLEAR>\nMoney is no object... though my secret\nsavings are gone...\n<PAUSE>\n\n<CLEAR>\n...Wait, Kuzunoha.\nAre you the Devil Summoner?\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "……な、なんだ、葛葉か……。\n<PAUSE>\n\n<CLEAR>\nおまえも、よく無事でいられるな。\n\nお、おれは今、警部救出の作戦を考えている\n\nところだ。\n<PAUSE>\n\n<CLEAR>\nおそらく、警部は地階の留置場に入れられて\n\nいると思うが……。\n<PAUSE>\n\n<END>",
+   "en": "...W-wait, it is you, Kuzunoha...\n<PAUSE>\n\n<CLEAR>\nYou are amazingly unharmed.\nI am now planning the\ninspector's rescue.\n<PAUSE>\n\n<CLEAR>\nI believe he is being\nheld in the basement cells...\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "百地警部：誰だ！？\n<PAUSE>\n\n<END>",
+   "en": "Inspector Momochi: Who is there!?\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "きさまは、葛葉キョウジ？\n\nよく、ここまで来られたな。\n\n前々から、ただ者ではないとは思っていたが\n<PAUSE>\n\n<CLEAR>\n……まさか、おれがブタ箱にぶちこまれる\n\nとは、思わなかったよ。\n<PAUSE>\n\n<CLEAR>\nこのところの一連の化け物騒ぎを追ったのは\n\nおれのカンが、これはどうも怪しい、\n\nと働いたからだ。\n<PAUSE>\n\n<CLEAR>\nそして、どうやらすべて何者かが裏で糸を\n\n引いているらしいところまで、つかんだ。\n\n個人じゃない、大きな組織だ。\n<PAUSE>\n\n<CLEAR>\n詳しいことは、捜査上の秘密で言えんが。\n<PAUSE>\n\n<CLEAR>\nさらに、捜査を進めようとしたら、\n\n署長が止めるように言って来やがった。\n\n当然おれは、断った。\n<PAUSE>\n\n<CLEAR>\nそうしたら、即、ブタ箱行きでこのザマだ。\n\nどうやら、一連の化け物騒ぎには、\n\n署長もからんでるらしい。\n<PAUSE>\n\n<CLEAR>\nおっと、長話が過ぎたな。\n\nそれじゃあ、おれは逃げ出させてもらうぜ。\n\nこんな化け物だらけの署内に長居は無用だ。\n<PAUSE>\n\n<CLEAR>\nひと思いに署長をヤっちまえば、\n\n化け物どもも、いなくなるかもしれんがな。\n<PAUSE>\n\n<END>",
+   "en": "You are Kyouji Kuzunoha?\nI am impressed you made it this far.\n<PAUSE>\n\n<CLEAR>\n...I never thought I would be thrown \nin a cell.\n<PAUSE>\n\n<CLEAR>\nI followed these monster cases because\nmy gut told me something was wrong.\n<PAUSE>\n\n<CLEAR>\nSomeone is pulling the strings here...\nNot one person. A large organization.\n<PAUSE>\n\n<CLEAR>\nThe details are part of the\ninvestigation.\n<PAUSE>\n\n<CLEAR>\nWhen I pushed further, the chief \nordered me to stop. \nNaturally, I refused.\n<PAUSE>\n\n<CLEAR>\nThen I landed here. \nLooks like the chief is mixed up in the \nmonster trouble too.\n<PAUSE>\n\n<CLEAR>\nEnough talk, I'm leaving this station\nfull of monsters.\n<PAUSE>\n\n<CLEAR>\nIf someone takes out the chief, the\nmonsters might vanish too.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "＞百地警部は、脱出したようだ。\n<PAUSE>\n\n<END>",
+   "en": ">Inspector Momochi\nseems to have escaped.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "警察署長：誰かね？署長室に入るときは\n\nノックをしたまえ。\n<PAUSE>\n\n<END>",
+   "en": "Police Chief: Who is it? Knock before\nyou enter the chief's office.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "君は確か……私立探偵の葛葉キョウジくん\n\n……だったかな。\n<PAUSE>\n\n<CLEAR>\nちょろちょろと動いて、少々目障りだった\n\nので、シド・デイビスに始末させたはずだが\n\nしぶとく生きていたようだな。\n<PAUSE>\n\n<CLEAR>\nまあ、君のようなネズミ１ぴきが死のうと、\n\n生きようと、関係ない。\n\n我々の計画は、着々と進んでいる。\n<PAUSE>\n\n<CLEAR>\nそう、封印は破壊されつつあるのだ。\n\nそして、封印の力が無くなった時……\n<PAUSE>\n\n<CLEAR>\nこれ以上は、君が知っても無駄だろう。\n\nなぜなら、君はここで最期を迎えるのだ。\n<PAUSE>\n\n<END>",
+   "en": "You are... private detective Kyouji\nKuzunoha, I believe.\n<PAUSE>\n\n<CLEAR>\nYou became a nuisance,\nso I had Sid Davis\ndispose of you. Yet you survived.\n<PAUSE>\n\n<CLEAR>\nBut one rat living or dying changes\nnothing. Our plan moves steadily ahead.\n<PAUSE>\n\n<CLEAR>\nYes, the seals are being destroyed.\nAnd when their power is gone...\n<PAUSE>\n\n<CLEAR>\nThere is no point telling you more.\nYou will die here.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "クバンダ：組織の大幹部たる我が手にかかり\n\n死ねることを、幸せに思うがよい。\n<PAUSE>\n\n<END>",
+   "en": "Kubanda: Rejoice that you may die by\nthe hand of a high officer of the \norganization!\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "クバンダ：……私が最期を迎えるとはな。\n\nだが、封印の力が無くなるまで、まもなくだ\n\nその時は、君も最期だ……。\n<PAUSE>\n\n<END>",
+   "en": "Kubanda: ...So this is my end. But, my\nseals will soon lose their power. When\nthat time comes, you will end too!\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "<END>"
+  },
+  {
+   "jp": "＞関帝廟。\n\nかつての英雄、関羽雲長が神格化され\n\nカンセイテイクンとして、祭られている。\n<PAUSE>\n\n<END>",
+   "en": ">Kanteibyo Temple.\nGuan Yu Yunchang, a hero of old, is\ndeified here as Kanseiteikun.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "カンセイテイクン：戦え……戦え……、\n\n我と戦え……我と戦え……。\n<PAUSE>\n\n<CLEAR>\n……戦って、我が足元に屍をさらせ……。\n<PAUSE>\n\n<END>",
+   "en": "Kanseiteikun: Fight... fight...\nFight me... fight me...\n<PAUSE>\n\n<CLEAR>\n...Fight, and leave your\ncorpse at my feet.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "カンセイテイクン：……我は、一体何を\n\nしていたか。\n<PAUSE>\n\n<CLEAR>\nどうやら、そなたが我を正気に戻してくれた\n\nようだな。礼を言うぞ。\n<PAUSE>\n\n<CLEAR>\n今、この地には、悪しき怨念が吹き出そうと\n\nしておる。その強さは、我が正気を失う程。\n<PAUSE>\n\n<CLEAR>\nもともと、怨念は永きにわたり、\n\nこの地に封じられていたもの。\n<PAUSE>\n\n<CLEAR>\nこれを、再び復活させようとする者どもが\n\nおるようだ。\n<PAUSE>\n\n<CLEAR>\nそのたくらみを、防ぐためなら\n\n助力は、惜しまぬ。\n<PAUSE>\n\n<CLEAR>\n我を合体の秘術でよみがえらせたとき、\n\n我が力、そなたのものとなろう……。\n<PAUSE>\n\n<END>",
+   "en": "Kanseiteikun: ...What was I doing?\n<PAUSE>\n\n<CLEAR>\nYou restored my senses. I thank you.\n<PAUSE>\n\n<CLEAR>\nA wicked grudge is about to pour from\nthis land. It was strong enough to steal\nmy reason.\n<PAUSE>\n\n<CLEAR>\nThat grudge was sealed here for ages.\n<PAUSE>\n\n<CLEAR>\nSome seek to revive it.\n<PAUSE>\n\n<CLEAR>\nIf you would stop them, I will aid you.\n<PAUSE>\n\n<CLEAR>\nRevive me through fusion's secret art,\nand my power shall be yours...\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "中国系の男：四川飯店、今日はお休みよ。\n\n中華街もすっかり店じまいするしまつで、\n\nまったく商売あがったりよ。\n<PAUSE>\n\n<END>",
+   "en": "Chinese Man: Szechuan Restaurant is\nclosed today. Chinatown is closing shop\nall over. Business is ruined.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "中国系の男：いやぁ、今度の働きは\n\nご苦労さんだったね。\n<PAUSE>\n\n<CLEAR>\n私、中華街のまとめ役をしている陳健民。\n\nマリーさんとは、古くからの知り合いでね、\n\nあなたに依頼してもらったよ。\n<PAUSE>\n\n<CLEAR>\nどうも、悪魔を暴れさせたいやつがいる\n\nらしいが、私たち華僑は、商売ができないと\n\n死んでしまうよ。\n<PAUSE>\n\n<CLEAR>\n悪魔なんぞに、暴れられたら商売上がったり\n\nだからね。ほんとに助かったよ。\n\nありがとう、ありがとう。\n<PAUSE>\n\n<CLEAR>\nほんの気持ちだけども、これを受け取って\n\nほしいね。我々の感謝の気持ちだ。\n\n￥５００００．ある。\n<PAUSE>\n\n<END>",
+   "en": "Chinese Man: You did good work.\nThank you.\n<PAUSE>\n\n<CLEAR>\nI am Chen Kenmin, organizer of\nChinatown. Marie is an old friend, so I\nhired you through her.\n<PAUSE>\n\n<CLEAR>\nSomeone wants demons running wild,\nbut we cannot live if we cannot do\nbusiness.\n<PAUSE>\n\n<CLEAR>\nIf demons run loose, business is\nfinished. You truly saved us. Thank you.\n<PAUSE>\n\n<CLEAR>\nPlease accept our gratitude. It is 50000\nyen.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "さて、あなたにぜひ紹介したい人がいるよ。\n\n……大佐、どうぞ。\n<PAUSE>\n\n<END>",
+   "en": "Now there is someone I would like you\nto meet. ...Colonel, please come in.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "こちら、在日米軍<CITY>基地の\n\nクーパースミス大佐です。\n<PAUSE>\n\n<END>",
+   "en": "This is Colonel Coopersmith of the U.S.\nforces stationed at <CITY> Base.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "大佐：私が、クーパースミスだ。\n\n<CITY>ベースの補給部隊の司令をしている。\n\nよろしく、ミスタ・キョウジ・クズノハ。\n<PAUSE>\n\n<CLEAR>\n君は、アクマをあやつって、アクマと戦って\n\nいるそうだな。君にいいものをあげよう。\n<PAUSE>\n\n<CLEAR>\n我々が保有する秘密兵器を、\n\n君に使ってもらいたい。\n<PAUSE>\n\n<CLEAR>\n私のオールド・グッド・フレンド\n\nミスター・チンを助けてくれた礼だ。\n<PAUSE>\n\n<CLEAR>\n矢来区の地下水道を、西へ向かって進めば\n\n我々の武器倉庫の真下へ出られるだろう。\n\nいつでも歓迎する。\n<PAUSE>\n\n<END>",
+   "en": "Colonel: I am Coopersmith, commander \nof the supply unit at <CITY> Base.\nPleased to meet you, Mr. Kuzunoha.\n<PAUSE>\n\n<CLEAR>\nI hear you command demons and fight \nthem. I have something for you.\n<PAUSE>\n\n<CLEAR>\nI want you to use our secret weapons.\n<PAUSE>\n\n<CLEAR>\nIt's a thanks for helping my old good\nfriend Mr. Chen.\n<PAUSE>\n\n<CLEAR>\nGo west through the Yarai sewer and \nyou will reach our armory.\nYou're welcome.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "陳健民：よかったね、葛葉さん。\n\nあなたに大佐を紹介した、私もうれしいよ。\n<PAUSE>\n\n<CLEAR>\nああ、これ、ＩＤカードね。あげるよ。\n\nこれ持ってれば、大佐のところまで\n\n行けるね。\n<PAUSE>\n\n<CLEAR>\n＞偽造ＩＤカードを手に入れた。\n<PAUSE>\n\n<END>",
+   "en": "Chen Kenmin: Good for you, Kuzunoha.\nI am glad I introduced\nyou to the colonel.\n<PAUSE>\n\n<CLEAR>\nAh, here is an ID card. Take it.\nWith this, you can reach the colonel.\n<PAUSE>\n\n<CLEAR>\n>Obtained a forged ID card.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "陳健民：こんにちは、葛葉さん。\n\nクーパースミス大佐のところへ\n\n行ったらしいね。\n<PAUSE>\n\n<CLEAR>\n大佐は、親切なお人。\n\n色んな武器をゆずってくれたでしょう。\n\nよかったね。\n<PAUSE>\n\n<END>",
+   "en": "Chen Kenmin: Hello, Kuzunoha. I hear\nyou went to see Colonel Coopersmith.\n<PAUSE>\n\n<CLEAR>\nThe colonel is a kind man. He must\nhave let you have many weapons. Very\ngood.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "陳健民：こんにちは、葛葉さん。\n\nまだ、クーパースミス大佐のところへ\n\n行ってないようね？\n<PAUSE>\n\n<CLEAR>\n矢来区の地下水道を、西へ向かって進めば\n\n米軍基地の武器倉庫の真下へ出られるよ。\n<PAUSE>\n\n<END>",
+   "en": "Chen Kenmin: Hello, Kuzunoha. You\nhave not gone to see Colonel\nCoopersmith yet, have you?\n<PAUSE>\n\n<CLEAR>\nGo west through the Yarai sewer and\nyou will come out under the U.S. base\narmory.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "陳健民：持ちきれませんか？\n\nでは、持てる額までにしておきましょう。\n\n多すぎる金は、人を不幸にするからね。\n<PAUSE>\n\n<END>",
+   "en": "Chen Kenmin: You can't carry it all? I \nwill give you only what you can hold. \nToo much money makes people crazy.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "陳健民：持ち金を減らして来たなら、\n\n￥５００００　お渡ししましょう。\n<PAUSE>\n\n<END>",
+   "en": "Chen Kenmin: If you reduce your cash,\nI will give you 50000 yen.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "兵士：ココヲ通レバ近道ダ。マタ来イヨ。\n<PAUSE>\n\n<END>",
+   "en": "Soldier: This way is\nshortcut. Come again.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "兵士：ＳＴＯＰ！トマレ！！\n<PAUSE>\n\n<CLEAR>\nＩＤカードガ無ケレバ通レナイ\n<PAUSE>\n\n<END>",
+   "en": "Soldier: STOP! Halt!\n<PAUSE>\n\n<CLEAR>\nNo ID card, no passage.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "オトナシクヒキ返サナイト撃ツゾ！\n<PAUSE>\n\n<END>",
+   "en": "Turn back quietly or I shoot!\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ＩＤカードヲ持ッテイルノカ？\n<PAUSE>\n\n<CLEAR>\nフフフッ、ヨクデキテイルナ。\n\n大佐ノ客ダナ、通ッテイイゾ。\n<PAUSE>\n\n<END>",
+   "en": "Do you have an ID card?\n<PAUSE>\n\n<CLEAR>\nHeh heh, this is well made.\n\nYou are the colonel's\nguest. You may pass.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "兵士：おまえハ、アクマと戦っているのカ？\n\n大佐かラ、強力な武器を手に入れたカ。\n<PAUSE>\n\n<CLEAR>\n大佐も商売上手だナ、アクマと戦う者の\n\nためと言っテ、武器庫の物を売って\n\nもうけていル。\n<PAUSE>\n\n<CLEAR>\n本当ニ、アクマと戦う者のためなラ、\n\n金を取るかイ？武器庫の物ハ、大佐の物じゃ\n\nないんダ。\n<PAUSE>\n\n<END>",
+   "en": "Soldier: You fight demons? Did you get\npowerful weapons from the colonel?\n<PAUSE>\n\n<CLEAR>\nThe colonel knows business. He sells\narmory stock, saying it is for those who\nfight demons, and makes a profit.\n<PAUSE>\n\n<CLEAR>\nIf it is really for demon fighters,\nwould he charge money? The armory\nstock is not his property.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "＞主のいなくなった屋敷の門は\n\n固く閉ざされている。\n<PAUSE>\n\n<END>",
+   "en": ">The gate of the masterless mansion is\nfirmly shut.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "＞屋敷の中に入りますか？\n<END>",
+   "en": ">Enter the mansion?\n<END>"
+  },
+  {
+   "jp": "タカシ：よく、ここに来たな。\n\nおれが、門を開けてやるぜ。\n<PAUSE>\n\n<END>",
+   "en": "Takashi: You made it here.\nI will open the gate for you.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "タカシ：さあ、さっさと中に入んな。\n<PAUSE>\n\n<END>",
+   "en": "Takashi: Now get inside already.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "＞天堂組会長、天堂天山の屋敷。\n\n門は固く閉ざされている。\n<PAUSE>\n\n<END>",
+   "en": ">The mansion of Tenzan\nTendo, chairman of the Tendo-gumi.\nThe gate is firmly shut.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "天山：われぇ、どこの三下じゃ？\n<PAUSE>\n\n<END>",
+   "en": "Tenzan: Hey, what gutter punk are you?\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "わしが天堂組会長、天堂天山と知ってか。\n<PAUSE>\n\n<CLEAR>\nここまで来るたぁ、立派なもんだが、\n\nわしのタマァ取らせんぞ。\n\nとっとと、死にさらせ。\n<PAUSE>\n\n<END>",
+   "en": "Do you know I am Tenzan Tendo,\nchairman of the Tendo-gumi?\n<PAUSE>\n\n<CLEAR>\nIt is impressive you got this far, but\nyou will not take my head. Die already.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "天山：ぐうっ、若返りの力が切れたか……\n\nもっと血を、子分どもに集めさせた血を\n\nためた黄金像を…………。\n<PAUSE>\n\n<CLEAR>\n……まだまだ戦える……\n\n血を、黄金像を…………。\n<PAUSE>\n\n<END>",
+   "en": "Tenzan: Guh... the power of youth is\nfading...\n<PAUSE>\n\n<CLEAR>\nMore blood... the blood\nmy men gathered...\nthe golden statue that held it...\n<PAUSE>\n\n<CLEAR>\n...I can still fight...\nBlood... the golden statue...\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "シド：そこまででス。天堂さン。\n\nあなたの役目ハ、終わりましタ。あなたニ\n\nこれ以上エナジーを使わせるのはムダでス。\n<PAUSE>\n\n<CLEAR>\nあなたハ、子分を使って地上げしたリ、\n\n建設会社ニ、封印の<$11><$17>や神社を壊させたリ、\n\n吸血鬼となっテ、血を集めてくれましタ。\n<PAUSE>\n\n<CLEAR>\nあなたの仕事ハ、これでおしまいでス。\n\nもう一度、デビルサマナーと戦ってモ\n\n勝てないでしょウ。\n<PAUSE>\n\n<CLEAR>\n利用価値がなくなリ、戦いにも負けタ、\n\nあなたハ、元のあわれな老人に戻っテ、\n\n死ぬのでス。\n<PAUSE>\n\n<CLEAR>\nでハ、さようなラ。\n<PAUSE>\n\n<END>",
+   "en": "Sid: That is far enough, Mr. Tendo.\nYour role is over. More energy spent\non you would be wasteful.\n<PAUSE>\n\n<CLEAR>\nYou used your men for land sharking\nand had sealing sanctuaries and shrines\ndestroyed.\n<PAUSE>\n\n<CLEAR>\nYou became a vampire and gathered\nblood. Your work is complete.\n<PAUSE>\n\n<CLEAR>\nYou cannot beat the Devil Summoner\nagain.\n<PAUSE>\n\n<CLEAR>\nYou have no value left. Return to the\npitiful old man you were, and die.\n<PAUSE>\n\n<CLEAR>\nGoodbye.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "天山：……これで死ぬんか……\n\nくそっ、おれはやつらにおどらされたあげく\n\n死ぬんか…………。\n<PAUSE>\n\n<END>",
+   "en": "Tenzan: ...So this is where I die...\nDamn it. They used me like a puppet,\nand now I die...\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "＞市長は、どこかへ行ってしまったようだ。\n<PAUSE>\n\n<END>",
+   "en": ">The mayor seems to have gone\nsomewhere.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "藤原市長：ひ、ひええっ！お助けを！\n\n命ばかりは、助けてくれえっ！！\n<PAUSE>\n\n<CLEAR>\n……わ、わしは、何も知らん。\n\n再開発計画も、この新市庁舎の建設も、\n\nみんな山城議員がやったこと。\n<PAUSE>\n\n<CLEAR>\nわしは、ただただヤツの言いなりに\n\nなっていただけだ。信じてくれ。\n<PAUSE>\n\n<CLEAR>\nヤツは今、市議会議事堂にいる。\n\n最後の儀式だとか、なんとか言っていた。\n<PAUSE>\n\n<CLEAR>\n議事堂へは、向かい側のドアから行ける。\n\nドアの鍵は、ここにある。\n<PAUSE>\n\n<CLEAR>\nこれをやるから、許してくれ、\n\n見逃してくれ……。\n<PAUSE>\n\n<CLEAR>\n＞議事堂の鍵を手に入れた。\n<PAUSE>\n\n<END>",
+   "en": "Mayor Fujiwara: H-hieee! Help me!\nSpare my life!\n<PAUSE>\n\n<CLEAR>\n...I know nothing. The\nredevelopment plan\nand city hall were Yamashiro's doing.\n<PAUSE>\n\n<CLEAR>\nI only obeyed him. Believe me.\n<PAUSE>\n\n<CLEAR>\nHe is in the council\nchamber now. He said\nsomething about the final ritual.\n<PAUSE>\n\n<CLEAR>\nThe chamber is through\nthe opposite door.\nThe key is here.\n<PAUSE>\n\n<CLEAR>\nTake it, but please forgive me...\n<PAUSE>\n\n<CLEAR>\n>Obtained the council chamber key.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "藤原市長：……命だけは、助けてくれ。\n\n議事堂に山城がいる。全てヤツの仕業だ。\n<PAUSE>\n\n<CLEAR>\n議事堂へは、向かい側のドアから行ける。\n<PAUSE>\n\n<END>",
+   "en": "Mayor Fujiwara: ...Please spare my life.\nYamashiro is in the council chamber.\nEverything was his doing.\n<PAUSE>\n\n<CLEAR>\nYou can reach the chamber through the\ndoor across the way.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "＞市議会議事堂。\n<PAUSE>\n\n<END>",
+   "en": ">City council chamber.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "レイ：キョウジ、擬似アストラル界へ\n\n行くの？\n<END>",
+   "en": "Rei: Kyouji, are you going to the\npseudo-astral world?\n<END>"
+  },
+  {
+   "jp": "山城：よくやったぞ、シド・デイビス。\n\n捕まえた小娘、秦野久美子の魂は、\n\n擬似アストラル界に閉じ込めた。\n<PAUSE>\n\n<CLEAR>\nあとは、小娘の魂を責めて、\n\n例の本のありかを聞き出すのだ。\n<PAUSE>\n\n<END>",
+   "en": "Yamashiro: Well done, Sid Davis. The\ncaptured girl, Kumiko Hatano, has her\nsoul trapped in the pseudo-astral world.\n<PAUSE>\n\n<CLEAR>\nNow torture the girl's soul and force\nher to reveal where that book is.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "シド：山城さマ、ネズミがまぎれこんで来た\n\nようですガ？\n<PAUSE>\n\n<CLEAR>\n山城：それは、私がつぶしておこう。\n\nおまえは気にせずに、擬似アストラル界へ\n\n行き、小娘の魂をいたぶってくるがいい。\n<PAUSE>\n\n<CLEAR>\nシド：わかりましタ。山城さマ。\n<PAUSE>\n\n<END>",
+   "en": "Sid: Lord Yamashiro, it seems a rat has\nslipped in.\n<PAUSE>\n\n<CLEAR>\nYamashiro: I will crush it myself. Pay\nit no mind. Go to the pseudo-astral\nworld and torment the girl's soul.\n<PAUSE>\n\n<CLEAR>\nSid: Understood, Lord Yamashiro.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "山城：ようこそ、悪魔召喚師。\n\nだが、ここに来るのは、いささか遅すぎた\n\nようだな。\n<PAUSE>\n\n<CLEAR>\n我々の計画は、まもなく完了する。\n\n最後の封印について記したメモを\n\n手に入れれば、<CITY>の封印は消える。\n<PAUSE>\n\n<END>",
+   "en": "Yamashiro: Welcome, Devil Summoner.\nBut it seems you have arrived a little\ntoo late.\n<PAUSE>\n\n<CLEAR>\nOur plan is nearly complete. Once we\nget the memo about the final seal, the\nseals of <CITY> will vanish.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "山城：では、私が君たちの相手をしてやろう\n\n君たちは、幸せだ。封印が消え、\n\n大いなる怨霊の姿を見なくて済むのだから。\n<PAUSE>\n\n<CLEAR>\nそして、死の前に私の真の姿、\n\nデミウルゴスの姿が見られるのだから。\n<PAUSE>\n\n<END>",
+   "en": "Yamashiro: I shall deal with you myself.\nYou are fortunate, you will die before\nthe seals vanish and the spirit appears!\n<PAUSE>\n\n<CLEAR>\nAnd before death, you will behold\nmy true form, the form of Demiurge!\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "レイ：キョウジ、あたしの魔力で、あんた\n\n１人なら擬似アストラル界へ送りこめるわ。\n<PAUSE>\n\n<CLEAR>\n早く、シドとかいうヤツを追って。\n<PAUSE>\n\n<END>",
+   "en": "Rei: Kyouji, with my magic I can send\nyou alone into the pseudo-astral world.\n<PAUSE>\n\n<CLEAR>\nHurry and go after that Sid guy.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "＞擬似アストラル界へ行きますか？\n<END>",
+   "en": ">Go to the pseudo-astral world?\n<END>"
+  },
+  {
+   "jp": "レイ：あたしは、あんたを送り込むために\n\nここに残らなきゃいけないのよ。\n<PAUSE>\n\n<CLEAR>\nさあ、擬似アストラル界への道を開けるわ。\n<PAUSE>\n\n<END>",
+   "en": "Rei: I have to stay here to send you in.\n<PAUSE>\n\n<CLEAR>\nNow I will open the path to the\npseudo-astral world.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "レイ：さあ、擬似アストラル界への道を\n\n開けるわ。\n<PAUSE>\n\n<END>",
+   "en": "Rei: Now I will open the path to the\npseudo-astral world.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "キョウジ：おれは、ここから外に出られん。\n\n現界に戻るなら、１人で戻れ。\n<PAUSE>\n\n<CLEAR>\n＞擬似アストラル界から、外に出ますか？\n<END>",
+   "en": "Kyouji: I cannot leave this place.\nIf you are returning to the real world,\ngo alone.\n<PAUSE>\n\n<CLEAR>\n>Leave the pseudo-astral world?\n<END>"
+  },
+  {
+   "jp": "レイ：……キョウジ……無事に戻って\n\n来たのね。よかった。\n<PAUSE>\n\n<END>",
+   "en": "Rei: ...Kyouji... you made it back safe.\nThank goodness.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "キョウジ：……久しぶりだな……\n\nおれの身体の使い主よ……。\n<PAUSE>\n\n<CLEAR>\n……まったく、ヒヤヒヤさせてくれたな。\n\n<FNAME><LNAME>。\n<PAUSE>\n\n<CLEAR>\nおまえが、おれとして動いている間の\n\n間抜けぶりは、歯がゆい限りだったぜ。\n<PAUSE>\n\n<CLEAR>\nだが、シド・デイビスのわなにかかって、\n\n魂を封じこまれた、おれには何も\n\nできなかった。\n<PAUSE>\n\n<CLEAR>\nやっと、「タカシ」の死体をあやつって\n\n少しは、外界に手出しできるようになったが\n\n元々がカスみたいなチンピラだ。\n<PAUSE>\n\n<CLEAR>\nたいしたことは、できなかった。\n<PAUSE>\n\n<CLEAR>\nここには、シド・デイビスも来ている。\n\nおれは、ここに封じこまれた、借りを\n\n返したい。\n<PAUSE>\n\n<CLEAR>\nおまえは、<LNAME>だったときの彼女を\n\n助けたいだろう？\n\nそのためには、シドを倒したい。\n<PAUSE>\n\n<CLEAR>\nおれとおまえの目的は、一致した。\n\nシドを倒すために、一緒に行動してやろう。\n<PAUSE>\n\n<END>",
+   "en": "Kyouji: ...It has been a while... Owner\nof my body...\n<PAUSE>\n\n<CLEAR>\n...You really had me worried,\n<FNAME><LNAME>.\n<PAUSE>\n\n<CLEAR>\nWatching you act as me was painful.\n<PAUSE>\n\n<CLEAR>\nBut Sid Davis trapped me and sealed\nmy soul, so I could do nothing.\n<PAUSE>\n\n<CLEAR>\nAt last I manipulated Takashi's corpse a\nlittle, but he was a worthless punk.\n<PAUSE>\n\n<CLEAR>\nThere was not much I could do.\n<PAUSE>\n\n<CLEAR>\nSid Davis is here too. I want to repay\nhim for sealing me here.\n<PAUSE>\n\n<CLEAR>\nYou want to save the girl from when\nyou were <LNAME>, so you\nneed Sid defeated.\n<PAUSE>\n\n<CLEAR>\nOur goals match. I will act with you to\ntake Sid down.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "シド：いいですカ、久美子さン。\n\nあなたハ、吾妻教授の本を持っていましたネ\n\nそれハ、今どこにあるのですカ。\n<PAUSE>\n\n<CLEAR>\n教えなさイ。ムリヤリあなたの心ヲ\n\nのぞいてもよいのですガ、レディに手荒な\n\nまねハ、したくありませン。\n<PAUSE>\n\n<CLEAR>\nさア、教えなさイ。\n\nさア、言わないとあなたの魂ハ、\n\nここに閉じこめられたままですヨ。\n<PAUSE>\n\n<END>",
+   "en": "Sid: Now listen, Kumiko. You had\nProfessor Azuma's book, yes? Where is\nit now?\n<PAUSE>\n\n<CLEAR>\nTell me. I could peer into your mind\nby force, but I would rather not be\nrough with a lady.\n<PAUSE>\n\n<CLEAR>\nNow tell me. If you refuse, your soul\nwill remain trapped here.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "……ン？おまえハ？\n\n葛葉キョウジが２人？……いや違ウ？\n<PAUSE>\n\n<CLEAR>\n１人は葛葉キョウジだガ……\n\nもう１人ハ……おウ、工事現場で死んだ\n\n<FNAME><LNAME>さんですネ。\n<PAUSE>\n\n<CLEAR>\nわかりましタ、わかりましタ。\n\n葛葉キョウジ、あなたハ、本当に生き返った\n\nわけでハ、なかったのですネ。\n<PAUSE>\n\n<CLEAR>\n自分の身体ニ、<FNAME><LNAME>の魂を入れたの\n\nですカ。考えましたネ。\n<PAUSE>\n\n<CLEAR>\nやられましタ、私の術も効かないわけでス。\n\n私をだましたお返しハ、高く付きますヨ。\n<PAUSE>\n\n<CLEAR>\nところデ、ここに来たということハ、\n\nデミウルゴスを倒したのですカ？\n<PAUSE>\n\n<CLEAR>\nそれハ、とてもありがたいでス。\n\n彼ハ、市長や天堂をあやつって\n\n封印を壊してくれましタ。\n<PAUSE>\n\n<CLEAR>\nもウ、彼の仕事は終わリ、我々の「組織」\n\nにハ、用のない存在になっていたのでス。\n<PAUSE>\n\n<CLEAR>\n用なし幹部を始末してくれテ、どうも\n\nありがとウ。\n<PAUSE>\n\n<CLEAR>\nでハ、死に損ないの２人ヲ、まとめて始末\n\nしてあげましょウ。\n<PAUSE>\n\n<END>",
+   "en": "...Hm? Who are you? Two Kyouji\nKuzunohas? ...No, not quite.\n<PAUSE>\n\n<CLEAR>\nOne is Kyouji Kuzunoha, but the other...\nAh, <FNAME><LNAME>,\nwho died at the construction site.\n<PAUSE>\n\n<CLEAR>\nI see. Kyouji, you never truly returned\nto life.\n<PAUSE>\n\n<CLEAR>\nYou put\n<FNAME><LNAME>'s soul\nin your own body. Clever.\n<PAUSE>\n\n<CLEAR>\nNo wonder my spell failed. You tricked\nme, and you will pay dearly.\n<PAUSE>\n\n<CLEAR>\nBy the way, did you defeat Demiurge?\n<PAUSE>\n\n<CLEAR>\nGood. He used the mayor and Tendo\nto destroy the seals.\n<PAUSE>\n\n<CLEAR>\nHis work was finished, and our\norganization no longer needed him.\n<PAUSE>\n\n<CLEAR>\nThank you for disposing of him.\n<PAUSE>\n\n<CLEAR>\nNow I will finish both half-dead men\nat once.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "シド：く、くソッ、覚えていなさイッ。\n\nこれ以上、あなたがたと遊んでいるヒマハ、\n\nありませン。\n<PAUSE>\n\n<CLEAR>\n今度ばかりハ、見逃してあげましょウ。\n\nでハ、さようなラ……。\n<PAUSE>\n\n<END>",
+   "en": "Sid: D-damn you. Remember this.\nI have no more time to play with you.\n<PAUSE>\n\n<CLEAR>\nThis time, I will let you go.\nFarewell...\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "久美子：……あなたは……<FNAME>くん……\n\n<LNAME>くん！生きていたの？生きていて\n\nくれたの……？\n<PAUSE>\n\n<CLEAR>\n<LNAME>くん。探偵の葛葉さんの中に、\n\nあなたは、生きていたのね。\n<PAUSE>\n\n<CLEAR>\nあなたがもうダメかもしれないって聞いて、\n\nとても悲しかった……初めて自分の本当の\n\n気持ちがわかったのよ……。\n<PAUSE>\n\n<CLEAR>\nあなたに、教授の本、「日本古代文明論」の\n\n隠し場所を教えるわ。この本は、あなたと\n\n図書館に行ったときに借りたわね。\n<PAUSE>\n\n<CLEAR>\n……矢来銀座のコインロッカーにあるわ。\n\nロッカー・ナンバーは、……ああっ！！\n\n私の身体が呼んでいる！！\n<PAUSE>\n\n<CLEAR>\n……ナンバーは、……私の誕生日……。\n<PAUSE>\n\n<END>",
+   "en": "Kumiko: ...You are... <FNAME>...\n<LNAME>! You were alive?\n<PAUSE>\n\n<CLEAR>\n<LNAME>. You were alive inside\nDetective Kuzunoha.\n<PAUSE>\n\n<CLEAR>\nWhen I heard you might never recover,\nI was so sad... I understood my true\nfeelings.\n<PAUSE>\n\n<CLEAR>\nProfessor Azuma's book is hidden in a\ncoin locker in Yarai Ginza.\n<PAUSE>\n\n<CLEAR>\nThe locker number is... ahh! My body is\ncalling me!\n<PAUSE>\n\n<CLEAR>\n...The number is... my birthday...\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "キョウジ：……シドの仕業だ。ヤツが彼女の\n\n魂を呼び戻したに違いない。\n\n早く戻らねば……。\n<PAUSE>\n\n<CLEAR>\nだが、<FNAME><LNAME>。\n\nおまえは、現世には戻れない。\n<PAUSE>\n\n<END>",
+   "en": "Kyouji: ...Sid did this. He must have\ncalled her soul back. We have to return\nquickly...\n<PAUSE>\n\n<CLEAR>\nBut, <FNAME><LNAME>.\nYou cannot return to the living world.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "おまえが入っていたのは、おれの身体だ。\n\nそして、おれの魂はここにいる。\n<PAUSE>\n\n<CLEAR>\nおれの魂が、現世に戻れば、\n\nデビルサマナー、葛葉キョウジが\n\n真の姿に戻る。\n<PAUSE>\n\n<CLEAR>\n<FNAME><LNAME>、おまえの役目は終わった。\n\nこれからの戦いは、おれの役目だ。\n<PAUSE>\n\n<CLEAR>\nさらばだ、<FNAME>。\n\nやすらかに、眠ってくれ……あばよ。\n<PAUSE>\n\n<END>",
+   "en": "The body you were in is mine. And\nmy soul is here.\n<PAUSE>\n\n<CLEAR>\nWhen my soul returns to the living\nworld, the Devil Summoner Kyouji\nKuzunoha will return to his true form.\n<PAUSE>\n\n<CLEAR>\n<FNAME><LNAME>, your\nrole is over. The fight from here is\nmine.\n<PAUSE>\n\n<CLEAR>\nFarewell, <FNAME>. Rest in\npeace... see you.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "カロン：<FNAME><LNAME>であった魂よ。\n\n今度こそ、三途の川を渡るときがきたな。\n<PAUSE>\n\n<CLEAR>\n死せる魂は、川を渡る定め。\n\n汝、<FNAME><LNAME>であった魂は、\n\nこれより、川を渡るものなり……。\n<PAUSE>\n\n<END>",
+   "en": "Charon: Soul that was \n<FNAME> <LNAME>.\nYour time has come...\n<PAUSE>\n\n<CLEAR>\nDead souls are fated to cross the river.\nYou, soul that was\n<FNAME> <LNAME>, shall now cross...\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "カロン：……そなた、無間地獄をくぐり抜け\n\n来たりし者か？\n<PAUSE>\n\n<CLEAR>\nそなたは、<FNAME><LNAME>であった魂。\n\nそなたに問う。\n<PAUSE>\n\n<CLEAR>\nそなたは、自らの身体を取り戻すことのみに\n\nこだわるか？\n<END>",
+   "en": "Charon: ...Are you one who has passed\nthrough Avici Hell?\n<PAUSE>\n\n<CLEAR>\nYou are the soul that\nwas <FNAME><LNAME>.\nI ask you.\n<PAUSE>\n\n<CLEAR>\nDo you care only about reclaiming your\nown body?\n<END>"
+  },
+  {
+   "jp": "カロン：そなたを、確かに無間地獄を\n\nくぐり抜け来たりし者と認めよう。\n<PAUSE>\n\n<CLEAR>\n無間地獄をくぐり抜けたそなたに、\n\nそなたの死について真実を話そう。\n<PAUSE>\n\n<CLEAR>\nそなたの死は、故意にもたらされた。\n\n実は手を下したのは、この私だ。\n<PAUSE>\n\n<CLEAR>\nそして、そなたの死を願ったのは、\n\n葛葉キョウジ。\n<PAUSE>\n\n<CLEAR>\n彼は、シド・デイビスの手にかかって死に、\n\n魂は、擬似アストラル界に閉じこめられた。\n<PAUSE>\n\n<CLEAR>\nそのため、デビルサマナーとして働けなく\n\nなった彼は、一つの手を打った。\n<PAUSE>\n\n<CLEAR>\nそなたがシドに殺される直前、私にそなたの\n\n魂をぬき出させ、自分の身体に入れさせた。\n\nそなたの魂を自分の身代わりにしたのだ。\n<PAUSE>\n\n<CLEAR>\nすべては、デビルサマナーの使命を果たす\n\nため……とはいえ、<FNAME><LNAME>、\n\nそなたが犠牲になったことには変わりない。\n<PAUSE>\n\n<CLEAR>\nだが、そなたは無間地獄を自らの力でくぐり\n\n抜けて来た。\n<PAUSE>\n\n<CLEAR>\nならば、三途の川を逆に渡ることを許そう。\n<PAUSE>\n\n<CLEAR>\n葛葉キョウジの魂よ、聞こえるか。\n<PAUSE>\n\n<END>",
+   "en": "Charon: I acknowledge that you crossed\nAvici Hell.\n<PAUSE>\n\n<CLEAR>\nI will tell you the truth of your death.\n<PAUSE>\n\n<CLEAR>\nYour death was deliberate. I was the\none who carried it out.\n<PAUSE>\n\n<CLEAR>\nAnd Kyouji Kuzunoha was the one who\nwished for it.\n<PAUSE>\n\n<CLEAR>\nSid Davis killed him and trapped his\nsoul in the pseudo-astral world.\n<PAUSE>\n\n<CLEAR>\nUnable to work as a Devil Summoner,\nhe made one move.\n<PAUSE>\n\n<CLEAR>\nJust before Sid killed you, he had me\npull out your soul and put it in his\nbody.\n<PAUSE>\n\n<CLEAR>\nHe made your soul his substitute. All to\nfulfill a Devil Summoner's mission.\n<PAUSE>\n\n<CLEAR>\nYet you were still sacrificed,\n<FNAME><LNAME>.\n<PAUSE>\n\n<CLEAR>\nBut you crossed Avici Hell by your\nown power.\n<PAUSE>\n\n<CLEAR>\nSo I permit you to cross the River\nSanzu in reverse.\n<PAUSE>\n\n<CLEAR>\nSoul of Kyouji Kuzunoha, can you hear\nme?\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "キョウジの声：カロンよ、おれは今忙しい。\n\nなぜ、おれを呼ぶ？\n<PAUSE>\n\n<CLEAR>\n……なぜ、<FNAME>がそこにいる！？\n\n無間地獄を抜け出して来たのか？\n<PAUSE>\n\n<END>",
+   "en": "Kyouji's Voice: Charon, I am busy.\nWhy are you calling me?\n<PAUSE>\n\n<CLEAR>\n...Why is <FNAME> there!?\nDid he escape from Avici Hell?\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "カロン：ところで、おまえはまだ自分の身体\n\nに戻れないのか？\n<PAUSE>\n\n<END>",
+   "en": "Charon: By the way, can you still not\nreturn to your own body?\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "キョウジの声：うるさい、もう少しだ。\n\nもう少しなんだ。もう少しで、おれは、\n\nおれの身体を取り戻せる。\n<PAUSE>\n\n<END>",
+   "en": "Kyouji's Voice: Shut up. Just a little\nmore. I am almost\nthere. Soon I will take back my body.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "カロン：いい加減にあきらめるのだ。\n\n残念ながら、おまえの魂は身体と離れすぎて\n\nしまった。もう、戻れまい。\n<PAUSE>\n\n<CLEAR>\nおまえは、本当に死んでしまったのだ。\n<PAUSE>\n\n<CLEAR>\nところで、<FNAME><LNAME>の魂は、自力で\n\n無間地獄を抜け出して来たぞ。\n<PAUSE>\n\n<CLEAR>\nおまえは、この若造に自分の代わりなど\n\nつとまらないと言っていたが、\n\nあながち、そうとも言えないのではないか？\n<PAUSE>\n\n<CLEAR>\nおまえが、元に戻れない以上、<FNAME><LNAME>\n\nの魂に、後を任せるしかないのではないか？\n<PAUSE>\n\n<END>",
+   "en": "Charon: Give up already.\nYour soul has drifted too far from your\nbody. You cannot return.\n<PAUSE>\n\n<CLEAR>\nYou have truly died.\n<PAUSE>\n\n<CLEAR>\nMeanwhile, <FNAME><LNAME>'s\nsoul escaped\nAvici Hell by its own strength.\n<PAUSE>\n\n<CLEAR>\nYou said he could never serve in your\nplace, but perhaps that was not true.\n<PAUSE>\n\n<CLEAR>\nSince you cannot return,\nentrust the rest\nto <FNAME><LNAME>'s soul.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "キョウジの声：……………………\n<PAUSE>\n\n<END>",
+   "en": "Kyouji's Voice: ................\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "カロン：黙っているところを見ると、自分が\n\n元に戻れぬことを、思い知らされたようだな\n<PAUSE>\n\n<CLEAR>\nでは、<FNAME><LNAME>よ、葛葉キョウジの身体\n\nに向かい、現世へと戻るがよい。\n<PAUSE>\n\n<END>",
+   "en": "Charon: Your silence tells me you now\nunderstand that you cannot return.\n<PAUSE>\n\n<CLEAR>\nThen, <FNAME><LNAME>,\ngo toward Kyouji Kuzunoha's body and\nreturn to the living world.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "カロン：そなたに、三途の川を逆に渡らせる\n\nわけにはいかん。無間地獄へと戻るがよい。\n<PAUSE>\n\n<END>",
+   "en": "Charon: I cannot allow you to cross the\nRiver Sanzu in reverse. Return to Avici\nHell.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "レイ：……キョウジ……キョウジ！\n<PAUSE>\n\n<END>",
+   "en": "Rei: ...Kyouji... Kyouji!\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "気がついたのね。よかった……。\n<PAUSE>\n\n<CLEAR>\nあんたが、擬似アストラル界へ\n\n向かってから、いろんなことが起こったわ。\n<PAUSE>\n\n<CLEAR>\n秦野久美子は、どこかへ行ってしまったわ。\n\nまるで、何かに取りつかれたようにね。\n<PAUSE>\n\n<CLEAR>\nあんたが突然、うなされだしたんで\n\nビックリしたわ。最初は、コインロッカーが\n\nどうとか、小声でつぶやいていたのよ。\n<PAUSE>\n\n<CLEAR>\nそれがだんだん大声になって、\n\nずっと「おれは元に戻る、おれは元に戻る」\n\nって言い続けていたわ。\n<PAUSE>\n\n<CLEAR>\n大丈夫？立てる？\n\nとにかく、あんたのオフィスに連れてくわ。\n<PAUSE>\n\n<END>",
+   "en": "You woke up. Thank goodness...\n<PAUSE>\n\n<CLEAR>\nA lot happened after you went to the\npseudo-astral world.\n<PAUSE>\n\n<CLEAR>\nKumiko Hatano went somewhere, as if\nshe was possessed.\n<PAUSE>\n\n<CLEAR>\nThen you began moaning, first\nwhispering about a coin locker.\n<PAUSE>\n\n<CLEAR>\nThen you got louder, repeating, \"I will\nreturn to myself.\"\n<PAUSE>\n\n<CLEAR>\nCan you stand? I will take you to your\noffice.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "レイ：まあ感謝してよね。\n\nこれで博物館の借りを返した、なんて\n\n言うつもりはないけどね。\n<PAUSE>\n\n<END>",
+   "en": "Rei: You should be grateful. I am not\nsaying this repays what happened at the\nmuseum, though.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "病院\n<END>",
+   "en": "Hospital\n<END>"
+  },
+  {
+   "jp": "コインロッカー\n<END>",
+   "en": "Coin Lockers\n<END>"
+  },
+  {
+   "jp": "久美子の家\n<END>",
+   "en": "Kumiko's House\n<END>"
+  },
+  {
+   "jp": "レイ：臨海病院へ行くの？\n<PAUSE>\n\n<END>",
+   "en": "Rei: Going to Rinkai Hospital?\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "レイ：コインロッカー？何か、預けたの？\n<PAUSE>\n\n<END>",
+   "en": "Rei: Coin lockers? Did\nyou store something?\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "レイ：秦野久美子の家に行くの？\n\n確か、雲雀ヶ丘にあったわね。\n<PAUSE>\n\n<END>",
+   "en": "Rei: Going to Kumiko Hatano's house?\nI think it was in Hibarigaoka.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "＞何をしますか？\n<END>",
+   "en": ">What will you do?\n<END>"
+  },
+  {
+   "jp": "行動の記録\n<END>",
+   "en": "Action Log\n<END>"
+  },
+  {
+   "jp": "ＮＥＴアクセス\n<END>",
+   "en": "NET Access\n<END>"
+  },
+  {
+   "jp": "設定の変更\n<END>",
+   "en": "Change Settings\n<END>"
+  },
+  {
+   "jp": "外に出かける\n<END>",
+   "en": "Go Outside\n<END>"
+  },
+  {
+   "jp": "＞まだ、セーブできません。\n<PAUSE>\n\n<END>",
+   "en": ">You cannot save yet.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "現在、システムメンテナンスのため、\n\nアクセスできません。\n<PAUSE>\n\n<END>",
+   "en": "The system is under maintenance.\nAccess is currently unavailable.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ガキ：また、誰か落ちて来たか。\n<PAUSE>\n\n<CLEAR>\nここは、無間地獄。\n\nここに落とされたら、もう出られない。\n<PAUSE>\n\n<END>",
+   "en": "Gaki: Another one fell in.\n<PAUSE>\n\n<CLEAR>\nThis is Avici Hell. Once you fall here,\nyou never get out.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ガキ：おれは、元々人間だったんだよ〜。\n\nずっとここに閉じこめられてたら、こんな姿\n\nになっちまったんだよ。\n<PAUSE>\n\n<END>",
+   "en": "Gaki: I used to be human.\nAfter being trapped\nhere so long, I turned into this.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ガキ：私は、罪深い人間だったので、\n\n無間地獄に落とされたのです。\n<PAUSE>\n\n<END>",
+   "en": "Gaki: I was a sinful human, so I was\ncast into Avici Hell.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ガキ：ヒ〜ホ〜、ヒ〜ホ〜、迷路でヒ〜ホ〜\n\n迷ってヒ〜ホ〜、ワ〜プでヒ〜ホ〜。\n<PAUSE>\n\n<END>",
+   "en": "Gaki: Hee-ho, hee-ho, maze hee-ho,\nlost hee-ho, warp hee-ho.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "＞コインロッカー。\n<PAUSE>\n\n<END>",
+   "en": ">Coin lockers.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ロッカーを開けますか？\n<END>",
+   "en": "Open a locker?\n<END>"
+  },
+  {
+   "jp": "葛葉キョウジの手は、鍵のかかったロッカー\n\nをいとも簡単に開けてしまった。\n<PAUSE>\n\n<END>",
+   "en": "Kyouji Kuzunoha's hand opened the\nlocked locker with ease.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "￥１００　手に入れた。\n<PAUSE>\n\n<END>",
+   "en": "Obtained 100 yen.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "中には、何も入っていなかった。\n<PAUSE>\n\n<END>",
+   "en": "There was nothing inside.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "中には、ゴキブリが一匹いた。\n<PAUSE>\n\n<END>",
+   "en": "There was one cockroach inside.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "中には、ジャックフロストのぬいぐるみ、\n\nヒーホーくん人形が入っていた。\n<PAUSE>\n\n<CLEAR>\nヒーホー人形を手に入れた。\n<PAUSE>\n\n<END>",
+   "en": "Inside was a Jack Frost plush doll, a\nHee-ho doll.\n<PAUSE>\n\n<CLEAR>\nObtained the Hee-ho doll.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "中には、赤ん坊が入っていた……\n\nと思ったら、ギューピー人形だった。\n<PAUSE>\n\n<END>",
+   "en": "Inside was a baby...\nOr so it seemed, but\nit was a Guppy doll.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "＞コインロッカー。\n<CLEAR>\nロッカーを開けますか？\n<END>",
+   "en": ">Coin lockers.\n<CLEAR>\nOpen a locker?\n<END>"
+  },
+  {
+   "jp": "何番のロッカーを開けますか？\n<END>",
+   "en": "Which locker number will you open?\n<END>"
+  },
+  {
+   "jp": "０１３０番のロッカーを開けた。\n<PAUSE>\n\n<CLEAR>\n「日本古代文明論」の本を手に入れた。\n\n中には、吾妻教授が書いたメモが入っている\n\nメモには、こう書かれている……\n<PAUSE>\n\n<CLEAR>\n「天高く鳥が舞う丘より、地の底へ\n\n石の栓を回し、水を抜け」\n<PAUSE>\n\n<CLEAR>\n教授のメモを手に入れた。\n<PAUSE>\n\n<END>",
+   "en": "Opened locker number 0130.\n<PAUSE>\n\n<CLEAR>\nObtained the book \"Ancient Japanese\nCivilization.\" Inside was a note written\nby Professor Azuma.\n<PAUSE>\n\n<CLEAR>\nThe note says...\n<PAUSE>\n\n<CLEAR>\n\"From the hill where birds dance high in\nthe sky, turn the stone plug below the\nearth and drain the water.\"\n<PAUSE>\n\n<CLEAR>\nObtained the professor's note.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "１３００\n<END>",
+   "en": "1300\n<END>"
+  },
+  {
+   "jp": "０１３０\n<END>",
+   "en": "0130\n<END>"
+  },
+  {
+   "jp": "１５２１\n<END>",
+   "en": "1521\n<END>"
+  },
+  {
+   "jp": "０７３２\n<END>",
+   "en": "0732\n<END>"
+  },
+  {
+   "jp": "ロッカーを開けたが、何も無かった。\n<PAUSE>\n\n<END>",
+   "en": "You opened the locker, but it was\nempty.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "シド：お待ちしていましたヨ、葛葉さン。\n\nいヤ、<FNAME><LNAME>さんとお呼びしたほうが\n\nよろしいですカ？\n<PAUSE>\n\n<END>",
+   "en": "Sid: I have been waiting, Mr. Kuzunoha.\nOr should I call you <FNAME><LNAME>?\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "葛葉……いヤ、<FNAME>さン。ここにいル、\n\nあなたのガール・フレンド、秦野久美子さン\n\nにハ、危害はくわえていませんヨ。\n<PAUSE>\n\n<CLEAR>\n久美子さンを返して欲しいですよネ。\n\n返して欲しけれバ、私の言うことを\n\n聞きなさイ。\n<PAUSE>\n\n<CLEAR>\nあなたハ、本を手に入れましたネ。\n\n本にハ、メモが入っていましたネ。\n\nメモをよこせとハ、言いませン。\n<PAUSE>\n\n<CLEAR>\nメモに書いてあることヲ、実行しなさイ。\n\nそうすれバ、彼女は自由になれるでしょウ。\n\nわかりましたネ、<FNAME>さン。\n<PAUSE>\n\n<CLEAR>\n彼女ハ、公園の林の奥デ、自由にして\n\nあげましょウ。\n<PAUSE>\n\n<END>",
+   "en": "Kuzunoha... no, <FNAME>. Your\ngirlfriend Kumiko Hatano has not been\nharmed.\n<PAUSE>\n\n<CLEAR>\nYou want her back, yes? Then listen to\nme.\n<PAUSE>\n\n<CLEAR>\nYou found the book and the note\ninside. I will not demand the note.\n<PAUSE>\n\n<CLEAR>\nDo what it says. Then she will be free.\nUnderstand, <FNAME>?\n<PAUSE>\n\n<CLEAR>\nI will release her in the woods deep in\nthe park.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "シド：早ク、メモに書いてあることを\n\n実行しなさイ。そうしたら彼女ハ、\n\nここデ、自由にしてあげましょウ。\n<PAUSE>\n\n<CLEAR>\n早くしないト、彼女の無事ハ、\n\n保証できませんヨ。\n<PAUSE>\n\n<END>",
+   "en": "Sid: Hurry and do what the note says.\nThen I will release her here.\n<PAUSE>\n\n<CLEAR>\nIf you take too long, I cannot guarantee\nher safety.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "シド：古墳への入口が姿をあらわしましタ。\n\nこれデ、中に入れまス。入りかたがずっト、\n\nわからなかったでス。\n<PAUSE>\n\n<CLEAR>\nでハ、約束どおり彼女を自由にして\n\nあげましょウ。\n<PAUSE>\n\n<END>",
+   "en": "Sid: The entrance to the kofun has\nappeared. Now we can enter. For so \nlong, I could not find how to get in...\n<PAUSE>\n\n<CLEAR>\nAs promised, I will release her.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "久美子：……わたし、行かなくては、\n\n古墳の中へ、封印された魂が、\n\n呼んでいる…………。\n<PAUSE>\n\n<END>",
+   "en": "Kumiko: ...I have to go.\nInside the kofun, a\nsealed soul is calling me...\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "シド：おやおヤ、せっかく自由にして\n\nあげたのですがネ。\n<PAUSE>\n\n<END>",
+   "en": "Sid: Oh dear. I had just set her free.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "彼女は自分の意志デ、行ってしまいましタ。\n\nわたしハ、約束を果たしたのですガ。\n<PAUSE>\n\n<CLEAR>\nフッフッフッフッフ。\n\nでハ、私も彼女を追っテ、古墳に入ると\n\nしましょうカ。でハ、さようなラ。\n<PAUSE>\n\n<END>\n\n\n１Ｆ２古墳地下水道開く地下奥",
+   "en": "She left of her own will. I kept my\npromise.\n<PAUSE>\n\n<CLEAR>\nHeh heh heh heh.\nThen I too shall follow her into the\nkofun. Farewell.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "＞古代に造られた、石室のようだ。\n<PAUSE>\n\n<END>",
+   "en": ">It seems to be an\nancient stone chamber.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "石造りの栓がある。回しますか？\n<END>",
+   "en": "There is a stone plug. Turn it?\n<END>"
+  },
+  {
+   "jp": "石造りの栓は、すでに回されている。\n<PAUSE>\n\n<END>",
+   "en": "The stone plug has already been turned.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "造魔：我は、<DNAME>。\n\n玄室の門の一方を守るもの。\n\nイナルナ姫の眠りを破るものは、許さぬ。\n<PAUSE>\n\n<END>",
+   "en": "Zoma: I am <DNAME>. I guard one side of \nthe burial chamber gate. I will not \nallow anyone to disturb Princess Inaruna\n<PAUSE>\n<END>"
+  },
+  {
+   "jp": "＞造魔<DNAME>を倒した。\n<PAUSE>\n\n<END>",
+   "en": ">Defeated Zoma <DNAME>.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "＞造魔<DNAME>は、すでに倒した。\n<PAUSE>\n\n<END>",
+   "en": ">Zoma <DNAME> has already been defeated.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "造魔：我は、<DNAME>。\n\n玄室の門の一方を守るもの。\n\nイナルナ姫の眠りを破るものは、許さぬ。\n<PAUSE>\n\n<END>",
+   "en": "Zoma: I am <DNAME>. I guard one side of \nthe burial chamber gate. I will not \nallow anyone to disturb Princess Inaruna\n<PAUSE>\n<END>\n"
+  },
+  {
+   "jp": "＞造魔<DNAME>を倒した。\n<PAUSE>\n\n<END>",
+   "en": ">Defeated Zoma <DNAME>.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "＞造魔<DNAME>は、すでに倒した。\n<PAUSE>\n\n<END>",
+   "en": ">Zoma <DNAME> has already been defeated.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "＞石造の扉は、固く閉ざされている。\n<PAUSE>\n\n<END>",
+   "en": ">The stone door is firmly shut.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "＞石造の扉に、少しすきまができたようだ。\n<PAUSE>\n\n<END>",
+   "en": ">A small gap seems to have opened in\nthe stone door.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "＞石造の扉は、開けられるようだ。\n<PAUSE>\n\n<CLEAR>\n扉から中に入りますか？\n<END>",
+   "en": ">The stone door looks ready to open.\n<PAUSE>\n\n<CLEAR>\nEnter through the door?\n<END>"
+  },
+  {
+   "jp": "＞石造の扉は、開いている。\n<PAUSE>\n\n<CLEAR>\n扉から中に入りますか？\n<END>",
+   "en": ">The stone door is open.\n<PAUSE>\n\n<CLEAR>\nEnter through the door?\n<END>"
+  },
+  {
+   "jp": "＞扉から出ますか？\n<END>",
+   "en": ">Leave through the door?\n<END>"
+  },
+  {
+   "jp": "シド：さア、イナルナ姫ヨ。怨念を蘇らせる\n\nときガ、来ましタ。あなたの封じこめられた\n\n憎しみヲ、全て解き放つのでス。\n<PAUSE>\n\n<CLEAR>\nあなたの直系の血筋にしテ、あなたの転生と\n\nなる女性ヲ、あなたの依り代としテ、連れて\n\nまいりましタ。\n<PAUSE>\n\n<END>",
+   "en": "Sid: Now, Princess Inaruna. It's time\nto revive your grudge! Release all\nthe hatred sealed within you!\n<PAUSE>\n\n<CLEAR>\nI have brought a woman of your direct\nbloodline, your reincarnation, \nto be your vessel.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "……ようやく来たカ、だがもう遅いのでス。\n\n封印は全て解ケ、秦野久美子を依り代として\n\nイナルナ姫の怨霊ハ、まもなく蘇りまス。\n<PAUSE>\n\n<CLEAR>\n怨霊を封じこめていた封印ハ、その力を失イ\n\n復活をさまたげるものハ、\n\nもう何もありませン。\n<PAUSE>\n\n<END>",
+   "en": "...You finally came, but you are too\nlate. The seals are all broken, and with\nKumiko Hatano as her vessel,\n<PAUSE>\n\n<CLEAR>\nPrincess Inaruna's vengeful spirit will\nsoon revive. The seals that bound her\nhave lost their power.\n<PAUSE>\n\n<CLEAR>\nNothing remains to prevent the revival.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "姫の怨霊の大いなる力によっテ、\n\n大破壊が始まるのでス。フッフッフッフ。\n<PAUSE>\n\n<END>",
+   "en": "The Great Cataclysm will begin through\nthe tremendous power of the princess's\nvengeful spirit. Heh heh heh.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "「組識」の目的ハ、これで達成されましタ。\n\n愚かな人間どもニ、破壊の限りをつくしまス\n\nみんな殺してしまいまス。フッフッフッフ。\n<PAUSE>\n\n<CLEAR>\nだガ、私はあなたと最後の決着ヲ、\n\nつけなければなりませン。\n<PAUSE>\n\n<CLEAR>\nあなたが本物ノ、葛葉キョウジならまだしモ\n\n見かけだけデ、中身がニセモノの\n\nにわかデビルサマナーを生かしておいてハ、\n<PAUSE>\n\n<CLEAR>\nダークサマナーとしてノ、\n\n私のプライドが許しませン！\n<PAUSE>\n\n<CLEAR>\n葛葉キョウジの身体ト、<FNAME><LNAME>の魂ハ\n\nここデ、完全な死を迎えるのでス。\n<PAUSE>\n\n<END>",
+   "en": "The organization's goal is achieved. We\nwill destroy foolish humans and kill\nthem all. Heh heh.\n<PAUSE>\n\n<CLEAR>\nBut I must settle things with you.\n<PAUSE>\n\n<CLEAR>\nIf you were the real Kyouji Kuzunoha, I\nmight accept it. But you are a fake\ninside his shape.\n<PAUSE>\n\n<CLEAR>\nAs a Dark Summoner, my pride will\nnot let a novice Devil Summoner live.\n<PAUSE>\n\n<CLEAR>\nKyouji's body and\n<FNAME><LNAME>'s soul\nwill meet true death here.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "シド：……さ、さすがハ、こ、ここまで……\n\n来ただけのことはあル……強くなったナ……\n\n葛葉、いヤ、<FNAME><LNAME>……。\n<PAUSE>\n\n<CLEAR>\n……だガ、その強さも無駄になっタ……。\n\n復活するイナルナ姫の怨霊の前にハ……\n\n……無力なのダ…………。\n<PAUSE>\n\n<END>",
+   "en": "Sid: ...A-as expected from someone\n\nwho made it this far... You have grown\n\nstrong, Kuzunoha... no, <FNAME>...\n<PAUSE>\n\n<CLEAR>\n...But that strength is wasted...\n\nBefore the revived Princess Inaruna's\n\nvengeful spirit... it means nothing...\n<PAUSE>\n\n<END>\n"
+  },
+  {
+   "jp": "イナルナ姫：……ワラワハ、許サヌ……、\n\n忘レテハオラヌ……。ワラワニ、我ガ民ニ、\n\nフルワレタ、オゾマシキ仕打チヲ…………。\n<PAUSE>\n\n<CLEAR>\n……怨ミハラサズニ、封ジラレタ、\n\nワラワノ力、今ココニ使ワン…………。\n\nワラワノ怨ミノ深サ、思イ知レ…………。\n<PAUSE>\n\n<END>",
+   "en": "Princess Inaruna: ...I will not forgive.\nI have not forgotten... the vile cruelty\nshown to me and my people...\n<PAUSE>\n\n<CLEAR>\n...My power, sealed before my hatred\nwas avenged, I shall now unleash...\nKnow the depth of my grudge...\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "イナルナ姫：………………………わらわは、\n\n一体何をしていたのであろうか？\n<PAUSE>\n\n<CLEAR>\n怨みを抱いて、封じられた我が身に、\n\n悪しき力が注ぎこまれていたようだ。\n<PAUSE>\n\n<CLEAR>\nそなたの力が、わらわを正気に戻したようだ\n\nこれで、我が想いは因果を越え、\n\n解き放たれようぞ。\n<PAUSE>\n\n<CLEAR>\n礼を言うぞ……ありがとう。\n\n葛葉キョウジの身体に宿りし、\n\n<FNAME><LNAME>よ…………。\n<PAUSE>\n\n<END>",
+   "en": "Princess Inaruna: ............\nWhat was I doing?\n<PAUSE>\n\n<CLEAR>\nIt seems an evil power had been \npoured into my sealed body \nand its grudge.\n<PAUSE>\n\n<CLEAR>\nYour strength appears to have restored\nmy mind. Now my feelings may cross\nkarma and be released.\n<PAUSE>\n\n<CLEAR>\nI thank you... <FNAME><LNAME>, \nwho dwells in the body of \nKyouji Kuzunoha...\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "久美子：…………………………………………\n\nわたし、今まで何してたのかしら……。\n<PAUSE>\n\n<END>",
+   "en": "Kumiko: ................\nWhat have I been doing...?\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "……あなたが助けてくれたのね。\n\nありがとう……<LNAME>くん。\n<PAUSE>\n\n<CLEAR>\nあなたは、確かに生きている。\n\nでも、あなたは葛葉キョウジさんとして\n\n生きていくしかないのね……。\n<PAUSE>\n\n<CLEAR>\nさようならは、言わない。\n\nまた、会いましょう…………。\n<PAUSE>\n\n<END>",
+   "en": "...You saved me, didn't you?\nThank you... <LNAME>.\n<PAUSE>\n\n<CLEAR>\nYou are certainly\nalive. But you can only\nlive on as Kyouji Kuzunoha...\n<PAUSE>\n\n<CLEAR>\nI will not say goodbye.\nLet us meet again...\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "タカシ：よお、涙のお別れは、済んだか？\n<PAUSE>\n\n<END>",
+   "en": "Takashi: Hey, done with the tearful\nfarewell?\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "カロンのヤツは、おれに死んでほしいらしい\n\nが、そうはいかん。\n<PAUSE>\n\n<CLEAR>\nおまえの戦いも、なんとか見られるようには\n\nなってきたが、まだまだ、黙って見てられる\n\nもんじゃねぇ。\n<PAUSE>\n\n<CLEAR>\nしばらくは、このチンピラの身体を借りて\n\nこの世に留まらせてもらう。\n<PAUSE>\n\n<CLEAR>\nもっと、能力の高いヤツの身体に乗り移る\n\nかもしれんがな。\n<PAUSE>\n\n<CLEAR>\nおまえの、デビルサマナーとしての戦いぶり\n\n見守らせてもらう。あんまり、ヘマなことを\n\nするなら、また無間地獄に落としてやる。\n<PAUSE>\n\n<CLEAR>\nせいぜい、がんばるんだな。あばよ。\n<PAUSE>\n\n<END>",
+   "en": "Charon may want me dead, but not yet.\n<PAUSE>\n\n<CLEAR>\nI can finally watch your battles\nsomewhat, but I still cannot stay\nsilent.\n<PAUSE>\n\n<CLEAR>\nFor now I will borrow this punk's body\nand remain in this world.\n<PAUSE>\n\n<CLEAR>\nI may move into a better body later.\n<PAUSE>\n\n<CLEAR>\nI will watch your work as a Devil\nSummoner. Mess up badly and I will\ndrop you back into Avici Hell.\n<PAUSE>\n\n<CLEAR>\nDo your best. See you.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "レイ：やったわね……キョウジ……。\n<PAUSE>\n\n<END>",
+   "en": "Rei: You did it... Kyouji...\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "あんた、本当はキョウジじゃない、\n\nでも、今のあたしには、あんたが\n\nデビルサマナー・葛葉キョウジ、なのよ。\n<PAUSE>\n\n<CLEAR>\nでも、本当はキョウジじゃない……。\n<PAUSE>\n\n<CLEAR>\n名前は、何て呼ばれたい？\n<END>",
+   "en": "You are not really Kyouji. But to me\nnow, you are Kyouji Kuzunoha, Devil\nSummoner.\n<PAUSE>\n\n<CLEAR>\nStill, you are not really Kyouji...\n<PAUSE>\n\n<CLEAR>\nWhat name do you want me to call\nyou?\n<END>"
+  },
+  {
+   "jp": "葛葉キョウジ\n<END>",
+   "en": "Kyouji Kuzunoha\n<END>"
+  },
+  {
+   "jp": "<FNAME><LNAME>\n<END>",
+   "en": "<FNAME><LNAME>\n<END>"
+  },
+  {
+   "jp": "……葛葉キョウジ……\n\nデビルサマナー・葛葉キョウジ。\n<PAUSE>\n\n<CLEAR>\nあたしは、あんたのパートナー、\n\nレイ・レイホゥよ。改めてよろしくね。\n<PAUSE>\n\n<END>",
+   "en": "...Kyouji Kuzunoha...\nDevil Summoner Kyouji Kuzunoha.\n<PAUSE>\n\n<CLEAR>\nI am your partner, Rei Reiho.\nLet us start again.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "……<FNAME><LNAME>……\n\nデビルサマナー・<FNAME><LNAME>。\n<PAUSE>\n\n<CLEAR>\nあたしは、あんたのパートナー、\n\nレイ・レイホゥよ。改めてよろしくね。\n<PAUSE>\n\n<END>",
+   "en": "... <FNAME><LNAME>...\nDevil Summoner <FNAME><LNAME>.\n<PAUSE>\n\n<CLEAR>\nI am your partner, Rei Reiho.\nLet us start again.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "＞かくして、<CITY>市を襲うはずだった\n\n大破壊は、未然に防がれた。\n<PAUSE>\n\n<CLEAR>\nそして、１人のデビルサマナーが誕生した。\n<PAUSE>\n\n<END>",
+   "en": ">Thus, the Great Cataclysm that should\nhave struck <CITY> was prevented\nbefore it could occur.\n<PAUSE>\n\n<CLEAR>\nAnd one Devil Summoner was born.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "黒服：お客様の服装では、ご入場はお断わり\n\nいたします。\n<PAUSE>\n\n<END>",
+   "en": "Man in Black: We cannot admit guests\ndressed as you are.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "黒服：いらっしゃいませ。\n\nクラブ・エゼキエルへようこそ。\n<PAUSE>\n\n<END>",
+   "en": "Man in Black: Welcome.\nPlease enjoy Club Ezekiel.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "常連客：キョウジさんじゃん、久しぶりィ。\n<PAUSE>\n\n<END>",
+   "en": "Regular: Kyouji, long time no see.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "＞誰と話しますか？\n<END>",
+   "en": ">Who will you talk to?\n<END>"
+  },
+  {
+   "jp": "＞まだ、誰かと話しますか？\n<END>",
+   "en": ">Talk to someone else?\n<END>"
+  },
+  {
+   "jp": "ピンクワンピース女\n<END>",
+   "en": "Woman in Pink Dress\n<END>"
+  },
+  {
+   "jp": "ボブカット男\n<END>",
+   "en": "Bob-Cut Man\n<END>"
+  },
+  {
+   "jp": "紫服の常連\n<END>",
+   "en": "Purple Regular\n<END>"
+  },
+  {
+   "jp": "レッグウォーマー女\n<END>",
+   "en": "Legwarmer Woman\n<END>"
+  },
+  {
+   "jp": "ボーダーシャツ男\n<END>",
+   "en": "Striped Shirt Man\n<END>"
+  },
+  {
+   "jp": "青い服の女\n<END>",
+   "en": "Woman in Blue\n<END>"
+  },
+  {
+   "jp": "ボブカット男：このごろ、矢来銀座に\n\n活気がないよーな気がするぜぇ。\n\nエゼキエルだけは、別だけどぉ。\n<PAUSE>\n\n<END>",
+   "en": "Bob-Cut Man: Lately Yarai Ginza feels\nkind of dead. Except Ezekiel, of course.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "紫服の常連：キョウジさん、ひさびさだから\n\n踊りかた忘れたのかい？ハハハハハ！\n<PAUSE>\n\n<END>",
+   "en": "Purple Regular: Kyouji, it has been so\nlong you forgot how to dance?\nHahahaha!\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "レッグウォーマー女：ねえねえ、あんた\n\n探偵なんだって？\n\nピストル持ってるのぉ？\n<PAUSE>\n\n<END>",
+   "en": "Legwarmer Woman: Hey, aren't you a\ndetective? Do you carry a pistol?\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "青い服の女：頭の中を空っぽにして\n\n踊るのって、楽しいわぁ！\n<PAUSE>\n\n<END>",
+   "en": "Woman in Blue: Emptying your head\nand dancing feels great!\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ピンクのワンピース女：あたし見たわよ、\n\n朝日区の爆発事故。スゴかったわぁ。\n<PAUSE>\n\n<END>",
+   "en": "Woman in Pink Dress: I saw the\nexplosion accident in Asahi Ward. It was\nincredible.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "紫服の常連：キョウジさん、\n\n百地にパクられたんだって？\n<PAUSE>\n\n<CLEAR>\nヤなヤツだよね、あのオヤジ。\n<PAUSE>\n\n<END>",
+   "en": "Purple Regular: Kyouji, I heard Momochi\npinched you.\n<PAUSE>\n\n<CLEAR>\nThat old man is the worst.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "レッグウォーマー女：ねえねえ、探偵って\n\nもうかるの？\n<PAUSE>\n\n<END>",
+   "en": "Legwarmer Woman: Hey, do detectives\nmake good money?\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "青い服の女：あたしたちは、踊ってストレス\n\n解消するけどぉ、年寄りは身体動かないから\n\nそうはいかないわよねぇ。\n<PAUSE>\n\n<CLEAR>\nせいぜい、散歩するぐらいね。\n\n笠置山なんか、よく年寄りが歩いてるわ。\n<PAUSE>\n\n<CLEAR>\nうちの大学の教授で、そんな人がいたわ。\n\nあら、あたし、こう見えても女子大生よ。\n\nホント。\n<PAUSE>\n\n<END>",
+   "en": "Woman in Blue: We dance\nto relieve stress,\nbut old people cannot move like that.\n<PAUSE>\n\n<CLEAR>\nAt best, they can take\nwalks. Lots of old\npeople walk around Mount Kasagi.\n<PAUSE>\n\n<CLEAR>\nOne professor at my\ncollege was like that.\nOh, yes, I am a college girl. Really.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ボブカット男：パソコン通信始めたんだぜ。\n\nこれで、おれもネットサーファーさ。\n<PAUSE>\n\n<CLEAR>\n情報のゲットも、早いんだぜ。\n<PAUSE>\n\n<END>",
+   "en": "Bob-Cut Man: I started using PC\ncomms. Now I am a net surfer too.\n<PAUSE>\n\n<CLEAR>\nI can grab information fast.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "紫服の常連：変な事件が多くて、\n\nキョウジさんも、忙しいんじゃないの？\n<PAUSE>\n\n<CLEAR>\n事務所、お留守にしてダイジョウブ？\n<PAUSE>\n\n<END>",
+   "en": "Purple Regular: With so many strange\nincidents, Kyouji, aren't you busy?\n<PAUSE>\n\n<CLEAR>\nIs it okay to leave your office empty?\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ボーダーシャツ男：氷川神社をぶっ壊す工事\n\nで、事故がやたら多くて、なんかのタタリ\n\nじゃねぇかって、ダチが言ってたよ。\n<PAUSE>\n\n<END>",
+   "en": "Striped Shirt Man: A friend said all the\naccidents during the Hikawa Shrine\ndemolition must be some kind of curse.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "青い服の女：ええっ、大学で封鎖騒ぎ？\n\n知らないわぁ。\n<PAUSE>\n\n<CLEAR>\nあたし、しばらく行ってないからぁ。\n<PAUSE>\n\n<END>",
+   "en": "Woman in Blue: What, the college was\nsealed off? I did not know.\n<PAUSE>\n\n<CLEAR>\nI have not gone for a while.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ピンクのワンピース女：イイ男って\n\nなかなかいないわねぇ。\n<PAUSE>\n\n<END>",
+   "en": "Woman in Pink Dress: It is so hard to\nfind a good man.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ボブカット男：ＤＤＳ−ＮＥＴで、\n\n「レッドマン」ってヤツと知り合ったんだ。\n<PAUSE>\n\n<CLEAR>\nなんか変なヤツでさ、博物館が開いてないの\n\nを、イカってんの。なんでＮＥＴには、\n\nみょーなヤツばっかなの？\n<PAUSE>\n\n<END>",
+   "en": "Bob-Cut Man: I met someone called\nRedman on DDS-NET.\n<PAUSE>\n\n<CLEAR>\nHe is pretty weird. He is mad that the\nmuseum is closed. Why is NET full of\nstrange people?\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "紫服の常連：キョウジさん、最近おとなしく\n\nなったって噂だね。前より丸くなったって\n\n言ってるヤツもいるぜ。\n<PAUSE>\n\n<CLEAR>\nどうしたんだよ？\n\nキョウジさんには、タフでクールに\n\nキメててほしいぜ。\n<PAUSE>\n\n<END>",
+   "en": "Purple Regular: Rumor says you have\nbeen quieter lately, Kyouji. Some people\nsay you got softer.\n<PAUSE>\n\n<CLEAR>\nWhat happened? I want you to stay\ntough and cool.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "レッグウォーマー女：ねえねえ、探偵さん？\n\nお願いがあるの。あたしのゴロちゃん探して\n\nくれない？\n<PAUSE>\n\n<CLEAR>\nゴロちゃんはねぇ、オスの黒ネコでぇ、\n\n足の先だけ白いの。先週の燃えないゴミの日\n\nにいなくなっちゃたのよぉ。\n<PAUSE>\n\n<END>",
+   "en": "Legwarmer Woman: Hey, detective? I\nneed a favor. Will you find my Goro?\n<PAUSE>\n\n<CLEAR>\nGoro is a black male cat with white\npaws. He disappeared last week on\nnonburnable garbage day.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ボブカット男：「クレテイシャス」は、\n\n会員制のクラブで中々入れない。\n\nネットサーファーのおれでも無理だぜ。\n<PAUSE>\n\n<CLEAR>\nどうすりゃ会員になれるんだ？\n<PAUSE>\n\n<END>",
+   "en": "Bob-Cut Man: Cretaceous is a members \nonly club, so it's hard to get in. \nEven a net surfer like me can't manage.\n<PAUSE>\n\n<CLEAR>\nHow do you become a member?\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "紫服の常連：イヤな事件が多いからな。\n\n踊って全てを忘れるぜ。\n<PAUSE>\n\n<END>",
+   "en": "Purple Regular: There are too many\nugly incidents. I dance and forget\neverything.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ボーダーシャツ男：ここは、イカすぜ。\n\nヒーホ……おっと。\n<PAUSE>\n\n<CLEAR>\nやっぱ、ニンゲンはいいねぇ。\n<PAUSE>\n\n\n……こんど、ランタンも連れてきてやろう。\n<PAUSE>\n\n<END>",
+   "en": "Striped Shirt Man: This place is cool.\nHee-ho... whoops.\n<PAUSE>\n\n<CLEAR>\nHumans really do have it nice.\n<PAUSE>\n\n\n...Next time I should bring Lantern too.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "青い服の女：あたし、マダム銀子様に\n\n会ったことがあるわよ。\n<PAUSE>\n\n<CLEAR>\nあこがれちゃうわぁ、銀子様……。\n<PAUSE>\n\n<END>",
+   "en": "Woman in Blue: I have met Madame\nGinko.\n<PAUSE>\n\n<CLEAR>\nI admire her so much...\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ピンクのワンピース女：誰もいない所で、\n\n何かの気配感じることない？\n<PAUSE>\n\n<CLEAR>\nあたし霊感強いのよ。\n\nほら、あなたの横にも、何かいる。\n<PAUSE>\n\n<END>",
+   "en": "Woman in Pink Dress: Do you ever\nsense something where no one is there?\n<PAUSE>\n\n<CLEAR>\nI have strong spiritual sight. Look,\nsomething is beside you too.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "紫服の常連：中華街の秘密、おれ知ってるぜ\n\n四川飯店のオヤジ、実は中華街を支配する\n\nカゲのボスなんだぜ。\n<PAUSE>\n\n<CLEAR>\nキョウジさん、おれ、探偵になれるかな？\n<PAUSE>\n\n<END>",
+   "en": "Purple Regular: I know Chinatown's \nsecret. The old man at the Szechuan\nis really the hidden boss of Chinatown.\n<PAUSE>\n\n<CLEAR>\nKyouji, could I become a detective?\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "レッグウォーマー女：<CITY>警察って、\n\n建物は立派だけど、役に立ってるのかしら？\n<PAUSE>\n\n<END>",
+   "en": "Legwarmer Woman: The <CITY> police\nbuilding is impressive, but are they\nactually useful?\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "青い服の女：最近、中華街の店が全然\n\n開いてないのよ。なんで？\n<PAUSE>\n\n<END>",
+   "en": "Woman in Blue: None of the Chinatown\nshops have been open lately. Why not?\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ピンクのワンピース女：何かの気配が\n\nどんどん強くなってるのよ！\n\nここにも、ほら、あそこにも！\n<PAUSE>\n\n<END>",
+   "en": "Woman in Pink Dress: The presence is\ngrowing stronger and stronger!\nHere too, and over there!\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "紫服の常連：なんだ、あのピンク女？\n\nキョウジさんが来たら、急に騒ぎ出して。\n<PAUSE>\n\n<END>",
+   "en": "Purple Regular: What is with that\nwoman in pink? She started making\nnoise as soon as Kyouji arrived.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ボーダーシャツ男：ふん、確かにフロストの\n\n言うとおり、こいつの身体には、入りこみ\n\nやすかったな。\n<PAUSE>\n\n<END>",
+   "en": "Striped Shirt Man:\nHmph. Frost was right.\nThis body really was easy to slip into.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "青い服の女：ヒバリが丘の天堂組会長の屋敷\n\nが、様子が変らしいのよ。\n<PAUSE>\n\n<CLEAR>\nあたしの友だちが、近くでゾンビを見たって\n\n言ってたわ。\n<PAUSE>\n\n<END>",
+   "en": "Woman in Blue: Something is strange \nabout the Hibarigaoka mansion of the \nTendo-gumi chairman.\n<PAUSE>\n\n<CLEAR>\nA friend of mine said she\neven saw a zombie nearby!\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ボブカット男：天堂組の会長が死んだらしい\n\nこれで天堂組は解散か、って言われてるぜ。\n<PAUSE>\n\n<END>",
+   "en": "Bob-Cut Man: I hear the Tendo-gumi\nchairman died. People\nare saying the gang might disband now.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "紫服の常連：おれ、天堂組のチンピラに\n\nヒドイ目に合わされたことがあるよ。\n\nたしか、タカシってヤツだったな。\n<PAUSE>\n\n<END>",
+   "en": "Purple Regular: A Tendo-gumi punk \nonce gave me a rough time. \nI think his name was Takashi.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "レッグウォーマー女：新市庁舎って立派よね\n\nでも、あんな高いビル、ホントに必要なの？\n<PAUSE>\n\n<END>",
+   "en": "Legwarmer Woman: The new city hall\nis impressive, but do they really need\nsuch a tall building?\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "青い服の女：秦野久美子？知ってるわ。\n\nヒバリが丘に住んでるお嬢様でしょ。\n<PAUSE>\n\n<END>",
+   "en": "Woman in Blue: Kumiko\nHatano? I know her.\nShe is that rich girl from Hibarigaoka.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ピンクのワンピース女：<CITY>全体が、\n\n何かにおおわれているみたいよ。\n\nもう、どうしようもないわ！！\n<PAUSE>\n\n<END>",
+   "en": "Woman in Pink Dress: It feels like all\nof <CITY> is being covered by\nsomething. There is nothing we can do!\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ボブカット男：最近ＮＥＴで「レッドマン」\n\nを見かけないんだ。\n<PAUSE>\n\n<END>",
+   "en": "Bob-Cut Man: I have not seen Redman\non NET lately.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "紫服の常連：キョウジさん、元気ィ？\n\nおれは元気元気、きょうもごキゲンさぁ。\n<PAUSE>\n\n<END>",
+   "en": "Purple Regular: Feeling good, Kyouji?\nI am great, great. In a fine mood today.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "青い服の女：秦野久美子って、\n\n男の趣味よくないわね。\n<PAUSE>\n\n<CLEAR>\n前に、臨海公園でダサい男と歩いてるの\n\n見たけど、今度は中央区で、黒づくめの\n\n怪しい男と歩いてたわ。\n<PAUSE>\n\n<END>",
+   "en": "Woman in Blue: Kumiko Hatano has bad\ntaste in men.\n<PAUSE>\n\n<CLEAR>\nI once saw her walking with a lame\nguy in Rinkai Park, and then with a\nsuspicious man in black downtown.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "情報屋の男\n<END>",
+   "en": "Informant\n<END>"
+  },
+  {
+   "jp": "長い髪の女\n<END>",
+   "en": "Long-Haired Woman\n<END>"
+  },
+  {
+   "jp": "ボンデージ女\n<END>",
+   "en": "Bondage Woman\n<END>"
+  },
+  {
+   "jp": "派手なカップル\n<END>",
+   "en": "Flashy Couple\n<END>"
+  },
+  {
+   "jp": "店を出る\n<END>",
+   "en": "Leave\n<END>"
+  },
+  {
+   "jp": "＞誰と話をしますか？\n<END>",
+   "en": ">Who will you talk to?\n<END>"
+  },
+  {
+   "jp": "男：おい、ここはおまえさんみたいな\n\nボウヤが来るとこじゃねえよ。\n<PAUSE>\n\n<END>",
+   "en": "Man: Hey, this is no\nplace for a kid like you.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "男：葛葉か。久しぶりだな。\n<PAUSE>\n\n<END>",
+   "en": "Man: Kuzunoha. It has been a while.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "長い髪の女：ここは、会員制で限られたお客\n\nしか入れないので、雰囲気がいいわ。\n<PAUSE>\n\n<END>",
+   "en": "Long-Haired Woman: This is\nmembers-only, so only select guests\nenter. That keeps the mood pleasant.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ボンデージ女：ついこの前まで、天堂組の\n\nヤクザどもが、おおぜいで街中をうろついて\n\nたわよね。\n<PAUSE>\n\n<CLEAR>\nこのごろ、見かけなくなったけど、どうした\n\nんだろ。静かになって、いいけどね。\n<PAUSE>\n\n<END>",
+   "en": "Bondage Woman: Until\nrecently, Tendo-gumi\ngangsters were roaming all over town.\n<PAUSE>\n\n<CLEAR>\nI do not see them much\nnow. What happened?\nIt is quieter, so I am not complaining.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "派手なカップル：クレテイシャスのオーナー\n\nである、マダム銀子様には中々会えないぜ。\n<PAUSE>\n\n<CLEAR>\n女の私でも、ほれぼれする気風のいい方よ。\n\n月の出ていない夜には、きげんがいいらしい\n\nんだけどね。\n<PAUSE>\n\n<END>",
+   "en": "Flashy Couple: It is hard to meet\nMadame Ginko, the owner of\nCretaceous.\n<PAUSE>\n\n<CLEAR>\nEven as a woman, I admire her \ngenerous spirit. I hear she is in her\nbest mood during the new moon...\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "情報屋の男：よお、サツに捕まるなんて、\n\nおまえらしくもない、ドジふんだな。\n<PAUSE>\n\n<CLEAR>\nところで、北山大学の騒ぎ、知ってるか？\n\n警察が封鎖してるんだが、理由はふせてる。\n<PAUSE>\n\n<CLEAR>\n大学の中には、化け物が出てるそうだ。\n\n悪魔とかいうたぐいのヤツだ。\n<PAUSE>\n\n<END>",
+   "en": "Informant: Hey, getting arrested is not\nlike you. You really messed up.\n<PAUSE>\n\n<CLEAR>\nBy the way, know about the trouble at\nKitayama University? The police sealed\nit off, but they will not say why.\n<PAUSE>\n\n<CLEAR>\nI hear monsters are inside the college.\nThe kind they call demons.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "長い髪の女：この店に来ると、イヤなことは\n\nすべて忘れられるわ。\n<PAUSE>\n\n<END>",
+   "en": "Long-Haired Woman: When I come\nhere, I can forget everything\nunpleasant.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ボンデージ女：このごろ、警察は何やってん\n\nだろ。市民の安全を守る、どころじゃないよ\n\nあきれるね。\n<PAUSE>\n\n<END>",
+   "en": "Bondage Woman: What are the police \ndoing lately? Protecting citizens? They\nare in no position to talk, pathetic!\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "長い髪の女：この店に来ると、イヤなことは\n\nすべて忘れられるわ。\n<PAUSE>\n\n<END>",
+   "en": "Long-Haired Woman: When I come\nhere, I can forget everything\nunpleasant.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ボンデージ女：ねえ、聞いた？\n\n<DISTRICT>区のマンションに、幽霊が出るって話\n<PAUSE>\n\n<CLEAR>\n噂によると、呪い殺された人まで\n\n出たらしいわ。\n<PAUSE>\n\n<END>",
+   "en": "Bondage Woman: Hey, did you hear?\nThey say there is a ghost in the\napartment building in <DISTRICT> Ward.\n<PAUSE>\n\n<CLEAR>\nRumor says some people were even\ncursed to death.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "派手なカップル：<DISTRICT>区のマンションは、\n\nおはらいでもしたほうが、いいんじゃないか\n<PAUSE>\n\n<CLEAR>\nそれより、幽霊退治でもしたほうがいいか。\n<PAUSE>\n\n<CLEAR>\nゴーストバスターでも、いればいいのにね。\n<PAUSE>\n\n<CLEAR>\nそうだな。\n<PAUSE>\n\n<END>",
+   "en": "Flashy Couple: Maybe the apartments in\n<DISTRICT> Ward need an exorcism.\n<PAUSE>\n\n<CLEAR>\nOr maybe someone should get rid of\nthe ghost instead.\n<PAUSE>\n\n<CLEAR>\nA ghostbuster would be handy.\n<PAUSE>\n\n<CLEAR>\nTrue enough.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "情報屋の男：行方不明の吾妻とかいう\n\n大学教授の噂を聞いたぜ。\n<PAUSE>\n\n<CLEAR>\n大学の北、笠置山に入っていくのを\n\n見たやつがいる。\n\n山の奥に隠れてるらしい。\n<PAUSE>\n\n<END>",
+   "en": "Informant: I heard a rumor about that\nmissing college professor, Azuma.\n<PAUSE>\n\n<CLEAR>\nSomeone saw him going into Mount\nKasagi, north of the college. He is\nprobably hiding deep in the mountain.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ボンデージ女：この前、雲雀ヶ丘で悪魔を\n\n見たってヤツがいたよ。\n<PAUSE>\n\n<CLEAR>\nでも、あたしに言わせりゃ、\n\n雲雀ヶ丘に住んで、お高くとまってる\n\nやつらなんて、悪魔みたいなもんだよ。\n<PAUSE>\n\n<END>",
+   "en": "Bondage Woman: Someone said they\nsaw a demon in Hibarigaoka the other\nday.\n<PAUSE>\n\n<CLEAR>\nBut if you ask me, the stuck-up people\nliving in Hibarigaoka are already like\ndemons.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "派手なカップル：クレテイシャスのオーナー\n\nである、マダム銀子様には中々会えないぜ。\n<PAUSE>\n\n<CLEAR>\n女の私でも、ほれぼれする気風のいい方よ。\n\n月の出ていない夜には、きげんがいいらしい\n\nんだけどね。\n<PAUSE>\n\n<END>",
+   "en": "Flashy Couple: It is hard to meet\nMadame Ginko, the owner of\nCretaceous.\n<PAUSE>\n\n<CLEAR>\nEven as a woman, I admire her \ngenerous spirit. I hear she is in her\nbest mood during the new moon...\n<PAUSE>\n\n<END>\n"
+  },
+  {
+   "jp": "情報屋の男：なぜ、博物館が閉鎖されたまま\n\nか、知ってるか？\n<PAUSE>\n\n<CLEAR>\n実は、博物館は今、悪魔の巣になってる。\n<PAUSE>\n\n<END>",
+   "en": "Informant: Do you know why the\nmuseum is still closed?\n<PAUSE>\n\n<CLEAR>\nThe truth is, the museum is now a\ndemon den.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ボンデージ女：雲雀ヶ丘に悪魔が出たって話\n\n本当だったらしいね。\n<PAUSE>\n\n<CLEAR>\nどうせなら、雲雀ヶ丘のやつらを\n\nみんな食っちまえば、よかったのに。\n<PAUSE>\n\n<END>",
+   "en": "Bondage Woman: So the story about\ndemons in Hibarigaoka was true.\n<PAUSE>\n\n<CLEAR>\nIf they were going to show up, they\nshould have eaten everyone in\nHibarigaoka.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "長い髪の女：<CITY>は、静かでいい街だった\n\nけど、平和が長続きしないような気がするの\n\n気のせいだといいけど。\n<PAUSE>\n\n<END>",
+   "en": "Long-Haired Woman: <CITY> used to\nbe a quiet, pleasant city, but I feel as\nif the peace will not last.\n<PAUSE>\n\n<CLEAR>\nI hope I am imagining it.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "＞マダムに会いますか？\n<END>",
+   "en": ">Meet the madame?\n<END>"
+  },
+  {
+   "jp": "情報屋の男：よお、葛葉。マダムがぜひ\n\nおまえに会いたいって言うんだ。\n<PAUSE>\n\n<END>",
+   "en": "Informant: Hey, Kuzunoha. Madame says\nshe really wants to meet you.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ふだんは、新月のときにしか人に会わない\n\nお方が、ぜひって言うんだから、よほどの\n\n用だぜ。\n<PAUSE>\n\n<CLEAR>\nさあ、さっさと奥の部屋に行けよ。\n<PAUSE>\n\n<END>",
+   "en": "She normally meets people only on the\nnew moon. If she insists, it must be\nimportant.\n<PAUSE>\n\n<CLEAR>\nGo on, head to the back room.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "マダム銀子：お久しぶりね。名探偵さん。\n<PAUSE>\n\n<END>",
+   "en": "Madame Ginko: It has been a while,\ngreat detective.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "この間は、あやうく死にかけたそうね。\n\n無事で何よりだったわ。\n<PAUSE>\n\n<CLEAR>\n近頃、<CITY>の街は、やけに物騒になって\n\nどうも警察の手には、おえそうにないし、\n\nあなたの力がいるわね。名探偵さん。\n<PAUSE>\n\n<END>",
+   "en": "I heard you nearly died recently.\nI am glad you are safe.\n<PAUSE>\n\n<CLEAR>\nLately <CITY> has become terribly \ndangerous. The police can't handle it. \nWe need your strength, great detective!\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "マダム銀子：ようこそ、葛葉キョウジ。\n\n今日は、あなたにお願いがあるの。\n<PAUSE>\n\n<END>",
+   "en": "Madame Ginko: Welcome, Kyouji\nKuzunoha. Today I have a request for\nyou.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "東亜テレビが悪魔に乗っ取られたのよ。\n\nはやく退治して……デビルサマナー。\n<PAUSE>\n\n<CLEAR>\n探偵じゃなく、デビルサマナーとしての\n\nあなたにお願いするのよ。頼むわね。\n<PAUSE>\n\n<END>",
+   "en": "Toa TV has been taken over by\ndemons. Please hurry and exterminate\nthem... Devil Summoner.\n<PAUSE>\n\n<CLEAR>\nI ask you not as a detective, but as a\nDevil Summoner. Please.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "マダム銀子：お久しぶりね。名探偵さん。\n\nいや、デビルサマナーさん。\n<PAUSE>\n\n<END>",
+   "en": "Madame Ginko: It has been a while,\ngreat detective. Or should I say,\nDevil Summoner?\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "東亜テレビの悪魔退治は、ご苦労様でした。\n\n噂通りのお強さでしたね。\n<PAUSE>\n\n<CLEAR>\nあなたのおかげで、多くの人が救われました\n\n人知れず苦しい戦いが続くと思いますが、\n\nこれからも頑張ってくださいね。\n<PAUSE>\n\n<END>",
+   "en": "Thank you for killing the demons\nat Toa TV. You were just as strong\nas the rumors said.\n<PAUSE>\n\n<CLEAR>\nMany people were saved, thank you.\nYour unseen struggles will continue, but\nplease keep doing your best.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "マダム銀子：お元気？キョウジさん。\n<PAUSE>\n\n<END>",
+   "en": "Madame Ginko: Are you well, Kyouji?\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "デビルサマナーとしてのあなたは、\n\n誰かのために戦っているのでは、\n\nないでしょうが、\n<PAUSE>\n\n<CLEAR>\nあなたの戦いのおかげで、悪魔と戦う術を\n\n持たない多くの人が、助かっていることを\n\n忘れないでくださいね。\n<PAUSE>\n\n<END>",
+   "en": "As a Devil Summoner, you may not be\nfighting for anyone else's sake.\n<PAUSE>\n\n<CLEAR>\nBut please remember that because of\nyour battles, many people with no way\nto fight demons are being saved.\n<PAUSE>\n\n<END>"
+  }
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "schema": "eve-dialogue/1",
+ "source": "flwdat/eve_files.bin",
+ "location": 20,
+ "entries": [
+  {
+   "jp": "グゲグゲグゲゲゲェ\n<DPAUSE>\n\n\nおまえとは　話したくねぇゾォ\n<END>",
+   "en": "Gugegugegugegegeh\n<DPAUSE>\n\n\nI do not want to talk to you!\n<END>"
+  },
+  {
+   "jp": "グゲグゲグゲゲゲェ\n<DPAUSE>\n\n\n話すより　おまえの血だぁ！！\n<END>",
+   "en": "Gugegugegugegegeh\n<DPAUSE>\n\n\nI want your blood, not your words!!\n<END>"
+  },
+  {
+   "jp": "おまえと話すことなど無い！！\n<END>",
+   "en": "I have nothing to say to you!!\n<END>"
+  },
+  {
+   "jp": "話そうだと？\n<DPAUSE>\n\n\nこれでもくらえ！！\n<END>",
+   "en": "You want to talk?\n<DPAUSE>\n\n\nThen take this!!\n<END>"
+  },
+  {
+   "jp": "あたしと何か話すことがあるの！？\n<END>",
+   "en": "What could you have to say to me!?\n<END>"
+  },
+  {
+   "jp": "あたしの答えは　これよ！！\n<END>",
+   "en": "Here is my answer!!\n<END>"
+  },
+  {
+   "jp": "きさまと話すことなど　何も無い！！\n<END>",
+   "en": "I have nothing to discuss with you!!\n<END>"
+  },
+  {
+   "jp": "話をしたいか？\n<DPAUSE>\n\n\nならば　きさまの身体に　聞いてやろう！！\n<END>",
+   "en": "You wish to speak?\n<DPAUSE>\n\n\nThen I shall ask your body!!\n<END>"
+  },
+  {
+   "jp": "語リ合ウコトカラハ　何モ生マレヌ\n\n人ノ言葉ナド　全テ　イツワリジャ！！\n<END>",
+   "en": "Nothing is born from talk.\n\nAll human words are lies!!\n<END>"
+  },
+  {
+   "jp": "言葉ヲ　モテアソビシ者ヨ\n\nコレガ　ワラワノ答エジャ！！\n<END>",
+   "en": "You who toy with words...\n\nThis is my answer!!\n<END>"
+  },
+  {
+   "jp": "あなたと話すことハ　何もありませン！！\n<END>",
+   "en": "I have nothing to discuss with you!!\n<END>"
+  },
+  {
+   "jp": "そんなに話したけれバ　お話ししましょウ\n<DPAUSE>\n\n\nフッフッフッフッフ\n<DPAUSE>\n\n\nこんにちハ！　おはようございまス！\n<END>",
+   "en": "You want to talk? Let's talk. \n<DPAUSE>\n Heh\n\nheh heh heh heh.\n<DPAUSE>\n Hello! Good morning!\n<END>\n"
+  },
+  {
+   "jp": "メイレイ　ジッコウ\n\nコンディション　\n<DPAUSE>\n<$80><$25>Ｏ\n<DPAUSE>\nＫ！！<$80><$20>\n<END>",
+   "en": "EXECUTING COMMAND\n\nCONDITION\n<DPAUSE>\n<$80><$25>O\n<DPAUSE>\nK!!<$80><$20>\n<END>"
+  },
+  {
+   "jp": "メイレイ　カクニン\n\nオマエ　コロス！！\n<END>",
+   "en": "COMMAND CONFIRMED\n\nKILLING YOU!!\n<END>"
+  },
+  {
+   "jp": "・・・・・・・・。\n<END>",
+   "en": ".........\n<END>"
+  },
+  {
+   "jp": "・・・・・・・・！\n<END>",
+   "en": ".........!\n<END>"
+  }
+ ]
+}

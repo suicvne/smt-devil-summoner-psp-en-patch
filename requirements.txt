@@ -1,0 +1,26 @@
+# Runtime dependencies for the Devil Summoner translation toolchain.
+# Install:  python3 -m venv .venv-rr && .venv-rr/bin/pip install -r requirements.txt
+#
+# tkinter is NOT installable via pip. The preview tool needs it from the
+# system Python build (macOS: `brew install python-tk`).
+#
+# Versions are known-good floors, not tested bounds. Nothing here is pinned:
+# the build verifies its own output (baseline_rgba_sha256, baseline_png_sha256,
+# section9_sha256, and the final ISO hash), so a dependency that changed the
+# output fails the build loudly instead of shipping a bad patch. That makes a
+# lockfile-style pin redundant.
+
+Pillow>=12.3     # sprite pipeline, glyph atlas injection, launcher artwork.
+                 # The only dependency in the byte-producing path — it turns
+                 # PNGs into the CLUT data written to the ISO. If a build hash
+                 # ever moves unexpectedly, check this first.
+capstone>=5.0    # MIPS disassembly; used solely by scan_name_bss_refs.py,
+                 # which the builder never loads
+unicorn>=2.1     # MIPS emulation; test suite only
+
+# Test tooling (Phase 3 migrates the suite to pytest)
+pytest>=8.0
+pytest-xdist>=3.5   # parallel test execution across cores
+
+# TODO (Phase 5): have build_iso.py record installed dependency versions in the
+# verification report, so "what produced this hash" is answerable after the fact.

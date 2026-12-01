@@ -1,0 +1,704 @@
+{
+  "format": "rr-menu-help-v1",
+  "eboot_sha256": "740350f0dc9969662475633f6fceee148d98214256b762aaa7f8efd612f3ca60",
+  "regdata_sha256": "d9916886ea6bffe13e1eeeaf3558d5602f8b2b2a9f1987acc45a766511cc0bd2",
+  "encoding": "BE u16 regdata; LE u16 EBOOT choices; Latin code tagged with 0x1000; native 0x8000 end and 0x8001 newline",
+  "deferred": [
+    {
+      "section": 14,
+      "index": 11,
+      "reason": "Confirmation YES/NO positions need a separate layout patch"
+    },
+    {
+      "section": 14,
+      "index": 15,
+      "reason": "Dynamic item-name insertion"
+    },
+    {
+      "section": 14,
+      "index": 17,
+      "reason": "Confirmation YES/NO positions need a separate layout patch"
+    },
+    {
+      "section": 14,
+      "index": 45,
+      "reason": "Unidentified controller-button glyph 0x0671"
+    },
+    {
+      "section": 14,
+      "index": 55,
+      "reason": "Dynamic demon-name insertion"
+    }
+  ],
+  "entries": [
+    {
+      "storage": "regdata",
+      "section": 14,
+      "index": 0,
+      "source_offset": "0x29210",
+      "source_hex": "00480057007600770088009600580155006a006800510040005d004b800101b301b4004a005100400067005700da01f6005100650068005d004c006c000000000000000000000000000000000000000000000000",
+      "jp": "このアイテムは呪われています<8001>装備しているので捨てられません",
+      "en": "Cursed equipment.\nCannot discard it.",
+      "max_line_pixels": 340
+    },
+    {
+      "storage": "regdata",
+      "section": 14,
+      "index": 1,
+      "source_offset": "0x29264",
+      "source_hex": "00000000000000c90116013300c580010000000000000124012500ae019c0116005701160133006b012701db80000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "jp": "　　　＜魔法＞<8001>　　　人間・仲魔の魔法を使用<8000>",
+      "en": "Magic\nUse human or demon magic.",
+      "max_line_pixels": 340
+    },
+    {
+      "storage": "regdata",
+      "section": 14,
+      "index": 2,
+      "source_offset": "0x292B8",
+      "source_hex": "0191015401f0005700ff00ed008100ac00a3006b01de01df004a0051022b004900408000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "jp": "移動元のポジションを選択して下さい<8000>",
+      "en": "Choose a position to move from.",
+      "max_line_pixels": 340
+    },
+    {
+      "storage": "regdata",
+      "section": 14,
+      "index": 3,
+      "source_offset": "0x2930C",
+      "source_hex": "0191015401f1005700ff00ed008100ac00a3006b01de01df004a0051022b004900408000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "jp": "移動先のポジションを選択して下さい<8000>",
+      "en": "Choose a position to move to.",
+      "max_line_pixels": 340
+    },
+    {
+      "storage": "regdata",
+      "section": 14,
+      "index": 4,
+      "source_offset": "0x29360",
+      "source_hex": "01ca01cb006b01de01df004a0051022b0049004080000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "jp": "対象を選択して下さい<8000>",
+      "en": "Choose a target.",
+      "max_line_pixels": 340
+    },
+    {
+      "storage": "regdata",
+      "section": 14,
+      "index": 5,
+      "source_offset": "0x293B4",
+      "source_hex": "0191015401f0005700ff00ed008100ac00a3006b01de01df004a0051022b004900408000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "jp": "移動元のポジションを選択して下さい<8000>",
+      "en": "Choose a position to move from.",
+      "max_line_pixels": 340
+    },
+    {
+      "storage": "regdata",
+      "section": 14,
+      "index": 6,
+      "source_offset": "0x29408",
+      "source_hex": "0191015401f1005700ff00ed008100ac00a3006b01de01df004a0051022b004900408000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "jp": "移動先のポジションを選択して下さい<8000>",
+      "en": "Choose a position to move to.",
+      "max_line_pixels": 340
+    },
+    {
+      "storage": "regdata",
+      "section": 14,
+      "index": 7,
+      "source_offset": "0x2945C",
+      "source_hex": "019d019e004b0067019c0116006b01de01df004a0051022b004900408000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "jp": "召喚する仲魔を選択して下さい<8000>",
+      "en": "Choose a demon to summon.",
+      "max_line_pixels": 340
+    },
+    {
+      "storage": "regdata",
+      "section": 14,
+      "index": 8,
+      "source_offset": "0x294B0",
+      "source_hex": "019d019e004b006701a30346006b01de01df004a0051022b004900408000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "jp": "召喚する場所を選択して下さい<8000>",
+      "en": "Choose where to summon the demon.",
+      "max_line_pixels": 340
+    },
+    {
+      "storage": "regdata",
+      "section": 14,
+      "index": 9,
+      "source_offset": "0x29504",
+      "source_hex": "000d00190017001a005401ef004b019c0116006b01de01df004a0051022b004900408000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "jp": "ＣＯＭＰに戻す仲魔を選択して下さい<8000>",
+      "en": "Choose a demon to return to COMP.",
+      "max_line_pixels": 340
+    },
+    {
+      "storage": "regdata",
+      "section": 14,
+      "index": 10,
+      "source_offset": "0x29558",
+      "source_hex": "011f004b019c0116006b01de01df004a0051022b00490040800000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "jp": "外す仲魔を選択して下さい<8000>",
+      "en": "Choose a demon to dismiss.",
+      "max_line_pixels": 340
+    },
+    {
+      "storage": "regdata",
+      "section": 14,
+      "index": 12,
+      "source_offset": "0x29600",
+      "source_hex": "01160133006b012701db004b0067009700a300f600ad006b01de01df004a0051022b0049004080000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "jp": "魔法を使用するメンバーを選択して下さい<8000>",
+      "en": "Choose who will cast the spell.",
+      "max_line_pixels": 340
+    },
+    {
+      "storage": "regdata",
+      "section": 14,
+      "index": 13,
+      "source_offset": "0x29654",
+      "source_hex": "00c90116013300c58001012701db004b006701ca01cb006b01de01df8000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "jp": "＜魔法＞<8001>使用する対象を選択<8000>",
+      "en": "Magic\nChoose a target.",
+      "max_line_pixels": 340
+    },
+    {
+      "storage": "regdata",
+      "section": 14,
+      "index": 14,
+      "source_offset": "0x296A8",
+      "source_hex": "012701db00da00450067007600770088009600cd003f0066005d004c006c800000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "jp": "使用できるアイテムがありません<8000>",
+      "en": "No usable items.",
+      "max_line_pixels": 340
+    },
+    {
+      "storage": "regdata",
+      "section": 14,
+      "index": 16,
+      "source_offset": "0x29750",
+      "source_hex": "01f60051006500680067007600770088009600cd003f0066005d004c006c800000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "jp": "捨てられるアイテムがありません<8000>",
+      "en": "No items can be discarded.",
+      "max_line_pixels": 340
+    },
+    {
+      "storage": "regdata",
+      "section": 14,
+      "index": 18,
+      "source_offset": "0x297F8",
+      "source_hex": "01b301b4004b0067009700a300f600ad006b01de01df004a0051022b0049004080000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "jp": "装備するメンバーを選択して下さい<8000>",
+      "en": "Choose whose equipment to change.",
+      "max_line_pixels": 340
+    },
+    {
+      "storage": "regdata",
+      "section": 14,
+      "index": 19,
+      "source_offset": "0x2984C",
+      "source_hex": "004b00df0051005701b301b4006b02de015400da01d20040005d004b8000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "jp": "すべての装備を自動で行います<8000>",
+      "en": "Equip everything automatically.",
+      "max_line_pixels": 340
+    },
+    {
+      "storage": "regdata",
+      "section": 14,
+      "index": 20,
+      "source_offset": "0x298A0",
+      "source_hex": "01b301b400da0045005d004c006c80000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "jp": "装備できません<8000>",
+      "en": "Cannot equip this item.",
+      "max_line_pixels": 340
+    },
+    {
+      "storage": "regdata",
+      "section": 14,
+      "index": 21,
+      "source_offset": "0x298F4",
+      "source_hex": "0155006a0068005100400067005700da01b301b4006b017d01b500da0045005d004c006c800000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "jp": "呪われているので装備を変更できません<8000>",
+      "en": "Cursed. Cannot change equipment.",
+      "max_line_pixels": 340
+    },
+    {
+      "storage": "regdata",
+      "section": 14,
+      "index": 22,
+      "source_offset": "0x29948",
+      "source_hex": "01b301b4004b00670076007700880096006b01de01df004a0051022b0049004080000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "jp": "装備するアイテムを選択して下さい<8000>",
+      "en": "Choose an item to equip.",
+      "max_line_pixels": 340
+    },
+    {
+      "storage": "regdata",
+      "section": 14,
+      "index": 23,
+      "source_offset": "0x2999C",
+      "source_hex": "00c900fb00ad008800a500ad0294015800ae0079009c00ad00c5800100fb00ad008800a500ad029401580052029300530067029401580057019c0116006b01de01df015f80000000000000000000000000000000",
+      "jp": "＜パーティー属性・エラー＞<8001>パーティー属性と異なる属性の仲魔を選択中<8000>",
+      "en": "Alignment error\nDemon alignment mismatch.",
+      "max_line_pixels": 340
+    },
+    {
+      "storage": "regdata",
+      "section": 14,
+      "index": 24,
+      "source_offset": "0x299F0",
+      "source_hex": "00c9000d00190017001a00c58001000d00190017001a005703920160006b012701db004a005d004b8000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "jp": "＜ＣＯＭＰ＞<8001>ＣＯＭＰの機能を使用します<8000>",
+      "en": "COMP\nUse COMP functions.",
+      "max_line_pixels": 340
+    },
+    {
+      "storage": "regdata",
+      "section": 14,
+      "index": 25,
+      "source_offset": "0x29A44",
+      "source_hex": "00c90116013300c580010124012500ae019c0116005701160133006b012701db004a005d004b80000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "jp": "＜魔法＞<8001>人間・仲魔の魔法を使用します<8000>",
+      "en": "Magic\nUse human or demon magic.",
+      "max_line_pixels": 340
+    },
+    {
+      "storage": "regdata",
+      "section": 14,
+      "index": 26,
+      "source_offset": "0x29A98",
+      "source_hex": "00c9007600770088009600c580010076007700880096006b012701db00ae0136056800ae021304c4004a005d004b8000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "jp": "＜アイテム＞<8001>アイテムを使用・破棄・贈与します<8000>",
+      "en": "Items\nUse, discard, or give items.",
+      "max_line_pixels": 340
+    },
+    {
+      "storage": "regdata",
+      "section": 14,
+      "index": 27,
+      "source_offset": "0x29AEC",
+      "source_hex": "00c901b301b400c5800101240125005701b301b4006b017d01b5004a005d004b80000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "jp": "＜装備＞<8001>人間の装備を変更します<8000>",
+      "en": "Equipment\nChange human equipment.",
+      "max_line_pixels": 340
+    },
+    {
+      "storage": "regdata",
+      "section": 14,
+      "index": 28,
+      "source_offset": "0x29B40",
+      "source_hex": "00c90082008800ad0085008200c5800101a101a20082008800ad00850082006b01950196004a005d004b800000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "jp": "＜ステータス＞<8001>詳細ステータスを表示します<8000>",
+      "en": "Status\nView detailed status.",
+      "max_line_pixels": 340
+    },
+    {
+      "storage": "regdata",
+      "section": 14,
+      "index": 29,
+      "source_offset": "0x29B94",
+      "source_hex": "00c900fb00ad008800a500ad005701ed01ee00c58001018b018c0192005703ef0141006b017d01b5004a005d004b8000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "jp": "＜パーティーの編成＞<8001>戦闘時の隊列を変更します<8000>",
+      "en": "Formation\nChange the battle formation.",
+      "max_line_pixels": 340
+    },
+    {
+      "storage": "regdata",
+      "section": 14,
+      "index": 30,
+      "source_offset": "0x29BE8",
+      "source_hex": "00c9052a052b01d301c900c580010243011201d301c9006b017d01b5004a005d004b8000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "jp": "＜環境設定＞<8001>各種設定を変更します<8000>",
+      "en": "Configuration\nChange game settings.",
+      "max_line_pixels": 340
+    },
+    {
+      "storage": "regdata",
+      "section": 14,
+      "index": 31,
+      "source_offset": "0x29C3C",
+      "source_hex": "019c0116006b019d019e004a005d004b8000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "jp": "仲魔を召喚します<8000>",
+      "en": "Summon a demon.",
+      "max_line_pixels": 340
+    },
+    {
+      "storage": "regdata",
+      "section": 14,
+      "index": 32,
+      "source_offset": "0x29C90",
+      "source_hex": "019c0116006b000d00190017001a005401ef004a005d004b800000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "jp": "仲魔をＣＯＭＰに戻します<8000>",
+      "en": "Return a demon to COMP.",
+      "max_line_pixels": 340
+    },
+    {
+      "storage": "regdata",
+      "section": 14,
+      "index": 33,
+      "source_offset": "0x29CE4",
+      "source_hex": "019c0116006b00fb00ad008800a500ad00440065005800d4004a005d004b800000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "jp": "仲魔をパーティーからはずします<8000>",
+      "en": "Dismiss a demon from the party.",
+      "max_line_pixels": 340
+    },
+    {
+      "storage": "regdata",
+      "section": 14,
+      "index": 34,
+      "source_offset": "0x29D38",
+      "source_hex": "013d0116006b023703c3004a005d004b8000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "jp": "悪魔を分析します<8000>",
+      "en": "Analyze a demon.",
+      "max_line_pixels": 340
+    },
+    {
+      "storage": "regdata",
+      "section": 14,
+      "index": 35,
+      "source_offset": "0x29D8C",
+      "source_hex": "007a00ad0089009400a900fc00a300e903920160006b012701db004a005d004b80000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "jp": "オートマッピング機能を使用します<8000>",
+      "en": "Use the automap.",
+      "max_line_pixels": 340
+    },
+    {
+      "storage": "regdata",
+      "section": 14,
+      "index": 36,
+      "source_offset": "0x29DE0",
+      "source_hex": "0112011303d9005404f200df005d004b8000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "jp": "種族順に並べます<8000>",
+      "en": "Sort by race.",
+      "max_line_pixels": 340
+    },
+    {
+      "storage": "regdata",
+      "section": 14,
+      "index": 37,
+      "source_offset": "0x29E34",
+      "source_hex": "013d01160361005703f002d0038203d9005404f200df005d004b80000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "jp": "悪魔名の五十音順に並べます<8000>",
+      "en": "Sort by Japanese name order.",
+      "max_line_pixels": 340
+    },
+    {
+      "storage": "regdata",
+      "section": 14,
+      "index": 38,
+      "source_offset": "0x29E88",
+      "source_hex": "009f00f9009e0057025c004003d9005404f200df005d004b800000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "jp": "レベルの高い順に並べます<8000>",
+      "en": "Sort by level, highest first.",
+      "max_line_pixels": 340
+    },
+    {
+      "storage": "regdata",
+      "section": 14,
+      "index": 39,
+      "source_offset": "0x29EDC",
+      "source_hex": "0076007700880096006b012701db004a005d004b80000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "jp": "アイテムを使用します<8000>",
+      "en": "Use an item.",
+      "max_line_pixels": 340
+    },
+    {
+      "storage": "regdata",
+      "section": 14,
+      "index": 40,
+      "source_offset": "0x29F30",
+      "source_hex": "0076007700880096006b01f60051005d004b800000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "jp": "アイテムを捨てます<8000>",
+      "en": "Discard an item.",
+      "max_line_pixels": 340
+    },
+    {
+      "storage": "regdata",
+      "section": 14,
+      "index": 41,
+      "source_offset": "0x29F84",
+      "source_hex": "0076007700880096006b021304c4004a005d004b80000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "jp": "アイテムを贈与します<8000>",
+      "en": "Give an item.",
+      "max_line_pixels": 340
+    },
+    {
+      "storage": "regdata",
+      "section": 14,
+      "index": 42,
+      "source_offset": "0x29FD8",
+      "source_hex": "004b00da0054019d019e015f00da004b8000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "jp": "すでに召喚中です<8000>",
+      "en": "Already summoned.",
+      "max_line_pixels": 340
+    },
+    {
+      "storage": "regdata",
+      "section": 14,
+      "index": 43,
+      "source_offset": "0x2A02C",
+      "source_hex": "01de01df00da0045005d004c006c80000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "jp": "選択できません<8000>",
+      "en": "Cannot select this.",
+      "max_line_pixels": 340
+    },
+    {
+      "storage": "regdata",
+      "section": 14,
+      "index": 44,
+      "source_offset": "0x2A080",
+      "source_hex": "013d0116006b01de01df004a0051022b0049004080000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "jp": "悪魔を選択して下さい<8000>",
+      "en": "Choose a demon.",
+      "max_line_pixels": 340
+    },
+    {
+      "storage": "regdata",
+      "section": 14,
+      "index": 46,
+      "source_offset": "0x2A128",
+      "source_hex": "001d001e000b001c001e00fa008500a3005703920160006b01d301c9004a005d004b8000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "jp": "ＳＴＡＲＴボタンの機能を設定します<8000>",
+      "en": "Set the START button function.",
+      "max_line_pixels": 340
+    },
+    {
+      "storage": "regdata",
+      "section": 14,
+      "index": 47,
+      "source_offset": "0x2A17C",
+      "source_hex": "001600fa008500a3005703920160006b01d301c9004a005d004b80000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "jp": "Ｌボタンの機能を設定します<8000>",
+      "en": "Set the L button function.",
+      "max_line_pixels": 340
+    },
+    {
+      "storage": "regdata",
+      "section": 14,
+      "index": 48,
+      "source_offset": "0x2A1D0",
+      "source_hex": "001c00fa008500a3005703920160006b01d301c9004a005d004b80000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "jp": "Ｒボタンの機能を設定します<8000>",
+      "en": "Set the R button function.",
+      "max_line_pixels": 340
+    },
+    {
+      "storage": "regdata",
+      "section": 14,
+      "index": 49,
+      "source_offset": "0x2A224",
+      "source_hex": "007a00ad0089009400a900fc00a300e9005701950196009800ad00f5006b01d301c9004a005d004b8000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "jp": "オートマッピングの表示モードを設定します<8000>",
+      "en": "Set the automap display mode.",
+      "max_line_pixels": 340
+    },
+    {
+      "storage": "regdata",
+      "section": 14,
+      "index": 50,
+      "source_offset": "0x2A278",
+      "source_hex": "018b018c009700a9008300ad00ed008200fc00ad00f5006b017d01b5004a005d004b8000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "jp": "戦闘メッセージスピードを変更します<8000>",
+      "en": "Change battle message speed.",
+      "max_line_pixels": 340
+    },
+    {
+      "storage": "regdata",
+      "section": 14,
+      "index": 51,
+      "source_offset": "0x2A2CC",
+      "source_hex": "018b018c01e4011f0057009700a9008300ad00ed008200fc00ad00f5006b017d01b5004a005d004b8000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "jp": "戦闘以外のメッセージスピードを変更します<8000>",
+      "en": "Change non-battle message speed.",
+      "max_line_pixels": 340
+    },
+    {
+      "storage": "regdata",
+      "section": 14,
+      "index": 52,
+      "source_offset": "0x2A320",
+      "source_hex": "0420041a0080007700ee006b017d01b5004a005d004b8000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "jp": "画面サイズを変更します<8000>",
+      "en": "Change the screen size.",
+      "max_line_pixels": 340
+    },
+    {
+      "storage": "regdata",
+      "section": 14,
+      "index": 53,
+      "source_offset": "0x2A374",
+      "source_hex": "0091009f00ad0096006b017d01b5004a005d004b80000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "jp": "フレームを変更します<8000>",
+      "en": "Change the frame.",
+      "max_line_pixels": 340
+    },
+    {
+      "storage": "regdata",
+      "section": 14,
+      "index": 54,
+      "source_offset": "0x2A3C8",
+      "source_hex": "01b301b4004a00510040005d004c006c8000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "jp": "装備していません<8000>",
+      "en": "Nothing equipped.",
+      "max_line_pixels": 340
+    },
+    {
+      "storage": "regdata",
+      "section": 14,
+      "index": 56,
+      "source_offset": "0x2A470",
+      "source_hex": "012701db00da004500670116013300cd003f0066005d004c006c80000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "jp": "使用できる魔法がありません<8000>",
+      "en": "No usable magic.",
+      "max_line_pixels": 340
+    },
+    {
+      "storage": "regdata",
+      "section": 30,
+      "index": 0,
+      "source_offset": "0x3C900",
+      "source_hex": "01d201540057041c041d006b004a004e03460044006500ea00ad0096006b02e403a7004a005d004b0000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "jp": "行動の記録をした所からゲームを再開します",
+      "en": "Resume your game from the last save.",
+      "max_line_pixels": 392
+    },
+    {
+      "storage": "regdata",
+      "section": 30,
+      "index": 1,
+      "source_offset": "0x3C954",
+      "source_hex": "018203cd0044006500ea00ad0096006b034f0060005d004b00c603a7034f01400054030d016901de01df00cd003f0066005d004b8000000000000000000000000000000000000000000000000000000000000000",
+      "jp": "最初からゲームを始めます／開始前に難度選択があります<8000>",
+      "en": "Start a new game. Pick difficulty first.",
+      "max_line_pixels": 392
+    },
+    {
+      "storage": "regdata",
+      "section": 30,
+      "index": 2,
+      "source_offset": "0x3C9A8",
+      "source_hex": "00ea00ad0096015f00570243011201d301c9006b01d200410048005200cd00da0045005d004b80000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "jp": "ゲーム中の各種設定を行うことができます<8000>",
+      "en": "Adjust the game settings.",
+      "max_line_pixels": 392
+    },
+    {
+      "storage": "regdata",
+      "section": 30,
+      "index": 3,
+      "source_offset": "0x3C9FC",
+      "source_hex": "00f400f7009e00800094008a00ad0081009d00ad00ee018201b1025700570584046100cd00d106700040004e00d70047005d004b8000000000000000000000000000000000000000000000000000000000000000",
+      "jp": "デビルサマナーシリーズ最新作の映像がご<0670>いただけます<8000>",
+      "en": "Watch a preview of the next game.",
+      "max_line_pixels": 392
+    },
+    {
+      "storage": "regdata",
+      "section": 30,
+      "index": 4,
+      "source_offset": "0x3CA50",
+      "source_hex": "054f04f801b80053030d016900da004b8000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "jp": "標準的な難度です<8000>",
+      "en": "Standard difficulty.",
+      "max_line_pixels": 392
+    },
+    {
+      "storage": "regdata",
+      "section": 30,
+      "index": 5,
+      "source_offset": "0x3CAA4",
+      "source_hex": "02d4025d013d0116019d019e032a005403620047004e025c0040030d016900da004b8000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "jp": "上級悪魔召喚師に向けた高い難度です<8000>",
+      "en": "High difficulty for expert Summoners.",
+      "max_line_pixels": 392
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1C36FC",
+      "source_hex": "b001410000800000000000000000000000000000000000000000000000000000",
+      "jp": "買う",
+      "en": "Buy",
+      "max_line_pixels": 116
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1C371C",
+      "source_hex": "b101670000800000000000000000000000000000000000000000000000000000",
+      "jp": "売る",
+      "en": "Sell",
+      "max_line_pixels": 116
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1C373C",
+      "source_hex": "b201b30100800000000000000000000000000000000000000000000000000000",
+      "jp": "装備",
+      "en": "Equip",
+      "max_line_pixels": 116
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1C375C",
+      "source_hex": "b4016b0058016700008000000000000000000000000000000000000000000000",
+      "jp": "店を出る",
+      "en": "Leave",
+      "max_line_pixels": 116
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1C37FC",
+      "source_hex": "17000b0011006b00b00141000080000000000000000000000000000000000000",
+      "jp": "MAGを買う",
+      "en": "Buy MAG",
+      "max_line_pixels": 116
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1C381C",
+      "source_hex": "17000b0011006b00b10167000080000000000000000000000000000000000000",
+      "jp": "MAGを売る",
+      "en": "Sell MAG",
+      "max_line_pixels": 116
+    },
+    {
+      "storage": "eboot",
+      "source_offset": "0x1C383C",
+      "source_hex": "b4016b0058016700008000000000000000000000000000000000000000000000",
+      "jp": "店を出る",
+      "en": "Leave",
+      "max_line_pixels": 116
+    },
+    {
+      "storage": "regdata",
+      "section": 27,
+      "index": 33,
+      "source_offset": "0x382D4",
+      "source_hex": "004b00df0051005701b301b4006b02de015400da01d20040005d004b8000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "jp": "すべての装備を自動で行います<8000>",
+      "en": "Equip everything automatically.",
+      "max_line_pixels": 340,
+      "note": "Equipment auto-equip consumer 0x3EC30 reads section 27, not section 14; wording shared with section 14 index 19."
+    },
+    {
+      "storage": "regdata",
+      "section": 27,
+      "index": 32,
+      "source_offset": "0x38280",
+      "source_hex": "02d7006101b301b4004a005d004c006c8000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "jp": "何も装備しません<8000>",
+      "en": "Equip nothing.",
+      "max_line_pixels": 340,
+      "note": "Equipment-selection unequip help: native call 0x44538 passes section-27 index 32 to 0x3EC30."
+    },
+    {
+      "storage": "regdata",
+      "section": 27,
+      "index": 38,
+      "source_offset": "0x38478",
+      "source_hex": "02d7006101b301b4004a00510040005d004c006c80000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "jp": "何も装備していません<8000>",
+      "en": "Nothing equipped.",
+      "max_line_pixels": 340,
+      "note": "Main equipment-screen empty-slot description: native call 0x43F18 passes section-27 index 38 to 0x3EC30 (same shared renderer already confirmed working for index 32/33). This record was previously untranslated native Japanese, not yet confirmed as the source of the user's reported garbled equipment-screen text -- needs in-game retest."
+    }
+  ]
+}

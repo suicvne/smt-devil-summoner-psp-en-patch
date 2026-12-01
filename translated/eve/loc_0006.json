@@ -1,0 +1,2179 @@
+{
+ "schema": "eve-dialogue/1",
+ "source": "flwdat/eve_files.bin",
+ "location": 6,
+ "entries": [
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nオレサマ　キョウダイ　イルノカ\n\n\n<PAUSE>\nダイジ　ニ　シテクレ\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n. \n<DPAUSE>\nI wonder if I have brothers?\n\n\n<PAUSE>\n Take care of them.\n<END>\n"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nオレサマ　キョウダイ　イルノカ\n<CLEAR>\nオレサマ　<$80><$14>　ヤロウ\n\n\n<PAUSE>\nキョウダイ　ダイジ　ニ　シテクレ\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nI wonder if I have brothers?\n<CLEAR>\nYou\n<$80><$14>\nscoundrel!\n\n\n<PAUSE>\nTake care of my brothers.\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nオレサマ　キョウダイ　イルノカ\n<CLEAR>\nオレサマ　<$80><$14>　ヤロウ\n\n\n<PAUSE>\nキョウダイ　ダイジ　ニ　シテクレ\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nI wonder if I have brothers?\n<CLEAR>\nYou\n<$80><$14>\nscoundrel!\n\n\n<PAUSE>\nTake care of my brothers.\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nオレサマ　キョウダイ　イルノカ\n<CLEAR>\nナラバ\n\n\n<PAUSE>\nオレサマ　マジナイ　カケテヤロウ\n<CLEAR>\nアオォォォ・・・\n\n\n<DPAUSE>\nアオアオォォォ・・・！\n\n\n<DPAUSE>\nオアオアオォォォ・・・！！\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n. \n<DPAUSE>\nDo I have brothers?\n<CLEAR>\nWell then I will wager with you!\n<CLEAR>\nAwooooo... \n<DPAUSE>\nAwooo-woooo...!\n\n\n<DPAUSE>\n Aaa-wooo-wooo...!!\n<END>\n"
+  },
+  {
+   "jp": "オマエ　コレデ　ゲンキ\n\n\n<PAUSE>\nキョウダイ　ダイジ　ニ　シテクレ\n<END>",
+   "en": "Are you feeling better now?\n\n\n<PAUSE>\nTake care of my brothers.\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nオマエ　マダ　タタカッテルノカ\n\n\n<PAUSE>\nオレサマ　オマエ　コウウン　イノル\n<CLEAR>\nサラバ　キョウダイ\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nAre you still fighting?\n\n\n<PAUSE>\nI wish you good fortune.\n<CLEAR>\nFarewell, brother.\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nオマエカ\n<CLEAR>\nオマエ　マダ\n\nオレサマ　チカラ　カシテ欲シイカ？\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nIs it you?\n<CLEAR>\nAre you still...\n\nWould you like me to\nlend you some power?\n<END>"
+  },
+  {
+   "jp": "ナカマ　ナッテ欲シイカ？\n<END>",
+   "en": "Would you like to become friends?\n<END>"
+  },
+  {
+   "jp": "なって欲しい\n<END>",
+   "en": "I want to.\n<END>"
+  },
+  {
+   "jp": "別に\n<END>",
+   "en": "Not really.\n<END>"
+  },
+  {
+   "jp": "ヨシッ！\n\n決マッタ！！\n<END>",
+   "en": "All right!\n\nIt's settled!!\n<END>"
+  },
+  {
+   "jp": "ヨシッ！\n<END>",
+   "en": "All right!\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nソウカ\n<CLEAR>\nナラバ\n\nオレサマ　<$80><$14>　ヤロウ\n\n\n<PAUSE>\nコレ　オレサマ　カワリ\n<CLEAR>\nオマエ　ダイジニ　使エ\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nIs that so?\n<CLEAR>\nWell then You\n<$80><$14>\nscoundrel\n\n\n<PAUSE>\nTake this in my place.\n<CLEAR>\nUse it well.\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nソウカ\n<CLEAR>\nサラバダ　さまなー\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nIs that so?\n<CLEAR>\nFarewell, samana!\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nオマエ　コノ前ノ　ニンゲン\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nYou are the human from before.\n<END>"
+  },
+  {
+   "jp": "オレサマ　オマエ　マルカジリ！！\n<END>",
+   "en": "I will devour you!!\n<END>"
+  },
+  {
+   "jp": "望むところだ\n<END>",
+   "en": "Bring it on.\n<END>"
+  },
+  {
+   "jp": "人違いだ\n<END>",
+   "en": "You have the wrong person.\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nオレサマ　ケモノ　オウサマ\n\n\n<PAUSE>\nオレサマ　ココロ　広イ\n<CLEAR>\nオレサマ　オマエ　水　流ス\n\nオマエ　アリガタク　思エ！\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nI am the beast king\n\n\n<PAUSE>\nI am generous\n<CLEAR>\nI will spare your life Be grateful!\n<END>"
+  },
+  {
+   "jp": "グオォォォ！！\n<END>",
+   "en": "Groooowl!!\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nソウカ　スマン\n\nニオイ　似テイタカラ\n<CLEAR>\nオレサマ　ハナ　ニブッタ？\n\n\n<PAUSE>\nオレサマ　カナシイ\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nIs that so? My mistake.\n\nYour scent was similar.\n<CLEAR>\nDid I lose my sense of smell?\n\n\n<PAUSE>\nI am sad.\n<END>"
+  },
+  {
+   "jp": "オマエ　ウソツキ\n\n\n<PAUSE>\nソノニオイ　オレサマ　ワスレナイ！！\n<END>",
+   "en": "You liar!\n\n\n<PAUSE>\nI will never forget that scent!!\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nオマエ　コノ前ノ　ニンゲン\n\n\n<PAUSE>\nオレサマ　オマエ　ヤクソク　守ロウ！\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nYou are the human from before\n\n\n<PAUSE>\nI will keep my promise to you!\n<END>"
+  },
+  {
+   "jp": "オマエ　ナニシテ　欲シイ？\n<END>",
+   "en": "What would you like?\n<END>"
+  },
+  {
+   "jp": "仲魔になれ\n<END>",
+   "en": "Become my friend.\n<END>"
+  },
+  {
+   "jp": "なんかくれ\n<END>",
+   "en": "Give me something.\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nオレサマ　ノゾム　トコロダ！\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nThat is what I desire!\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nオレサマ　ソレ　ムツカシイ\n<CLEAR>\nカワリニ　オレサマ\n\n<$80><$14>　ヤロウ！\n\n\n<PAUSE>\nオマエ　ダイジニ　使エ！！\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nThat is difficult for me.\n<CLEAR>\nIn its place, I\n\n<$80><$14>\nscoundrel!\n\n\n<PAUSE>\nUse it well!!\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nソウカ\n<CLEAR>\nナラバ\n\nオレサマ　<$80><$14>　ヤロウ\n\n\n<PAUSE>\nコレ　オレサマ　カワリ\n<CLEAR>\nオマエ　ダイジニ　使エ\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nIs that so?\n<CLEAR>\nWell then You\n<$80><$14>\nscoundrel\n\n\n<PAUSE>\nTake this in my place.\n<CLEAR>\nUse it well.\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nソウカ\n<CLEAR>\nナラバ\n\nオレサマ　<$80><$14>　ヤロウ\n\n\n<PAUSE>\nコレ　オレサマ　カワリ\n<CLEAR>\nオマエ　ダイジニ　使エ\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nIs that so?\n<CLEAR>\nWell then You\n<$80><$14>\nscoundrel\n\n\n<PAUSE>\nTake this in my place.\n<CLEAR>\nUse it well.\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nオマエ　オレサマ　ムシ　スルナ！\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nDo not ignore me!\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nオレサマモ　話　マゼテクレ\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nTalk to me too.\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nオマエ　オレサマ　ワスレテルゾ！\n<CLEAR>\nオレサマ　ゴキゲンナナメ！\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nYou are forgetting about me!\n<CLEAR>\nI am in a bad mood!\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nオレサマ　タイクツ\n\n\n<PAUSE>\nオレサマ　オマエ　話スル\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nI am bored\n\n\n<PAUSE>\nI will talk to you.\n<END>"
+  },
+  {
+   "jp": "マ・\n<DPAUSE>\nマテ　ニンゲン\n\n\n<PAUSE>\nオレサマ　\n<DPAUSE>\n死ニタクナイ・・・\n<END>",
+   "en": "W-\n<DPAUSE>\nWait, human\n\n\n<PAUSE>\nI\n<DPAUSE>\ndo not want to die...\n<END>"
+  },
+  {
+   "jp": "オマエ　オレサマ　ナカマ　シタクナイカ？\n<END>",
+   "en": "Would you not like\n\nto become my friend?\n<END>\n"
+  },
+  {
+   "jp": "したい\n<END>",
+   "en": "I would.\n<END>"
+  },
+  {
+   "jp": "したくない\n<END>",
+   "en": "I would not.\n<END>"
+  },
+  {
+   "jp": "オマエ　話　ワカルヤツ\n<CLEAR>\nオレサマ　ナニカ　モラウ\n\n\n<PAUSE>\nオレサマ　オマエ　ナカマ\n<END>",
+   "en": "You understand me.\n<CLEAR>\nI will get something\n\n\n<PAUSE>\nI will be your friend.\n<END>"
+  },
+  {
+   "jp": "オマエ　話　ワカルヤツ\n<CLEAR>\nオレサマ　ナニカ　モラウ\n\n\n<PAUSE>\nオレサマ　オマエ　ナカマ\n<END>",
+   "en": "You understand me.\n<CLEAR>\nI will get something\n\n\n<PAUSE>\nI will be your friend.\n<END>"
+  },
+  {
+   "jp": "オマエ　甘イヤツ\n\n\n<PAUSE>\nオレサマ　オマエ　マルカジリ！！\n<END>",
+   "en": "You are a softy.\n\n\n<PAUSE>\nI will devour you!!\n<END>"
+  },
+  {
+   "jp": "マア　ソウ言ウナ\n<CLEAR>\nオレサマ　ツヨイ\n\nオレサマ　アタマイイ\n\n\n<PAUSE>\nオマエ　ソン　シナイ\n<CLEAR>\nオレサマ　ナニカ　モラウ\n\n\n<PAUSE>\nオレサマ　オマエ　ナカマ\n<END>",
+   "en": "Well, do not say that.\n<CLEAR>\nI am strong I am in good shape\n\n\n<PAUSE>\nYou will not lose out.\n<CLEAR>\nI will get something\n\n\n<PAUSE>\nI will be your friend.\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<PAUSE>\nオレサマ　ヤケッパチ！！\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<PAUSE>\nI am desperate!!\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<PAUSE>\nオレサマ　オマエ　ミチヅレ！！\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<PAUSE>\nI will kill you!!\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nオマエ　ソレ　タクサン　持ッテル\n\n\n<PAUSE>\nオレサマ　気　カワッタ\n<CLEAR>\nサラバ　さまなー\n\nマタ　コンド　ダ！！\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nYou have a lot of those\n\n\n<PAUSE>\nI have changed my mind.\n<CLEAR>\nFarewell, samana!\n\nSee you again!!\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nオマエ　持ッテナイ！\n\nオマエ　ウソツキ！！\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nYou do not have any!\n\nYou are a liar!!\n<END>"
+  },
+  {
+   "jp": "オレサマ　ウソツキ　キライ！\n<END>",
+   "en": "I hate liars!\n<END>"
+  },
+  {
+   "jp": "オレサマ　ウソツキ　喰ッテヤル！！\n<END>",
+   "en": "I will eat that liar!!\n<END>"
+  },
+  {
+   "jp": "ナンダ　さまなー　カ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nオレサマ　<$80><$10>\n\n\n<PAUSE>\nオマエ　トモダチ\n<END>",
+   "en": "What is it, samana?\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nI am\n<$80><$10>\n\n\n<PAUSE>\nYou are my friend.\n<END>"
+  },
+  {
+   "jp": "ナニカ　用カ？\n<END>",
+   "en": "Do you need something?\n<END>"
+  },
+  {
+   "jp": "仲魔になれ\n<END>",
+   "en": "Become my friend.\n<END>"
+  },
+  {
+   "jp": "なんかくれ\n<END>",
+   "en": "Give me something.\n<END>"
+  },
+  {
+   "jp": "話がある\n<END>",
+   "en": "I have something to say.\n<END>"
+  },
+  {
+   "jp": "去れ\n<END>",
+   "en": "Begone.\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nイイダロウ\n<CLEAR>\nオレサマ　ナニカ　モラウ\n\n\n<PAUSE>\nオレサマ　オマエ　ナカマ\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nThat is fine.\n<CLEAR>\nI will get something\n\n\n<PAUSE>\nI will be your friend.\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nソレ　ムツカシイ\n<CLEAR>\nオマエ　シツモン　コタエル\n\n\n<PAUSE>\nオレサマ　ソレカラ　決メル\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nThat is difficult.\n<CLEAR>\nAnswer my question\n\n\n<PAUSE>\nI will decide after that.\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nイイダロウ\n<CLEAR>\nオレサマ　ダイジナ　モノ　ヤロウ\n\n\n<PAUSE>\n<$80><$14>　ヤロウ\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nThat is fine.\n<CLEAR>\nI will give you something important.\n\n<$80><$14>\nscoundrel\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nソレ　ムツカシイ\n<CLEAR>\nオマエ　話　キカセル\n\n\n<PAUSE>\nオレサマ　ソレカラ　決メル\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nThat is difficult.\n<CLEAR>\nLet me talk to you.\n\n\n<PAUSE>\nI will decide after that.\n<END>"
+  },
+  {
+   "jp": "ソレヨリ\n\nオレサマ　オマエ　話　アル\n<CLEAR>\nキイテクレ\n<END>",
+   "en": "Before that\n\nI have something to tell you.\n<CLEAR>\nListen to me.\n<END>"
+  },
+  {
+   "jp": "ソレヨリ\n\nオレサマ　オマエ　キキタイコト　アル\n<END>",
+   "en": "Before that\n\nI have something I want to ask you.\n<END>"
+  },
+  {
+   "jp": "ツマラヌ　ニンゲン　ノ\n\nツマラヌ　話\n\n\n<PAUSE>\nハラノ　タシニモ　ナラナイ！\n<END>",
+   "en": "You boring human.\n\nWhat a boring story.\n\n\n<PAUSE>\nIt does not even fill my stomach!\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nソウ言ウナ　キョウダイ\n<CLEAR>\nオレサマ　チカラ　カシテヤル\n\n\n<PAUSE>\nオマエ　エンリョ　イラナイ\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nDo not say that, brother.\n<CLEAR>\nI will lend you my power.\n\n\n<PAUSE>\nYou do not need to hold back.\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nソウカ\n<CLEAR>\nナラバ　オレサマノ　ナワバリ\n\n通ルガ　イイ\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nIs that so?\n<CLEAR>\nWell then, you may pass\nthrough my territory.\n\n<END>"
+  },
+  {
+   "jp": "マテ　マテ\n\nオレサマ　オマエ　マルカジリ　シナイ\n<CLEAR>\nオレサマ　キキタイコト　アルダケ\n<END>",
+   "en": "Wait, wait.\n\nI will not devour you.\n<CLEAR>\nI just have something I want to ask.\n<END>"
+  },
+  {
+   "jp": "ココ　オレサマノ　ナワバリ\n\n\n<PAUSE>\nニンゲン　何シニ　来タカ\n<END>",
+   "en": "This is my territory.\n\n\n<PAUSE>\nWhat have you come for, human?\n<END>"
+  },
+  {
+   "jp": "言ウノダ\n<END>",
+   "en": "I will tell you.\n<END>"
+  },
+  {
+   "jp": "迷っている\n<END>",
+   "en": "I am lost.\n<END>"
+  },
+  {
+   "jp": "仲魔探し\n<END>",
+   "en": "Looking for friends.\n<END>"
+  },
+  {
+   "jp": "鍛練\n<END>",
+   "en": "Training.\n<END>"
+  },
+  {
+   "jp": "悪魔退治\n<END>",
+   "en": "Hunting demons.\n<END>"
+  },
+  {
+   "jp": "よけいなお世話\n<END>",
+   "en": "None of your business.\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nオマエ　タヨリナイ\n<CLEAR>\nオレサマ　オマエ　守ル\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nYou are unreliable.\n<CLEAR>\nI will protect you.\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nオマエ　タヨリナイ\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nYou are unreliable.\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nソレデ\n\n\n<PAUSE>\nオマエ　オレサマ　コエカケタ\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n. \n<DPAUSE>\nAnd so \n<PAUSE>\n You called out to me.\n<END>\n"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nソレデ\n\n\n<PAUSE>\nオマエ　オレサマ　コエカケタ\n<CLEAR>\nオレサマ　ドウシヨウ・・・\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n. \n<DPAUSE>\nAnd so \n<PAUSE>\n You called out to me.\n<CLEAR>\nWhat should I do...\n<END>\n"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nキタエテ　イルノカ\n<CLEAR>\nオレサマ　チカラ　カシテモ　イイゾ\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nAre you ready?\n<CLEAR>\nI can lend you my power.\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nスマン\n<CLEAR>\nオレサマ　<$80><$25>たんれん<$80><$20>　イミ\n\nワカラナイ・・・\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nSorry.\n<CLEAR>\nI do not understand\n<$80><$25>tanren<$80><$20>...\n\nI do not know...\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nアクマ　殺シテ　ドウスル\n<CLEAR>\n殺シアイ　何モ　ウマナイノニ・・・\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nWhat good does it do to kill demons?\n<CLEAR>\nThere is nothing good in\nkilling each other...\n<END>"
+  },
+  {
+   "jp": "オマエ　アクマ　殺ス\n\n\n<PAUSE>\nオレサマ　アクマ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<CLEAR>\nオレサマ　逃ゲル\n\n\n<PAUSE>\nオレサマ　アタマ　イイ\n<END>",
+   "en": "You kill demons.\n\n\n<PAUSE>\nI am a demon.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n<CLEAR>\nI will run away!\n\n\n<PAUSE>\nI am smart.\n<END>"
+  },
+  {
+   "jp": "マア　ソウ言ウナ\n<CLEAR>\nトコロデ\n<END>",
+   "en": "Well, do not say that.\n<CLEAR>\nBy the way\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nナンダト！？\n<CLEAR>\n次　会ッタ時　オマエ　メイニチ\n\n\n<PAUSE>\nオマエ　オボエトケ！\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nWhat did you say!?\n<CLEAR>\nNext time I see you, you are finished\n\n\n<PAUSE>\nRemember that!\n<END>"
+  },
+  {
+   "jp": "オマエ　ニンゲン\n\n\n<PAUSE>\nオレサマ　<$80><$10>\n<END>",
+   "en": "You human\n\n\n<PAUSE>\nI am\n<$80><$10>\n<END>"
+  },
+  {
+   "jp": "オマエ　ナンノ　用ダ？\n<END>",
+   "en": "What do you want?\n<END>"
+  },
+  {
+   "jp": "仲魔になれ\n<END>",
+   "en": "Become my friend.\n<END>"
+  },
+  {
+   "jp": "なんかくれ\n<END>",
+   "en": "Give me something.\n<END>"
+  },
+  {
+   "jp": "話がある\n<END>",
+   "en": "I have something to say.\n<END>"
+  },
+  {
+   "jp": "去れ\n<END>",
+   "en": "Begone.\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nイイダロウ\n<CLEAR>\nオマエ　ナニカ　ミツグ\n\n\n<PAUSE>\nオレサマ　オマエ　ナカマ\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nThat is fine.\n<CLEAR>\nYou will find something.\n\n\n<PAUSE>\nI will be your friend.\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nソレ　ムツカシイ\n<CLEAR>\nオマエ　シツモン　コタエル\n\n\n<PAUSE>\nオレサマ　ソレカラ　決メル\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nThat is difficult.\n<CLEAR>\nAnswer my question\n\n\n<PAUSE>\nI will decide after that.\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nイイダロウ\n<CLEAR>\nオレサマ　<$80><$14>　ヤロウ\n\n\n<PAUSE>\nダイジニ　ツカエ\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nThat is fine.\n<CLEAR>\nI am\n<$80><$14>\nscoundrel\n\n\n<PAUSE>\nUse me well.\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nマダ　ハヤイ\n<CLEAR>\nオレサマ　キキタイコト　アル\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nIt is too soon.\n<CLEAR>\nI have something I want to ask.\n<END>"
+  },
+  {
+   "jp": "ソレヨリ\n\nオレサマ　オマエ　キキタイコト　アル\n<END>",
+   "en": "Before that\n\nI have something I want to ask you.\n<END>"
+  },
+  {
+   "jp": "ツマラヌ　ニンゲン　ノ\n\nツマラヌ　話　キキタクナイ\n<CLEAR>\nソレヨリ\n<END>",
+   "en": "You boring human.\n\nI do not want to hear a boring story.\n<CLEAR>\nBefore that\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n<END>"
+  },
+  {
+   "jp": "ナンダト！！\n<CLEAR>\nオマエ　オレサマ　ばかニシタ\n\n\n<PAUSE>\nオマエ　悪イヤツ！\n<END>",
+   "en": "What did you say!!\n<CLEAR>\nYou made a fool of me!\n\n\n<PAUSE>\nYou are a bad person!\n<END>"
+  },
+  {
+   "jp": "ココ　オレサマノ　ナワバリ\n\n\n<PAUSE>\nニンゲン　ナニシテイル！\n<END>",
+   "en": "My territory.\n\n\n<PAUSE>\nWhat are you doing?!\n<END>"
+  },
+  {
+   "jp": "コタエロ！\n<END>",
+   "en": "Answer me!\n<END>"
+  },
+  {
+   "jp": "迷っている\n<END>",
+   "en": "I am lost.\n<END>"
+  },
+  {
+   "jp": "仲魔探し\n<END>",
+   "en": "Looking for friends.\n<END>"
+  },
+  {
+   "jp": "鍛練\n<END>",
+   "en": "Training.\n<END>"
+  },
+  {
+   "jp": "悪魔退治\n<END>",
+   "en": "Hunting demons.\n<END>"
+  },
+  {
+   "jp": "よけいなお世話\n<END>",
+   "en": "None of your business.\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nオマエ　タヨリナイ\n<CLEAR>\nナカマ　ナッテヤッテモ　イイゾ\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nYou are unreliable.\n<CLEAR>\nYou can become my friend if you\nwant.\n<END>"
+  },
+  {
+   "jp": "チョウドイイ\n\nオレサマ　タイクツ\n<CLEAR>\nオマエ　オモシロイコト　スルノダ\n\n\n<PAUSE>\nオレサマ　ナカマ　ナッテヤル\n<END>",
+   "en": "That works out well.\n\nI am bored.\n<CLEAR>\nYou will do something interesting.\n\n\n<PAUSE>\nI will become your friend.\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nソレデ\n<CLEAR>\nオマエ　オレサマ　コエカケタ\n\n\n<PAUSE>\nオレサマ　マヨッテル\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nAnd so\n<CLEAR>\nYou called out to me.\n\n\n<PAUSE>\nI am confused.\n<END>"
+  },
+  {
+   "jp": "オレサマ　イヤダ！\n\n\n<PAUSE>\nホカノモノ　タノム　イイ\n<END>",
+   "en": "I do not want to!\n\n\n<PAUSE>\nAsk someone else.\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nスマン\n<CLEAR>\nオレサマ　<$80><$25>たんれん<$80><$20>　イミ\n\nワカラナイ・・・\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nSorry.\n<CLEAR>\nI do not understand\n<$80><$25>tanren<$80><$20>...\n\nI do not know...\n<END>"
+  },
+  {
+   "jp": "ムツカシイ　コトバ\n\nツカイヤガッテ\n<CLEAR>\nオマエ　オレサマ　ばかニシタナ！！\n<END>",
+   "en": "Difficult words.\n\nI do not like them.\n<CLEAR>\nYou made a fool of me!!\n<END>"
+  },
+  {
+   "jp": "アクマ　殺シテ　マルカジリ　カ？\n\n\n<PAUSE>\nオレサマ　ウラヤマシイ・・・\n<END>",
+   "en": "Is killing demons a challenge?\n\n\n<PAUSE>\nI am jealous...\n<END>"
+  },
+  {
+   "jp": "オマエ　アクマ　殺ス\n\n\n<PAUSE>\nオレサマ　アクマ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<CLEAR>\nオレサマ　逃ゲル！\n\n\n<PAUSE>\nオレサマ　アタマ　イイ\n<END>",
+   "en": "You kill demons.\n\n\n<PAUSE>\nI am a demon.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n<CLEAR>\nI will run away!\n\n\n<PAUSE>\nI am smart.\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nオレサマ　ゴキゲン　ナナメ！\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nI am in a bad mood!\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nオマエ　オレサマ　怒ラセタ！！\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nYou made me angry!!\n<END>"
+  },
+  {
+   "jp": "ナンダ　ニンゲン\n<CLEAR>\nオレサマ　ゴキゲン　ナナメ\n\n\n<PAUSE>\nオレサマ　ハラペコ\n<END>",
+   "en": "What is it, human?\n<CLEAR>\nI am in a bad mood \n<PAUSE>\nI am hungry.\n<END>\n"
+  },
+  {
+   "jp": "オマエ　ハヤク　用　言エ！！\n<END>",
+   "en": "Hurry up and tell me what you want!!\n<END>"
+  },
+  {
+   "jp": "仲魔になれ\n<END>",
+   "en": "Become my friend.\n<END>"
+  },
+  {
+   "jp": "なんかくれ\n<END>",
+   "en": "Give me something.\n<END>"
+  },
+  {
+   "jp": "話がある\n<END>",
+   "en": "I have something to say.\n<END>"
+  },
+  {
+   "jp": "去れ\n<END>",
+   "en": "Begone.\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nオレサマ　キョウミ　ナイ\n<CLEAR>\nオマエ　ミツグナラ\n\n\n<PAUSE>\nオレサマ　話　キイテヤル\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nI have no interest.\n<CLEAR>\nIf you are going to look,\n\n\n<PAUSE>\nI will listen to you.\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nオレサマ　キキタイコト　アル\n\n\n<PAUSE>\nオマエ　コタエ　シダイダ\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nI have something I want to ask.\n\n\n<PAUSE>\nYou must answer me.\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nマダ　ハヤイ\n<CLEAR>\nオレサマ　キキタイコト　アル\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nIt is too soon.\n<CLEAR>\nI have something I want to ask.\n<END>"
+  },
+  {
+   "jp": "ナンダ　オマエ！\n\n\n<PAUSE>\nダレニ　クチ　キイテイル！！\n<END>",
+   "en": "What is wrong with you, human!\n\n\n<PAUSE>\nWho have you been talking to?!\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n<END>"
+  },
+  {
+   "jp": "オレサマ　話　シタクナイ\n<END>",
+   "en": "I do not want to talk.\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n<END>"
+  },
+  {
+   "jp": "オマエ　セッカチ\n\n\n<PAUSE>\nオレサマ　マダ　話　アル\n<CLEAR>\nソノ前ニ・・・\n<END>",
+   "en": "You are impatient.\n\n\n<PAUSE>\nI still have more to say.\n<CLEAR>\nBefore that...\n<END>"
+  },
+  {
+   "jp": "ナンダト！！\n<CLEAR>\nオマエ　オレサマ　コケニシタ！\n\n\n<PAUSE>\nオマエ　悪イヤツ！！\n<END>",
+   "en": "What did you say!!\n<CLEAR>\nYou made light of me!\n\n\n<PAUSE>\nYou are a bad person!!\n<END>"
+  },
+  {
+   "jp": "ココ　オレサマノ　ナワバリ\n\n\n<PAUSE>\nニンゲン　イルトコロ　チガウ\n<END>",
+   "en": "This is my territory.\n\n\n<PAUSE>\nYou are in the wrong place, human.\n<END>"
+  },
+  {
+   "jp": "ナニシテイル！\n<END>",
+   "en": "What are you doing?!\n<END>"
+  },
+  {
+   "jp": "迷っている\n<END>",
+   "en": "I am lost.\n<END>"
+  },
+  {
+   "jp": "仲魔探し\n<END>",
+   "en": "Looking for friends.\n<END>"
+  },
+  {
+   "jp": "鍛練\n<END>",
+   "en": "Training.\n<END>"
+  },
+  {
+   "jp": "悪魔退治\n<END>",
+   "en": "Hunting demons.\n<END>"
+  },
+  {
+   "jp": "よけいなお世話\n<END>",
+   "en": "None of your business.\n<END>"
+  },
+  {
+   "jp": "ジブンノ　ニオイ\n\nタドレバ　イイ\n<CLEAR>\nデグチ　行ケルゾ\n<END>",
+   "en": "Follow your own scent.\n\nYou can find the exit.\n<END>"
+  },
+  {
+   "jp": "ヨソモノ　ウロウロ　スルカラダ！\n\n\n<PAUSE>\nオマエ　メザワリ！！\n<END>",
+   "en": "Strangers are wandering around!\n\n\n<PAUSE>\nYou are a nuisance!!\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nソレデ\n<CLEAR>\nオマエ　オレサマ　コエカケタ\n\n\n<PAUSE>\nオレサマ　マヨッテル\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nAnd so\n<CLEAR>\nYou called out to me.\n\n\n<PAUSE>\nI am confused.\n<END>"
+  },
+  {
+   "jp": "ソレハ　ゴクロウ\n\n\n<PAUSE>\nオレサマ　ジャマ　シテシマッタ\n<CLEAR>\nサラバ　ニンゲン\n<END>",
+   "en": "That is very kind of you.\n\n\n<PAUSE>\nI got in your way.\n<CLEAR>\nFarewell, human.\n<END>"
+  },
+  {
+   "jp": "ソレ　アクマ　殺スコト\n\n\n<PAUSE>\nソウダロウ！？\n<CLEAR>\nマア　イイ\n<END>",
+   "en": "That is about killing demons.\n\n\n<PAUSE>\nThat is right, is it not!?\n<CLEAR>\nWell, fine.\n<END>"
+  },
+  {
+   "jp": "ソレ　アクマ　殺スコト\n\n\n<PAUSE>\nソウダロウ！？\n<END>",
+   "en": "That is about killing demons.\n\n\n<PAUSE>\nThat is right, is it not!?\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nニンゲンメ！！\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nHuman!!\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nアクマ　殺シテ　マルカジリ　カ？\n<CLEAR>\nオレサマ　ニモ　ヨコセ！！\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nIs killing demons a challenge?\n<CLEAR>\nI will bet on you too!!\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nマア　ソウ言ウナ\n<CLEAR>\nオレサマ　サミシイ・・・\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nWell, do not say that.\n<CLEAR>\nI am lonely...\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nオマエ　オレサマ　トテモ　怒ラセタ！！\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nYou really made me angry!!\n<END>"
+  },
+  {
+   "jp": "オレサマ　悪イヤツ\n\nサイショ　オマエ　喰オウト　思ッタ\n\n\n<PAUSE>\nオマエ　ココロ　ヒライテクレタノニ・・・\n<END>",
+   "en": "I am a bad person.\n\nAt first I thought I would eat you.\n\n\n<PAUSE>\nBut you opened your heart to me...\n<END>"
+  },
+  {
+   "jp": "オマエ　オレサマ　ユルスカ？\n<END>",
+   "en": "Will you forgive me?\n<END>"
+  },
+  {
+   "jp": "気にするな\n<END>",
+   "en": "Do not worry about it.\n<END>"
+  },
+  {
+   "jp": "許さん\n<END>",
+   "en": "I will not forgive you.\n<END>"
+  },
+  {
+   "jp": "オマエ　イイヤツ\n\n\n<PAUSE>\nオレサマ　悪イヤツ\n<CLEAR>\nオレサマ　オマエ　シタガウ\n<END>",
+   "en": "You are a good person.\n\n\n<PAUSE>\nI am a bad person.\n<CLEAR>\nI will follow you.\n<END>"
+  },
+  {
+   "jp": "オマエ　イイヤツ\n<CLEAR>\nオレサマ　オマエ　キニイッタ！\n<END>",
+   "en": "You are a good person.\n<CLEAR>\nI have taken a liking to you!\n<END>"
+  },
+  {
+   "jp": "オマエ　イイヤツ\n\n\n<PAUSE>\nオレサマ　悪イヤツ\n<CLEAR>\nオレサマ　怒ラレタ\n\n\n<PAUSE>\nオレサマ　カナシイ・・・\n<END>",
+   "en": "You are a good person.\n\n\n<PAUSE>\nI am a bad person.\n<CLEAR>\nI was made angry.\n\n\n<PAUSE>\nI am sad...\n<END>"
+  },
+  {
+   "jp": "オマエ　悪イヤツ\n\nオレサマ　悪イヤツ\n\n\n<PAUSE>\nオマエ　オレサマ　同ジニオイ　スル！\n<CLEAR>\nオレサマ　オマエ　ケライ　シテヤル！\n\n\n<PAUSE>\nオマエ　ミツグノダ！！\n<END>",
+   "en": "You are a bad person.\n\nI am a bad person.\n\n\n<PAUSE>\nYou and I smell the same!\n<CLEAR>\nI will punish you!\n\n\n<PAUSE>\nYou will pay for this!!\n<END>"
+  },
+  {
+   "jp": "オマエ　オレサマ　話シカケタ\n<END>",
+   "en": "You started talking to me.\n<END>"
+  },
+  {
+   "jp": "オマエ　アクマ　コワクナイノカ？\n<END>",
+   "en": "Are you not afraid of demons?\n<END>"
+  },
+  {
+   "jp": "こわい\n<END>",
+   "en": "I am scared.\n<END>"
+  },
+  {
+   "jp": "こわくない\n<END>",
+   "en": "I am not scared.\n<END>"
+  },
+  {
+   "jp": "アクマ　ツヨイ　コワイ\n\nオレサマ　ツヨイ　コワイ！\n\n\n<PAUSE>\nオマエ　ウソ　ツカナイ\n<CLEAR>\nオレサマ　オマエ　キニイッタ！\n<END>",
+   "en": "Demons are strong and scary.\n\nI am strong and scary too!\n\n\n<PAUSE>\nYou are not lying.\n<CLEAR>\nI have taken a liking to you!\n<END>"
+  },
+  {
+   "jp": "オマエ　オクビョウ\n<CLEAR>\nオクビョウ　死ヌ　ヤセイノオキテ！\n<END>",
+   "en": "You have a cold.\n<CLEAR>\nA cold kills wild demons!\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nオマエ　ユウキ　アル\n<CLEAR>\nオレサマ　オマエ　キニイッタ\n\n\n<PAUSE>\nオレサマ　<$80><$14>　ヤロウ\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nYou have courage.\n<CLEAR>\nI have taken a liking to you.\n\n\n<PAUSE>\nI am\n<$80><$14>\nscoundrel\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nオマエ　ユウキ　アル\n\nオマエ　スゴイ　ニンゲン\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nYou have courage.\n\nYou are an amazing human.\n<END>"
+  },
+  {
+   "jp": "オマエ　ワカッテナイ！\n<CLEAR>\nアクマ　ツヨイ　コワイ！\n\nオレサマ　ツヨイ　コワイ！！\n<END>",
+   "en": "You do not understand!\n<CLEAR>\nDemons are strong and scary!\n\nI am strong and scary!!\n<END>"
+  },
+  {
+   "jp": "オレサマ　<$80><$10>\n\n\n<PAUSE>\nオマエ　さまなー\n<END>",
+   "en": "I am\n<$80><$10>\n\n\n<PAUSE>\nYou are samana.\n<END>"
+  },
+  {
+   "jp": "さまなー　ナニスル　ニンゲンダ？\n<END>",
+   "en": "What kind of human is samana?\n<END>"
+  },
+  {
+   "jp": "悪魔召喚師\n<END>",
+   "en": "Demon Summoner.\n<END>"
+  },
+  {
+   "jp": "探偵\n<END>",
+   "en": "Detective.\n<END>"
+  },
+  {
+   "jp": "悪魔退治屋\n<END>",
+   "en": "Demon hunter.\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nオマエ　ソレデ　ナカマ　集メテル\n<CLEAR>\nオレサマ　トテモ　キョウミアル\n\n\n<PAUSE>\nオレサマ　チカラ　カシテモ　イイ\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nYou are collecting friends with that.\n<CLEAR>\nI am very interested.\n\n\n<PAUSE>\nI can lend you my power.\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nオマエ　ソレデ　ナカマ　集メテル\n<CLEAR>\nオレサマ　トテモ　キョウミアル\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nYou are collecting friends with that.\n<CLEAR>\nI am very interested.\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nアクマ　ドレイアツカイ　カ！\n<CLEAR>\nさまなー　悪イヤツ！\n\n\n<PAUSE>\nオマエ　悪イヤツ！！\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nYou abuse demons!\n<CLEAR>\nSamana, you are a bad person!\n\n\n<PAUSE>\nYou are a bad person!!\n<END>"
+  },
+  {
+   "jp": "オレサマ　<$80><$10>\n\n\n<PAUSE>\nオマエ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n<$80><$25>たんてい<$80><$20>？\n<CLEAR>\nオレサマ　<$80><$25>たんてい<$80><$20>　知ラナイ・・・\n<END>",
+   "en": "I am\n<$80><$10>\n\n\n<PAUSE>\nYou\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n<DPAUSE>\n<$80><$25>tantei<$80><$20>?\n<CLEAR>\nI do not know any\n<$80><$25>tantei<$80><$20>...\n<END>"
+  },
+  {
+   "jp": "オマエ　ウソツキ\n\n<$80><$25>たんてい<$80><$20>　アクマ　欲シガラナイ\n<CLEAR>\nオマエ　悪イヤツ！\n<END>",
+   "en": "You liar.\n\nI do not want a\n<$80><$25>tantei<$80><$20> demon.\n<CLEAR>\nYou are a bad person!\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nオレサマ　タイジ　サレタクナイ\n<CLEAR>\nオレサマ　<$80><$14>　ヤル\n\n\n<PAUSE>\nオマエ　オレサマ　見逃ス\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nI do not want to be killed.\n<CLEAR>\nI will\n<$80><$14>\ndo something.\n\n\n<PAUSE>\nI will let you go.\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nオレサマ　タイジ　サレナイ！\n<CLEAR>\nオマエ　タイジ　サレル！！\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nI will not be killed!\n<CLEAR>\nYou will be killed!!\n<END>"
+  },
+  {
+   "jp": "オマエ　アクマ　殺ス\n<END>",
+   "en": "You kill demons.\n<END>"
+  },
+  {
+   "jp": "オマエ　悪イコトシテル　思ワナイノカ？\n<END>",
+   "en": "Do you not think you are\ndoing something wrong?\n<END>"
+  },
+  {
+   "jp": "思う\n<END>",
+   "en": "I think so.\n<END>"
+  },
+  {
+   "jp": "思わない\n<END>",
+   "en": "I do not think so.\n<END>"
+  },
+  {
+   "jp": "オマエ　悪イヤツ\n\n\n<PAUSE>\nダケド　オマエ　ワカルヤツ\n<CLEAR>\nオマエ　カンガエロ\n\n\n<PAUSE>\nニンゲン　アクマ　ナゼ　殺シアウ・・・\n<END>",
+   "en": "You are a bad person.\n\n\n<PAUSE>\nBut you understand.\n<CLEAR>\nThink about it.\n\n\n<PAUSE>\nWhy do humans and demons\nkill each other...\n<END>"
+  },
+  {
+   "jp": "オマエ　悪イヤツ\n\n\n<PAUSE>\nダケド　オマエ　ココロ　モッテル\n<CLEAR>\nオレサマ　<$80><$14>　ヤロウ\n\n\n<PAUSE>\nオマエ　ダイジニ　使エ\n<END>",
+   "en": "You are a bad person.\n\n\n<PAUSE>\nBut you have a heart.\n<CLEAR>\nI am\n<$80><$14>\nscoundrel\n\n\n<PAUSE>\nUse me well.\n<END>"
+  },
+  {
+   "jp": "オマエ　悪イヤツ！\n\n\n<PAUSE>\nオレサマ　トテモ　怒ッテル！！\n<END>",
+   "en": "You are a bad person!\n\n\n<PAUSE>\nI am very angry!!\n<END>"
+  },
+  {
+   "jp": "オマエ　悪イヤツ！\n\n\n<PAUSE>\nオレサマ　トテモ　怒ッテル！！\n<CLEAR>\nオレサマ　トテモ　ハラ　ヘッタ！！\n<END>",
+   "en": "You are a bad person!\n\n\n<PAUSE>\nI am very angry!!\n<CLEAR>\nI am very hungry!!\n<END>"
+  },
+  {
+   "jp": "ニンゲン　自然　壊ス\n\nニンゲン　オカマイナシ　壊ス！\n\n\n<PAUSE>\nナゼダ？\n<END>",
+   "en": "Humans destroy nature.\n\nHumans destroy without mercy!\n\n\n<PAUSE>\nWhy?\n<END>"
+  },
+  {
+   "jp": "ナゼ　壊スノダ？\n<END>",
+   "en": "Why do you destroy?\n<END>"
+  },
+  {
+   "jp": "生きるため\n<END>",
+   "en": "To survive.\n<END>"
+  },
+  {
+   "jp": "ごらくのため\n<END>",
+   "en": "For destruction.\n<END>"
+  },
+  {
+   "jp": "便利になるから\n<END>",
+   "en": "Because it becomes convenient.\n<END>"
+  },
+  {
+   "jp": "わからない\n<END>",
+   "en": "I do not know.\n<END>"
+  },
+  {
+   "jp": "ニンゲン　何　カンガエテル！？\n\n\n<PAUSE>\n壊ス　自分ノクビ　シメル\n<CLEAR>\nソレ　ワカッテル　ハズ\n\n\n<PAUSE>\nオマエ　ワカッテル　ハズ・・・\n<CLEAR>\nオマエ　ナラ・・・\n\n\n<PAUSE>\nオレサマ　チカラ　カシテモ　イイ\n<END>",
+   "en": "What are humans thinking!?\n\n\n<PAUSE>\nDestroying tightens your own noose.\n<CLEAR>\nYou should understand that...\n\n\n<PAUSE>\nYou should understand...\n<CLEAR>\nIf you do then...\n\n\n<PAUSE>\nI can lend you my power.\n<END>"
+  },
+  {
+   "jp": "ニンゲン　アタマ　悪イ！\n\n\n<PAUSE>\n壊ス　自分ノクビ　シメル\n\nソレ　ワカッテナイ！\n<CLEAR>\nオレサマ　トテモ　カナシイ・・・\n<END>",
+   "en": "Humans are stupid!\n\n\n<PAUSE>\nDestroying tightens your noose.\n\nYou do not understand!\n<CLEAR>\nI am sad...\n<END>"
+  },
+  {
+   "jp": "ニンゲン　タノシミノタメ\n\n\n<DPAUSE>\nタクサン　\n<DPAUSE>\nタクサン　\n<DPAUSE>\nイキモノ　殺ス！\n<CLEAR>\nニンゲン　ナニサマノ　ツモリダ！\n<END>",
+   "en": "Humans kill for fun.\n\n\n<DPAUSE>\nSo many\n<DPAUSE>\nso many\n<DPAUSE>\nliving things!\n<CLEAR>\nWhat are you doing?!\n<END>"
+  },
+  {
+   "jp": "ニンゲン　タノシミノタメ\n\n\n<DPAUSE>\nタクサン　\n<DPAUSE>\nタクサン　\n<DPAUSE>\nイキモノ　殺ス！\n<CLEAR>\nオレサマ　イキルタメ\n\nオマエ　殺ス！！\n<END>",
+   "en": "Humans kill for fun.\n\n\n<DPAUSE>\nSo many\n<DPAUSE>\nso many\n<DPAUSE>\nliving things!\n<CLEAR>\nTo live I will kill you!!\n<END>"
+  },
+  {
+   "jp": "ニンゲン　アタマ　悪イ\n\n\n<PAUSE>\nオマエ　アタマ　悪イ！\n<CLEAR>\nニンゲン　見セカケ　ダマサレル\n\n\n<PAUSE>\nオマエ　シンジツ　見テイナイ\n<CLEAR>\nオレサマ　カナシイイ・・・\n<END>",
+   "en": "Humans are stupid.\n\n\n<PAUSE>\nYou are stupid!\n<CLEAR>\nDeceived by appearances\n\n\n<PAUSE>\nYou cannot see the truth.\n<CLEAR>\nI am sad...\n<END>"
+  },
+  {
+   "jp": "ニンゲン　アタマ　悪イ\n<CLEAR>\n自分デ　ツクッタ　モノニ\n\nフリマワサレル\n<CLEAR>\nソレ　ベンリ　ナノカ・・・？\n<END>",
+   "en": "Humans are stupid.\n<CLEAR>\nThey are turned against\n\nwhat they created themselves.\n<CLEAR>\nIs that convenient...?\n<END>"
+  },
+  {
+   "jp": "オマエ　ナゼ　ワカラナイ\n\n\n<PAUSE>\nメ　ヲ　ヒラケ\n\n\n<PAUSE>\nミミ　ヲ　カタムケロ！\n<END>",
+   "en": "I do not get it.\n\n\n<PAUSE>\nOpen your eyes.\n\n\n<PAUSE>\nListen up!\n<END>"
+  },
+  {
+   "jp": "ニンゲン　アタマ　悪イ\n\n自分　ツクッタモノ　ワカラナイ\n<CLEAR>\nオレサマ　ワカル\n\n\n<PAUSE>\nニンゲン　悪イヤツ！！\n<END>",
+   "en": "Humans are stupid.\n\nThey do not understand\nwhat they created.\n<CLEAR>\nI understand.\n\n\n<PAUSE>\nHumans are bad!!\n<END>"
+  },
+  {
+   "jp": "コノ街　カイハツ　ススム\n<END>",
+   "en": "Humans are stupid.\n\nThey do not get what they made.\n<CLEAR>\nI understand.\n\n\n<PAUSE>\nHumans are bad!!\n<END>"
+  },
+  {
+   "jp": "オマエ　ドウ思ウ？\n<END>",
+   "en": "What do you think?\n<END>"
+  },
+  {
+   "jp": "いいことだ\n<END>",
+   "en": "It is a good thing.\n<END>"
+  },
+  {
+   "jp": "好ましくない\n<END>",
+   "en": "It is not desirable.\n<END>"
+  },
+  {
+   "jp": "どうでもいい\n<END>",
+   "en": "It does not matter.\n<END>"
+  },
+  {
+   "jp": "カワイソウニ・・・\n\n\n<PAUSE>\nオマエ　ナニモ　知ラナイ\n<CLEAR>\nオマエ　ワカッテナイ\n\n\n<PAUSE>\nニンゲン　ワカッテナイ・・・\n<END>",
+   "en": "You poor thing...\n\n\n<PAUSE>\nYou know nothing.\n<CLEAR>\nYou do not understand.\n\n\n<PAUSE>\nHumans do not understand...\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nカワイソウニ\n<CLEAR>\nオソロシイコト　オキル前\n\n\n<PAUSE>\nオレサマ　オマエ　喰ッテヤル！！\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nYou poor thing.\n<CLEAR>\nBefore something bad happens\n\n\n<PAUSE>\nI will eat you!!\n<END>"
+  },
+  {
+   "jp": "ソウダロウ　ソウダロウ\n\n\n<PAUSE>\nオレサマ　オマエ　キニイッタ！\n<END>",
+   "en": "That is right, that is right.\n\n\n<PAUSE>\nI have taken a liking to you!\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\n知ッタヨウナ　クチ　ヲ・・・\n<CLEAR>\nマア　イイ\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nYou sound like you know\nwhat you are saying...\n<CLEAR>\nWell, fine.\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nオマエ　コマカイコト　気ニシナイ\n<CLEAR>\nオレサマ　オマエ　キニイッタ\n\n\n<PAUSE>\nオレサマ　<$80><$14>　ヤロウ\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nDo not worry about small things.\n<CLEAR>\nI have taken a liking to you.\n\n\n<PAUSE>\nI am\n<$80><$14>\nscoundrel\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nオマエ　コマカイコト　気ニシナイ\n<CLEAR>\nオレサマ　オマエ　キニイッタ\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nDo not worry about small things.\n<CLEAR>\nI have taken a liking to you.\n<END>"
+  },
+  {
+   "jp": "ニンゲン　９時カラ　５時マデ\n\nアクセク　ハタラク\n\n\n<PAUSE>\nニンゲン　ナニガ　タノシイ？\n<END>",
+   "en": "Humans work from 9 to 5.\n\n\n<PAUSE>\nWhat is fun about being human?\n<END>"
+  },
+  {
+   "jp": "オマエ　ギモン　思ワナイカ？\n<END>",
+   "en": "Do you not wonder about that?\n<END>"
+  },
+  {
+   "jp": "思う\n<END>",
+   "en": "I do.\n<END>"
+  },
+  {
+   "jp": "思わない\n<END>",
+   "en": "I do not.\n<END>"
+  },
+  {
+   "jp": "ソウダ！\n\nニンゲン　マチガッテル\n\n\n<PAUSE>\nオマエ　ヨク　気ヅイタ\n<CLEAR>\n交渉スル　イミ　アルナ・・・\n<END>",
+   "en": "That is right!\n\nHumans are mistaken.\n\n\n<PAUSE>\nYou noticed it well.\n<CLEAR>\nThere is meaning in negotiating...\n<END>"
+  },
+  {
+   "jp": "ソウダ！\n\nニンゲン　マチガッテル！\n<END>",
+   "en": "That is right!\n\nHumans are mistaken!\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\n言イキッタナ\n<CLEAR>\n自分ニ　ホコリ　持ツ\n\nイイコトダ\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nWell said.\n<CLEAR>\nHaving pride in yourself\n\nis a good thing.\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<CLEAR>\nオマエ　自分　ウマレタコト\n\nドンナ　イミ　アルノカ\n\n\n<PAUSE>\nワカルノカ・・・？\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n\n<CLEAR>\nWhat does it mean for you to have\n\nbeen born? \n<PAUSE>\nDo you understand...?\n<END>\n"
+  },
+  {
+   "jp": "オマエ　好キナ　タベモノ　ナンダ？\n<END>",
+   "en": "What is your favorite food?\n<END>"
+  },
+  {
+   "jp": "むすめ\n<END>",
+   "en": "Girls.\n<END>"
+  },
+  {
+   "jp": "肉\n<END>",
+   "en": "Meat.\n<END>"
+  },
+  {
+   "jp": "やさい\n<END>",
+   "en": "Vegetables.\n<END>"
+  },
+  {
+   "jp": "コメ\n<END>",
+   "en": "Rice.\n<END>"
+  },
+  {
+   "jp": "悪魔\n<END>",
+   "en": "Demons.\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nオマエ　アレ　好キカ！？\n<CLEAR>\nアレ　ニク<$80><$26>ぴちぴち<$80><$20>　ヤワラカイ！\n\n\n<PAUSE>\nオマエ　オレサマ　シュミ　ニテル\n<CLEAR>\nオレサマ　オマエ　キニイッタ！\n\n\n<PAUSE>\nオレサマ　オマエ　ケライ　シテヤル！\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nYou like that!?\n<CLEAR>\nThat is\n<$80><$26>pichipichi<$80><$20> and soft!\n\n\n<PAUSE>\nYou and I have similar tastes.\n<CLEAR>\nI have taken a liking to you!\n\n\n<PAUSE>\nI will punish you!\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nトモグイ　カ！\n<CLEAR>\nオマエ　トテモ　悪イヤツ！\n\n\n<PAUSE>\nオレサマ　オマエ　マルカジリ！\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nCannibalism!\n<CLEAR>\nYou are a very bad person!\n\n\n<PAUSE>\nI will devour you!\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\nニク\n<CLEAR>\nオレサマ　シバラク　ニク　喰ッテナイ\n\n\n<PAUSE>\n思イダサセ　ヤガッテ！！\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n<DPAUSE>\nMeat.\n<CLEAR>\nI have not eaten meat in a while.\n\n\n<PAUSE>\nYou are making me drool!!\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\nニク\n\n\n<PAUSE>\nオレサマ　シバラク　ニク　喰ッテナイ\n<CLEAR>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\nニク\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n<DPAUSE>\nMeat.\n\n\n<PAUSE>\nI have not eaten meat in a while.\n<CLEAR>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\nMeat.\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\n<$80><$24>ハッパ<$80><$20>　ガ　好キカ\n<CLEAR>\nオマエ　ソノワリニ　チカラ　ツヨソウ\n<CLEAR>\nオレサマ　チカラ　足スト\n\nオマエ　モット　ツヨクナル！\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nDo you like\n<$80><$24>herbs<$80><$20>?\n<CLEAR>\nYou look strong for eating those.\n<CLEAR>\nIf I add my power\n\nyou will become even stronger!\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\n<$80><$24>ハッパ<$80><$20>　ガ　好キカ\n<CLEAR>\nオマエ　ダカラ　ヒンジャク\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nDo you like\n<$80><$24>herbs<$80><$20>?\n<CLEAR>\nThat is why you are frail.\n<END>"
+  },
+  {
+   "jp": "コメ　喰ワナイト　チカラ　デナイ\n<CLEAR>\nオレサマ　<$80><$14>　ヤロウ\n\n\n<PAUSE>\nコメ　カエ\n\n\n<PAUSE>\nチカラ　ツケロ\n<END>",
+   "en": "You have no power without eating rice.\n<CLEAR>\nI am\n<$80><$14>\nscoundrel\n\n\n<PAUSE>\nTrade your rice.\n\n\n<PAUSE>\nGet stronger.\n<END>"
+  },
+  {
+   "jp": "オマエ　<NNAME>ＢＡＲ<$80><$20>　行ッタカ？\n<CLEAR>\nコメ　ヨリ　チカラツク　ノミモノ\n\nタクサン　アル　ラシイゾ\n<END>",
+   "en": "Have you been to\n<NNAME> Bar<$80><$20>?\n<CLEAR>\nThere seem to be many drinks\n\nstronger than rice.\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nオレサマ　マズイ\n<CLEAR>\nオレサマ　カワリニ\n\n<$80><$14>　ヤロウ\n<CLEAR>\nオレサマ　トテモ　マズイ・・・\n\n\n<PAUSE>\nコレ　ホントウ\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nI am in trouble.\n<CLEAR>\nIn my place,\n\n<$80><$14>\nscoundrel.\n<CLEAR>\nI am in very big trouble...\n\n\n<PAUSE>\nThis is true.\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nジャクニクキョウショク！\n<CLEAR>\nオマエ　オレサマ　死ンダホウ\n\n喰ワレル！\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nThe weak are prey for the strong!\n<CLEAR>\nYou would be better off dead than me.\n\nYou would be eaten!\n<END>"
+  },
+  {
+   "jp": "オマエ　トビドウグ　アル\n\nオレサマ　トテモ　気ニナル\n\n\n<PAUSE>\nオレサマ　オマエ　話　デキナイ\n<END>",
+   "en": "You have something on your head.\n\nI am very curious about it.\n\n\n<PAUSE>\nI cannot talk to you about it.\n<END>"
+  },
+  {
+   "jp": "オマエ　トビドウグ　外セ！\n<END>",
+   "en": "Remove what is on your head!\n<END>"
+  },
+  {
+   "jp": "外す\n<END>",
+   "en": "Remove it.\n<END>"
+  },
+  {
+   "jp": "外さない\n<END>",
+   "en": "I will not remove it.\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nイイダロウ\n<CLEAR>\nオマエ　イイヤツ\n\n\n<PAUSE>\nオレサマ　オマエ　話　デキル\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nThat is fine.\n<CLEAR>\nYou are a good person.\n\n\n<PAUSE>\nI can talk to you.\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nマダダ\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nNot yet.\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nイイダロウ\n<CLEAR>\nオマエ　イイヤツ\n\n\n<PAUSE>\nオレサマ　悪イヤツ！\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nThat is fine.\n<CLEAR>\nYou are a good person.\n\n\n<PAUSE>\nI am a bad person!\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nオレサマ　ばかナヤツ\n<CLEAR>\nオレサマ　キラワレテ　イタトハ・・・\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nI am a fool.\n<CLEAR>\nI did not know I was hated...\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nオマエ　オレサマ　トテモ　怒ラセタ！\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nYou really made me angry!\n<END>"
+  },
+  {
+   "jp": "オマエ　ジャマモノ！\n\nオレサマ　通レナイ！！\n<END>",
+   "en": "You are in my way!\n\nI cannot get through!!\n<END>"
+  },
+  {
+   "jp": "オマエ　ミチ　アケロ！\n<END>",
+   "en": "Move out of my way!\n<END>"
+  },
+  {
+   "jp": "どく\n<END>",
+   "en": "I will move.\n<END>"
+  },
+  {
+   "jp": "どかない\n<END>",
+   "en": "I will not move.\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nオマエ　オレサマノ前　現ワレルナ！！\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nDo not appear before me again!!\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nオレサマ　悪イヤツ！\n<CLEAR>\nオマエ　マルカジリ！！\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nI am a bad person!\n<CLEAR>\nI will devour you!!\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nオレサマ　オマエ　喰ウ！\n<CLEAR>\nマルカジリ　ダ・・・\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nI will eat you!\n<CLEAR>\nI will devour you...\n<END>"
+  },
+  {
+   "jp": "オレサマ　トテモ　ツヨイ！\n\n\n<PAUSE>\nオレサマ　トテモ　アタマ　イイ！\n\n\n<PAUSE>\nオレサマ　オマエ　ナカマニ　スル\n<END>",
+   "en": "I am very strong!\n\n\n<PAUSE>\nI am very smart!\n\n\n<PAUSE>\nI will make you my friend.\n<END>"
+  },
+  {
+   "jp": "ドウダ！？\n<END>",
+   "en": "How about it!?\n<END>"
+  },
+  {
+   "jp": "ナカマになる\n<END>",
+   "en": "I will be your friend.\n<END>"
+  },
+  {
+   "jp": "やめておく\n<END>",
+   "en": "I will pass.\n<END>"
+  },
+  {
+   "jp": "オレサマ　イイヤツ\n\n\n<PAUSE>\nオマエ　トモダチ\n<END>",
+   "en": "I am a good person.\n\n\n<PAUSE>\nYou are my friend.\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nオレサマ　トテモ　キズツイタ\n<CLEAR>\nオレサマ　ヒトリボッチ・・・\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nI am very hurt.\n<CLEAR>\nI am all alone...\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nオレサマ　トテモ　キズツイタ\n<CLEAR>\nオボエテロ！！\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nI am hurt.\n<CLEAR>\nAll alone...\n<END>"
+  },
+  {
+   "jp": "オレサマ　オマエ　好キダ\n\n\n<PAUSE>\nオマエ　オレサマ　ドウ思ウ？\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nI am hurt.\n<CLEAR>\nRemember this!!\n<END>"
+  },
+  {
+   "jp": "好キカ？\n<END>",
+   "en": "Do you like me?\n<END>"
+  },
+  {
+   "jp": "好き\n<END>",
+   "en": "I like you.\n<END>"
+  },
+  {
+   "jp": "きらい\n<END>",
+   "en": "I do not like you.\n<END>"
+  },
+  {
+   "jp": "どうでもいい\n<END>",
+   "en": "It does not matter.\n<END>"
+  },
+  {
+   "jp": "オマエ　イイヤツ！\n\n\n<PAUSE>\nオマエ　トモダチ\n<CLEAR>\nオレサマ　オマエ　ナカマ！\n<END>",
+   "en": "You are a good person!\n\n\n<PAUSE>\nYou are my friend.\n<CLEAR>\nI will be your friend!\n<END>"
+  },
+  {
+   "jp": "オマエ　イイヤツ！\n\n\n<PAUSE>\nオマエ　トモダチ！！\n<END>",
+   "en": "You are a good person!\n\n\n<PAUSE>\nYou are my friend!!\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nソウカ\n<CLEAR>\nデハ　オレサマノカワリ\n\n<$80><$14>　ヤロウ\n\n\n<PAUSE>\nオマエ　ダイジニ　ツカエ\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nIs that so?\n<CLEAR>\nThen, in my place\n\n<$80><$14>\nscoundrel\n\n\n<PAUSE>\nUse it well.\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nオレサマ　トテモ　キズツイタ\n<CLEAR>\nオマエ　オレサマ　キズツケタ・・・\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nI am very hurt.\n<CLEAR>\nYou hurt me...\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<CLEAR>\nマア　ソウ言ウナ\n\nオレサマ　カナシイ\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n<CLEAR>\nWell, do not say that.\n\nI am sad.\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<CLEAR>\nオレサマ　カナシイ\n\n\n<PAUSE>\nトテモ　カナシイ・・・\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n<CLEAR>\nI am sad.\n\n\n<PAUSE>\nVery sad...\n<END>"
+  },
+  {
+   "jp": "オレサマ　オマエ　話キク\n\n\n<PAUSE>\nオレサマ　ヨロコブ\n<END>",
+   "en": "I will listen to what you have to say.\n\n\n<PAUSE>\nI am happy.\n<END>"
+  },
+  {
+   "jp": "オマエ　ナニカ　話セ\n<END>",
+   "en": "Tell me something.\n<END>"
+  },
+  {
+   "jp": "怪談\n<END>",
+   "en": "A ghost story.\n<END>"
+  },
+  {
+   "jp": "人生とは\n<END>",
+   "en": "About life.\n<END>"
+  },
+  {
+   "jp": "苦労話\n<END>",
+   "en": "A story of hardship.\n<END>"
+  },
+  {
+   "jp": "ゲームの話\n<END>",
+   "en": "About games.\n<END>"
+  },
+  {
+   "jp": "のらペットの話\n<END>",
+   "en": "About a stray pet.\n<END>"
+  },
+  {
+   "jp": "・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\nクワバラ　\n<DPAUSE>\nクワバラ\n<CLEAR>\nオ・\n<DPAUSE>\nオレサマ　ヒトリ　ナリタクナイ！\n\n\n<PAUSE>\nオ・\n<DPAUSE>\nオマエ　ナ・\n<DPAUSE>\nナカマ　シテクレ！！\n<END>",
+   "en": ".\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\nI am\n<DPAUSE>\nI am\n<CLEAR>\nI-\n<DPAUSE>\nI do not want to be alone!\n\n\n<PAUSE>\nI-\n<DPAUSE>\nyou-\n<DPAUSE>\nbe my friend!!\n<END>"
+  },
+  {
+   "jp": "・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\nオマエ　オモシロイ！\n<CLEAR>\nオレサマ　ヨロコンダ\n\n\n<PAUSE>\nオレサマ　<$80><$14>　ヤロウ\n<END>",
+   "en": ".\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\nYou are funny!\n<CLEAR>\nI am pleased.\n\n\n<PAUSE>\nI am\n<$80><$14>\nscoundrel\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nオマエ　アタマ　イイ\n\n\n<PAUSE>\nオレサマ　アタマ　ヨクナッタ\n<CLEAR>\nオレサマ　<$80><$14>　ヤロウ\n\n\n<PAUSE>\nオマエ　トッテオケ\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nYou are smart.\n\n\n<PAUSE>\nI got smarter.\n<CLEAR>\nI am\n<$80><$14>\nscoundrel\n\n\n<PAUSE>\nTake this.\n<END>"
+  },
+  {
+   "jp": "・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\nＺｚｚｚ\n<DPAUSE>\n・・\n<DPAUSE>\nｚ・\n<END>",
+   "en": ".\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\nZzzz\n<DPAUSE>\n..\n<DPAUSE>\n.z.\n<END>"
+  },
+  {
+   "jp": "・・・クゥゥ\n\n\n<PAUSE>\nオマエ　ワカイノニ・・・\n<CLEAR>\nオレサマ　オマエ　見ナオシタ\n<END>",
+   "en": "...zzz \n<PAUSE>\nYou are so young...\n<CLEAR>\nI have reconsidered you.\n<END>\n"
+  },
+  {
+   "jp": "・・・クゥゥ\n\n\n<PAUSE>\nオレサマ　ナケル\n<CLEAR>\nオマエ　<$80><$14>　トッテオケ\n\n\n<PAUSE>\nクビワ　デモ　カエ\n<END>",
+   "en": "...zzz\n\n\n<PAUSE>\nI am crying.\n<CLEAR>\nTake this\n<$80><$14>\nthing.\n\n\n<PAUSE>\nEven if it is a collar, take it.\n<END>"
+  },
+  {
+   "jp": "・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\nヌウ\n<CLEAR>\nオレサマ　ソレ　ヤリタイ\n\n\n<PAUSE>\nオレサマ　ソレ　ヤリニ行ク！\n<END>",
+   "en": ".\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\nWoof.\n<CLEAR>\nI want to do that.\n\n\n<PAUSE>\nI am going to do that!\n<END>"
+  },
+  {
+   "jp": "・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\nツマラン！\n\n\n<PAUSE>\nオレサマ　タイクツ\n<END>",
+   "en": ".\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\nBoring!\n\n\n<PAUSE>\nI am bored.\n<END>"
+  },
+  {
+   "jp": "・・ヌ・・・・ヌウ\n\n\n<PAUSE>\nオレサマ　ヒトゴトジャ　ナイ\n<CLEAR>\nオレサマ　オマエ　ナカマ　ナル\n<END>",
+   "en": "..woof....woof \n<PAUSE>\n I know how that feels.\n<CLEAR>\nI will be your friend.\n<END>\n"
+  },
+  {
+   "jp": "・・ヌ・・・・ヌウ\n\n\n<PAUSE>\nオマエ　オレサマ　<$80><$25>ぺっと　<$80><$20>言ッタナ！\n<CLEAR>\nオレサマ　トテモ　怒ッテル！！\n<END>",
+   "en": "..woof....woof\n\n\n<PAUSE>\nYou said something\n<$80><$25>petty<$80><$20>!\n<CLEAR>\nI am very angry!!\n<END>"
+  },
+  {
+   "jp": "オマエ　オレサマ　ヨロコバセル\n<END>",
+   "en": "Can you make me happy?\n<END>"
+  },
+  {
+   "jp": "オマエ　ナニカ　ヤレ\n<END>",
+   "en": "Do something for me.\n<END>"
+  },
+  {
+   "jp": "おどる\n<END>",
+   "en": "Dance.\n<END>"
+  },
+  {
+   "jp": "うたう\n<END>",
+   "en": "Sing.\n<END>"
+  },
+  {
+   "jp": "手品をする\n<END>",
+   "en": "Do magic tricks.\n<END>"
+  },
+  {
+   "jp": "・・・ヌウ\n\n\n<PAUSE>\nオマエ　人生　ナメテル！\n<CLEAR>\nオマエ　オモシロイ　ヤツ！！\n<END>",
+   "en": "...woof \n<PAUSE>\nYou are making light of life!\n<CLEAR>\nYou are an interesting person!!\n<END>\n"
+  },
+  {
+   "jp": "・・・？\n\n\n<PAUSE>\nオマエ　ナゼ　<$80><$25>ケイレン<$80><$20>シテル\n<CLEAR>\nオマエ　悪イモノ　喰ッタカ？\n\n\n<PAUSE>\nオマエ　ヤスム　イイ\n<END>",
+   "en": "...?\n\n\n<PAUSE>\nWhy are you\n<$80><$25>cramping<$80><$20>?\n<CLEAR>\nDid you eat something bad?\n\n\n<PAUSE>\nYou should rest.\n<END>"
+  },
+  {
+   "jp": "・・・ヌウ\n\n\n<PAUSE>\nオマエ　人生　ナメテル！\n<CLEAR>\n死ヌガイイ！！\n<END>",
+   "en": "...woof \n<PAUSE>\nYou are making light of life!\n<CLEAR>\nJust die!!\n<END>\n"
+  },
+  {
+   "jp": "・・・ヌウ\n\n\n<PAUSE>\nオマエ　イイコエ　シテル\n<CLEAR>\nオレサマ　ヨロコンダ\n\n\n<PAUSE>\nオレサマ　オマエ　ケライ　シテヤル\n<END>",
+   "en": "...woof \n<PAUSE>\nYou have a nice voice.\n<CLEAR>\nI am pleased. \n<PAUSE>\nI will reward you.\n<END>\n"
+  },
+  {
+   "jp": "・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\nＺｚｚｚ\n<DPAUSE>\n・・\n<DPAUSE>\nｚ・\n<END>",
+   "en": ".\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\nZzzz\n<DPAUSE>\n..\n<DPAUSE>\n.z.\n<END>"
+  },
+  {
+   "jp": "・・・ヌウ\n\n\n<PAUSE>\nオマエ　人生　ナメテル！\n<CLEAR>\n死ヌガイイ！！\n<END>",
+   "en": "...woof \n<PAUSE>\nYou are making light of life!\n<CLEAR>\nJust die!!\n<END>\n"
+  },
+  {
+   "jp": "・・・！？\n\n\n<PAUSE>\n？？？？？\n<CLEAR>\nオ・オマエ　スゴイナ！\n\nオレサマ　オマエ　見ナオシタ！！\n<CLEAR>\nオレサマ　チカラ　カシテモ　イイ\n<END>",
+   "en": "...!?\n\n\n<PAUSE>\n?????\n<CLEAR>\nYou- you are amazing!\n\nI have reconsidered you!!\n<CLEAR>\nI can lend you my power.\n<END>"
+  },
+  {
+   "jp": "・・・！？\n\n\n<PAUSE>\n？？？？？\n<CLEAR>\nニンゲン！　イマ　何シタ！！\n<END>",
+   "en": "...!?\n\n\n<PAUSE>\n?????\n<CLEAR>\nHuman! What did you just do?!\n<END>"
+  },
+  {
+   "jp": "・・・ヌウ\n\n\n<PAUSE>\nオマエ　人生　ナメテル！\n<CLEAR>\n死ヌガイイ！！\n<END>",
+   "en": "...woof \n<PAUSE>\nYou are making light of life!\n<CLEAR>\nJust die!!\n<END>\n"
+  },
+  {
+   "jp": "オマエ　コノ街　好キカ？\n<END>",
+   "en": "Do you like this city?\n<END>"
+  },
+  {
+   "jp": "好き\n<END>",
+   "en": "I like it.\n<END>"
+  },
+  {
+   "jp": "きらい\n<END>",
+   "en": "I do not like it.\n<END>"
+  },
+  {
+   "jp": "どうでもいい\n<END>",
+   "en": "It does not matter.\n<END>"
+  },
+  {
+   "jp": "ナラバ　タチアガレ！\n\n\n<PAUSE>\nオレサマ　チカラ　カシテモ　イイゾ\n<END>",
+   "en": "Then stand up!\n\n\n<PAUSE>\nI can lend you my power.\n<END>"
+  },
+  {
+   "jp": "ソウカ\n\n\n<PAUSE>\nナラバ　目ノオク　ヤキツケテ　オケ！\n<CLEAR>\n街・フウケイ・ミドリ・ヒトゴミ・・・\n\nイマノウチニ・・・\n<END>",
+   "en": "Is that so?\n\n\n<PAUSE>\nThen burn the scenery before your\neyes into your memory!\n<CLEAR>\nThe city, the scenery, the green, the\ncrowds... While you still can...\n<END>"
+  },
+  {
+   "jp": "ナラバ　何モ言ウマイ・・・\n<END>",
+   "en": "Then I will say nothing...\n<END>"
+  },
+  {
+   "jp": "ナラバ\n\nオマエ　好キニ　スルガイイ\n<END>",
+   "en": "Then do as you please.\n<END>"
+  },
+  {
+   "jp": "ソウカ\n\n\n<PAUSE>\nオマエ　コノ街　ドウナッテモ　イイカ\n<CLEAR>\nククク・・・\n<END>",
+   "en": "Is that so?\n\n\n<PAUSE>\nWhatever happens to this city is fine.\n<CLEAR>\nHeh heh heh...\n<END>"
+  },
+  {
+   "jp": "ナラバ　何モ言ウマイ・・・\n<END>",
+   "en": "Then I will say nothing...\n<END>"
+  },
+  {
+   "jp": "アクマ　合体サセテ\n\nオマエ　ナントモ　思ワナイノカ？\n<END>",
+   "en": "You fuse demons\n\nand you do not feel anything about it?\n<END>"
+  },
+  {
+   "jp": "ドウナノダ？\n<END>",
+   "en": "How do you feel?\n<END>"
+  },
+  {
+   "jp": "なんとも思わない\n<END>",
+   "en": "I feel nothing.\n<END>"
+  },
+  {
+   "jp": "気がとがめる\n<END>",
+   "en": "I feel guilty.\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "オマエ　シンヨウ　デキナイ\n<CLEAR>\nアクマニモ　ココロ　アルノダゾ\n\n\n<PAUSE>\nオレサマ　カナシイ・・・\n<END>",
+   "en": "I cannot trust you.\n<CLEAR>\nEven demons have hearts, you know.\n\n\n<PAUSE>\nI am sad...\n<END>"
+  },
+  {
+   "jp": "オマエ　悪イヤツ\n\n\n<PAUSE>\nオレサマ　イイヤツ\n<CLEAR>\nイイヤツ　悪イヤツ　タオス！！\n<END>",
+   "en": "You are a bad person.\n\n\n<PAUSE>\nI am a good person.\n<CLEAR>\nThe good person will\ndefeat the bad person!!\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nオレサマ　オマエ　シンジヨウ\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nI believe in you.\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nニンゲン　シンヨウ　デキナイ\n<CLEAR>\nオマエ　シンヨウ　デキナイ\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nI cannot trust humans.\n<CLEAR>\nI cannot trust you.\n<END>"
+  },
+  {
+   "jp": "オマエ　ブキ　持ッテル\n\nオレサマ　トテモ　気ニナル\n\n\n<PAUSE>\nオレサマ　オマエ　話　デキナイ\n<END>",
+   "en": "You have a weapon.\n\nI am very curious about it.\n\n\n<PAUSE>\nI cannot talk to you about it.\n<END>"
+  },
+  {
+   "jp": "オマエ　ＳＷＯＲＤ　外セ！\n<END>",
+   "en": "Remove your\n<$80><$25>SWORD<$80><$20>!\n<END>"
+  },
+  {
+   "jp": "外す\n<END>",
+   "en": "Remove it.\n<END>"
+  },
+  {
+   "jp": "外さない\n<END>",
+   "en": "I will not remove it.\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nイイダロウ\n<CLEAR>\nオマエ　イイヤツ\n\n\n<PAUSE>\nオレサマ　オマエ　話　デキル\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nThat is fine.\n<CLEAR>\nYou are a good person.\n\n\n<PAUSE>\nI can talk to you.\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nイイダロウ\n<CLEAR>\nオマエ　イイヤツ\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nThat is fine.\n<CLEAR>\nYou are a good person.\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nイイダロウ\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nThat is fine.\n<END>"
+  },
+  {
+   "jp": "オマエ　ばかナヤツ\n\n\n<PAUSE>\nオレサマ　オマエ　キニイッテタノニ・・・\n<END>",
+   "en": "You are a fool.\n\n\n<PAUSE>\nI was fond of you though...\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nオマエ　ガンコナヤツ\n<CLEAR>\nマア　イイダロウ\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nYou are a stubborn person.\n<CLEAR>\nWell, that is fine.\n<END>"
+  },
+  {
+   "jp": "ニンゲン　まなー　知ラナイ！\n<CLEAR>\nオマエ　オレサマ　怒ラセタ！！\n<END>",
+   "en": "Humans do not know the\n<$80><$25>mana<$80><$20>!\n<CLEAR>\nYou made me angry!!\n<END>"
+  },
+  {
+   "jp": "オマエ　<$80><$13>　ヨコセ\n\n\n<PAUSE>\nオレサマ　キエテヤッテモ　イイゾ\n<END>",
+   "en": "Give me that\n<$80><$13>\nthing.\n\n\n<PAUSE>\nI could disappear if you want.\n<END>"
+  },
+  {
+   "jp": "ヨコスノダ！！\n<END>",
+   "en": "I will give it to you!!\n<END>"
+  },
+  {
+   "jp": "差し出す\n<END>",
+   "en": "Offer it.\n<END>"
+  },
+  {
+   "jp": "やめておく\n<END>",
+   "en": "I will pass.\n<END>"
+  },
+  {
+   "jp": "攻撃\n<END>",
+   "en": "Attack.\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nイイダロウ\n<CLEAR>\nオレサマ　マンゾク\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nThat is fine.\n<CLEAR>\nI am satisfied.\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nオレサマ　カンガエ　カワッタ\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nI have changed my mind.\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nオマエ　イイヤツ\n\nオレサマ　トテモ　悪イヤツ\n<CLEAR>\nオマエ　殺セバ・・・\n\n\n<PAUSE>\nモット　タクサン　オレサマノ　モノ！！\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nYou are a good person.\n\nI am a very bad person.\n<CLEAR>\nIf you kill me...\n\n\n<PAUSE>\nI will have even more!!\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nイ・イイダロウ\n<CLEAR>\nコ・コンカイダケ　ユルシテ　ヤ・ヤル\n\n\n<PAUSE>\nオマエ　トテモ　<$80><$25>らっきー<$80><$20>\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nTh- that is fine.\n<CLEAR>\nJ- just this once I will forgive you.\n\n\n<PAUSE>\nYou are very\n<$80><$25>lucky<$80><$20>\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nオマエ　アタマ　カタイ\n<CLEAR>\nオレサマ　ツマラナイ　アラソイ\n\n好キジャ　ナイノニ・・・\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nYou are stubborn.\n<CLEAR>\nI do not like pointless arguments\n\neven though...\n<END>"
+  },
+  {
+   "jp": "マ・マテ！\n\n\n<PAUSE>\nハヤマルナ！\n<CLEAR>\nオレサマ　<$80><$14>　ヤル\n\n\n<PAUSE>\nオマエ　ヨロコブ・・・\n\n\n<PAUSE>\nコレ　ホントウ\n<END>",
+   "en": "W- wait!\n\n\n<PAUSE>\nDo not rush!\n<CLEAR>\nI will\n<$80><$14>\ndo something.\n\n\n<PAUSE>\nYou will be happy...\n\nThis is true.\n<END>"
+  },
+  {
+   "jp": "イ・イイダロウ\n<CLEAR>\nコ・コンカイダケ　ミノガシテ　ヤ・ヤル\n\nオマエ　トテモ　<$80><$25>らっきー<$80><$20>\n<END>",
+   "en": "Th- that is fine.\n<CLEAR>\nJ- just this once I will overlook it.\n\n\nYou are very\n<$80><$25>lucky<$80><$20>\n<END>"
+  },
+  {
+   "jp": "ヌ！\n\n\n<DPAUSE>\nオマエ　ナンノ　ツモリダ！！\n\n\n<DPAUSE>\nヤメロッ！！\n<END>",
+   "en": "Woof!!\n\n\n<DPAUSE>\nWhat do you think you are doing!!\n\n\n<DPAUSE>\nStop it!!\n<END>"
+  },
+  {
+   "jp": "・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\nオマエ　オレサマ　怒ラセタ！\n\n\n<PAUSE>\nオレサマ　トテモ　ゴキゲン　ナナメ！\n<END>",
+   "en": ".\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\nYou made me angry!\n\n\n<PAUSE>\nI am in a very bad mood!\n<END>"
+  },
+  {
+   "jp": "オマエ　ドウシテクレル！！\n<END>",
+   "en": "What will you do for me?!\n<END>"
+  },
+  {
+   "jp": "なだめる\n<END>",
+   "en": "Appease.\n<END>"
+  },
+  {
+   "jp": "いかく\n<END>",
+   "en": "Threaten.\n<END>"
+  },
+  {
+   "jp": "ほっとく\n<END>",
+   "en": "Ignore.\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nオレサマ　悪カッタ\n<CLEAR>\nオレサマ　話　シテヤル\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nI was being mean.\n<CLEAR>\nI will talk to you.\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nオレサマ　トテモ　怒ッテル！\n\n\n<PAUSE>\nオレサマ　トテモ　ハラ　ヘッテル！！\n<CLEAR>\nオマエ　マルカジリ！！\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nI am very angry!\n\n\n<PAUSE>\nI am very hungry!!\n<CLEAR>\nI will devour you!!\n<END>"
+  },
+  {
+   "jp": "喰ッテヤル！！\n<END>",
+   "en": "I will eat you!!\n<END>"
+  },
+  {
+   "jp": "グオォォォォ・・・\n\n\n<PAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\nオマエ　ハンノウ　シテクレ\n<CLEAR>\nオレサマ　ゲンナリ・・\n<END>",
+   "en": "Groooowl...\n\n\n<PAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\nPlease respond to me.\n<CLEAR>\nI am disappointed...\n<END>"
+  },
+  {
+   "jp": "グオォォォォ・・・\n\n\n<PAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\nオマエ　ハンノウ　シテクレ\n<CLEAR>\nオレサマ　ゲンナリ・・\n<END>",
+   "en": "Groooowl...\n\n\n<PAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\nPlease respond to me.\n<CLEAR>\nI am disappointed...\n<END>"
+  },
+  {
+   "jp": "グオォォォォ・・・！！\n<END>",
+   "en": "Groooowl...!!\n<END>"
+  },
+  {
+   "jp": "オマエ　ソノ　<$80><$25>こんぴゅーた<$80><$20>ノ　ナカ\n\nアクマ　トジコメルノカ！\n<END>",
+   "en": "Are you locking demons inside that\n<$80><$25>computer<$80><$20>?\n<END>"
+  },
+  {
+   "jp": "オマエ　アクマノタチバ　ナラ　ドウ思ウ？\n<END>",
+   "en": "What do you think about\ndemons being sealed away?\n<END>"
+  },
+  {
+   "jp": "嫌だと思う\n<END>",
+   "en": "I think it is wrong.\n<END>"
+  },
+  {
+   "jp": "かまわない\n<END>",
+   "en": "I do not mind.\n<END>"
+  },
+  {
+   "jp": "ナラバ　アクマ　カイホウ　シロ！\n<CLEAR>\nトジコメル　\n<PAUSE>\nクライ　\n<PAUSE>\nセマイ\n\n\n<PAUSE>\nトテモ　ヨクナイ\n<END>",
+   "en": "Then release the demons!\n<CLEAR>\nLocking them away is\n<PAUSE>\nnarrow\n\n\n<PAUSE>\ncramped and very bad.\n<END>"
+  },
+  {
+   "jp": "ナラバ　ナゼ　ヤメヌ！\n<CLEAR>\nオマエ　悪イヤツ\n\n\n<PAUSE>\nオレサマ　悪イヤツ　コラシメル！\n<END>",
+   "en": "Then why do you not stop!\n<CLEAR>\nYou are a bad person.\n\n\n<PAUSE>\nI will teach you a lesson!\n<END>"
+  },
+  {
+   "jp": "ソウカ・・・\n<END>",
+   "en": "Is that so...\n<END>"
+  },
+  {
+   "jp": "ナラバ・・・\n<CLEAR>\nオレサマ　オマエ　ハラノナカ\n\nトジコメル！！\n<END>",
+   "en": "Well then...\n<CLEAR>\nI will lock you inside my stomach !!\n<END>"
+  },
+  {
+   "jp": "オマエ　コノオク　行クノダナ・・・\n\n\n<PAUSE>\nコノオク　\n<DPAUSE>\nトテモ　\n<DPAUSE>\nトテモ　\n<DPAUSE>\nオソロシイ\n<END>",
+   "en": "So you are going there...\n\n\n<PAUSE>\nThat place is\n<DPAUSE>\nvery\n<DPAUSE>\nvery\n<DPAUSE>\nterrible.\n<END>"
+  },
+  {
+   "jp": "オマエ　気ヲツケロ！\n<END>",
+   "en": "Be careful!\n<END>"
+  },
+  {
+   "jp": "礼を言う\n<END>",
+   "en": "Thank you.\n<END>"
+  },
+  {
+   "jp": "援助を求める\n<END>",
+   "en": "Ask for help.\n<END>"
+  },
+  {
+   "jp": "去る\n<END>",
+   "en": "Leave.\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nオマエ　シダイデ\n\nオレサマ　オトモ　スルゾ\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nYou lead the way.\n\nI will be your companion.\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nオマエ　イイヤツ　キニイッタ\n<CLEAR>\nオレサマ　<$80><$14>　ヤロウ！\n\n\n<PAUSE>\nオマエ　イキテ　カエレ・・・\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nYou are a good person. I like you.\n<CLEAR>\nI am\n<$80><$14>\nscoundrel!\n\n\n<PAUSE>\nCome back alive...\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nオレサマ　テレル・・・\n<CLEAR>\nサラバ！\n\nマタ　アオウ　ニンゲン！\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nI am shy...\n<CLEAR>\nFarewell!\n\nSee you again, human!\n<END>"
+  },
+  {
+   "jp": "オレサマ　テレル・・・\n<CLEAR>\nオマエ　オレサマ　ヒツヨウ！\n\nオレサマ　ガンバル！！\n<END>",
+   "en": "I am shy...\n<CLEAR>\nI need you!\n\nI will do my best!!\n<END>"
+  },
+  {
+   "jp": "オマエ　シダイデ\n\nオレサマ　オトモ　シヨウ\n<END>",
+   "en": "You lead the way.\n\nLet us be companions.\n<END>"
+  },
+  {
+   "jp": "オマエ　イイヤツ\n\nオレサマ　<$80><$14>　ヤロウ！\n<CLEAR>\nマタ　アオウ　ニンゲン！\n<END>",
+   "en": "You are a good person.\n\nI am\n<$80><$14>\nscoundrel!\n<CLEAR>\nSee you again, human!\n<END>"
+  },
+  {
+   "jp": "マテ　ニンゲン！\n\n\n<PAUSE>\nオレサマ　<$80><$14>　ヤロウ！！\n<CLEAR>\nコレ　オレサマ　トッテオキ！\n<END>",
+   "en": "Wait, human!\n\n\n<PAUSE>\nI am\n<$80><$14>\nscoundrel!!\n<CLEAR>\nTake this with you!\n<END>"
+  },
+  {
+   "jp": "サラバ！\n\nマタ　アオウ　ニンゲン！！\n<END>",
+   "en": "Farewell!\n\nSee you again, human!!\n<END>"
+  },
+  {
+   "jp": "オレサマ　ツヨイ　アタマイイ\n\n\n<PAUSE>\nオマエ　シダイデ　ナカマ　ナル\n<END>",
+   "en": "I am strong and in good shape.\n\n\n<PAUSE>\nLead the way and be my friend.\n<END>"
+  },
+  {
+   "jp": "ドウダ？\n<END>",
+   "en": "How about it?\n<END>"
+  },
+  {
+   "jp": "交渉する\n<END>",
+   "en": "Negotiate.\n<END>"
+  },
+  {
+   "jp": "ことわる\n<END>",
+   "en": "Refuse.\n<END>"
+  },
+  {
+   "jp": "ヨシッ！！\n<END>",
+   "en": "All right!!\n<END>"
+  },
+  {
+   "jp": "ヨシッ！\n<END>",
+   "en": "All right!\n<END>"
+  },
+  {
+   "jp": "ヨシッ！\n<END>",
+   "en": "All right!\n<END>"
+  },
+  {
+   "jp": "ソウカ・・・オレサマ　カナシイ・・・\n<CLEAR>\n<$80><$14>　オレサマ　キモチ\n\n\n<PAUSE>\nオマエ　トッテオケ\n<END>",
+   "en": "Is that so... I am sad...\n<CLEAR>\nTake this\n<$80><$14>\nof mine.\n\n\n<PAUSE>\nTake this.\n<END>"
+  },
+  {
+   "jp": "ソウカ・・・オレサマ　カナシイ・・・\n<CLEAR>\nサラバ　ニンゲン\n\nマタ　アオウ！\n<END>",
+   "en": "Is that so... I am sad...\n<CLEAR>\nFarewell, human.\n\nSee you again!\n<END>"
+  },
+  {
+   "jp": "オレサマ　オマエ　キニイッタ\n\n\n<PAUSE>\nオレサマ　モット　ヨク　話　キキタイ\n<END>",
+   "en": "I have taken a liking to you.\n\n\n<PAUSE>\nI want to hear more from you.\n<END>"
+  },
+  {
+   "jp": "オマエ　モット　コッチ　コイ\n<END>",
+   "en": "Come closer.\n<END>"
+  },
+  {
+   "jp": "近づく\n<END>",
+   "en": "Approach.\n<END>"
+  },
+  {
+   "jp": "近づかない\n<END>",
+   "en": "Do not approach.\n<END>"
+  },
+  {
+   "jp": "オマエ　イイヤツ\n\n\n<PAUSE>\nオマエ　ユウキ　アル\n<CLEAR>\nオレサマ　ユウキ　アルヤツ　好キ\n\n\n<PAUSE>\nオレサマ　チカラ　カシテモ　イイゾ\n<END>",
+   "en": "You are a good person.\n\n\n<PAUSE>\nYou have courage.\n<CLEAR>\nI like people with courage.\n\n\n<PAUSE>\nI can lend you my power.\n<END>"
+  },
+  {
+   "jp": "オマエ　ユウキ　アル\n\n\n<PAUSE>\nオレサマ　ユウキ　アルヤツ　好キ\n<CLEAR>\nオレサマ　<$80><$14>　ヤロウ！\n<END>",
+   "en": "You have courage.\n\n\n<PAUSE>\nI like people with courage.\n<CLEAR>\nI am\n<$80><$14>\nscoundrel!\n<END>"
+  },
+  {
+   "jp": "オマエ　アタマ　悪イ\n<CLEAR>\nオレサマ　オマエ　マルカジリ！！\n<END>",
+   "en": "You are stupid.\n<CLEAR>\nI will devour you!!\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<CLEAR>\nマア　イイ\n\nオレサマ　話　キイテヤル\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n<CLEAR>\nWell, fine.\n\nI will listen to you.\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<CLEAR>\nオマエ　オレサマ　キライ\n\n\n<PAUSE>\nオレサマ　カナシイ・・・\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n<CLEAR>\nI hate you.\n\n\n<PAUSE>\nI am sad...\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<CLEAR>\nオマエ　オレサマ　キライ\n\n\n<PAUSE>\nオレサマ　オマエ　キライ！！\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n<CLEAR>\nI hate you.\n\n\n<PAUSE>\nI hate you!!\n<END>"
+  },
+  {
+   "jp": "本題　ハイロウ\n<END>",
+   "en": "Let us get to the point.\n<END>"
+  },
+  {
+   "jp": "オマエ　マズ　トビドウグ　外セ\n<END>",
+   "en": "First, remove what is on your head.\n<END>"
+  },
+  {
+   "jp": "外す\n<END>",
+   "en": "Remove it.\n<END>"
+  },
+  {
+   "jp": "外さない\n<END>",
+   "en": "I will not remove it.\n<END>"
+  },
+  {
+   "jp": "ヨシッ！！\n<END>",
+   "en": "All right!!\n<END>"
+  },
+  {
+   "jp": "ヨシッ！\n<END>",
+   "en": "All right!\n<END>"
+  },
+  {
+   "jp": "ヨシッ！\n<END>",
+   "en": "All right!\n<END>"
+  },
+  {
+   "jp": "オマエ　オレサマ　コワイカ？\n<CLEAR>\nマア　イイダロウ\n<END>",
+   "en": "Are you scared of me?\n<CLEAR>\nWell, that is fine.\n<END>"
+  },
+  {
+   "jp": "ヨウ　ナイナラ　カエルゾ・・・\n<END>",
+   "en": "If you have no use for\nme, I will go back...\n<END>"
+  },
+  {
+   "jp": "オマエ　オレサマ　コワイカ？\n<CLEAR>\nオマエ　ヨワムシ\n\n\n<PAUSE>\nオレサマ　ヨワムシ　マルカジリ！！\n<END>",
+   "en": "Are you scared of me?\n<CLEAR>\nYou coward.\n\n\n<PAUSE>\nI will devour a coward!!\n<END>"
+  },
+  {
+   "jp": "オレサマ　オマエ　ナニカ　ヤロウ！\n<END>",
+   "en": "I will do something to you!\n<END>"
+  },
+  {
+   "jp": "オマエ　ナニ　ノゾミ？\n<END>",
+   "en": "What do you desire?\n<END>"
+  },
+  {
+   "jp": "<$80><$10>\n<END>",
+   "en": "<$80><$10>\n<END>"
+  },
+  {
+   "jp": "アイテム\n<END>",
+   "en": "An item.\n<END>"
+  },
+  {
+   "jp": "金\n<END>",
+   "en": "Money.\n<END>"
+  },
+  {
+   "jp": "マグネタイト\n<END>",
+   "en": "Magnetite.\n<END>"
+  },
+  {
+   "jp": "おまえの命\n<END>",
+   "en": "Your life.\n<END>"
+  },
+  {
+   "jp": "オレサマ　テレル・・・\n<CLEAR>\nイイダロウ\n\n\n<PAUSE>\nオレサマ　オマエ　ナカマ\n<END>",
+   "en": "I am shy...\n<CLEAR>\nThat is fine.\n\n\n<PAUSE>\nI will be your friend.\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nオレサマ　モノジャナイ\n<CLEAR>\nオレサマ　アタエラレナイ\n\n\n<PAUSE>\nカワリニ　<$80><$14>　ヤロウ！\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nI am not a thing.\n<CLEAR>\nI cannot be given away.\n\n\n<PAUSE>\nIn my place, take\n<$80><$14>\nscoundrel!\n<END>"
+  },
+  {
+   "jp": "ヨシッ！\n\nオレサマ　<$80><$14>　ヤロウ！\n<CLEAR>\nオマエ　ダイジニ　ツカエ\n<END>",
+   "en": "All right!\n\nI am\n<$80><$14>\nscoundrel!\n<CLEAR>\nUse me well.\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nオレサマ　<NNAME>あいてむ<$80><$20>　モッテナイ\n<CLEAR>\nオレサマ　カワリニ　マジナイ　カケル\n<CLEAR>\nアオォォォ！　\n<DPAUSE>\nアオアオォォォ！！\n\n\n<DPAUSE>\nアアオアオアオォォォ・・・！！\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nI do not have the\n<NNAME> item<$80><$20>.\n<CLEAR>\nI will make a wager instead.\n<CLEAR>\nAwoooo!\n<DPAUSE>\nAwooo-woooo!!\n\n\n\n\n<DPAUSE>\nAaa-wooo-wooo-wooo...!!\n<END>"
+  },
+  {
+   "jp": "オマエ　コレデ　ゲンキ\n\n\n<PAUSE>\nサスガ　オレサマ！！\n<END>",
+   "en": "Are you feeling better now?\n\n\n<PAUSE>\nAs expected of me!!\n<END>"
+  },
+  {
+   "jp": "ヨシッ！\n\nオレサマ　<$80><$14>　ヤロウ！\n<CLEAR>\nオマエ　ダイジニ　トットケ\n<END>",
+   "en": "All right!\n\nI am\n<$80><$14>\nscoundrel!\n<CLEAR>\nUse it well.\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nオレサマ　カネ　モッテナイ\n<CLEAR>\nオレサマ　カワリニ　マジナイ　カケル\n<CLEAR>\nアオォォォ！　\n<DPAUSE>\nアオアオォォォ！！\n\n\n<DPAUSE>\nアアオアオアオォォォ・・・！！\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nI do not have money.\n<CLEAR>\nI will make a wager instead.\n<CLEAR>\nAwoooo!\n<DPAUSE>\nAwooo-woooo!!\n\n\n\n\n<DPAUSE>\nAaa-wooo-wooo-wooo...!!\n<END>"
+  },
+  {
+   "jp": "オマエ　コレデ　ゲンキ\n\n\n<PAUSE>\nサスガ　オレサマ！！\n<END>",
+   "en": "Are you feeling better now?\n\n\n<PAUSE>\nAs expected of me!!\n<END>"
+  },
+  {
+   "jp": "ヨシッ！\n\nオレサマ　<$80><$14>　ヤロウ！\n<CLEAR>\nオマエ　ダイジニ　トットケ\n<END>",
+   "en": "All right!\n\nI am\n<$80><$14>\nscoundrel!\n<CLEAR>\nUse it well.\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・オレサマ　ハラペコ\n\n\n<DPAUSE>\n<NNAME>マグネタイト　<$80><$20>モッテナイ\n<CLEAR>\nスマン　ニンゲン・・・\n\n\n<PAUSE>\nデモ　オレサマ　ヤクソク　ワスレナイ\n<CLEAR>\nオレサマ　イツカ　ウメアワセ　シヨウ！\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.I am hungry.\n\n\n<DPAUSE>\nI do not have\n<NNAME> magnetite<$80><$20>.\n<CLEAR>\nSorry, human...\n\n\n<PAUSE>\nBut I will not forget my promise.\n<CLEAR>\nWe will meet again someday!\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nオレサマ　ソレ　カンベン\n<CLEAR>\nカワリニ　オレサマ　ナカマ　ナル\n\n\n<PAUSE>\nオマエ　ヨロコブ\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nI will pass on that.\n<CLEAR>\nInstead, I will be your friend.\n\n\n<PAUSE>\nAre you happy?\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nオレサマ　ツヨイ\n<CLEAR>\nオレサマ　オマエ　マルカジリ\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nI am strong.\n<CLEAR>\nI will devour you.\n<END>"
+  },
+  {
+   "jp": "・\n<DPAUSE>\n・\n<DPAUSE>\n・ヌッ！？　マテ　ニンゲン！\n\nナニカ　ニオイ　スル\n\n\n<PAUSE>\nココ　ナニカ　ウマッテル！\n<END>",
+   "en": ".\n<DPAUSE>\n.\n<DPAUSE>\n.Woof! Wait, human!\n\nI smell something.\n\n\n<PAUSE>\nSomething smells good here!\n<END>"
+  },
+  {
+   "jp": "オマエ　ココ　探シテミロ！\n<END>",
+   "en": "Search around here!\n<END>"
+  },
+  {
+   "jp": "探す\n<END>",
+   "en": "Search.\n<END>"
+  },
+  {
+   "jp": "探さない\n<END>",
+   "en": "Do not search.\n<END>"
+  },
+  {
+   "jp": "・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\nヲヲッ！\n<CLEAR>\n<$80><$14>　カッ！！\n<CLEAR>\nオレサマ　オマエ　ソレ　ヤロウ\n\n\n<PAUSE>\nオマエ　ダイジニ　トットケ\n<END>",
+   "en": ".\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\nWoof!\n<CLEAR>\n<$80><$14>\nHa!!\n<CLEAR>\nI will do that for you.\n\n\n<PAUSE>\nUse it well.\n<END>"
+  },
+  {
+   "jp": "・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\nヲヲッ！\n<CLEAR>\n<$80><$14>　カッ！！\n<CLEAR>\nソレ　オレサマ　見ツケタ！\n\n\n<PAUSE>\nオレサマノ　モノ！！\n<END>",
+   "en": ".\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\nWoof!\n<CLEAR>\n<$80><$14>\nHa!!\n<CLEAR>\nI found it!\n\n\n<PAUSE>\nIt is mine!!\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\nナラバ　オレサマ　探ス\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n<DPAUSE>\nWell then, I will search.\n<END>"
+  },
+  {
+   "jp": "ナニガデルカナ　\n<PAUSE>\nナニガデルカナ\n<END>",
+   "en": "I wonder what will come out.\n<PAUSE>\nI\nwonder what will come out.\n<END>"
+  },
+  {
+   "jp": "不意討ち\n<END>",
+   "en": "Sneak attack.\n<END>"
+  },
+  {
+   "jp": "見守る\n<END>",
+   "en": "Watch.\n<END>"
+  },
+  {
+   "jp": "・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\nヲヲッ！\n\nオレサマ　<$80><$14>　見ツケタ！\n<CLEAR>\nサスガ　オレサマ！\n<CLEAR>\nオレサマ　オマエ　コレ　ヤル！！\n\n\n<PAUSE>\nオマエ　トッテオケ\n<END>",
+   "en": ".\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\nWoof!\n\nI found\n<$80><$14>\n!\n<CLEAR>\nAs expected of me!\n<CLEAR>\nI will give this to you!\n\n\n<PAUSE>\nTake this.\n<END>"
+  },
+  {
+   "jp": "\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\nヲヲッ！\n\n\n<PAUSE>\n<NNAME>マセキ<$80><$20>！\n<CLEAR>\nサスガ　オレサマ！\n\n\n<PAUSE>\nオマエ　ニハ　ヤラン！！\n<END>",
+   "en": "\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\nWoof!\n\n\n<PAUSE>\n<NNAME> Fossil<$80><$20>!\n<CLEAR>\nAs expected of me!\n\n\n<PAUSE>\nYou will not get one!!\n<END>"
+  },
+  {
+   "jp": "オレサマ　ハダカ\n\n\n<PAUSE>\nナノニ・・・オマエ　ヨロイ　ツケテル\n<CLEAR>\nハダカトハダカ　ツキアイ　デキナイ\n<END>",
+   "en": "I am naked.\n\n\n<PAUSE>\nBut you are wearing armor.\n<CLEAR>\nNaked cannot fight naked.\n<END>"
+  },
+  {
+   "jp": "ハラ　見セアオウ　ニンゲン！\n<END>",
+   "en": "Let us have a match, human!\n<END>"
+  },
+  {
+   "jp": "アーマーを外す\n<END>",
+   "en": "Remove your armor.\n<END>"
+  },
+  {
+   "jp": "外さない\n<END>",
+   "en": "I will not remove it.\n<END>"
+  },
+  {
+   "jp": "オマエ　ユウキ　アル\n\n\n<PAUSE>\nオレサマ　オマエ　ミトメヨウ！\n<END>",
+   "en": "You have courage.\n\n\n<PAUSE>\nI will acknowledge you!\n<END>"
+  },
+  {
+   "jp": "オマエ　ユウキ　アル\n\nオレサマ　オマエ　キニイッタ\n<CLEAR>\nオレサマ　チカラ　カシテモ　イイゾ\n<END>",
+   "en": "You have courage.\n\nI have taken a liking to you.\n<CLEAR>\nI can lend you my power.\n<END>"
+  },
+  {
+   "jp": "オマエ　ウマソウ\n<CLEAR>\nオレサマ　ハラペコ\n\n\n<PAUSE>\nオマエ　マルカジリ！！\n<END>",
+   "en": "You look delicious.\n<CLEAR>\nI am hungry.\n\n\n<PAUSE>\nI will devour you!!\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nニンゲン　ハラ　ワカラン\n<CLEAR>\nマア　イイダロウ\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nHumans do not understand hunger.\n<CLEAR>\nWell, that is fine.\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nニンゲン　ハラ　ワカラン\n<CLEAR>\nオレサマ　ナヤム・・・\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nHumans do not understand hunger.\n<CLEAR>\nI am troubled...\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nニンゲン　ハラ　ワカラン\n<CLEAR>\n！！\n\n\n<PAUSE>\nオレサマ　イイコト　思イツイタ！\n<CLEAR>\nオマエ　喰エバ　ニンゲン　ハラ　ワカル\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nHumans do not understand hunger.\n<CLEAR>\n!!\n\n\n<PAUSE>\nI have thought of something good!\n<CLEAR>\nIf you eat, humans will\nunderstand hunger.\n<END>"
+  },
+  {
+   "jp": "オレサマ　ハラペコ　\n<DPAUSE>\nモウ　ゲンカイ！\n<END>",
+   "en": "I am hungry\n<DPAUSE>\nat my limit!\n<END>"
+  },
+  {
+   "jp": "グオォォォ！！\n<END>",
+   "en": "Groooowl!!\n<END>"
+  },
+  {
+   "jp": "平然と見守る\n<END>",
+   "en": "Calmly watch.\n<END>"
+  },
+  {
+   "jp": "身構える\n<END>",
+   "en": "Prepare yourself.\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nオマエ　ユウキ　アルナ\n\n\n<PAUSE>\nオレサマ　チカラ　カシテモ　イイゾ\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nYou have courage.\n<CLEAR>\nI can lend you my power.\n<END>"
+  },
+  {
+   "jp": "ニンゲン　マルカジリ！！\n<END>",
+   "en": "Human, I will devour you!!\n<END>"
+  },
+  {
+   "jp": "コンカイ　ダケ　見逃シテヤル\n<CLEAR>\nオマエ　<$80><$25>らっきー\n\n\n<PAUSE>\n<$80><$20>オマエ　ハヤク　イエ　カエレ！\n<END>",
+   "en": "I will overlook you just this once.\n<CLEAR>\nYou are\n<$80><$25>lucky<$80><$20>\n\n\n<PAUSE>\n<$80><$20>Hurry home!\n<END>"
+  },
+  {
+   "jp": "オマエ　オレサマ　コワイカ！\n<CLEAR>\nホントウニ　コワイノ　\n<DPAUSE>\nコレカラ　ダ！！\n<END>",
+   "en": "Scared of me!\n<CLEAR>\nThe real scare\n\n<DPAUSE>\nstarts now!!\n<END>"
+  },
+  {
+   "jp": "グオォォォォ・・・！！\n<END>",
+   "en": "Groooowl...!!\n<END>"
+  },
+  {
+   "jp": "オマエ　オレサマ　ミツゲ！\n\n\n<PAUSE>\nオレサマ　オマエ　ケライ　シテヤル！！\n<END>",
+   "en": "You will pay for this!\n\n\n<PAUSE>\nI will punish you!!\n<END>"
+  },
+  {
+   "jp": "オマエ　ツマラナイ！\n\n\n<PAUSE>\nオレサマ　タイクツ！！\n<END>",
+   "en": "You are boring!\n\n\n<PAUSE>\nI am bored!!\n<END>"
+  },
+  {
+   "jp": "マルカジリィ！！\n<END>",
+   "en": "I will devour you!!\n<END>"
+  },
+  {
+   "jp": "グオォォォォ・・・！！\n<CLEAR>\nオレサマ　タイクツ！\n\nオマエ　芸　スルノダ！！\n<END>",
+   "en": "Groooowl...!!\n<CLEAR>\nI am bored!\n\nDo something entertaining!!\n<END>"
+  },
+  {
+   "jp": "・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\nオマワリッ！！\n<END>",
+   "en": ".\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\nSpinning!\n<END>"
+  },
+  {
+   "jp": "まわる\n<END>",
+   "en": "Spin.\n<END>"
+  },
+  {
+   "jp": "怒る\n<END>",
+   "en": "Get angry.\n<END>"
+  },
+  {
+   "jp": "攻撃\n<END>",
+   "en": "Attack.\n<END>"
+  },
+  {
+   "jp": "！！　\n<DPAUSE>\nナント\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<PAUSE>\nオマエ　ホコリ　持ッテナイノカ？\n<CLEAR>\nモシヤ　オマエ　トテモ　スゴイヤツ？\n<CLEAR>\nヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nオレサマ　オマエ　ツイテ行ク\n<END>",
+   "en": "!!\n<DPAUSE>\nWhat\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<PAUSE>\nDo you not have any pride?\n<CLEAR>\nOr are you a truly amazing person?\n<CLEAR>\nWoof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nI will follow you.\n<END>"
+  },
+  {
+   "jp": "！！　\n<DPAUSE>\nナント\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<PAUSE>\nオマエ　ホコリ　持ッテナイノカ？\n<CLEAR>\nオレサマ　アキレタ\n\n\n<PAUSE>\nモウ　話スコト　ナイ\n<END>",
+   "en": "!!\n<DPAUSE>\nWhat\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<PAUSE>\nDo you not have any pride?\n<CLEAR>\nI am fed up.\n\n\n<PAUSE>\nI have nothing more to say.\n<END>"
+  },
+  {
+   "jp": "！！　\n<DPAUSE>\nグフフフ・・・\n<CLEAR>\nオマエ　オモシロイヤツ\n\n\n<PAUSE>\nオレサマ　チカラ　カシテモ　イイ\n<END>",
+   "en": "!!\n<DPAUSE>\nHeh heh heh...\n<CLEAR>\nYou are an interesting person.\n\n\n<PAUSE>\nI can lend you my power.\n<END>"
+  },
+  {
+   "jp": "！！　\n<DPAUSE>\nグフフフ・・・\n<CLEAR>\nオマエ　オモシロイヤツ\n\n\n<PAUSE>\nオレサマ　モット　話　キキタイ\n<END>",
+   "en": "!!\n<DPAUSE>\nHeh heh heh...\n<CLEAR>\nYou are an interesting person.\n\n\n<PAUSE>\nI want to hear more.\n<END>"
+  },
+  {
+   "jp": "ジョウダン　ダ\n\nオマエ　怒ルナ\n\n\n<PAUSE>\nアタマ　血　ノボル　ヨクナイ\n<CLEAR>\nオレサマ　チカラ　カシテヤルカラ\n<END>",
+   "en": "It was just a joke.\n\nDo not get angry.\n\n\n<PAUSE>\nIt is not good for your blood to rise.\n<CLEAR>\nI will lend you my power, so relax.\n<END>"
+  },
+  {
+   "jp": "ジョウダン　ジョウダン\n\nブキ　オロセ\n<CLEAR>\nオレサマ　<$80><$14>　ヤルカラ\n\n\n<PAUSE>\nオマエ　ユルセ\n<END>",
+   "en": "Just joking.\n\nDrop your weapon.\n<CLEAR>\nI will\n<$80><$14>\ndo something, so\n\n\n<PAUSE>\nforgive me.\n<END>"
+  },
+  {
+   "jp": "マルカジリィ！！\n<END>",
+   "en": "I will devour you!!\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n<END>"
+  },
+  {
+   "jp": "オレサマ　<$80><$13>　欲シイ\n<END>",
+   "en": "I want\n<$80><$13>\nthings.\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nオマエ　ウソツキ\n\n\n<PAUSE>\nオマエ　持ッテナイ\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nYou liar.\n\n\n<PAUSE>\nYou do not have any.\n<END>"
+  },
+  {
+   "jp": "オレサマ　ゴキゲン　ナナメ！\n\n\n<PAUSE>\nオレサマ　帰ル！！\n<END>",
+   "en": "I am in a bad mood!\n\n\n<PAUSE>\nI am going home!!\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nオレサマ　モット　欲シイ\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nI want more.\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nダ・ダッタラ\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nWh- what if...\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nオマエ　フザケルナ！\n<CLEAR>\nオレサマ　怒ッタ！！\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nDo not mess with me!\n<CLEAR>\nI am angry!!\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<CLEAR>\nオマエ　ナンカ　クレ\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n<CLEAR>\nGive me something.\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nオ\n<DPAUSE>\n・\n<DPAUSE>\nオマエ　ナニモ　持ッテナイ\n<DPAUSE>\nノカ？\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nOh\n<DPAUSE>\n.\n<DPAUSE>\ndo you not have anything?\n<DPAUSE>\n?\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<CLEAR>\nオレサマ　マダ　モラウ\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n<CLEAR>\nI still want more.\n<END>"
+  },
+  {
+   "jp": "オマエ　使エナイヤツ！！\n\n\n<PAUSE>\nオマエ　期待　ウラギッタ\n<END>",
+   "en": "You are useless!\n\n\n<PAUSE>\nI have lost faith in you.\n<END>"
+  },
+  {
+   "jp": "オマエ　ばかニ　スルナ！\n\n\n<PAUSE>\nオレサマ　怒ッタ！\n<CLEAR>\nグオォォォォ！！\n<END>",
+   "en": "Do not make fun of me!\n\n\n<PAUSE>\nI am angry!\n<CLEAR>\nGroooowl!!\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nイイダロウ\n<CLEAR>\nオレサマ　<$80><$12>　ツヨイ！\n\nオレサマ　<$80><$10>　アタマイイ！\n\n\n<PAUSE>\nオマエ　ヨロシク　タノムゾ！！\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nThat is fine.\n<CLEAR>\nI am\n<$80><$12>\nstrong!\n\nI am\n<$80><$10>\nin good shape!\n\n\n<PAUSE>\nI am counting on you!!\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\n？\n<CLEAR>\nオマエ　ナカマ　オオスギ\n\n\n<PAUSE>\nオマエ　マタ　コエカケロ\n<CLEAR>\nサラバダ　キョウダイ\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\n?\n<CLEAR>\nYou have too many friends.\n\n\n<PAUSE>\nCall out to me again.\n<CLEAR>\nFarewell, brother.\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nオレサマ　マンゾク\n<CLEAR>\nオレサマ　<$80><$14>　ヤロウ！\n\n\n<PAUSE>\nダイジニ　使エ！！\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nI am satisfied.\n<CLEAR>\nI am\n<$80><$14>\nscoundrel!\n\n\n<PAUSE>\nUse me well!!\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nオレサマ　マンゾク\n<CLEAR>\nオマエ　イイヤツ\n\n\n<PAUSE>\nオレサマ　マタ　モライニ来ル\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nI am satisfied.\n<CLEAR>\nYou are a good person.\n\n\n<PAUSE>\nI will come back again.\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nオマエ　マダ　持ッテルナ！？\n<CLEAR>\nオマエ倒ス　ミンナ　オレサマノモノ\n\n\n<PAUSE>\nヨコセ！！\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nYou still have more!?\n<CLEAR>\nI will defeat you and take everything!\n\n\n<PAUSE>\nHand it over!!\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nオレサマ　アキタ\n<CLEAR>\nサラバ　ニンゲン\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nI am fed up.\n<CLEAR>\nFarewell, human.\n<END>"
+  },
+  {
+   "jp": "グオォォォォ！！\n<END>",
+   "en": "Groooowl!!\n<END>"
+  },
+  {
+   "jp": "グオォォォォ！！\n<END>",
+   "en": "Groooowl!!\n<END>"
+  },
+  {
+   "jp": "オレサマ　ゴキゲン　ナナメ\n<CLEAR>\nオマエ　オレサマノ前\n\nニドト　現ワレルナ！！\n<END>",
+   "en": "I am in a bad mood.\n<CLEAR>\nDo not ever show your face\n\nbefore me again!!\n<END>"
+  },
+  {
+   "jp": "渡す\n<END>",
+   "en": "Hand it over.\n<END>"
+  },
+  {
+   "jp": "ことわる\n<END>",
+   "en": "Refuse.\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\n？\n<CLEAR>\nイチ\n<DPAUSE>\n・\n<DPAUSE>\nニ\n<DPAUSE>\n・\n<DPAUSE>\nタクサン\n<DPAUSE>\n・・・\n\n\n<DPAUSE>\nオマエ　ナカマ　オオスギ\n\n\n<PAUSE>\nオマエ　マタ　コエカケロ\n<CLEAR>\nサラバダ　キョウダイ\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\n?\n<CLEAR>\nOne\n<DPAUSE>\n.\n<DPAUSE>\ntwo\n<DPAUSE>\n.\n<DPAUSE>\nso many\n<DPAUSE>\n...\n\n\n<DPAUSE>\nYou have too many friends.\n\n\n<PAUSE>\nCall out to me again.\n<CLEAR>\nFarewell, brother.\n<END>"
+  },
+  {
+   "jp": "オレサマ　<$80><$12>　ツヨイ！\n\nオレサマ　<$80><$10>　アタマイイ！\n\n\n<PAUSE>\nオマエ　ヨロシク　タノムゾ！！\n<END>",
+   "en": "I am\n<$80><$12>\nstrong!\n\nI am\n<$80><$10>\nin good shape!\n\n\n<PAUSE>\nI am counting on you!!\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nオレサマ　ナカマ　ヤメテオク\n<CLEAR>\nオレサマ　ムシバ　痛ム\n\nオレサマ　イヤナ　ヨカン　スル\n\n\n<PAUSE>\nオマエ　セイリテキニ　イヤ\n<CLEAR>\nカワリニ　<$80><$14>　ヤル\n\n\n<PAUSE>\nサラバダ　さまなー\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nI will stop being your friend.\n<CLEAR>\nInsects hurt me.\n\nI have a bad feeling.\n\n\n<PAUSE>\nYou are logically unpleasant.\n<CLEAR>\nIn my place, I will\n<$80><$14>\ndo something.\n\n\n<PAUSE>\nFarewell, samana.\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nオレサマ　ナカマ　ヤメテオク\n<CLEAR>\nオレサマ　ムシバ　痛ム\n\nオレサマ　イヤナ　ヨカン　スル\n\n\n<PAUSE>\nオマエ　セイリテキニ　イヤ\n<CLEAR>\nオマエ　オレサマ　フコウニスル\n\n\n<PAUSE>\nオソロシイ　ヤツ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nI will stop being your friend.\n<CLEAR>\nInsects hurt me.\n\nI have a bad feeling.\n\n\n<PAUSE>\nYou are logically unpleasant.\n<CLEAR>\nYou will make me unhappy.\n\n\n<PAUSE>\nTerrible person.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n<END>"
+  },
+  {
+   "jp": "アオォォォ！\n\n\n<DPAUSE>\nアオアオォォォ・・・！！\n<CLEAR>\nニンゲン　ナゼ　ココニイル\n\nココ　オレサマ　ナワバリ\n<END>",
+   "en": "Awoooo!\n\n\n<DPAUSE>\nAwooo-woooo...\n\n\n<CLEAR>\nWhy is a human here?\n\nThis is my territory.\n<END>"
+  },
+  {
+   "jp": "オマエ　オレサマ　チカラ　カリニ来タカ？\n<END>",
+   "en": "Here to borrow my power?\n<END>"
+  },
+  {
+   "jp": "そうだ\n<END>",
+   "en": "Yes, I did.\n<END>"
+  },
+  {
+   "jp": "違う\n<END>",
+   "en": "No, I did not.\n<END>"
+  },
+  {
+   "jp": "アオォォォ！\n<CLEAR>\n今日　オレサマ　ゴキゲン\n\nマンゲツ　オレサマ　オオヨロコビ\n<END>",
+   "en": "Awoooo!\n<CLEAR>\nGood mood today.\n\nFull moon, overjoyed.\n<END>"
+  },
+  {
+   "jp": "アオォォォ！\n<CLEAR>\n今日　オレサマ　ゴキゲン\n\nマンゲツ　オレサマ　オオヨロコビ\n<CLEAR>\nオマエ　血マツリ！\n\n\n<PAUSE>\nアオアオォォォ！！\n<END>",
+   "en": "Awoooo!\n<CLEAR>\nGood mood today.\n\nFull moon, overjoyed.\n<CLEAR>\nYou are\n<$80><$25>lucky<$80><$20>\n\n\n<PAUSE>\nPoor thing.\n<CLEAR>\nFarewell, human.\n<END>"
+  },
+  {
+   "jp": "アオォォォ！\n<CLEAR>\n今日　オレサマ　ゴキゲン\n\nマンゲツ　オレサマ　オオヨロコビ\n<CLEAR>\nオレサマ　<$80><$14>　ヤロウ\n\nオマエ　ダイジニ　ツカエ\n<END>",
+   "en": "Awoooo!\n<CLEAR>\nGood mood today.\n\nFull moon, overjoyed.\n<CLEAR>\n<$80><$14>\nBlood sacrifice!\n\n\n<PAUSE>\nAwooo-woooo!!\n<END>"
+  },
+  {
+   "jp": "アオォォォ！\n<CLEAR>\n今日　オレサマ　ゴキゲン\n\nマンゲツ　オレサマ　オオヨロコビ\n<END>",
+   "en": "Awoooo!\n<CLEAR>\nGood mood today.\n\nFull moon, overjoyed.\n<END>"
+  },
+  {
+   "jp": "アオォォォ！\n<CLEAR>\n今日　オレサマ　ゴキゲン\n\nマンゲツ　オレサマ　オオヨロコビ\n\nマンプク　オレサマ　ダイマンゾク\n<CLEAR>\nオマエ　<$80><$25>らっきー<$80><$20>\n\n\n<PAUSE>\nオマエ　イノチビロイ\n<CLEAR>\nサラバ　ニンゲン\n<END>",
+   "en": "Awoooo!\n<CLEAR>\nI am in a good mood today.\n\nIt is a full moon and I am overjoyed.\n\nI am full and very satisfied.\n<CLEAR>\nYou are\n<$80><$25>lucky<$80><$20>\n\n\n<PAUSE>\nYou are pitiable.\n<CLEAR>\nFarewell, human.\n<END>"
+  },
+  {
+   "jp": "アオォォォ！\n\n\n<DPAUSE>\nアオアオォォォ・・・！！\n<CLEAR>\n血ガ　サワグ！\n\n\n<DPAUSE>\nヤセイノ　血ガ！！\n<END>",
+   "en": "Awoooo!\n\n\n<DPAUSE>\nAwooo-woooo...\n\n\n<CLEAR>\nMy blood is boiling!\n\n\n<DPAUSE>\nWild blood!!\n<END>"
+  },
+  {
+   "jp": "オマエ　イッショニ　アバレヨウ！\n<END>",
+   "en": "Let us go wild together!\n<END>"
+  },
+  {
+   "jp": "いいだろう\n<END>",
+   "en": "Very well.\n<END>"
+  },
+  {
+   "jp": "やめておく\n<END>",
+   "en": "I will pass.\n<END>"
+  },
+  {
+   "jp": "アオォォォ！\n<CLEAR>\n今日　オレサマ　ゴキゲン\n\nマンゲツ　オレサマ　オオヨロコビ\n<END>",
+   "en": "Awoooo!\n<CLEAR>\nGood mood today.\n\nFull moon, overjoyed.\n<END>"
+  },
+  {
+   "jp": "アオォォォ・・・！！\n<END>",
+   "en": "Awooo...!!\n<END>"
+  },
+  {
+   "jp": "アオォォォ！\n<CLEAR>\n今日　オレサマ　ゴキゲン\n\nマンゲツ　オレサマ　オオヨロコビ\n<CLEAR>\nオマエ　エンリョ　イラナイ！\n<END>",
+   "en": "Awoooo!\n<CLEAR>\nGood mood today.\n\nFull moon, overjoyed.\n<CLEAR>\nNo need to hold back!\n<END>"
+  },
+  {
+   "jp": "オマエ　エンリョ　スルナ\n\n\n<PAUSE>\nサア　\n<DPAUSE>\nイッショニ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<CLEAR>\nアオォォォ！\n\n\n<DPAUSE>\nアオアオォォォ・・・！！\n<END>",
+   "en": "Do not hold back.\n\n\n<PAUSE>\nCome\n<DPAUSE>\ntogether\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<CLEAR>\nAwoooo!\n\n\n<DPAUSE>\nAwooo-woooo...!!\n<END>"
+  },
+  {
+   "jp": "オマエ　エンリョ　スルナ\n\n\n<PAUSE>\nサア　\n<DPAUSE>\nイッショニ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<CLEAR>\nアオォォォ！\n\n\n<DPAUSE>\nアオアオォォォ・・・！！\n<END>",
+   "en": "Do not hold back.\n\n\n<PAUSE>\nCome\n<DPAUSE>\ntogether\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<CLEAR>\nAwoooo!\n\n\n<DPAUSE>\nAwooo-woooo...!!\n<END>"
+  },
+  {
+   "jp": "アオォォォ！\n\n\n<DPAUSE>\nアオアオォォォ・・・！！\n<CLEAR>\nニンゲン　ナゼ　ココニイル\n\nココ　オレサマ　ナワバリ\n<END>",
+   "en": "Awoooo!\n\n\n<DPAUSE>\nAwooo-woooo...\n\n\n<CLEAR>\nWhy is a human here?\n\nThis is my territory.\n<END>"
+  },
+  {
+   "jp": "オマエ　ナワバリ　アラシニ来タカ！？\n<END>",
+   "en": "Here to challenge me?!\n<END>"
+  },
+  {
+   "jp": "そうだ\n<END>",
+   "en": "Yes, I did.\n<END>"
+  },
+  {
+   "jp": "違う\n<END>",
+   "en": "No, I did not.\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nオマエ　ツヨソウ\n\n\n<DPAUSE>\nシカタナイ\n<CLEAR>\nオレサマ　ココ出テク\n\n\n<PAUSE>\nオレサマ　ミジメ\n<CLEAR>\nオマエ　ココ　守レ\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nYou look strong.\n\nI suppose there is nothing I can do.\n<CLEAR>\nI will leave this place.\n\n\n<PAUSE>\nI will look into it.\n<CLEAR>\nProtect this place.\n<END>"
+  },
+  {
+   "jp": "オレサマ　ナワバリ　ダイジ！\n\nオレサマ　ニンゲン　ユルサナイ！！\n<CLEAR>\nアオォォォ・・・！！\n<END>",
+   "en": "My territory is important!\n\nI will not forgive humans!!\n<CLEAR>\nAwoooo...!!\n<END>"
+  },
+  {
+   "jp": "アオォォォ・・・！！\n<END>",
+   "en": "Awoooo...!!\n<END>"
+  },
+  {
+   "jp": "オレサマ　<$80><$14>　ヤル\n\n\n<PAUSE>\nオマエ　ハヤク　ナワバリ　出テケ！！\n<END>",
+   "en": "I will\n<$80><$14>\ndo something.\n\n\n<PAUSE>\nGet out of my territory!!\n<END>"
+  },
+  {
+   "jp": "ナラバ\n\n\n<PAUSE>\nオマエ　ハヤク　ナワバリ　通レ！！\n<END>",
+   "en": "Well then \n<PAUSE>\nGet out of my territory!!\n<END>\n"
+  },
+  {
+   "jp": "オレサマ　ナワバリ　通サナイ！\n<CLEAR>\nアオォォォ・・・！！\n<END>",
+   "en": "I will not let you through my territory!\n<CLEAR>\nAwoooo...!!\n<END>"
+  },
+  {
+   "jp": "アオォォォ！\n\n\n<DPAUSE>\nアオアオォォォ・・・！！\n<CLEAR>\nオレサマ　ハラペコ！\n<CLEAR>\nオマエ　オレサマ　ハラノナカ\n\nオトナシク　マルカジリサレル！\n<END>",
+   "en": "Awoooo!\n\n\n<DPAUSE>\nAwooo-woooo...\n\n\n<CLEAR>\nI am hungry!\n<CLEAR>\nYou will be devoured\n\npeacefully inside my stomach!\n<END>"
+  },
+  {
+   "jp": "オマエ　ワカッタカ！？\n<END>",
+   "en": "Do you understand now?!\n<END>"
+  },
+  {
+   "jp": "わかった\n<END>",
+   "en": "Humans work 9 to 5.\n\n\n<PAUSE>\nWhat is fun about that?\n<END>"
+  },
+  {
+   "jp": "日本語を話せ\n<END>",
+   "en": "What do you think of sealing demons?\n<END>"
+  },
+  {
+   "jp": "誰に言ってるんだ\n<END>",
+   "en": "You poor thing...\n\n\n<PAUSE>\nYou know nothing.\n<CLEAR>\nYou do not get it.\n\n\n<PAUSE>\nHumans do not get it...\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nオマエ　ニオウゾ！\n\n\n<PAUSE>\nオマエ　フロ　ハイッテナイナ！？\n<CLEAR>\nオレサマ　キレイズキ\n\nオマエ　カラダ　アラッテ来イ！！\n<CLEAR>\nオレサマ　ソレカラ　マルカジリ！\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nYou stink!\n\n\n<PAUSE>\nDid you not take a bath!?\n<CLEAR>\nI am a neat freak.\n\nGo wash your body!!\n<CLEAR>\nThen I will devour you!\n<END>"
+  },
+  {
+   "jp": "アオォォォ・・・！！\n<END>",
+   "en": "Awoooo...!!\n<END>"
+  },
+  {
+   "jp": "アオォォォ・・・！！\n<CLEAR>\nオレサマ　ばかニシタナ！\n<CLEAR>\nオレサマ　オマエ　ノウミソ　喰ウ\n\n\n<PAUSE>\nオレサマ　アタマ　ヨクスル！\n<END>",
+   "en": "Awoooo...!!\n<CLEAR>\nI made a fool of you!\n<CLEAR>\nI will eat your brains.\n\n\n<PAUSE>\nI will make you smarter!\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nオマエニ　言ワレタクナイ！\n<CLEAR>\nオレサマ　\n<DPAUSE>\nオマエ　\n<DPAUSE>\nドングリ　\n<DPAUSE>\nセイクラベ！\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nI do not want that.\n<CLEAR>\nI\n<DPAUSE>\nyou\n<DPAUSE>\nacorn\n<DPAUSE>\ngrinder!\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nスマナイ　ニンゲン\n<CLEAR>\nオレサマ　モウ\n\nニンゲン　マルカジリ　シナイ\n\n\n<PAUSE>\nオレサマ　オマエ　オトモ　スル\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nSorry, human.\n<CLEAR>\nI will no longer devour humans.\n\n\n<PAUSE>\nI will be your companion.\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nスマナイ　ニンゲン\n<CLEAR>\nオレサマ　モウ\n\nニンゲン　マルカジリ　シナイ\n<CLEAR>\nオマエガ　サイゴ！！\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nSorry, human.\n<CLEAR>\nI will no longer devour humans.\n<CLEAR>\nYou are the last!!\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nオレサマ　ナカマ　ヤメテオコウ\n<CLEAR>\nオマエ　イヤナ　ナカマ　ツレテル\n\n\n<PAUSE>\nオレサマ　イヤナ　ヨカン　スル\n<CLEAR>\n<$80><$14>　ヤル\n\n\n<PAUSE>\nユルセ　さまなー\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nI quit being your friend, <NNAME><$80><$20>.\n<CLEAR>\nBad friends.\n<CLEAR>\nI will\n<$80><$14>\nact.\n\n\n<PAUSE>\nForgive me, samana.\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nオレサマ　ナカマ　ヤメテオコウ\n<CLEAR>\nオマエ　イヤナ　ナカマ　ツレテル\n\n\n<PAUSE>\nオレサマ　イヤナ　ヨカン　スル\n<CLEAR>\nサラバダ　さまなー\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nI quit.\n<CLEAR>\nBad friends.\n<CLEAR>\nFarewell, samana.\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nオレサマ　ナカマ　ヤメテオコウ\n<CLEAR>\nオマエ　ヨワスギ\n\nオマエ　タヨリ　ナラナイ\n<CLEAR>\n<$80><$14>　ヤル\n\n\n<PAUSE>\nツヨクナレ　さまなー\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nI quit.\n<CLEAR>\nToo weak.\n<CLEAR>\nI will\n<$80><$14>\nact.\n\n\n<PAUSE>\nGet stronger, samana.\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nオレサマ　ナカマ　ヤメテオコウ\n<CLEAR>\nオマエ　ヨワスギ\n\nオマエ　タヨリ　ナラナイ\n<CLEAR>\nオマエ　ツヨクナレ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nI quit.\n<CLEAR>\nToo weak.\n<CLEAR>\nGet stronger.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n<END>"
+  },
+  {
+   "jp": "アオォォォ！　アオアオォォォォ！！\n<END>",
+   "en": "Awoooo! Awooo-woooo!!\n<END>"
+  },
+  {
+   "jp": "<$80><$10>ノ　ニオイ　スル\n\nオレサマ　キョウダイ　ニオイ　スル\n<END>",
+   "en": "I smell\n<$80><$10>.\n\nI smell my brothers.\n<END>"
+  },
+  {
+   "jp": "マ・\n<DPAUSE>\nマテ　ニンゲン\n\n\n<PAUSE>\nオレサマ　\n<DPAUSE>\n死ニタクナイ・・・\n<CLEAR>\nキョウダイニ　メンジテ　ニガシテクレ\n\n<$80><$14>　ヤルカラ・・・\n<END>",
+   "en": "W-\n<DPAUSE>\nWait, human\n\n\n<PAUSE>\nI\n<DPAUSE>\ndo not want to die...\n<CLEAR>\nForgive me for the sake of my brothers.\n\nI will\n<$80><$14>\ndo something...\n<END>"
+  },
+  {
+   "jp": "ヌウ\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\n\n<DPAUSE>\nオレサマ<NNAME>あいてむ<$80><$20>モッテナイ\n<CLEAR>\nオレサマカワリニコレヤロウ\n\n<$80><$14>ヤロウ！\n\n\n<PAUSE>\nオマエダイジニツカエ\n<END>",
+   "en": "Woof\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n\n\n<DPAUSE>\nI quit being your friend, <NNAME><$80><$20>.\n<CLEAR>\nBad friends.\n<CLEAR>\nI will\n<$80><$14>\nact.\n\n\n<PAUSE>\nForgive me, samana.\n<END>"
+  }
+ ]
+}

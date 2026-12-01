@@ -1,0 +1,2331 @@
+{
+ "schema": "eve-dialogue/1",
+ "source": "flwdat/eve_files.bin",
+ "location": 5,
+ "entries": [
+  {
+   "jp": "<$80><$25>ただいま　メッセージ　さくせいちゅう\n\n<$80><$22>　　　ＣＯＭＩＮＧ　ＳＯＯＮ<$80><$20>\n<END>",
+   "en": "<$80><$25>Currently creating messages\n<$80><$22>COMING SOON<$80><$20>\n<END>"
+  },
+  {
+   "jp": "ＭＡＫＩＮＧ<$80><$25>ＮＯＷ<$80><$20>\n<END>",
+   "en": "MAKING<$80><$25>NOW<$80><$20>\n<END>"
+  },
+  {
+   "jp": "　　　　なかまにいるんだ〜ぜ〜！\n\n　　　　　　　　（かり）\n<END>",
+   "en": "    You're part of the crew!\n        (borrowed)\n<END>"
+  },
+  {
+   "jp": "オイラ　まんげつの　よるは　ハイ　なんだ\n\n　　　　　　　　（かり）\n<END>",
+   "en": "I'm high on full moon nights (borrowed)\n<END>"
+  },
+  {
+   "jp": "このまえは　ありがとう　なかまになるぜ〜\n\n　　　　　　　　（かり）\n<END>",
+   "en": "Thanks for the other day, I'll join you!\n        (borrowed)\n<END>"
+  },
+  {
+   "jp": "このまえは　よくも　やっつけて　やるぜ〜\n\n　　　　　　　　（かり）\n<END>",
+   "en": "I'll beat you next time!\n        (borrowed)\n<END>"
+  },
+  {
+   "jp": "このまえは　ありがとう　れいを　するぜ〜\n\n　　　　　　　　（かり）\n<END>",
+   "en": "Thanks for the other day,\nI'll pay my respects!\n        (borrowed)\n<END>"
+  },
+  {
+   "jp": "わりこみ　かいし　なんか　いうんだ〜ぜ〜\n\n　　　　　　　　（かり）\n<END>",
+   "en": "I'm going to say something\nabout cutting in (borrowed)\n<END>"
+  },
+  {
+   "jp": "さいごの　ひとりに　なっちまったんだぜ〜\n\n　　　　　　　　（かり）\n<END>",
+   "en": "I have become the last one!\n        (borrowed)\n<END>"
+  },
+  {
+   "jp": "ありがとう\n<END>",
+   "en": "Thank you\n<END>"
+  },
+  {
+   "jp": "そうかな\n<END>",
+   "en": "Is that so?\n<END>"
+  },
+  {
+   "jp": "そんなことない\n<END>",
+   "en": "Not at all\n<END>"
+  },
+  {
+   "jp": "おまえもな\n<END>",
+   "en": "You too\n<END>"
+  },
+  {
+   "jp": "そう見えるか\n<END>",
+   "en": "Do I look like it?\n<END>"
+  },
+  {
+   "jp": "それほどでもない\n<END>",
+   "en": "Not really\n<END>"
+  },
+  {
+   "jp": "関係ないだろう\n<END>",
+   "en": "Doesn't matter\n<END>"
+  },
+  {
+   "jp": "気にしていない\n<END>",
+   "en": "I don't care\n<END>"
+  },
+  {
+   "jp": "仕事だから\n<END>",
+   "en": "It's my job\n<END>"
+  },
+  {
+   "jp": "人々のためにもなる\n<END>",
+   "en": "It helps people too\n<END>"
+  },
+  {
+   "jp": "悪魔のためにもなる\n<END>",
+   "en": "It helps demons too\n<END>"
+  },
+  {
+   "jp": "自分の意志だ\n<END>",
+   "en": "It's my own will\n<END>"
+  },
+  {
+   "jp": "何のことだ\n<END>",
+   "en": "What do you mean\n<END>"
+  },
+  {
+   "jp": "自分にも分からない\n<END>",
+   "en": "I don't even know myself\n<END>"
+  },
+  {
+   "jp": "関係ない\n<END>",
+   "en": "Irrelevant\n<END>"
+  },
+  {
+   "jp": "自分の意志だ\n<END>",
+   "en": "It's my own will\n<END>"
+  },
+  {
+   "jp": "力だ\n<END>",
+   "en": "It's power\n<END>"
+  },
+  {
+   "jp": "技のキレだ\n<END>",
+   "en": "Sharp technique\n<END>"
+  },
+  {
+   "jp": "やさしさだ\n<END>",
+   "en": "It's kindness\n<END>"
+  },
+  {
+   "jp": "そうだ\n<END>",
+   "en": "That's right\n<END>"
+  },
+  {
+   "jp": "まあな\n<END>",
+   "en": "Well, yes\n<END>"
+  },
+  {
+   "jp": "そうではない\n<END>",
+   "en": "That's not so\n<END>"
+  },
+  {
+   "jp": "ああ\n<END>",
+   "en": "Yeah\n<END>"
+  },
+  {
+   "jp": "いや…\n<END>",
+   "en": "No.\n<END>"
+  },
+  {
+   "jp": "そうだ\n<END>",
+   "en": "That's right\n<END>"
+  },
+  {
+   "jp": "そんなことはない\n<END>",
+   "en": "That's not true\n<END>"
+  },
+  {
+   "jp": "絶対に違う\n<END>",
+   "en": "Definitely wrong\n<END>"
+  },
+  {
+   "jp": "許してくれ\n<END>",
+   "en": "Forgive me\n<END>"
+  },
+  {
+   "jp": "仕方がない\n<END>",
+   "en": "No choice\n<END>"
+  },
+  {
+   "jp": "新たなものを産む\n<END>",
+   "en": "Birth something new\n<END>"
+  },
+  {
+   "jp": "当然だ\n<END>",
+   "en": "Of course\n<END>"
+  },
+  {
+   "jp": "そうだ\n<END>",
+   "en": "That's right\n<END>"
+  },
+  {
+   "jp": "仕方がない\n<END>",
+   "en": "No choice\n<END>"
+  },
+  {
+   "jp": "そんなことはない\n<END>",
+   "en": "That's not so\n<END>"
+  },
+  {
+   "jp": "調査のため\n<END>",
+   "en": "For research\n<END>"
+  },
+  {
+   "jp": "おまえに会うため\n<END>",
+   "en": "To meet you\n<END>"
+  },
+  {
+   "jp": "すまない\n<END>",
+   "en": "I'm sorry\n<END>"
+  },
+  {
+   "jp": "そんなもの必要ない\n<END>",
+   "en": "No need for that\n<END>"
+  },
+  {
+   "jp": "かたいこと言うな\n<END>",
+   "en": "Don't be so stiff\n<END>"
+  },
+  {
+   "jp": "そうだ\n<END>",
+   "en": "That's right\n<END>"
+  },
+  {
+   "jp": "まあな\n<END>",
+   "en": "I guess so\n<END>"
+  },
+  {
+   "jp": "それほどでもない\n<END>",
+   "en": "Not that much\n<END>"
+  },
+  {
+   "jp": "つまらない\n<END>",
+   "en": "Boring\n<END>"
+  },
+  {
+   "jp": "そうだ\n<END>",
+   "en": "That's right\n<END>"
+  },
+  {
+   "jp": "まあな\n<END>",
+   "en": "I guess so\n<END>"
+  },
+  {
+   "jp": "それほどでもない\n<END>",
+   "en": "Not that much\n<END>"
+  },
+  {
+   "jp": "ちっとも感じない\n<END>",
+   "en": "No feeling at all\n<END>"
+  },
+  {
+   "jp": "もちろんだ\n<END>",
+   "en": "Of course\n<END>"
+  },
+  {
+   "jp": "そんな気はない\n<END>",
+   "en": "I don't feel so\n<END>"
+  },
+  {
+   "jp": "もちろんだ\n<END>",
+   "en": "Of course\n<END>"
+  },
+  {
+   "jp": "可能な限りは\n<END>",
+   "en": "As much as I can\n<END>"
+  },
+  {
+   "jp": "無理だ\n<END>",
+   "en": "Impossible\n<END>"
+  },
+  {
+   "jp": "考えたことない\n<END>",
+   "en": "Never thought of it\n<END>"
+  },
+  {
+   "jp": "ある\n<END>",
+   "en": "Yes\n<END>"
+  },
+  {
+   "jp": "ない\n<END>",
+   "en": "No\n<END>"
+  },
+  {
+   "jp": "ある\n<END>",
+   "en": "Yes\n<END>"
+  },
+  {
+   "jp": "ない\n<END>",
+   "en": "No\n<END>"
+  },
+  {
+   "jp": "頭がおかしいのか\n<END>",
+   "en": "Are you crazy?\n<END>"
+  },
+  {
+   "jp": "分かりました\n<END>",
+   "en": "I get\n<END>"
+  },
+  {
+   "jp": "十分に見ている\n<END>",
+   "en": "I'm watching\n<END>"
+  },
+  {
+   "jp": "いやだ\n<END>",
+   "en": "No way\n<END>"
+  },
+  {
+   "jp": "やってみます\n<END>",
+   "en": "I'll try\n<END>"
+  },
+  {
+   "jp": "必要ない\n<END>",
+   "en": "Not necessary\n<END>"
+  },
+  {
+   "jp": "無理だ\n<END>",
+   "en": "Impossible\n<END>"
+  },
+  {
+   "jp": "そんなはずはない\n<END>",
+   "en": "That's not so\n<END>"
+  },
+  {
+   "jp": "ウソをつくな\n<END>",
+   "en": "Don't lie\n<END>"
+  },
+  {
+   "jp": "どうすればいい\n<END>",
+   "en": "What should I do\n<END>"
+  },
+  {
+   "jp": "すでに示している\n<END>",
+   "en": "I've already shown you\n<END>"
+  },
+  {
+   "jp": "こちらこそたのむ\n<END>",
+   "en": "I'll leave it to you\n<END>"
+  },
+  {
+   "jp": "分かった\n<END>",
+   "en": "Understood\n<END>"
+  },
+  {
+   "jp": "遠慮しておく\n<END>",
+   "en": "I'll decline\n<END>"
+  },
+  {
+   "jp": "いやだ\n<END>",
+   "en": "No way\n<END>"
+  },
+  {
+   "jp": "別に…\n<END>",
+   "en": "Not really.\n<END>"
+  },
+  {
+   "jp": "仲魔になれ\n<END>",
+   "en": "Become my ally\n<END>"
+  },
+  {
+   "jp": "ここから消えろ\n<END>",
+   "en": "Get out of here\n<END>"
+  },
+  {
+   "jp": "お願いします\n<END>",
+   "en": "Please\n<END>"
+  },
+  {
+   "jp": "たのむ\n<END>",
+   "en": "Please\n<END>"
+  },
+  {
+   "jp": "結構だ\n<END>",
+   "en": "That's fine\n<END>"
+  },
+  {
+   "jp": "絶対にいやだ\n<END>",
+   "en": "Absolutely not\n<END>"
+  },
+  {
+   "jp": "…………\n<END>",
+   "en": ".\n<END>"
+  },
+  {
+   "jp": "守っている\n<END>",
+   "en": "I'm protecting\n<END>"
+  },
+  {
+   "jp": "分かった\n<END>",
+   "en": "I get\n<END>"
+  },
+  {
+   "jp": "おまえもな\n<END>",
+   "en": "You too\n<END>"
+  },
+  {
+   "jp": "放っておいてくれ\n<END>",
+   "en": "Leave me alone\n<END>"
+  },
+  {
+   "jp": "手伝ってくれ\n<END>",
+   "en": "Help me out\n<END>"
+  },
+  {
+   "jp": "そうだな\n<END>",
+   "en": "Yeah, I guess\n<END>"
+  },
+  {
+   "jp": "そうかな\n<END>",
+   "en": "So be it\n<END>"
+  },
+  {
+   "jp": "そんなもの…\n<END>",
+   "en": "Something like that\n<END>"
+  },
+  {
+   "jp": "生まれつきだ\n<END>",
+   "en": "Born that way\n<END>"
+  },
+  {
+   "jp": "そうかな\n<END>",
+   "en": "So be it\n<END>"
+  },
+  {
+   "jp": "そうだな\n<END>",
+   "en": "That's right\n<END>"
+  },
+  {
+   "jp": "悪いのか\n<END>",
+   "en": "Is that bad?\n<END>"
+  },
+  {
+   "jp": "やめて下さい\n<END>",
+   "en": "Please stop\n<END>"
+  },
+  {
+   "jp": "待ってくれ\n<END>",
+   "en": "Wait\n<END>"
+  },
+  {
+   "jp": "できるのか？\n<END>",
+   "en": "Can you do it?\n<END>"
+  },
+  {
+   "jp": "その前に俺がやる\n<END>",
+   "en": "I'll do it first\n<END>"
+  },
+  {
+   "jp": "分かった\n<END>",
+   "en": "I get\n<END>"
+  },
+  {
+   "jp": "仕方がない\n<END>",
+   "en": "I have no choice\n<END>"
+  },
+  {
+   "jp": "それはできない\n<END>",
+   "en": "That's impossible\n<END>"
+  },
+  {
+   "jp": "いやだ\n<END>",
+   "en": "No way\n<END>"
+  },
+  {
+   "jp": "ごめんなさい\n<END>",
+   "en": "I'm sorry\n<END>"
+  },
+  {
+   "jp": "分かった\n<END>",
+   "en": "I get\n<END>"
+  },
+  {
+   "jp": "それはできない\n<END>",
+   "en": "That's impossible\n<END>"
+  },
+  {
+   "jp": "いやだ\n<END>",
+   "en": "No way\n<END>"
+  },
+  {
+   "jp": "ソコニ…　ソコニ　立ッテイル\n\nニンゲンヨ…\n<END>",
+   "en": "Right here. right here I stand Human.\n<END>"
+  },
+  {
+   "jp": "セイカンナ　顔ツキヲ　シテイルナ…\n<END>",
+   "en": "<END>"
+  },
+  {
+   "jp": "素直デ　イイ返事ダナ…\n<END>",
+   "en": "An honest, good answer.\n<END>"
+  },
+  {
+   "jp": "フッ…\n<PAUSE>\n\n\nソウ　答エラレルトナ…\n<END>",
+   "en": "Heh.\n<PAUSE>\nIf you can answer like that.\n<END>"
+  },
+  {
+   "jp": "ナニモ　ケンソンスル　コトハ　ナイ\n<DPAUSE>\n\n\nタダ　オヌシハ　使命感ニ　トラワレスギ\n\nナノデハ　ナイカナ？\n<END>",
+   "en": "No need to be modest.\n<DPAUSE>\n\n\nBut are you not too bound by duty?\n<END>\n"
+  },
+  {
+   "jp": "ワレラノ　目ヲ　疑ウノカ…\n\n悪魔ノ　能力ヲ　分カッテ　イナイ　ノカ…\n<END>",
+   "en": "Do you doubt our eyes.\nDo you not get the power of demons.\n<END>"
+  },
+  {
+   "jp": "ニンゲンヨ…\n\nソウ　思ッテイルノハ　オヌシ　ダケダ\n<PAUSE>\n\n\nオヌシノ　存在\n<END>",
+   "en": "Oh, human.\nYou're the only one who\nthinks so.\n<PAUSE>\nYour very existence\n<END>"
+  },
+  {
+   "jp": "ニンゲンヨ…\n\nソノ　心ガケヲ　ワスレルデナイ\n<END>",
+   "en": "Oh, human.\nDon't forget that resolve of yours.\n<END>"
+  },
+  {
+   "jp": "ハッ！\n\nナマイキナ　ヤツメ！！\n<DPAUSE>\n\n\nダガ　マァ　イイ…\n<END>",
+   "en": "Ha!\nYou insolent brat!!\n<DPAUSE>\nBut, well, fine.\n<END>"
+  },
+  {
+   "jp": "オオ　ソウカ…\n\nソンナ　口ヲ　キクノカ\n\nコレハ　ユカイダ…\n<END>",
+   "en": "Oh, I see.\nDo you have such a mouth?\nAmusing.\n<END>"
+  },
+  {
+   "jp": "ニンゲンヨ…\n<END>",
+   "en": "Oh, human.\n<END>"
+  },
+  {
+   "jp": "身ナリハ　マトモ　ナノダナ…\n<END>",
+   "en": "You're of proper standing.\n<END>"
+  },
+  {
+   "jp": "ン？　違ウノカ…　ソウハ　思エナイガ…\n<END>",
+   "en": "Hmm? Is it not? I don't think so, but.\n<END>"
+  },
+  {
+   "jp": "モチロンダ…\n<DPAUSE>\n\n\nダガ　心マデ　マトモカ　ドウカ…\n<PAUSE>\n\n\nニンゲンヨ…　オヌシ自身ハ\n<END>",
+   "en": "Of course.\n<DPAUSE>\nBut I wonder if your heart\nis proper.\n<PAUSE>\nOh, human. As for yourself\n<END>"
+  },
+  {
+   "jp": "ニンゲンヨ…\n\nケンソンナド　似合ワナイゾ…\n<END>",
+   "en": "Oh, human.\nHumility does not suit you.\n<END>"
+  },
+  {
+   "jp": "ソウカナ…？\n\nイイ　身分ニ　見エルガナ…\n<END>",
+   "en": "I wonder.\nYou seem highborn.\n<END>"
+  },
+  {
+   "jp": "ソウダナ…\n\nコレハ　失礼シタ\n<END>",
+   "en": "That's true.\nThis was rude of me\n<END>"
+  },
+  {
+   "jp": "タダ　一言　忠告　サセテ　クレ…\n\nオヌシノ　コレマデノ　行動ノ　コトダ\n<END>",
+   "en": "Just let me give you\none piece of advice.\nIt's about your actions up to now\n<END>"
+  },
+  {
+   "jp": "マァ　気ニ　スルナ\n\n年寄リノ　タワゴトダ…\n<END>",
+   "en": "Don't mind it.\nAn old man's rambling.\n<END>"
+  },
+  {
+   "jp": "ソウナノカ\n\nソレニシテハ　立派ニ　見エルガナ…\n<DPAUSE>\n\n\n悪魔ヲ　従エテイル　カラ　カナ…\n<END>",
+   "en": "Is that so? You look impressive.\n<DPAUSE>\n\n\nPerhaps because you command demons...\n<END>\n"
+  },
+  {
+   "jp": "フッ…\n<DPAUSE>\n\n\n格好ダケニハ　気ヲ　ツカッテイル　ヨウニ\n\n思エタノダガナ…\n<END>",
+   "en": "Heh.\n<DPAUSE>\nIt seems you're only\nputting on appearances Or so I thought.\n<END>"
+  },
+  {
+   "jp": "ニンゲンヨ…\n\nマダ　若イ　ノニ…\n<END>",
+   "en": "Oh, human.\nYou're still young.\n<END>"
+  },
+  {
+   "jp": "マズマズノ　顔ダ…\n<END>",
+   "en": "First of all, your face.\n<END>"
+  },
+  {
+   "jp": "ソンナコトデ　ヨロコビヲ　表スノカ…\n<PAUSE>\n\n\nニンゲンヨ…\n\nオヌシ　オモシロイ　存在ダナ…\n<END>",
+   "en": "Do you show joy over\nsuch a thing.\n<PAUSE>\nOh, human.\nYou're an interesting existence.\n<END>"
+  },
+  {
+   "jp": "ヨロコブノハ　ハヤイ…\n\n話ハ　コレカラダ\n<END>",
+   "en": "Too soon to rejoice.\nNow we talk\n<END>"
+  },
+  {
+   "jp": "ニンゲンヨ…\n<DPAUSE>\n\n\n調子ニ　乗リ　ヤスイ\n\nソレガ　欠点ダ…\n<END>",
+   "en": "Oh, human.\n<DPAUSE>\nYou're easily carried away\nThat's your flaw.\n<END>"
+  },
+  {
+   "jp": "ソウダ…\n\n人ノ　性格ハ　顔ニ　表レル　モノダ…\n<END>",
+   "en": "That's right.\nCharacter shows in the face.\n<END>"
+  },
+  {
+   "jp": "ソウダ…　マズマズダ…\n\nダガ　安心スルノハ　ハヤイゾ\n<END>",
+   "en": "Right. A bit careless.\nBut don't relax yet\n<END>"
+  },
+  {
+   "jp": "ソウ　思ッテイルノ　ナラ\n\nサラナル　努力ヲ　続ケル　コトダ…\n<END>",
+   "en": "If so, keep making more effort.\n<END>"
+  },
+  {
+   "jp": "ダカラ　マズマズダト　言ッテイルノダ\n\n努力ヲ　オコタルナ…\n<END>",
+   "en": "That's why I say it's careless\nDon't neglect your efforts.\n<END>"
+  },
+  {
+   "jp": "フッ…\n\nソウクルカ…\n<END>",
+   "en": "Heh.\nIs that so.\n<END>"
+  },
+  {
+   "jp": "フッ…\n\nイイ気ニ　ナルナヨ…\n<END>",
+   "en": "Heh.\nDon't get cocky.\n<END>"
+  },
+  {
+   "jp": "ナカナカ　堂々ト　シタ　態度…\n<END>",
+   "en": "A fairly dignified attitude.\n<END>"
+  },
+  {
+   "jp": "身ナリ　ニモ　気ヲ　ツカッテイル…\n<END>",
+   "en": "You're also mindful of your station.\n<END>"
+  },
+  {
+   "jp": "ソウダナ…\n\n少ナクトモ　他ノ　ニンゲン　ヨリハ　ナ…\n<END>",
+   "en": "I suppose.\nAt least, more than other humans.\n<END>"
+  },
+  {
+   "jp": "ン？\n\n見マチガイ　カナ…？\n<END>",
+   "en": "Hm?\nWas I mistaken.?\n<END>"
+  },
+  {
+   "jp": "ナラバ…\n<DPAUSE>\n\n\n意識スル　コトダ…\n<END>",
+   "en": "Then.\n<DPAUSE>\nJust be mindful.\n<END>"
+  },
+  {
+   "jp": "ニンゲンヨ…\n<DPAUSE>\n\n\n素直ニ　礼ヲ　言ウ　モノダゾ\n<END>",
+   "en": "Human... \n<DPAUSE>\n Say thank you graciously.\n<END>\n"
+  },
+  {
+   "jp": "ソウダナ…\n<PAUSE>\n\n\nニンゲンヨ…\n<DPAUSE>\n\n\nオヌシノ　言ウ　トオリ　ダ…\n<END>",
+   "en": "I suppose.\n<PAUSE>\nHuman.\n<DPAUSE>\nIt's as you say.\n<END>"
+  },
+  {
+   "jp": "フッ…\n<DPAUSE>\n\n\n若イナ…\n<PAUSE>\n\n\nマァ　イイ　ダロウ\n<END>",
+   "en": "Heh.\n<DPAUSE>\nYoung.\n<PAUSE>\nWell, it should be fine.\n<END>"
+  },
+  {
+   "jp": "…………\n<PAUSE>\n\n\nソウカ…\n<DPAUSE>\n\n\nモウイイ…\n<END>",
+   "en": ".\n<PAUSE>\nI see.\n<DPAUSE>\nIt's enough now.\n<END>"
+  },
+  {
+   "jp": "ソウナノカ…\n<DPAUSE>\n\n\nソノワリニハ　気品ガ　ウカガエル…\n<END>",
+   "en": "Is that so.\n<DPAUSE>\nThat attitude has elegance.\n<END>"
+  },
+  {
+   "jp": "ナンダ…\n\nカイカブリ　スギ　カナ…\n<PAUSE>\n\n\nマァ　ソレハ　イイ…\n<END>",
+   "en": "What.\nWas that too much.\n<PAUSE>\nWell, that's fine.\n<END>"
+  },
+  {
+   "jp": "オロカナ　ニンゲンヨ…\n<END>",
+   "en": "You're foolish, human.\n<END>"
+  },
+  {
+   "jp": "ナントイウ　顔ツキ　ナノダ…\n<END>",
+   "en": "What kind of face is that.\n<END>"
+  },
+  {
+   "jp": "フッ…\n<DPAUSE>\n\n\nナンダ　ソノ言イヨウ　ハ\n<END>",
+   "en": "Heh.\n<DPAUSE>\nWhat's with that tone\n<END>"
+  },
+  {
+   "jp": "ハハッ！\n<DPAUSE>\n\n\n仕方ノナイ　ヤツメ！\n<END>",
+   "en": "Haha!\n<DPAUSE>\nNo choice, you rascal!\n<END>"
+  },
+  {
+   "jp": "ハッ！\n<DPAUSE>\n\n\n気ヅイテ　ナイノカ…\n<END>",
+   "en": "Ha!\n<DPAUSE>\nHaven't you noticed.\n<END>"
+  },
+  {
+   "jp": "シカモ…\n\n動キモ　ナニカ　オカシイ…\n<END>",
+   "en": "Furthermore.\nYour moves are wrong too.\n<END>"
+  },
+  {
+   "jp": "ハタシテ　ソウカナ…\n<END>",
+   "en": "I wonder if that's true.\n<END>"
+  },
+  {
+   "jp": "ヤハリ　気ヅイテ　イナイ　ノカ…\n<END>",
+   "en": "As expected, you haven't noticed.\n<END>"
+  },
+  {
+   "jp": "ソレニ　気ヅイタラ\n\n一人前ニ　ナレルノニ　ナ…\n<END>",
+   "en": "If you notice\nEven though you can turn pro.\n<END>"
+  },
+  {
+   "jp": "ハッ！\n<DPAUSE>\n\n\n本気デ　言ッタノカ？\n<END>",
+   "en": "Ha!\n<DPAUSE>\nAre you serious?\n<END>"
+  },
+  {
+   "jp": "ハッ！\n<DPAUSE>\n\n\nオロカナ　ヤツメ…\n<END>",
+   "en": "Ha!\n<DPAUSE>\nFoolish sixth.\n<END>"
+  },
+  {
+   "jp": "ニンゲンヨ…\n\nアマリニ　ヒドイ…\n<END>",
+   "en": "Human.\nThat's too cruel.\n<END>"
+  },
+  {
+   "jp": "ナントカ　ナラン　ノカ　ソノ身ナリ…\n<END>",
+   "en": "Can't your status help?\n<END>"
+  },
+  {
+   "jp": "アア…\n\nソウ見エルゾ…\n<END>",
+   "en": "Ah.\nThat's how it looks.\n<END>"
+  },
+  {
+   "jp": "アア…\n\nニンゲンヨ…\n\nオヌシノ　品格ガ　出テイルノ　ダゾ…\n<END>",
+   "en": "Ah.\nHuman.\nYour dignity is showing.\n<END>"
+  },
+  {
+   "jp": "ソウ　思ッテイルノ　ハ\n\nオヌシ　ダケ　ダ…\n<END>",
+   "en": "Those who think so.\nAre only you.\n<END>"
+  },
+  {
+   "jp": "ソウ　思イタケレバ　思ウガ　イイ！！\n<END>",
+   "en": "Should think so if they want to!!\n<END>"
+  },
+  {
+   "jp": "ハッ！　\n<DPAUSE>\nナンダ　ソノ　言イ分\n\n笑ワセテ　クレル…\n<END>",
+   "en": "Ha!\n<DPAUSE>\nWhat kind of argument is that\nYou make me laugh.\n<END>"
+  },
+  {
+   "jp": "ハッ！\n<DPAUSE>\n\n\n笑止ナ…\n\nモウ　何モ　言ウマイ…\n<END>",
+   "en": "Ha!\n<DPAUSE>\nRidiculous.\nI won't say anything more.\n<END>"
+  },
+  {
+   "jp": "ナルホド…\n<DPAUSE>\n\n\nソノ　結果ガ　ソレカ…\n<END>",
+   "en": "I see.\n<DPAUSE>\nIs that the result.\n<END>"
+  },
+  {
+   "jp": "イイカ…\n\nソウ　イッタ　コトモ　大切ナノダゾ…\n<END>",
+   "en": "Listen.\nSaying such things is also important.\n<END>"
+  },
+  {
+   "jp": "デハ　コレカラハ\n\n気ニ　スル　コトダ…\n<END>",
+   "en": "Well, from now on\nDon't worry about it.\n<END>"
+  },
+  {
+   "jp": "ナカナカ　オモシロイ…\n<PAUSE>\n\n\nソレナノニ\n<END>",
+   "en": "Quite interesting.\n<PAUSE>\nAnd yet\n<END>"
+  },
+  {
+   "jp": "ナゼ　命ジラレル　ママニ　動クノダ？\n<END>",
+   "en": "Why act like your life is at stake?\n<END>"
+  },
+  {
+   "jp": "…………\n<DPAUSE>\n\n\nソレガ　本心トハ　思エナイガ…\n<END>",
+   "en": ".\n<DPAUSE>\nThat'sn't your true wish, but.\n<END>"
+  },
+  {
+   "jp": "…………\n<DPAUSE>\n\n\nソウ　思ッテ　イタノカ…\n<END>",
+   "en": ".\n<DPAUSE>\nIs that what you thought.\n<END>"
+  },
+  {
+   "jp": "ソンナ　コト…\n\n本気デ　考エテ　イルノカ…\n<END>",
+   "en": "That?\nAre you serious?\n<END>"
+  },
+  {
+   "jp": "ソレハ　違ウ…\n\n人々ノ　タメヲ　思ウ　ナラ\n\n自分ノ　意志ヲ　持ツノダ…\n<END>",
+   "en": "That's wrong.\nIf you think of others\nKeep your own will.\n<END>"
+  },
+  {
+   "jp": "ソレガ　マヤカシニ　スギナイ　コトハ\n\n分カッテイル　ハズダ…　\n<PAUSE>\nソレトモ\n\n悪魔ノ　コトヲ　理解シテ　イナイノカ…\n<END>",
+   "en": "That it's nothing more than a deception\nYou should know.\n<PAUSE>\nOr perhaps\nYou don't get demons.\n<END>"
+  },
+  {
+   "jp": "フッ！\n<DPAUSE>\n\n\nマサカナ…\n<END>",
+   "en": "Hmph!\n<DPAUSE>\nCould it be.\n<END>"
+  },
+  {
+   "jp": "違ウナ…\n\nオヌシハ　ソンナ　コトヲ\n\n考エテハ　イマイ…\n<END>",
+   "en": "No.\nYou shouldn't Be thinking such things.\n<END>"
+  },
+  {
+   "jp": "ソレガ　本当ナラ\n\nソウトウノ　バカ者ダナ…\n\nオヌシハ　何モ　分カッテ　イナイ…\n<END>",
+   "en": "If that's true You're a complete fool.\nYou get nothing.\n<END>"
+  },
+  {
+   "jp": "イマノ　ウチニ\n\nソノ　考エ　改メヨ…\n<END>",
+   "en": "Right now\nChange your way of thinking.\n<END>"
+  },
+  {
+   "jp": "ヨク　理解シテ　イナイ　ダケ\n\nカモ　シレナイ\n<DPAUSE>\n\n\nダガ…\n<END>",
+   "en": "You just don't get well\nYou might not know\n<DPAUSE>\nBut.\n<END>"
+  },
+  {
+   "jp": "誰ノ　命令ヲ　受ケテ　イルノダ？\n<END>",
+   "en": "Whose orders are you following?\n<END>"
+  },
+  {
+   "jp": "分カッテ　イルノダ…\n\nトボケテモ　ムダ　ナノダ…\n<END>",
+   "en": "You know.\nIt's useless to play dumb.\n<END>"
+  },
+  {
+   "jp": "ソレデ　ゴマカセルト　思ウノカ…\n<END>",
+   "en": "Can you deceive me with that?\n<END>"
+  },
+  {
+   "jp": "ソウカ…\n\n意識スル　ヒマモ　ナカッタ　ワケダナ…\n\nダガ　ソレデハ　イケナイ…\n<END>",
+   "en": "I see. So you didn't even have time to\nbe conscious. But that won't do.\n<END>"
+  },
+  {
+   "jp": "タダ\n\n流サレテユク　ダケノ　毎日カ…\n<END>",
+   "en": "Merely Swept along in life?\n<END>"
+  },
+  {
+   "jp": "イヤ…　ソウカナ？\n<DPAUSE>\n\n\nワレラト　深イ　ツナガリガ\n\nアルノデハ　ナイカナ？\n<END>",
+   "en": "No... Are you sure? \n<DPAUSE>\nPerhaps\n\nyou have a deep bond with us?\n<END>\n"
+  },
+  {
+   "jp": "ソウヤッテ\n\n自分ニ　閉ジコモル　コトガ　悪イノダ…\n<END>",
+   "en": "In that way\nIt's bad to shut yourself in.\n<END>"
+  },
+  {
+   "jp": "自分ノ　意志カ…\n<DPAUSE>\n\n\nソウ　信ジテイル　ノダナ…\n\nダガ　本当ニ　ソウカナ…\n<END>",
+   "en": "Is it your own will.\n<DPAUSE>\nSo you believe that.\nBut is that really so.\n<END>"
+  },
+  {
+   "jp": "自分ノ　意志カ…\n\nトキトシテ　思イ込ミノ　コトモ\n\nアルノダゾ…\n<END>",
+   "en": "Is it your own will.\nSometimes, even if you believe it's.\n.\n<END>"
+  },
+  {
+   "jp": "イツモ　ソンナ　調子ナノカ…\n<END>",
+   "en": "Are you always in such a state.\n<END>"
+  },
+  {
+   "jp": "オヌシノ　魅力トハ　ナンデ　アロウナ…\n<END>",
+   "en": "I wonder what your charm is.\n<END>"
+  },
+  {
+   "jp": "確カニ…\n<DPAUSE>\n\n\nオヌシノ　チカラ　ココマデ　伝ワルゾ！\n<END>",
+   "en": "Certainly.\n<DPAUSE>\nYour power is\nbeing conveyed this far!\n<END>"
+  },
+  {
+   "jp": "ハッ！\n<DPAUSE>\n\n\nソノ　程度デハ　虫モ　殺セナイ　ゾ…\n<END>",
+   "en": "Ha!\n<DPAUSE>\nAt that level, you\ncan't even kill a bug.\n<END>"
+  },
+  {
+   "jp": "分カルゾ…\n<DPAUSE>\n\n\n見ルマデモ　ナイ…\n<END>",
+   "en": "I get.\n<DPAUSE>\nNot worth seeing.\n<END>"
+  },
+  {
+   "jp": "分カラナイ　ナ…\n<PAUSE>\n\n\nドレ　試シテ　ヤルカ！！\n<END>",
+   "en": "I don't get.\n<PAUSE>\nLet's see if this works!!\n<END>"
+  },
+  {
+   "jp": "ハッ！\n\nウヌボレガ　強イナ…\n<END>",
+   "en": "Ha!\nYou're quite conceited.\n<END>"
+  },
+  {
+   "jp": "…………\n<PAUSE>\n\n\n確カ　ニ　感ジラレル…\n<END>",
+   "en": ".\n<PAUSE>\nI can certainly feel it.\n<END>"
+  },
+  {
+   "jp": "戦イ　ノ　ナカデハ　意味ヲ　持タナイ…\n<DPAUSE>\n\n\n分カッテ　イルノ　ダロウナ…\n<END>",
+   "en": "It's meaningless in the midst\nof battle.\n<DPAUSE>\nYou must know.\n<END>"
+  },
+  {
+   "jp": "ハッ！\n\n他ニハ　示セナイ　ノカ…\n<END>",
+   "en": "Ha!\nIs there nothing else to show.\n<END>"
+  },
+  {
+   "jp": "イツモ　ソンナ　フウニ　シテイル　ノニ\n\n戦イヲ　続ケテ　イル　ワケダ…\n<END>",
+   "en": "Even though you always do it like that\nYou continue to fight.\n<END>"
+  },
+  {
+   "jp": "戦イ　カ…　ソンナ　モノニ　魅力ヲ？\n<END>",
+   "en": "Battle.? To find charm in such a thing?\n<END>"
+  },
+  {
+   "jp": "ソウカ…\n<DPAUSE>\n\n\nソンナ　生キ方モ　アルノダナ…\n<END>",
+   "en": "I see.\n<DPAUSE>\nI suppose that's one way to live.\n<END>"
+  },
+  {
+   "jp": "ソウダナ…\n<DPAUSE>\n\n\nオヌシニ　似合イ　ノ　生キ方ダ…\n<END>",
+   "en": "Yes.\n<DPAUSE>\nIt's a way of life that suits you.\n<END>"
+  },
+  {
+   "jp": "ハッ！\n<DPAUSE>\n\n\nソンナ　モノ…\n<END>",
+   "en": "Ha!\n<DPAUSE>\nSuch a thing.\n<END>"
+  },
+  {
+   "jp": "自分ヲ　サラケ出シテ　イイノダ…\n\n無理ヲ　スルナ…\n<END>",
+   "en": "It's okay to expose yourself.\nDon't push yourself.\n<END>"
+  },
+  {
+   "jp": "強ガッテ　死ンデ　ユク…\n<DPAUSE>\n\n\nソンナ　ニンゲンヲ　何人　見タカ…\n<END>",
+   "en": "They die by pushing too hard.\n<DPAUSE>\nHow\nmany such humans have I seen.\n<END>"
+  },
+  {
+   "jp": "オロカナ…\n\n戦イ　ハ　何モ　産マナイ　ノニナ…\n<END>",
+   "en": "How foolish.\nEven though fighting produces nothing.\n<END>"
+  },
+  {
+   "jp": "ソウダト　イイノ　ダガ…\n\n本音ハ　違ウ　ヨウニ　思エルガ…\n<END>",
+   "en": "I hope so, but.\nIt seems like your true feelings differ.\n<END>"
+  },
+  {
+   "jp": "ナラバ　立チ去ルガ　イイ！\n<END>",
+   "en": "Then you should just leave!\n<END>"
+  },
+  {
+   "jp": "ニンゲンヨ…\n<END>",
+   "en": "Humans.\n<END>"
+  },
+  {
+   "jp": "「静ケサ」ヲ　愛スルカ？\n<END>",
+   "en": "Do you love \"silence\"?\n<END>"
+  },
+  {
+   "jp": "ナラバ　理解シテ　クレ…\n\nソレハ　ワレラノ　望ミデモ　アルノダ…\n<END>",
+   "en": "Then get.\nIt's also our desire.\n<END>"
+  },
+  {
+   "jp": "ウ…　\n<DPAUSE>\nウウ　ナンダ　ソノ　返事ハ…\n<PAUSE>\n\n\nズット　「静ケサ」ノ　ナカデ\n\n暮ラシテ　キタノニナ…\n<END>",
+   "en": "Ugh.\n<DPAUSE>\nUgh, what's that response.\n<PAUSE>\nAll\nthis time, in the \"silence\"\nYou have been living.\n<END>"
+  },
+  {
+   "jp": "ソウカ…\n\nケンソウノ　ナカデ　生キルガ　イイ…\n<PAUSE>\n\n\nソレモ　イイダロウ…\n<END>",
+   "en": "I see.\nIt's better to live amidst\nconflict.\n<PAUSE>\nThat might be fine too.\n<END>"
+  },
+  {
+   "jp": "ソウカ…\n\n結局　理解スル　コトハ　デキナカッタナ…\n<END>",
+   "en": "I see.\nIn the end, you couldn't get.\n<END>"
+  },
+  {
+   "jp": "ニンゲンヨ…\n<DPAUSE>\n\n\n聞キタイ　コトガ　アルノダ…\n<END>",
+   "en": "Humans.\n<DPAUSE>\nI want to ask something.\n<END>"
+  },
+  {
+   "jp": "「混乱」ヲ　好ムノカ？\n<END>",
+   "en": "Do you love \"chaos\"?\n<END>"
+  },
+  {
+   "jp": "ハッ！\n<DPAUSE>\n\n\nソレハ　本心デハ　ナイナ…\n<END>",
+   "en": "Ha!\n<DPAUSE>\nThat'sn't your true feeling.\n<END>"
+  },
+  {
+   "jp": "…………\n<DPAUSE>\n\n\nソレモ　仕方ガナイ　ノカ…\n<END>",
+   "en": ".\n<DPAUSE>\nThat's unavoidable, I suppose.\n<END>"
+  },
+  {
+   "jp": "バカナ…\n<DPAUSE>\n\n\n昔ノ　ニンゲンハ　ソウデハ　ナカッタ…\n<END>",
+   "en": "How foolish.\n<DPAUSE>\nHumans in the\npast were not like that.\n<END>"
+  },
+  {
+   "jp": "ソノ言葉　信ジヨウ…\n<END>",
+   "en": "I'll believe those words.\n<END>"
+  },
+  {
+   "jp": "言葉　ダケデハ　信ジルコトハ　デキナイ…\n<END>",
+   "en": "One can't believe with words alone.\n<END>"
+  },
+  {
+   "jp": "ソウハ　思エナイ…\n<PAUSE>\n\n\nソウハ　感ジラレナイナ…\n<END>",
+   "en": "I don't think so.\n<PAUSE>\nI don't feel so.\n<END>"
+  },
+  {
+   "jp": "ソコマデ　強ク　言ウノ　ナラ\n\n信ジテ　ミヨウ…\n<END>",
+   "en": "If you speak so strongly, I'll believe.\n<END>"
+  },
+  {
+   "jp": "絶対カ…\n\n世ノ中ニハ　絶対ハ　アリエナイ…\n<END>",
+   "en": "Absolutely.?\nNothing is \"absolute\".\n<END>"
+  },
+  {
+   "jp": "ニンゲンヨ…\n\n戦イ　デハ　強イ　モノガ\n\n弱イ　モノヲ　タタク…\n<END>",
+   "en": "Oh, humans.\nThe strong in war.\nattack the weak.\n<END>"
+  },
+  {
+   "jp": "ソレガ　何ニ　ナルノ　ダロウナ…？\n<END>",
+   "en": "I wonder what that will become.?\n<END>"
+  },
+  {
+   "jp": "許スモ　ナニモ　ナイ…\n\nワレラニハ　ソンナ　権利ハ　ナイノダ…\n<PAUSE>\n\n\nダガナ\n<END>",
+   "en": "There's nothing to forgive.\nWe have no such right.\n<PAUSE>\nHowever.\n<END>"
+  },
+  {
+   "jp": "許ス？　\n<DPAUSE>\n何ヲ　言ウノダ…\n\nワレニ　ワビテモ　意味ヲ　持タナイノダ！\n<END>",
+   "en": "Forgive?\n<DPAUSE>\nWhat are you saying.\nYour apology means nothing!\n<END>"
+  },
+  {
+   "jp": "ソレガ　オヌシノ　言イブン　カ…\n<END>",
+   "en": "Is that your word.?\n<END>"
+  },
+  {
+   "jp": "仕方ガ　ナイ　カ…\n<DPAUSE>\n\n\nソレデ　スマス　ツモリカ…\n<END>",
+   "en": "No choice, then.\n<DPAUSE>\nSo you intend\nto proceed like that.?\n<END>"
+  },
+  {
+   "jp": "…………\n<PAUSE>\n\n\nソウイッタ　考エモ　デキル　ノカ…\n<END>",
+   "en": ".\n<PAUSE>\nCan you even think that.\n<END>"
+  },
+  {
+   "jp": "誰ガ　考エテモ\n\nソンナ　答ハ　導カナイゾ！\n<PAUSE>\n\n\n理解　デキナイナ…\n<END>",
+   "en": "Anyone can see That answer leads\nnowhere!\n<PAUSE>\nI don't get it.\n<END>"
+  },
+  {
+   "jp": "ニンゲンヨ…\n\nオヌシモ　ヤハリ\n<END>",
+   "en": "Human.\nYou too, after all\n<END>"
+  },
+  {
+   "jp": "「強イ者」ニ　ハムカウ　ノカ？\n<END>",
+   "en": "Will you fight against \"the strong\"?\n<END>"
+  },
+  {
+   "jp": "ソウカ…　\n<DPAUSE>\nソウ　ナノカ…\n<PAUSE>\n\n\nタノモシイ　デハ　ナイカ…\n<END>",
+   "en": "I see.\n<DPAUSE>\nIs that so.\n<PAUSE>\nThat doesn't\nseem very interesting.\n<END>"
+  },
+  {
+   "jp": "ソウ　ナノカ…\n\nカシコイ　生キ方デハ　ナイノダゾ…\n<END>",
+   "en": "Is that so.\nThat's not a wise way to live.\n<END>"
+  },
+  {
+   "jp": "ソレガ　不要ナ　トキモ　アルコトヲ\n\n覚エテ　オクノダ…\n<END>",
+   "en": "There are also times\nwhen that's unnecessary Remember it.\n<END>"
+  },
+  {
+   "jp": "ソンナ　コトヲ　シテモ\n\n自分ヲ　オイコム　ダケダ…\n<END>",
+   "en": "Doing that only hurts you.\n<END>"
+  },
+  {
+   "jp": "ソンナ　考エデ　戦ッテ　イルノカ\n<DPAUSE>\n\n<END>",
+   "en": "You fight with such thoughts?\n<DPAUSE>\n<END>"
+  },
+  {
+   "jp": "ソンナ　コトデハ\n\n長クハ　モタナイゾ…\n<END>",
+   "en": "With such things You won't last long.\n<END>"
+  },
+  {
+   "jp": "ソレガ　イイト　思ッテ　イルノカ\n<END>",
+   "en": "Do you think that's good?\n<END>"
+  },
+  {
+   "jp": "ソレガ　イケナイ　ノダ\n\n弱者ノミヲ　セメテハ　ダメダ！\n<END>",
+   "en": "That's wrong.\nYou must not only blame the weak!\n<END>"
+  },
+  {
+   "jp": "ニンゲンヨ…\n\n気ニ　サワル　言イ方ヲ　スルナァ…\n<END>",
+   "en": "Human.\nDon't use such an\nirritating way of speaking.\n<END>"
+  },
+  {
+   "jp": "ナゼ　立チ入ッタ？\n<END>",
+   "en": "Why did you enter?\n<END>"
+  },
+  {
+   "jp": "ナニヲ　調ベルノカ　知ラナイガ\n\n今ノ　言葉　平気デ　言ッテ　イルノカ？\n<END>",
+   "en": "I don't know what you seek,\nbut are those words okay?\n<END>"
+  },
+  {
+   "jp": "理由ハ　トモカク\n\n無断デ　立チ入ッタノ　ダナ…\n<END>",
+   "en": "Whatever the reason, you trespassed.\n<END>"
+  },
+  {
+   "jp": "ホウ…\n<DPAUSE>\n\n\nウレシイ　コトヲ　言ッテ　クレルナ…\n<PAUSE>\n\n\nダガナ…\n<END>",
+   "en": "Ho.\n<DPAUSE>\nYou say such pleasant things.\n<PAUSE>\nBut.\n<END>"
+  },
+  {
+   "jp": "出会ワナカッタラ\n\nドウスル　ツモリ　ダッタノダ…\n<PAUSE>\n\n\n付キ合イ　キレナイ…ナ\n<END>",
+   "en": "If we hadn't met,\nwhat were you planning to do.?\n<PAUSE>\nI\ncan't keep up with you.\n<END>"
+  },
+  {
+   "jp": "今　ココデ　出会ッタ…\n\nオヌシノ　望ミハ　満タサレタ…\n<PAUSE>\n\n\nモウ　用ハ　ナイナ…\n<END>",
+   "en": "Meeting you here now.\nYour wish has been granted.\n<PAUSE>\nI\nhave no more use for you.\n<END>"
+  },
+  {
+   "jp": "ニンゲンヨ…\n<DPAUSE>\n\n\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n\n\n気ニ入ラナイ　ナ…\n<END>",
+   "en": "Human.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\nI don't like this.\n<END>"
+  },
+  {
+   "jp": "誰ノ　許シヲ　得タノダ？\n<END>",
+   "en": "Whose permission did you get?\n<END>"
+  },
+  {
+   "jp": "アヤマル　ホドノ　コトデハ　ナイ…\n<PAUSE>\n\n\nシカシ…　忠告シテ　オク…\n<END>",
+   "en": "It's not worth apologizing\nfor.\n<PAUSE>\nBut. I warn you.\n<END>"
+  },
+  {
+   "jp": "ワレニ　ワビテモ　ダメダ…\n<DPAUSE>\n\n\nソンナ　言葉　ナンニ　ナル！\n<END>",
+   "en": "Apologizing to me won't help.\n<DPAUSE>\nWhat\ngood would such words do!\n<END>"
+  },
+  {
+   "jp": "必要ナイ　カ…\n<DPAUSE>\n\n\nイサマシイ　ナ…\n<PAUSE>\n\n\nダガナ…\n<END>",
+   "en": "Is it necessary.?\n<DPAUSE>\nIt's painful.\n<PAUSE>\nBut.\n<END>"
+  },
+  {
+   "jp": "ニンゲンヨ…\n\n確カニ　必要ハ　ナイ…\n<PAUSE>\n\n\nダガ　我ガモノ顔デ　歩クノハ　許サン！\n<END>",
+   "en": "Human.\nTrue, it'sn't needed.\n<PAUSE>\nBut I\nwon't forgive such arrogance!\n<END>"
+  },
+  {
+   "jp": "…………\n<PAUSE>\n\n\n許ス　コトハ　デキナイ\n<END>",
+   "en": ".\n<PAUSE>\nI can't forgive you\n<END>"
+  },
+  {
+   "jp": "友人ニ　話シテ　イルノデハ　ナインダゾ…\n\n少シハ　気ヲ　ツケタラ　ドウダ！\n<END>",
+   "en": "You're not even talking to your friends.\nYou should be a bit more careful!\n<END>"
+  },
+  {
+   "jp": "ナア　ニンゲンヨ…\n\n自分ニ　ウソヲ　ツイテ　マデ\n\n戦イ　ニ　アケクレル…\n<END>",
+   "en": "Hey, human.\nEven lying to yourself\nObsessed with battle.\n<END>"
+  },
+  {
+   "jp": "ソレガ　楽シイノカ？\n<END>",
+   "en": "Is that fun?\n<END>"
+  },
+  {
+   "jp": "ナルホド…\n\nオヌシノ　考エハ　分カッタ…\n<END>",
+   "en": "I see.\nI get your thoughts.\n<END>"
+  },
+  {
+   "jp": "マダマダ　時間ガ　必要ナノダナ…\n<PAUSE>\n\n\nニンゲンヲ　理解スルタメニハ…\n<DPAUSE>\nナ…\n<END>",
+   "en": "You still need more\ntime.\n<PAUSE>\nTo get humans.\n<DPAUSE>\nAh.\n<END>"
+  },
+  {
+   "jp": "ソンナ　軽々シク　答エラレル\n\nコト　デハナイ　ハズダ…\n<END>",
+   "en": "It's not something that can be answered\nso lightly.\n<END>"
+  },
+  {
+   "jp": "ダトシタラ…\n<PAUSE>\n\n\nニンゲンヨ…\n\n今ノ　ママデハ　スマサレ　ナイゾ…\n<END>",
+   "en": "If that's the case.\n<PAUSE>\nHuman.\nThis will end badly.\n<END>"
+  },
+  {
+   "jp": "ソウカ…\n\nソレホド　デモナイ　\n<DPAUSE>\nカ…\n<END>",
+   "en": "I see.\nIt's not that much\n<DPAUSE>\nor is it.\n<END>"
+  },
+  {
+   "jp": "ソレナラ\n\nヤメニ　スルノダ…\n<END>",
+   "en": "Then You should stop.\n<END>"
+  },
+  {
+   "jp": "ソウカ…\n<DPAUSE>\n\n\nソウ　思ッテハ　イルンダナ…\n<END>",
+   "en": "I see.\n<DPAUSE>\nSo that's what you think.\n<END>"
+  },
+  {
+   "jp": "違ウナ…\n\nソウハ　思ッテ　イナイ　ハズダ…\n<END>",
+   "en": "You're wrong.\nYou should not think so.\n<END>"
+  },
+  {
+   "jp": "ソレナラ　コノ　ヘンデ\n\nヤメテオク　コトダ…\n<END>",
+   "en": "Then, it's better to stop this oddity.\n<END>"
+  },
+  {
+   "jp": "ニンゲンヨ…\n<DPAUSE>\n\n\nソンナ　コトデ　本当ニ　イイノカ\n\nソンナコトニ\n<END>",
+   "en": "Human.\n<DPAUSE>\nIs that really okay To do that\n<END>"
+  },
+  {
+   "jp": "「ヤリガイ」ヲ　感ジルノカ？\n<END>",
+   "en": "Do you feel \"purpose\"?\n<END>"
+  },
+  {
+   "jp": "ソウカ…　\n<DPAUSE>\nイイ　コトダ…\n<PAUSE>\n\n\nニンゲンヨ…\n\nソノ調子ダ…\n<END>",
+   "en": "I see.\n<DPAUSE>\nThat's a good thing.\n<PAUSE>\nHuman.\nKeep it up.\n<END>"
+  },
+  {
+   "jp": "ソウカ…\n<DPAUSE>\n\n\nソウナノカ…\n<END>",
+   "en": "I see.\n<DPAUSE>\nIs that so.\n<END>"
+  },
+  {
+   "jp": "ソンナ　コトヲ　シテイテ　\n<DPAUSE>\nカ…\n<END>",
+   "en": "While you're doing such things\n<DPAUSE>\n.\n<END>"
+  },
+  {
+   "jp": "ソンナ…　マサカ…\n\nソンナ　フウニ　思ッテイタ　トハ…\n<END>",
+   "en": "Such a. Could it be.\nTo think you thought that way.\n<END>"
+  },
+  {
+   "jp": "ナンダ…　\n<DPAUSE>\nソウカ…　ソウナノカ…\n<DPAUSE>\n\n\nソレハ　残念ダナ…\n<END>",
+   "en": "What.\n<DPAUSE>\nI see. Is that\nso.\n<DPAUSE>\nThat's unfortunate.\n<END>"
+  },
+  {
+   "jp": "モット…　\n<DPAUSE>\nモット　ヨク\n\n自分ヲ　フリ返ル　ノダ…\n<END>",
+   "en": "More.\n<DPAUSE>\nMore carefully\nLook back at yourself.\n<END>"
+  },
+  {
+   "jp": "ソレナラ　別ノ　生キ方ヲ\n\nミツケルガ　イイ…\n<END>",
+   "en": "Then, another way to live Look for it.\n<END>"
+  },
+  {
+   "jp": "ソレデ　イイノカ？\n<DPAUSE>\n\n\nドウナンダ…\n<END>",
+   "en": "Is that really okay?\n<DPAUSE>\nWhat's going on.\n<END>"
+  },
+  {
+   "jp": "ソンナ　コトデハ　ダメダ…\n\n自分ヲ　高メル　ノダ…\n<END>",
+   "en": "That won't do.\nYou must improve yourself.\n<END>"
+  },
+  {
+   "jp": "ニンゲンヨ…\n\nオヌシト　共ニ　アル\n<END>",
+   "en": "Human.\nIt exists together with you\n<END>"
+  },
+  {
+   "jp": "ナカマニ　感謝シテ　イルノカ？\n<END>",
+   "en": "Are you grateful to your comrades?\n<END>"
+  },
+  {
+   "jp": "イイダロウ…\n\nコレカラモ　ソノ気持チデ　イテクレ…\n<END>",
+   "en": "That's fine.\nPlease continue to feel that way.\n<END>"
+  },
+  {
+   "jp": "今ダケノ　言葉デハ　ナイノ　ダロウナ…\n\nズット　注目シテ　イルゾ…\n<END>",
+   "en": "It probably isn't just words for now.\nI'm always watching you.\n<END>"
+  },
+  {
+   "jp": "オロカナ…\n<DPAUSE>\n\n\n情ト　イウ　モノガ　ナイノカ…\n<END>",
+   "en": "How foolish.\n<DPAUSE>\nHave you no emotion.\n<END>"
+  },
+  {
+   "jp": "バカナ…\n<PAUSE>\n\n\nニンゲンヨ…\n\nソレデハ　ダメダ…\n<END>",
+   "en": "Foolish.\n<PAUSE>\nHuman.\nThat won't do.\n<END>"
+  },
+  {
+   "jp": "モウ　イイ…\n<DPAUSE>\n\n\nドコヘ　デモ　イクガ　イイ…\n<END>",
+   "en": "That's enough.\n<DPAUSE>\nYou may\ngo anywhere you like.\n<END>"
+  },
+  {
+   "jp": "ニンゲンヨ…\n\nオヌシノ　タメニ　働イテ　イル\n<END>",
+   "en": "Human.\nI work for your sake\n<END>"
+  },
+  {
+   "jp": "ナカマヲ　大切ニ　シテ　イルカ？\n<END>",
+   "en": "Do you cherish your comrades?\n<END>"
+  },
+  {
+   "jp": "ニンゲンヨ…\n<DPAUSE>\n\n\nコレカラモ　ソウシテクレ…　タノム…\n<END>",
+   "en": "Human.\n<DPAUSE>\nPlease continue\nto do so. I ask you.\n<END>"
+  },
+  {
+   "jp": "ソウ　シテイル　ヨウニハ　見エナイナ…\n\nコレカラハ　改メテクレ…　\n<DPAUSE>\nタノム…\n<END>",
+   "en": "It doesn't look like you're doing so.\nThink again.\n<DPAUSE>\nI ask you.\n<END>"
+  },
+  {
+   "jp": "可能ナ限リカ…\n<PAUSE>\n\n\nソレデ　イイノダ…\n<END>",
+   "en": "As much as I can.\n<PAUSE>\nThat's fine.\n<END>"
+  },
+  {
+   "jp": "ニンゲンヨ…\n\nクレグレモ　ナカマヲ　大切ニ　スルノダ…\n<DPAUSE>\n\n\n今　以上ニナ…\n<END>",
+   "en": "Human.\nAt any rate, cherish your\ncomrades.\n<DPAUSE>\nThat's all.\n<END>"
+  },
+  {
+   "jp": "戦イノ　宿命デハ　アルガナ…\n<DPAUSE>\n\n\nソレデモ　ナカマニモ　気ヲ　ツカウノダ…\n<END>",
+   "en": "It's a fate of battle, but.\n<DPAUSE>\nEven\nso, take care of your comrades.\n<END>"
+  },
+  {
+   "jp": "ナゼダ…\n\n生命ニ　カワリハ　ナイノダゾ…\n<END>",
+   "en": "Why.\nThere's no substitute for life.\n<END>"
+  },
+  {
+   "jp": "ソレハ　イカン！\n\n命トリニ　ナッテ　カラデハ　遅イノダ…\n<END>",
+   "en": "Unacceptable!\nToo late if you wait\nuntil life and death.\n<END>"
+  },
+  {
+   "jp": "無理デハ　ナイ…\n<DPAUSE>\n\n\n結局　意識ノ　問題ナノダ…\n<END>",
+   "en": "Possible.\n<DPAUSE>\nIn the end, it is will.\n<END>"
+  },
+  {
+   "jp": "ニンゲンヨ…\n\n理解デキル　ハズダ…\n\nオヌシニモ　アルダロウ\n<END>",
+   "en": "Human.\nYou should be able to get.\nYou must have it too\n<END>"
+  },
+  {
+   "jp": "「気」ノ　ナカニ　生命ヲ　感ジタ　コトガ\n<END>",
+   "en": "Have you ever felt life within \"ki\"?\n<END>"
+  },
+  {
+   "jp": "ソウカ…\n<DPAUSE>\n\n\nヨリ　強ク　ナレル　カモ　\n<DPAUSE>\nナ…\n<PAUSE>\n\n\nフッ　\n<DPAUSE>\nデキレバ　ミトドケタイ　モノダ…\n<END>",
+   "en": "Is that so.\n<DPAUSE>\nYou may grow\nstronger\n<DPAUSE>\n.\n<PAUSE>\n(Chuckles)\n<DPAUSE>\nI'd like to see it.\n<END>"
+  },
+  {
+   "jp": "ソウカ…\n<DPAUSE>\n\n\n常ニ　感ジラレル　マデ\n\n自己ヲ　高メル　ノダ…\n<END>",
+   "en": "Is that so.\n<DPAUSE>\nUntil you feel it,\nimprove yourself.\n<END>"
+  },
+  {
+   "jp": "ナイ　トハ　言ワセヌ\n\nソンナ　コトハ　ナイ　ハズダ…\n<END>",
+   "en": "I won't let you say it's not.\nThat shouldn't be the case.\n<END>"
+  },
+  {
+   "jp": "ナイ…　ソウカ　ナイノカ…\n\nモット　意識ヲ　高メル　ノダ…\n\nスベテニ　ツナガル　意識ノ　チカラヲ…\n<END>",
+   "en": "Not. Is that so? It's not?\nOpen your mind.\nLink to the mind that joins all.\n<END>"
+  },
+  {
+   "jp": "ニンゲンヨ…\n\n理解アル\n\nニンゲンヨ…\n<END>",
+   "en": "Human.\nI get.\nHuman.\n<END>"
+  },
+  {
+   "jp": "アルダロウ…　宇宙ヲ　感ジル　コトガ…\n<END>",
+   "en": "It must be. Feeling the universe.\n<END>"
+  },
+  {
+   "jp": "思ッタ　トオリ　ダナ…\n<DPAUSE>\n\n\nサラナル　境地ヲ　メザセ！\n<END>",
+   "en": "Just as I thought.\n<DPAUSE>\nAim for\na higher state of being!\n<END>"
+  },
+  {
+   "jp": "ニンゲンヨ…\n\nオヌシガ　感ジタノハ　宇宙ノ　一部ニ\n\nスギナイ　ノダ…\n<END>",
+   "en": "Human.\nWhat you felt was merely\na part of the universe.\n<END>"
+  },
+  {
+   "jp": "ナイ　ハズハ　ナイ…\n\n誰シモ　感ジル　コトガ　アル　ハズダ…\n\n意識ノ　チカラヲ　身ニ　ツケル　ノダ…\n<END>",
+   "en": "There's no way it's not.\nAnyone should be able to feel it.\nMaster the power of consciousness.\n<END>"
+  },
+  {
+   "jp": "ナイ　ト　言ウノカ…\n\nソウカ…　ソウカモ　シレナイナ…\n\nソノ　若サ　デハ　ナ…\n<END>",
+   "en": "Are you saying it's not?\nI see. That might be so.\nNot at your youth.\n<END>"
+  },
+  {
+   "jp": "バカナ…\n\nドウシテ　ソウイウ　発想ニ　ナルノダ…\n<END>",
+   "en": "Foolish. How did you come up with\nsuch an idea.\n<END>"
+  },
+  {
+   "jp": "ハッ！\n<END>",
+   "en": "Ha!\n<END>"
+  },
+  {
+   "jp": "ニンゲンヨ…　ヨク　聞ケ！\n<PAUSE>\n\n\n目ニ　見エル　モノガ　スベテ　デハ　ナイ\n\nコノ　コトヲ　忘レルナ…\n<END>",
+   "en": "Human. Listen well!\n<PAUSE>\nNot\neverything you see is real.\nDon't forget this.\n<END>"
+  },
+  {
+   "jp": "ニンゲンヨ…\n\n今ノ　ママデハ　イケナイ…\n<END>",
+   "en": "Human.\nYou can't stay as you're.\n<END>"
+  },
+  {
+   "jp": "モット　現実ヲ　見ヨ！\n<END>",
+   "en": "Look at reality!\n<END>"
+  },
+  {
+   "jp": "本当ダナ？\n\n今日ノ　トコロハ　見逃シテ　ヤロウ…\n<END>",
+   "en": "Is that so?\nI'll let it slide for today.\n<END>"
+  },
+  {
+   "jp": "返事ダケデハ　スマサレナイゾ…\n\n覚エテ　オケ…\n<END>",
+   "en": "A mere answer won't suffice.\nRemember that.\n<END>"
+  },
+  {
+   "jp": "ソンナ　気ニ　ナッテイル　ダケダ…\n<DPAUSE>\n\n\n今ニ　分カル…\n<END>",
+   "en": "You're just feeling that way.\n<DPAUSE>\nI get now.\n<END>"
+  },
+  {
+   "jp": "ソノ　自信ガ\n\n命トリニ　ナラナイ　ヨウニ　気ヲ　ツケロ\n<END>",
+   "en": "That confidence.\nDon't let it ruin you.\n<END>"
+  },
+  {
+   "jp": "ニンゲンヨ…\n\n現実カラ　目ヲ　ソムケテハ　イケナイ…\n<END>",
+   "en": "Human.\nYou must not turn your\neyes away from reality.\n<END>"
+  },
+  {
+   "jp": "ワガママハ　許サレナイ…\n<PAUSE>\n\n\nソレハ　分カルナ？\n<END>",
+   "en": "Selfishness won't do.\n<PAUSE>\nDo you get that?\n<END>"
+  },
+  {
+   "jp": "ニンゲンヨ…\n<DPAUSE>\n\n\nダメダ…\n\n今ノ　ママデハ　ダメダ…\n<END>",
+   "en": "Human.\n<DPAUSE>\nIt's no good.\nYou can't stay as you're.\n<END>"
+  },
+  {
+   "jp": "目ニ　見エナイ　モノヲ　感ジルノダ！\n<END>",
+   "en": "Feel the things that can't be seen!\n<END>"
+  },
+  {
+   "jp": "ソノ　調子ダ…\n<DPAUSE>\n\n\nガンバルノダゾ…\n<END>",
+   "en": "That's the spirit.\n<DPAUSE>\nKeep it up.\n<END>"
+  },
+  {
+   "jp": "ソノ　調子ガ　イツマデ　続クカ…\n\nセイゼイ　努力シロ…\n<END>",
+   "en": "I wonder how long that spirit will last.\nMake an effort.\n<END>"
+  },
+  {
+   "jp": "オロカナ　ニンゲンヨ…\n<DPAUSE>\n\n\nソレデハ　ダメナノダ…\n<END>",
+   "en": "Foolish human.\n<DPAUSE>\nThat won't do.\n<END>"
+  },
+  {
+   "jp": "ソノ　判断ハ　ハヤスギル…\n\n真剣ニ　考エテ　ミルノダ…\n<END>",
+   "en": "That judgment is too hasty.\nThink seriously about it.\n<END>"
+  },
+  {
+   "jp": "イイカラ　ヤッテミロ…\n<END>",
+   "en": "Just go ahead and try it.\n<END>"
+  },
+  {
+   "jp": "無理ナノカ…\n<PAUSE>\n\n\n残念ダナ…　期待シタノ　ダガナ…\n<END>",
+   "en": "It's impossible.\n<PAUSE>\nDisappointing.\nI expected more.\n<END>"
+  },
+  {
+   "jp": "フッ…　\n<DPAUSE>\n愚カナ　ニンゲンヨ…\n<DPAUSE>\n\n\n今ハ　無理デモ\n\n明日ハ　分カラナイノダゾ…\n<END>",
+   "en": "Heh.\n<DPAUSE>\nFoolish human.\n<DPAUSE>\nIt\nmight be impossible now\nBut tomorrow is uncertain.\n<END>"
+  },
+  {
+   "jp": "ニンゲンヨ…\n<DPAUSE>\n\n\nオヌシノ　体カラ\n<END>",
+   "en": "Human.\n<DPAUSE>\nFrom your body\n<END>"
+  },
+  {
+   "jp": "悪意ガ　伝ワッテクル…\n<END>",
+   "en": "I can sense malice.\n<END>"
+  },
+  {
+   "jp": "自分デ　気付イテ　ナイ　ダケダ…\n\n自己ヲ　変エルノダ…\n<END>",
+   "en": "You just haven't noticed it yourself.\nChange yourself.\n<END>"
+  },
+  {
+   "jp": "ソウ　思ウカ…\n<PAUSE>\n\n\nソレナラバ　何モ　言ウ　マイ…\n<END>",
+   "en": "So you think so.\n<PAUSE>\nThen,\nI shall say nothing.\n<END>"
+  },
+  {
+   "jp": "オロカナ…\n<DPAUSE>\n\n\nココデ　息ノ根ヲ　止メテ　オイタ　方ガ\n\n世ノ　タメカ…\n<END>",
+   "en": "How foolish.\n<DPAUSE>\nBetter to end you here\nFor the world.\n<END>"
+  },
+  {
+   "jp": "ユクゾ…　覚悟ハ　イイナ！\n<END>",
+   "en": "Here we go. prepare yourself!\n<END>"
+  },
+  {
+   "jp": "ウソ　ナド　言ッテ　イナイ…\n\nコレハ　事実ダ…\n<END>",
+   "en": "I wasn't lying.\nThis is the truth.\n<END>"
+  },
+  {
+   "jp": "失礼ナ…\n\n覚エテ　オクガ　イイ…\n<END>",
+   "en": "How rude.\nRemember this.\n<END>"
+  },
+  {
+   "jp": "ソンナ　コトデ　イイト\n\n思ッテ　イルノカ！\n<END>",
+   "en": "Do you really think\nsomething like that's okay!\n<END>"
+  },
+  {
+   "jp": "ニンゲンヨ…　\n<DPAUSE>\n誠意ヲ　示セ！\n<END>",
+   "en": "Human.\n<DPAUSE>\nShow some sincerity!\n<END>"
+  },
+  {
+   "jp": "ソレハ　ワレニモ　分カランナ…\n<END>",
+   "en": "Even I wouldn't get that.\n<END>"
+  },
+  {
+   "jp": "ソレハ　自分自身デ　考エル　コトダ…\n\n先ハ　マダ　長イ…\n<END>",
+   "en": "Think that over yourself.\nA long road remains.\n<END>"
+  },
+  {
+   "jp": "分カラナイノカ…\n<DPAUSE>\n\n\n自分ヲ　ミツメ　ナオスノダ！\n<END>",
+   "en": "You don't get.\n<DPAUSE>\nExamine yourself again!\n<END>"
+  },
+  {
+   "jp": "今ノ　オヌシ　カラハ\n\n感ジラレナイ　ノダ…\n<END>",
+   "en": "From your current state I can't feel it.\n<END>"
+  },
+  {
+   "jp": "ソノ　ツモリニ　ナッテイル…\n<DPAUSE>\n\n\nソレ　ダケノ　コト　ナノダ…\n<END>",
+   "en": "You intend to do that.\n<DPAUSE>\nThat's\nall there's to it.\n<END>"
+  },
+  {
+   "jp": "ハッ！　\n<DPAUSE>\nコレガ　ソウナノカ…\n\nコレハ　「敵意」ダ…\n<END>",
+   "en": "Ha!\n<DPAUSE>\nSo that's how it's.\nThis is \"hostility\".\n<END>"
+  },
+  {
+   "jp": "ソレナラ　戦ワネバ　ナルマイ！\n<END>",
+   "en": "Then, I must fight!\n<END>"
+  },
+  {
+   "jp": "ヨシ！\n<PAUSE>\n\n\n決メタゾ！！\n<END>",
+   "en": "All right!\n<PAUSE>\nI've decided!!\n<END>"
+  },
+  {
+   "jp": "オヌシヲ　見届ケヨウ！！\n<END>",
+   "en": "I shall see you through!!\n<END>"
+  },
+  {
+   "jp": "イイダロウ！\n<DPAUSE>\n\n\n我ト　トモニ\n\nヨリ　高イ　トコロヲ　目指スノダ！！\n<CLEAR>\n我ハ　<$80><$12><$80><$10>\n\nヨロシク…ナ…\n<END>",
+   "en": "Very well!\n<DPAUSE>\nTogether with me\nAim for a higher place!!\n<CLEAR>\nI'm <$80><$12><$80><$10>\nNice to. meet you.\n<END>"
+  },
+  {
+   "jp": "ソレナラバ…\n<DPAUSE>\n\n\n誠意ヲ　見セテ　モラオウ…カ\n<END>",
+   "en": "Then.\n<DPAUSE>\nShow me sincerity.\n<END>"
+  },
+  {
+   "jp": "ソウ　コナクテハ…\n<DPAUSE>\nナ\n<PAUSE>\n\n\nダガ「タダ」トイウ訳ニモ　イカナイノダゾ\n<END>",
+   "en": "If it's not like that.\n<DPAUSE>\nNa\n<PAUSE>\nThen it\nwon't be enough to just say \"just\"\n<END>"
+  },
+  {
+   "jp": "ソウカ…\n<DPAUSE>\n\n\nモウ少シ　ヨロコブト　思ッタガナ\n<END>",
+   "en": "I see.\n<DPAUSE>\nI thought I would\nbe a little more happy\n<END>"
+  },
+  {
+   "jp": "ソウカ…\n<DPAUSE>\n\n\nソレナラ　ソレデ　イイ…\n<END>",
+   "en": "I see.\n<DPAUSE>\nIf that's how it's, then fine.\n<END>"
+  },
+  {
+   "jp": "ソウカ…　\n<DPAUSE>\n仕方ナイ…\n<DPAUSE>\nナ\n<DPAUSE>\n\n\n無理ジイハ　シナイ…\n<PAUSE>\n\n\nサラバ　ニンゲンヨ…\n<END>",
+   "en": "I see.\n<DPAUSE>\nNo choice.\n<DPAUSE>\nhuh\n<DPAUSE>\nI won't\npush too hard.\n<PAUSE>\nFarewell, human.\n<END>"
+  },
+  {
+   "jp": "ソウカ　分カッタ…\n<DPAUSE>\n\n\nムリニトハ　言ワナイ…\n<PAUSE>\n\n\nサラバ　ニンゲンヨ…\n<END>",
+   "en": "I see, I get.\n<DPAUSE>\nI won't force\nit.\n<PAUSE>\nFarewell, human.\n<END>"
+  },
+  {
+   "jp": "ソウカ…\n<DPAUSE>\n\n\nヨカロウ\n<DPAUSE>\n\n<DPAUSE>\n\n\nサラバダ　ニンゲンヨ…\n<END>",
+   "en": "I see.\n<DPAUSE>\nYou may go\n<DPAUSE>\n<DPAUSE>\nFarewell, human.\n<END>"
+  },
+  {
+   "jp": "無茶ナ　コトデ　ナケレバ\n<END>",
+   "en": "If it's reasonable\n<END>"
+  },
+  {
+   "jp": "ナンデモ　言ウガ　イイ！\n<END>",
+   "en": "You can say anything!\n<END>"
+  },
+  {
+   "jp": "ソウカ　\n<DPAUSE>\n欲ノナイ　漢ダナ\n\n<$80><$14>ヲ　モッテイクガ　イイ！\n<END>",
+   "en": "I see\n<DPAUSE>\nYou're without greed\nTake <$80><$14> with you!\n<END>"
+  },
+  {
+   "jp": "ソウカ…\n<DPAUSE>\n\n\nサラバダ　\n<DPAUSE>\n努力ヲ　オコタルナヨ…\n<END>",
+   "en": "I see.\n<DPAUSE>\nFarewell.\n<DPAUSE>\nDon't\nneglect your efforts.\n<END>"
+  },
+  {
+   "jp": "…分カッタ！\n<PAUSE>\n\n\nデハ　行コウカ…\n<CLEAR>\n我ハ　<$80><$12><$80><$10>\n\nヨロシク…ナ…\n<END>",
+   "en": ".I get!\n<PAUSE>\nWell, shall we go.\n<CLEAR>\nI'm <$80><$12><$80><$10>\nNice to meet you.\n<END>"
+  },
+  {
+   "jp": "ダメ…\n<DPAUSE>\nダ\n<PAUSE>\n\n\nソレハ　デキナイ…\n<DPAUSE>\nナ\n<END>",
+   "en": "No.\n<DPAUSE>\nIt's\n<PAUSE>\nImpossible.\n<DPAUSE>\nhuh\n<END>"
+  },
+  {
+   "jp": "イイ　ダロウ…\n<PAUSE>\n\n\nサラバ！　マズマズ　楽シカッタ…\n<DPAUSE>\nゾ…\n<END>",
+   "en": "That should be fine.\n<PAUSE>\nFarewell!\nIt was somewhat fun.\n<DPAUSE>\nzo.\n<END>"
+  },
+  {
+   "jp": "ダメ…\n<DPAUSE>\nダ\n<PAUSE>\n\n\nソレハ　デキナイ…\n<DPAUSE>\nナ\n\nナラバ　倒シテ　ユクガ　イイ！！\n<END>",
+   "en": "No.\n<DPAUSE>\nIt's\n<PAUSE>\nImpossible.\n<DPAUSE>\nhuh\nThen, go defeat them!!\n<END>"
+  },
+  {
+   "jp": "ドウダ…　頭ヲ　サゲルナラ\n<END>",
+   "en": "What? Bow your head\n<END>"
+  },
+  {
+   "jp": "助ケテヤッテモ　イイゾ…\n<END>",
+   "en": "It's okay to help them.\n<END>"
+  },
+  {
+   "jp": "ウム…\n<DPAUSE>\n\n\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<END>",
+   "en": "Hmm.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<END>"
+  },
+  {
+   "jp": "ウム…\n<DPAUSE>\n\n\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n\nヤハリ　ヤメダ！　\n<PAUSE>\n残念ダッタ…\n<DPAUSE>\nナ\n<END>",
+   "en": "Hmm.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\nI changed my mind!\n<PAUSE>\nToo bad.\n<DPAUSE>\nhuh\n<END>"
+  },
+  {
+   "jp": "ヤレヤレ\n\n仕方ナイ…ナ\n<END>",
+   "en": "Good grief No choice. huh\n<END>"
+  },
+  {
+   "jp": "ソンナ態度ヲ　トルノカ！？\n<PAUSE>\n\n\nハハハハハ…\n<DPAUSE>\n\n\nコレハ　愉快…\n<END>",
+   "en": "That is your attitude!?\n<PAUSE>\nHahaha.\n<DPAUSE>\nAmusing.\n<END>"
+  },
+  {
+   "jp": "ソウカ…\n<DPAUSE>\n\n\nソウナノカ\n<DPAUSE>\n\n<DPAUSE>\n\n\nソレナラ　無理ニトハ　言ワナイ…ガ…\n<END>",
+   "en": "I see.\n<DPAUSE>\nIs that so?\n<DPAUSE>\n<DPAUSE>\nThen, I won't stop you. but.\n<END>"
+  },
+  {
+   "jp": "ソウカ…\n<DPAUSE>\n\n\nセイゼイ　ガンバッテ　クレ！\n<PAUSE>\n\n\nサラバダ！\n<END>",
+   "en": "I see.\n<DPAUSE>\nDo your best!\n<PAUSE>\nFarewell!\n<END>"
+  },
+  {
+   "jp": "ソウカ　ソウカ　\n<DPAUSE>\n分カッタ…ゾ\n<DPAUSE>\n\n\nサラバ！　ニンゲンヨ…\n<END>",
+   "en": "I see, I see.\n<DPAUSE>\nI get.\n<DPAUSE>\nFarewell! Human.\n<END>"
+  },
+  {
+   "jp": "ソウカ…\n<DPAUSE>\n\n\n己ノ　チカラデ　ナントカ　スルガ　イイ\n\nフッ…\n<END>",
+   "en": "I see.\n<DPAUSE>\nUse your own strength.\nHeh.\n<END>"
+  },
+  {
+   "jp": "オヌシ…\n<DPAUSE>\n\n\n悪魔ノコトハ　大切ニシテイル\n\nヨウダガ…\n<END>",
+   "en": "You.\n<DPAUSE>\nYou seem to care about demons,\nbut.\n<END>"
+  },
+  {
+   "jp": "「人間」ノタメニハ　何カシテイルノカ？\n<END>",
+   "en": "Is this for \"humans\"?\n<END>"
+  },
+  {
+   "jp": "ソウヤッテ　考エ込ムノカ\n<PAUSE>\n\n\n特定ノ「人間」ニ　従ッテイル　カラデハ\n\nナイノカナ…\n<END>",
+   "en": "Is that deep thought?\n<PAUSE>\nIs it since\nyou're following a \"human\"?\nMaybe.\n<END>"
+  },
+  {
+   "jp": "何カ　言ッタラ　ドウダ！\n<PAUSE>\n\n\nフッ…　\n<DPAUSE>\n\n\nナニモ　分カッテ　イナイノダ…\n<DPAUSE>\nナ\n<END>",
+   "en": "Say something!\n<PAUSE>\nHeh.\n<DPAUSE>\nYou\ndon't get anything.\n<DPAUSE>\nNa\n<END>"
+  },
+  {
+   "jp": "イイダロウ\n<PAUSE>\n\n\n信ジヨウ…\n<END>",
+   "en": "Very well.\n<PAUSE>\nBelieve.\n<END>"
+  },
+  {
+   "jp": "フッ…　\n<DPAUSE>\n\n\n信ジラレナイ…ナ！\n<END>",
+   "en": "Heh.\n<DPAUSE>\nI can't believe you.!\n<END>"
+  },
+  {
+   "jp": "マァ　イイ\n\nヨク　分カッタ！\n<END>",
+   "en": "Well, fine.\nI get!\n<END>"
+  },
+  {
+   "jp": "トニカク　気ヲ　ツケルノダ！\n<END>",
+   "en": "Anyway, take care!\n<END>"
+  },
+  {
+   "jp": "無理ヲ　スルナヨ…\n<DPAUSE>\n\n\n<$80><$14>ヲ　持ッテイケ！\n<END>",
+   "en": "Don't push yourself.\n<DPAUSE>\n<$80><$14> Take with you!\n<END>"
+  },
+  {
+   "jp": "仲魔ニモ　注意スルノダ！\n<PAUSE>\n\n\nイイカ　\n<DPAUSE>\nコレハ　自分ノ　タメダ！\n<END>",
+   "en": "Watch your allies\ntoo!\n<PAUSE>\nListen,\n<DPAUSE>\nThis is for you!\n<END>"
+  },
+  {
+   "jp": "フッ　心配ハ　イラナイ…\n<PAUSE>\n\n\nサラバ　ニンゲンヨ…\n<END>",
+   "en": "Heh, no need to worry.\n<PAUSE>\nFarewell, human.\n<END>"
+  },
+  {
+   "jp": "ナンダ　ソレハ！\n\nセッカクノ　忠告ヲ…\n<DPAUSE>\n\n\nフッ　バカモノ　ガ！！\n<END>",
+   "en": "What's that!\nAfter all that advice.\n<DPAUSE>\nHeh, you fool!!\n<END>"
+  },
+  {
+   "jp": "ソウカ…\n<PAUSE>\n\n\nセイゼイ　気ヲ　ツケル　コトダ！\n<END>",
+   "en": "I see.\n<PAUSE>\nJust be careful!\n<END>"
+  },
+  {
+   "jp": "何ダ？\n<DPAUSE>\n\n\nココデ　直シテ　オイテ　ヤッタ方ガ\n\nイイ　ヨウダナ　\n<PAUSE>\nカカッテコイ！！\n<END>",
+   "en": "What's it?\n<DPAUSE>\nIt seems\nbetter to fix it here.\nCome at me!!\n<PAUSE>\n<END>"
+  },
+  {
+   "jp": "フッ…　\n<DPAUSE>\nフフッ…\n<DPAUSE>\n\n\nイイカ　ヨク聞クノダ\n<END>",
+   "en": "Heh.\n<DPAUSE>\nHehe.\n<DPAUSE>\nListen carefully\n<END>"
+  },
+  {
+   "jp": "モット　修行スルノダ　イイナ？\n<END>",
+   "en": "You should train more, alright?\n<END>"
+  },
+  {
+   "jp": "イイダロウ\n<PAUSE>\n\n\nソノタメニモ\n<END>",
+   "en": "Fine\n<PAUSE>\nFor that purpose too\n<END>"
+  },
+  {
+   "jp": "フッ…\n<PAUSE>\n\n\nソレハ　アマイゾ！！\n<END>",
+   "en": "Heh.\n<PAUSE>\nThat's naive!!\n<END>"
+  },
+  {
+   "jp": "サスガニ　自分ノコトハ　分カルノカナ？\n<DPAUSE>\n\n\nイイダロウ\n<PAUSE>\n\n\nタダシ　条件ガ　アル！\n<END>",
+   "en": "Surely you know yourself?\n<DPAUSE>\nFine\n<PAUSE>\nHowever,\nthere's a condition!\n<END>"
+  },
+  {
+   "jp": "分カッテイル　ナラ\n\n何トカ　スルノダ…！\n<END>",
+   "en": "If you get You should do something.!\n<END>"
+  },
+  {
+   "jp": "ソウダ！\n<DPAUSE>\n\n\n自分ノ状態ヲ　見極メルノダ…！\n<END>",
+   "en": "That's right!\n<DPAUSE>\nAssess your own status.!\n<END>"
+  },
+  {
+   "jp": "分カッテ　ナイノ　ダナ…\n<PAUSE>\n\n\n悪魔ニ　立チ向カッテイル\n<PAUSE>\n\n\nコノ　コトヲ　ヨク考エルノダ！\n<END>",
+   "en": "You don't get.\n<PAUSE>\nFacing a\ndemon\n<PAUSE>\nThink about this well!\n<END>"
+  },
+  {
+   "jp": "ソウ言ッテ　イラレルノモ\n\n今ダケダ…\n<PAUSE>\n\n\nスグニ　分カル…\n<END>",
+   "en": "Being able to say that\nIs only for now.\n<PAUSE>\nYou'll realize soon.\n<END>"
+  },
+  {
+   "jp": "セイゼイ強ガッテ　イルガ　イイ\n<PAUSE>\n\n\n好キニ　シロ！\n<END>",
+   "en": "It's fine to act strong\n<PAUSE>\nDo as you please!\n<END>"
+  },
+  {
+   "jp": "フッ…\n<DPAUSE>\n\n\nズット　ソノ調子ナノカ？\n<END>",
+   "en": "Heh.\n<DPAUSE>\nWill you always be in that state?\n<END>"
+  },
+  {
+   "jp": "調子ノイイ奴メ…\n<END>",
+   "en": "You cocky fellow.\n<END>"
+  },
+  {
+   "jp": "ソウナノカ？\n\nソウトモ　思エナイガ…ナ\n<PAUSE>\n\n<END>",
+   "en": "Is that so?\nI don't think so, but.\n<PAUSE>\n<END>"
+  },
+  {
+   "jp": "フッ…\n\n悪魔ヲ　ゴマカソウト　シテモ\n\n無駄ダ　分カッテイルノダ…ゾ\n<END>",
+   "en": "Heh.\nEven if you try to deceive a demon\nIt's useless, I know.\n<END>"
+  },
+  {
+   "jp": "マァ　イイダロウ…\n<PAUSE>\n\n\n条件次第デハ　アルガ\n\nチカラニ　ナレルカモ　シレナイ…\n<END>",
+   "en": "Fine.\n<PAUSE>\nIt depends on conditions,\nbut may bring strength.\n<END>"
+  },
+  {
+   "jp": "自分ノコトモ　分カッテ　イナイノカ…\n<PAUSE>\n\n\n情ケナイ…\n<END>",
+   "en": "Do you not even get yourself.\n<PAUSE>\nPathetic.\n<END>"
+  },
+  {
+   "jp": "ヨク分カッテイル　デハ　ナイカ\n<PAUSE>\n\n\nヨカロウ\n\n少シズツ　直シテ　ヤロウ！\n<END>",
+   "en": "You seem to get well\n<PAUSE>\nVery well\nI shall fix you bit by bit!\n<END>"
+  },
+  {
+   "jp": "自分デ　分カッテイテ　ソノ調子ナノカ？\n<PAUSE>\n\n\n仕方ナイ　直シテ　ヤルカ\n<PAUSE>\n\n\n目ヲ閉ジテ　ガマンシロ！\n<END>",
+   "en": "You know yourself, yet act so?\n<PAUSE>\nI'll\nfix you\n<PAUSE>\nClose your eyes and bear it!\n<END>"
+  },
+  {
+   "jp": "ナンダ　ソレハ！\n<DPAUSE>\n\n\n相手ニ　ナランワ！！\n<END>",
+   "en": "What's that!\n<DPAUSE>\nYou're no match!!\n<END>"
+  },
+  {
+   "jp": "悪イニ　決マッテ　イルダロウ！\n<DPAUSE>\n\n\n根性ヲ　タタキ直シテ　ヤル！！\n<END>",
+   "en": "It must be bad!\n<DPAUSE>\nI'll beat\nsome spirit back into you!!\n<END>"
+  },
+  {
+   "jp": "マトモニ　話ス気モ　シナイナ…\n<DPAUSE>\n\n\nモウ　イイ！\n<END>",
+   "en": "You won't speak seriously.\n<DPAUSE>\nEnough!\n<END>"
+  },
+  {
+   "jp": "イイカラ　ココデ死ネ！！\n<END>",
+   "en": "Just die here!!\n<END>"
+  },
+  {
+   "jp": "ウ…ウム…\n<DPAUSE>\n\n\nヨカロウ　許シテヤルカ…\n<END>",
+   "en": "U. Umu.\n<DPAUSE>\nYokarou, shall I forgive you.\n<END>"
+  },
+  {
+   "jp": "今サラ　遅イ！！\n\n覚悟スルガ　イイ！！\n<END>",
+   "en": "Too slow!!\nBe prepared!!\n<END>"
+  },
+  {
+   "jp": "ヨカロウ　待トウ\n<PAUSE>\n\n\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<PAUSE>\n\n\nモウ　イイカ…　デハ！！\n<END>",
+   "en": "Yokarou, I shall wait\n<PAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<DPAUSE>\n.\n<PAUSE>\nIs\nthat enough. well then!!\n<END>"
+  },
+  {
+   "jp": "待テ　ナイ…ナ\n<DPAUSE>\n\n\nモウ　アキラメロ！\n<END>",
+   "en": "It's no use waiting.\n<DPAUSE>\nGive up already!\n<END>"
+  },
+  {
+   "jp": "クッ…　\n<PAUSE>\n\n\nタシカニ　デキナイナ\n<DPAUSE>\n\n<DPAUSE>\n\n\nサラバ　ニンゲンヨ！！\n<END>",
+   "en": "Kh.\n<PAUSE>\nIt's certainly not possible\n<DPAUSE>\n<DPAUSE>\nFarewell, human!!\n<END>"
+  },
+  {
+   "jp": "アタリマエダ！\n<DPAUSE>\n\n\n死ネ！！\n<END>",
+   "en": "Of course!\n<DPAUSE>\nDie!!\n<END>"
+  },
+  {
+   "jp": "イイダロウ！\n<DPAUSE>\n\n\nヤッテ　ミロ！　\n<DPAUSE>\n遠慮ハ　イランゾ！！\n<END>",
+   "en": "Very well!\n<DPAUSE>\nGo ahead and try!\n<DPAUSE>\nNo\nneed for hesitation!!\n<END>"
+  },
+  {
+   "jp": "バカメ！\n<PAUSE>\n\n\nアキレテ　モノモ　言エナイナ\n<END>",
+   "en": "You fool!\n<PAUSE>\nI'm too disappointed to speak\n<END>"
+  },
+  {
+   "jp": "ニンゲンヨ…\n<DPAUSE>\n\n\nオヌシ　最低ダナ…\n<END>",
+   "en": "Human.\n<DPAUSE>\nYou're the lowest.\n<END>"
+  },
+  {
+   "jp": "イイカラ　ソコヲ　ドクノダ…\n<END>",
+   "en": "Just poison that spot.\n<END>"
+  },
+  {
+   "jp": "ヤケニ　素直ダナ…\n<DPAUSE>\n\n\nフッ…　\n<DPAUSE>\nサラバダ！\n<END>",
+   "en": "You're surprisingly honest.\n<DPAUSE>\nHeh.\n<DPAUSE>\nFarewell!\n<END>"
+  },
+  {
+   "jp": "ソレデ　イイノダ　\n<DPAUSE>\nソレデ！\n\n今度　会ウトキハ　モット　考エテ話スノダ\n<END>",
+   "en": "That's fine\n<DPAUSE>\nThat's it!\nNext time we meet, think\nmore before you speak\n<END>"
+  },
+  {
+   "jp": "…………\n\nモウ　イイ！\n<PAUSE>\n\n\n二度ト　顔ヲ見セルナヨ！\n<END>",
+   "en": ".\nEnough!\n<PAUSE>\nNever show your face again!\n<END>"
+  },
+  {
+   "jp": "ナニ！？\n<PAUSE>\n\n\nセッカク　許シテ　ヤロウト　思ッタノダガ\n<END>",
+   "en": "What!?\n<PAUSE>\nI was thinking of\nforgiving you, but.\n<END>"
+  },
+  {
+   "jp": "ヤハリ　倒スシカ　ナイノカ…\n<PAUSE>\n\n\nイクゾ！！\n<END>",
+   "en": "I must defeat you.\n<PAUSE>\nHere I go!!\n<END>"
+  },
+  {
+   "jp": "仕方ナイナ…\n<DPAUSE>\n\n\n倒シテ　進ムカ…\n<PAUSE>\n\n\n覚悟ハ　イイナ！\n<END>",
+   "en": "I guess no choice.\n<DPAUSE>\nI'll\ndefeat you and go.\n<PAUSE>\nBe ready!\n<END>"
+  },
+  {
+   "jp": "ソレナラ\n\nココデ　死ヌガ　イイ！！\n<END>",
+   "en": "Then You should die here!!\n<END>"
+  },
+  {
+   "jp": "今　ナント言ッタノダ！？\n<DPAUSE>\n\n\nヨクゾ　ソウ言ッタ！！\n<PAUSE>\n\n\n見直シタゾ\n<END>",
+   "en": "What did you just say!?\n<DPAUSE>\nHow\ndare you!!\n<PAUSE>\nI changed my mind\n<END>"
+  },
+  {
+   "jp": "オヌシガ　決メルコトデハ　ナイ…！\n<DPAUSE>\n\n\nモウ　決メタノダ！\n<DPAUSE>\n\n\nサラバ　ニンゲンヨ…\n<END>",
+   "en": "It's not for you to decide.!\n<DPAUSE>\nIt's\nalready decided!\n<DPAUSE>\nFarewell, human.\n<END>"
+  },
+  {
+   "jp": "最後ノ　チャンスヲ　ヤロウ\n<END>",
+   "en": "I'll give you one last chance\n<END>"
+  },
+  {
+   "jp": "アヤマレ　今ノウチニ…ナ！\n<END>",
+   "en": "Apologize now. while you can!\n<END>"
+  },
+  {
+   "jp": "ソレデ　イイノダ…\n<PAUSE>\n\n\n許シテ　ヤロウ！\n<END>",
+   "en": "That's fine.\n<PAUSE>\nForgive me, you bastard!\n<END>"
+  },
+  {
+   "jp": "ソンナ　アヤマリ方デハ　ダメダ！\n\n態度デ　見セテ　モラオウカ！\n\nジット　シテイロヨ…！　\n<DPAUSE>\n行クゾ！！\n<END>",
+   "en": "Not with that kind of apology!\nShow me your attitude!\nStay still.!\n<DPAUSE>\nHere we go!!\n<END>"
+  },
+  {
+   "jp": "本当ニ　分カッテ　イルノカ？\n\n信ジテ　イイノ　ダナ…\n<END>",
+   "en": "Do you really get?\nI hope I can believe you.\n<END>"
+  },
+  {
+   "jp": "本当…カ？\n<PAUSE>\n\n\nイヤ　\n<DPAUSE>\nオヌシノ　言ウコトナド\n\nデマカセニ　違イナイ\n<END>",
+   "en": "Really.?\n<PAUSE>\nNo\n<DPAUSE>\nWhat you say is\nnothing but a lie\n<END>"
+  },
+  {
+   "jp": "フッ…　\n<DPAUSE>\nトウトウ　怒ラセテ　シマッタナ…\n<PAUSE>\n\n\nコレデ　スムト思ナヨ！\n<PAUSE>\n\n\n今度　会ウトキヲ　楽シミニ…ナ…\n<END>",
+   "en": "Heh.\n<DPAUSE>\nI've truly made you angry.\n<PAUSE>\nI\nhope this is enough!\n<PAUSE>\nI look forward\nto the next time we meet.\n<END>"
+  },
+  {
+   "jp": "ムリニトハ　言ワナイ…ガ…\n<PAUSE>\n\n\nナァニ　　死ンデモラウ　ダケノコト…\n<PAUSE>\n\n\nイクゾ！\n<END>",
+   "en": "I won't say it's impossible. but.\n<PAUSE>\nAll\nI'll do is kill you.\n<PAUSE>\nLet's go!\n<END>"
+  },
+  {
+   "jp": "イヤ　ダト？\n<DPAUSE>\n\n\n自分ノ状況ガ　分カッテ　イルノカ？\n<DPAUSE>\n\n\n…アキレタ奴ダ…！\n<END>",
+   "en": "You won't?\n<DPAUSE>\nKnow your\nsituation?\n<DPAUSE>\n.What an tiresome one.!\n<END>"
+  },
+  {
+   "jp": "イヤ…\n<DPAUSE>\nカ…\n<DPAUSE>\n\n\nナラバ　死ネ！！！\n<END>",
+   "en": "You refuse... \n<DPAUSE>\n do you? \n<DPAUSE>\n Then die!!!\n<END>\n"
+  },
+  {
+   "jp": "　　　　　<$80><$25>こうしょう　すたーと<$80><$20>\n<END>",
+   "en": "     <$80><$25>Koushou start<$80><$20>\n<END>"
+  },
+  {
+   "jp": "ソウダナ…\n<END>",
+   "en": "I suppose so.\n<END>"
+  },
+  {
+   "jp": "<$80><$13>ヲ　モラッテオコウカナ…\n<END>",
+   "en": "<$80><$13>I wonder if I should get it.\n<END>"
+  },
+  {
+   "jp": "ナンダ…　持ッテ　イナイノカ\n\n仕方ガナイ…\n\nデハ…\n<END>",
+   "en": "What, you lack it?\nNo choice.\nWell then.\n<END>"
+  },
+  {
+   "jp": "マタ　イズレ　別ノ機会ニナ…\n<END>",
+   "en": "Maybe another time.\n<END>"
+  },
+  {
+   "jp": "ソレグライデハ　ナァ…　\n<DPAUSE>\n\n\nドウシタモノカ…\n<END>",
+   "en": "That's not enough.\n<DPAUSE>\nWhat's wrong.?\n<END>"
+  },
+  {
+   "jp": "ナニ！　\n<DPAUSE>\n…仕方ガナイ\n\nデハ…\n<END>",
+   "en": "What!\n<DPAUSE>\n.No choice Well then.\n<END>"
+  },
+  {
+   "jp": "フザケオッテ…\n\nコレ以上ハ　無駄ダナ…\n<END>",
+   "en": "Stop messing around.\nThis is useless now.\n<END>"
+  },
+  {
+   "jp": "トニカク　何カ　モラオウカ\n<END>",
+   "en": "Anyway, let's get something\n<END>"
+  },
+  {
+   "jp": "……………\n<PAUSE>\n\n\n何ヲ黙ッテ　イルカト　思エバ\n\n何モ　持ッテイナイノカ…\n<END>",
+   "en": "...\n<PAUSE>\n So that's why you're silent.\n\nYou have nothing...\n<END>\n"
+  },
+  {
+   "jp": "ソレデハ　ナァ…\n<CLEAR>\n何カ　他ノ　モノデモ　モラオウカ\n<END>",
+   "en": "Well then.\n<CLEAR>\nShall I get something else?\n<END>"
+  },
+  {
+   "jp": "……モウイイ\n\n期待デキナイ　\n<DPAUSE>\nカ…\n<END>",
+   "en": "...Fine. I cannot rely on you\n<DPAUSE>\n.\n<END>\n"
+  },
+  {
+   "jp": "馬鹿ニスルナ！！\n\n礼儀ヲ　体デ覚エルガ　イイ\n<PAUSE>\n\n\nイクゾ！！\n<END>",
+   "en": "Don't mock me!!\nLearn manners by pain\n<PAUSE>\nHere we go!!\n<END>"
+  },
+  {
+   "jp": "イイダロウ\n\nオヌシヲ　ササエヨウ…\n<CLEAR>\n我ハ　<$80><$12><$80><$10>\n\nヨロシク…ナ…\n<END>",
+   "en": "Very well I'll support you.\n<CLEAR>\nI'm <$80><$12><$80><$10>\nNice meeting you.\n<END>"
+  },
+  {
+   "jp": "イイダロウ\n\nデハ　マタナ\n<PAUSE>\n\n\nナァニ　スグ会エル…\n<END>",
+   "en": "Very well See you later\n<PAUSE>\nWe'll meet soon.\n<END>"
+  },
+  {
+   "jp": "ナカナカニ　楽シカッタ…\n\nダガ　ヤハリ　一緒ニハ　行ケナイノダ\n<PAUSE>\n\n\nカワリニ　<$80><$14>ヲ　ヤロウ！！\n<END>",
+   "en": "That was quite fun.\nBut, as expected, we can't go\ntogether\n<PAUSE>\nInstead, let's do <$80><$14>!!\n<END>"
+  },
+  {
+   "jp": "ニンゲンヨ…\n\nオヌシ　マダマダ　ステタ　モノデモナイ…\n\nガンバレ…ヨ！\n<END>",
+   "en": "Human.\nYou still have a long way to go.\nDo your best.!\n<END>"
+  },
+  {
+   "jp": "愚カモノガ！\n\nコウナルトモ知ラズニナ\n<PAUSE>\n\n\nアマイ！！\n<END>",
+   "en": "Foolish one!\nYou never saw this coming\n<PAUSE>\nNaive!!\n<END>"
+  },
+  {
+   "jp": "コレ以上　話スコトナド　ナイワ！\n<END>",
+   "en": "I have nothing more to say to you!\n<END>"
+  },
+  {
+   "jp": "カカッテコイ！\n<PAUSE>\n\n\n自信ガアル　ナラ…ナ\n<END>",
+   "en": "Bring it on!\n<PAUSE>\nIf you're confident.\n<END>"
+  },
+  {
+   "jp": "コチラカラ　ユクゾ！！\n<END>",
+   "en": "I'm coming at you!!\n<END>"
+  },
+  {
+   "jp": "マタ　会ウコトモ　アルダロウ…\n\nソノトキハ　覚悟スルノダ…！！\n<END>",
+   "en": "We might meet again.\nWhen that time comes, be prepared.!!\n<END>"
+  },
+  {
+   "jp": "渡す\n<END>",
+   "en": "Give\n<END>"
+  },
+  {
+   "jp": "ことわる\n<END>",
+   "en": "Refuse\n<END>"
+  },
+  {
+   "jp": "マタ　会エル日ヲ\n\n楽シミニ　シテイルゾ！\n<END>",
+   "en": "I'm looking forward\nto the day we meet again!\n<END>"
+  },
+  {
+   "jp": "無理ニデモ\n\n仲魔ニ　シテモラオウカ！\n<END>",
+   "en": "Even if impossible,\nI'll make you my companion!\n<END>"
+  },
+  {
+   "jp": "<$80><$14>ヲ受ケトッテ　モライタイ\n<END>",
+   "en": "I want you to accept <$80><$14>\n<END>"
+  },
+  {
+   "jp": "トニカク\n\nオ手ヤワラカニ…ナ\n<END>",
+   "en": "Anyway Be gentle.\n<END>"
+  },
+  {
+   "jp": "我ガ　チカラ　必要ナイヨウダ…ナ\n\nマタ　会オウ！！\n<END>",
+   "en": "It seems my power is not needed.\nLet's meet again!!\n<END>"
+  },
+  {
+   "jp": "仲魔ニ　加ワラセテ　モラウゾ\n<END>",
+   "en": "I'll join you as a companion\n<END>"
+  },
+  {
+   "jp": "本気ニサレテモ…ナ\n\n困ッタ　モノダナ\n<END>",
+   "en": "If you're serious.\nThat's a problem\n<END>"
+  },
+  {
+   "jp": "イズレ　マタ　会オウ\n<END>",
+   "en": "We'll meet again\n<END>"
+  },
+  {
+   "jp": "ソレナラ　仲魔ニ　加ワラセテモラオウカ\n<END>",
+   "en": "Then, shall I join you as a companion?\n<END>"
+  },
+  {
+   "jp": "オヌシノ　手ニ　カカッテオルノダ\n<END>",
+   "en": "It's in your hands\n<END>"
+  },
+  {
+   "jp": "ナント！　コレ以上\n\n持テナイ　ノダ…ナ\n\n残念ダッタナ…\n<END>",
+   "en": "What!\nI can't hold any more.\nThat's too bad.\n<END>"
+  },
+  {
+   "jp": "ン…\n<DPAUSE>\nイラナイノカ？\n\nナラバ　ソレモ　ヨカロウ…\n<END>",
+   "en": "Hm.\n<DPAUSE>\nDo you not want it?\nThen, that's fine too.\n<END>"
+  },
+  {
+   "jp": "クッ…　\n<DPAUSE>\n\n\nオヌシガ　ココマデ\n\n成長シテイル　トハ…ナ…\n<END>",
+   "en": "Ugh.\n<DPAUSE>\nTo think you have\ngrown this much.\n<END>"
+  },
+  {
+   "jp": "イイカラ　好キニスルガ　イイ…\n<END>",
+   "en": "It's fine, do as you like.\n<END>"
+  },
+  {
+   "jp": "命を助ける\n<END>",
+   "en": "Save a life\n<END>"
+  },
+  {
+   "jp": "命をうばう\n<END>",
+   "en": "Take a life\n<END>"
+  },
+  {
+   "jp": "フッ…\n<DPAUSE>\n\n\n思ッタ　以上ニ　成長シテイルノダ…ナ…\n<DPAUSE>\n\n\nイイダロウ…　\n<DPAUSE>\n我ヲ　供トスルガ　イイ\n<END>",
+   "en": "Heh.\n<DPAUSE>\nYou've grown.\n<DPAUSE>\nVery\nwell.\n<DPAUSE>\nMake me your offering.\n<END>"
+  },
+  {
+   "jp": "クッ…\n<DPAUSE>\n\n\nマサカ　オヌシニ　助ケラレルトハ…ナ…\n<DPAUSE>\n\n\n借リハ　返ス　\n<DPAUSE>\n話ニ　応ジヨウ\n<END>",
+   "en": "Urgh.\n<DPAUSE>\nTo think. you would save me.\n<DPAUSE>\nI'll\nrepay this debt.\n<DPAUSE>\nI'll honor your request.\n<END>"
+  },
+  {
+   "jp": "甘イ！！\n\nマダマダ　成長ガ　足リナイナ！\n\nココデ　死ヌガ　イイ！！\n<END>",
+   "en": "Naive!!\nYou still have much growing to do!\nIt's better to die here!!\n<END>"
+  },
+  {
+   "jp": "ナッ　\n<DPAUSE>\nナニヲ　言ウカ！！\n<PAUSE>\n\n\n待テ！　\n<DPAUSE>\n考エ直シテクレ…\n<PAUSE>\n\n\nイイノカ…　\n<DPAUSE>\nソウカ…\n<END>",
+   "en": "What-\n<DPAUSE>\nWhat are you saying!!\n<PAUSE>\nWait!\n<DPAUSE>\nThink\nit over again.\n<PAUSE>\nIs it alright.?\n<DPAUSE>\nI see.\n<END>"
+  },
+  {
+   "jp": "ヨク　分カッタ！\n<DPAUSE>\n\n\nソレナラ　戦ウ　マデ！！\n\nカカッテ　来イ！！\n<END>",
+   "en": "I get well!\n<DPAUSE>\nThen, until we fight!!\nCome and face me!!\n<END>"
+  },
+  {
+   "jp": "クッ…\n<DPAUSE>\n　ココマデノヨウダ…ナ…\n<DPAUSE>\n\n\nダガ　ダマッテ　死ヌ訳ニハ…\n<PAUSE>\n\n\nオヌシト戦ウ　マデ！！\n<END>",
+   "en": "Urgh.\n<DPAUSE>\nThis is as far as we go.\n<DPAUSE>\nBut I\nwon't just die.\n<PAUSE>\nUntil I fight you!!\n<END>"
+  },
+  {
+   "jp": "オオ　\n<DPAUSE>\nオヌシ…カ！\n<PAUSE>\n\n\n少シハ　成長シタヨウダナ…\n<PAUSE>\n\n\nデハ　回復シテヤロウ！\n<END>",
+   "en": "Oh,\n<DPAUSE>\nIs it you.!\n<PAUSE>\nIt seems you've grown\na little.\n<PAUSE>\nNow, let me heal you!\n<END>"
+  },
+  {
+   "jp": "オオ　\n<DPAUSE>\nオヌシ…カ！\n<PAUSE>\n\n\nコノ　<$80><$14>ヲ　受ケ取レ\n\n我ノ　気持チダ…\n<END>",
+   "en": "Oh,\n<DPAUSE>\nIs it you.!\n<PAUSE>\nTake this <$80><$14>.\nIt's my feelings.\n<END>"
+  },
+  {
+   "jp": "オオ　\n<DPAUSE>\nオヌシ…カ！\n<PAUSE>\n\n\nコノ　<$80><$14>ヲ　受ケ取レ\n\n我ノ　気持チダ…\n<END>",
+   "en": "Oh,\n<DPAUSE>\nIs it you.!\n<PAUSE>\nTake this <$80><$14>.\nIt's my feelings.\n<END>"
+  },
+  {
+   "jp": "オオ　\n<DPAUSE>\nオヌシ…カ！\n<PAUSE>\n\n\n我レラノ　一族モ　一緒ナノカ…\n<DPAUSE>\n\n\n気ヲ付ケテ…ナ…\n<END>",
+   "en": "Oh,\n<DPAUSE>\nIs it you.!\n<PAUSE>\nIs our clan also\none and the same.?\n<DPAUSE>\nBe careful.\n<END>"
+  },
+  {
+   "jp": "イイ　月夜ダ…　ウオオオオオ…！！！\n\n失礼シタ…\n\nドウシテモ血ガ　サワグノダ…\n<END>",
+   "en": "The moon is beautiful. Awooooo.!!!\nSorry.\nMy blood is racing.\n<END>"
+  },
+  {
+   "jp": "コンナ夜ハ　何カガ　起コル…\n<END>",
+   "en": "Something will happen tonight.\n<END>"
+  },
+  {
+   "jp": "いつ起こるのだ\n<END>",
+   "en": "When will it happen?\n<END>"
+  },
+  {
+   "jp": "どこで起こるのだ\n<END>",
+   "en": "Where will it happen?\n<END>"
+  },
+  {
+   "jp": "何が起こるのだ\n<END>",
+   "en": "What will happen?\n<END>"
+  },
+  {
+   "jp": "心ヲ　落チ着ケレバ　分カル…\n<DPAUSE>\n\n\n…オヌシモ　知リタイカ…\n<PAUSE>\n\n\nソレナラ　一緒ニ　ユコウ！！\n<CLEAR>\n我ハ　<$80><$12><$80><$10>\n\nヨロシク…ナ…\n<END>",
+   "en": "Calm your heart and you'll see.\n<DPAUSE>\n.Want\nto know too.?\n<PAUSE>\nThen, come with me!!\n<CLEAR>\nI'm <$80><$12><$80><$10>\nNice to meet you.\n<END>"
+  },
+  {
+   "jp": "ナンダ…　分カラナイノカ…\n<PAUSE>\n\n\nダガ　\n<DPAUSE>\nオヌシニモ　スグニ分カル！\n<DPAUSE>\n\n\n起コルノハ　今ダ！　\n<DPAUSE>\nオヌシハ　死ヌノダ！\n<END>",
+   "en": "What's it. Do you not get.?\n<PAUSE>\nBut\n<DPAUSE>\nYou\nwill get soon enough!\n<DPAUSE>\nIt's\nhappening now!\n<DPAUSE>\nYou will die!\n<END>"
+  },
+  {
+   "jp": "ナニ！？　\n<DPAUSE>\n関心ガ　アルト　言ウノカ…\n<PAUSE>\n\n\nソレナラ　一緒ニ　ユコウ！！\n<CLEAR>\n我ハ　<$80><$12><$80><$10>\n\nヨロシク…ナ…\n<END>",
+   "en": "What!?\n<DPAUSE>\nAre you saying you're\ninterested.?\n<PAUSE>\nThen, let's go together!!\n<CLEAR>\nI'm <$80><$12><$80><$10>\nPlease.\n<END>"
+  },
+  {
+   "jp": "マダ　分カラナイノカ！\n<PAUSE>\n\n\nココデ　起コルノダ…\n\nオヌシノ　死ハ！！\n<END>",
+   "en": "Do you still not understand?!\n\n\n<PAUSE>\nIt happens here... Your death!!\n<END>\n"
+  },
+  {
+   "jp": "ソウカ…　\n<DPAUSE>\nオヌシモ　確カメタイノカ！\n<PAUSE>\n\n\nソレナラ　一緒ニ　ユコウ！！\n<CLEAR>\n我ハ　<$80><$12><$80><$10>\n\nヨロシク…ナ…\n<END>",
+   "en": "I see.\n<DPAUSE>\nDo you want to confirm it\ntoo!\n<PAUSE>\nThen, let's go together!!\n<CLEAR>\nI'm <$80><$12><$80><$10>\nPlease.\n<END>"
+  },
+  {
+   "jp": "カワイソウニ…　\n<DPAUSE>\n我ニハ　分カル！\n<PAUSE>\n\n\n今スグ　起コルノダ…\n\nオヌシノ　死ノ瞬間ガ！！\n<END>",
+   "en": "How pitiful.\n<DPAUSE>\nI get!\n<PAUSE>\nWake up right now.\nThe moment of your death!!\n<END>"
+  },
+  {
+   "jp": "イイ　月夜ダ…　ウオオオオオ…！！！\n\n失礼シタ…\n\nドウシテモ血ガ　サワグノダ…\n<END>",
+   "en": "It's a beautiful moonlit night.\nAaaaaaaah.!!! Pardon me. My blood calls.\n<END>"
+  },
+  {
+   "jp": "ドウシテモ　サケビ声ヲアゲテ　シマウ…\n<END>",
+   "en": "I just can't help but scream.\n<END>"
+  },
+  {
+   "jp": "がまんしろ\n<END>",
+   "en": "endure it\n<END>"
+  },
+  {
+   "jp": "おちつけ\n<END>",
+   "en": "calm down\n<END>"
+  },
+  {
+   "jp": "やってみろ\n<END>",
+   "en": "give it a try\n<END>"
+  },
+  {
+   "jp": "クッ…　\n<DPAUSE>\n情ケナイ話ダガ　デキナイノダ…\n<DPAUSE>\n\n\nナニ？　\n<DPAUSE>\nオヌシ　ナントカ　シテクレルノカ\n<PAUSE>\n\n\nソレハ　アリガタイ…　\n<DPAUSE>\nデハ　ユコウカ…\n<CLEAR>\n我ハ　<$80><$12><$80><$10>\n\nヨロシク…ナ…\n<END>",
+   "en": "Ugh.\n<DPAUSE>\nIt's a pathetic story, but I can't\ndo it.\n<DPAUSE>\nWhat?\n<DPAUSE>\nWill you do something for\nme\n<PAUSE>\nThat's kind of you.\n<DPAUSE>\nThen, shall we go.\n<CLEAR>\nI'm <$80><$12><$80><$10>\nPlease.\n<END>"
+  },
+  {
+   "jp": "フッ…　\n<DPAUSE>\nソレガデキレバ　苦労ハ　シナイ…\n<DPAUSE>\n\n\nオヌシニハ　スマナイガ…\n<PAUSE>\n\n\nオヌシヲ　\n<DPAUSE>\n殺ラセテ　モラウゾ！！\n<END>",
+   "en": "Heh.\n<DPAUSE>\nIf I could do that, I\nwouldn't be struggling.\n<DPAUSE>\nI'm sorry,\nbut.\n<PAUSE>\nYou.\n<DPAUSE>\nI shall kill you!!\n<END>"
+  },
+  {
+   "jp": "クッ…　\n<DPAUSE>\nソレガ無理ナノダ…\n<DPAUSE>\n情ケナイガナ…\n<DPAUSE>\n\n\nナニ？　\n<DPAUSE>\nオヌシ　助ケテ　クレルノカ…\n<PAUSE>\n\n\nソレハ　アリガタイ…　\n<DPAUSE>\nデハ　ユコウカ…\n<CLEAR>\n我ハ　<$80><$12><$80><$10>\n\nヨロシク…ナ…\n<END>",
+   "en": "Ugh.\n<DPAUSE>\nThat's impossible.\n<DPAUSE>\nHow\npathetic.\n<DPAUSE>\nWhat?\n<DPAUSE>\nWill you help me.\n<PAUSE>\nThat's\nkind of you.\n<DPAUSE>\nThen, shall we go.\n<CLEAR>\nI'm <$80><$12><$80><$10>\nPlease.\n<END>"
+  },
+  {
+   "jp": "フッ…　\n<DPAUSE>\nソレガデキレバ　苦労ハ　シナイ…\n<DPAUSE>\n\n\nオヌシニハ　スマナイガ…\n<PAUSE>\n\n\nオヌシヲ　\n<DPAUSE>\n殺ラセテ　モラウゾ！！\n<END>",
+   "en": "Heh.\n<DPAUSE>\nIf I could do that, I\nwouldn't be struggling.\n<DPAUSE>\nI'm sorry,\nbut.\n<PAUSE>\nYou.\n<DPAUSE>\nI shall kill you!!\n<END>"
+  },
+  {
+   "jp": "スマナイナ…\n<PAUSE>\n\n\nウオオオオオォォォォォォ…！！！\n<DPAUSE>\n\n\nヨイ気分ダ…　\n<DPAUSE>\nデハ　一緒ニ　ユコウカ！\n<CLEAR>\n我ハ　<$80><$12><$80><$10>\n\nヨロシク…ナ…\n<END>",
+   "en": "Sorry.\n<PAUSE>\nAaaaaaaaahhhhhhh.!!!\n<DPAUSE>\nI feel\ngood.\n<DPAUSE>\nThen, shall we go together!\n<CLEAR>\nI'm <$80><$12><$80><$10>\nPlease.\n<END>"
+  },
+  {
+   "jp": "遠慮ナク　ヤラセテ　モラオウ…\n<DPAUSE>\n\n\nウオオオオオォォォォォォ…！！！\n<DPAUSE>\n\n\nヨイ気分ダ…　\n<DPAUSE>\nツイデニ　オヌシヲ殺ルカ！\n<END>",
+   "en": "I'll take it without\nhesitation.\n<DPAUSE>\nAaaaaaaaahhhhhhh.!!!\n<DPAUSE>\nI feel\ngood.\n<DPAUSE>\nMight as well kill you too!\n<END>"
+  },
+  {
+   "jp": "イイ　月夜ダ…　ウオオオオオ…！！！\n\n失礼シタ…\n\nドウシテモ血ガ　サワグノダ…\n<END>",
+   "en": "It's a beautiful moonlit night.\nAaaaaaaah.!!! Pardon me. My blood calls.\n<END>"
+  },
+  {
+   "jp": "共ニ　満月ノ中ヲ　駆ケ抜ケヨウ！\n<END>",
+   "en": "Let's run under the full moon!\n<END>"
+  },
+  {
+   "jp": "いいだろう\n<END>",
+   "en": "Very well\n<END>"
+  },
+  {
+   "jp": "そうだな\n<END>",
+   "en": "I suppose so\n<END>"
+  },
+  {
+   "jp": "走るのはちょっと…\n<END>",
+   "en": "Running is a bit.\n<END>"
+  },
+  {
+   "jp": "ウオオオオオォォォォォォ…！！！\n<DPAUSE>\n\n\n最高ノ　気分ダ！！\n\nイイダロウ　共ニ　戦オウ！！\n<CLEAR>\n我ハ　<$80><$12><$80><$10>\n\nヨロシクタノム！！\n<END>",
+   "en": "Uooooooohhh.!!!\n<DPAUSE>\nIt's the best feeling!!\nLet's fight together!!\n<CLEAR>\nI'm <$80><$12><$80><$10>\nPlease!\n<END>"
+  },
+  {
+   "jp": "ウオオオオオォォォォォォ…！！！\n<DPAUSE>\n\n\n乗ッテ　キタゾ！！\n<DPAUSE>\n\n\n血ガ　サワグ…　\n<DPAUSE>\n血ヲ…　\n<DPAUSE>\n血ヲ　クレ！！\n<END>",
+   "en": "Uooooooohhh.!!!\n<DPAUSE>\nI've arrived!!\n<DPAUSE>\nThe blood\nis stirring.\n<DPAUSE>\nThe blood.\n<DPAUSE>\nGive me blood!!\n<END>"
+  },
+  {
+   "jp": "ウオオオオオォォォォォォ…！！！\n<DPAUSE>\n\n\n最高ノ　気分ダ！！\n\nイイダロウ　共ニ　戦オウ！！\n<CLEAR>\n我ハ　<$80><$12><$80><$10>\n\nヨロシクタノム！！\n<END>",
+   "en": "Uooooooohhh.!!!\n<DPAUSE>\nIt's the best feeling!!\nLet's fight together!!\n<CLEAR>\nI'm <$80><$12><$80><$10>\nPlease!\n<END>"
+  },
+  {
+   "jp": "ウオオオオオォォォォォォ…！！！\n<DPAUSE>\n\n\n乗ッテ　キタゾ！！\n<DPAUSE>\n\n\n血ガ　サワグ…　\n<DPAUSE>\n血ヲ…　\n<DPAUSE>\n血ヲ　クレ！！\n<END>",
+   "en": "Uooooooohhh.!!!\n<DPAUSE>\nI've arrived!!\n<DPAUSE>\nThe blood\nis stirring.\n<DPAUSE>\nThe blood.\n<DPAUSE>\nGive me blood!!\n<END>"
+  },
+  {
+   "jp": "ウオオオオオォォォォォォ…！！！\n<DPAUSE>\n\n\nスマヌ…　\n<DPAUSE>\n押サエルタメニモ…\n\n連レテ行ッテクレ！　\n<DPAUSE>\nタノム！！\n<CLEAR>\n我ハ　<$80><$12><$80><$10>！！\n\nウオオオオオォォォォォォ…！！！\n<DPAUSE>\n\n<END>",
+   "en": "Uooooooohhh.!!!\n<DPAUSE>\nIt didn't work\nout.\n<DPAUSE>\nEven to suppress it.\nPlease take them away!\n<DPAUSE>\nI beg of you!!\n<CLEAR>\nI'm <$80><$12><$80><$10>!!\nUooooooohhh.!!!\n<DPAUSE>\n<END>"
+  },
+  {
+   "jp": "ソウカ…\n<DPAUSE>\n\n\nソレナラ　モウイイ…\n<DPAUSE>\n\n\n用ハ　ナイ！！　ココデ　死ネ！！\n<END>",
+   "en": "I see.\n<DPAUSE>\nThen it's fine now.\n<DPAUSE>\nThere's\nno need!! Die here!!\n<END>"
+  },
+  {
+   "jp": "イイ　月夜ダ…　ウオオオオオ…！！！\n\n失礼シタ…\n<END>",
+   "en": "The moon is beautiful. Uooooohhh.!!!\nForgive me.\n<END>"
+  },
+  {
+   "jp": "風ノ　ザワメキヲ　感ジル…\n<END>",
+   "en": "I feel the rustle of the wind.\n<END>"
+  },
+  {
+   "jp": "そうかな\n<END>",
+   "en": "I wonder\n<END>"
+  },
+  {
+   "jp": "いつもと変わらない\n<END>",
+   "en": "Nothing has changed\n<END>"
+  },
+  {
+   "jp": "自然に関心はない\n<END>",
+   "en": "Nature holds no interest\n<END>"
+  },
+  {
+   "jp": "「そうかな」カ…\n<PAUSE>\n\n\nフッ…　\n<DPAUSE>\nイイダロウ\n<DPAUSE>\n\n\nオヌシヲ　我ガ手デ　鍛エテヤル　\n<DPAUSE>\nユクゾ！\n<CLEAR>\n我ハ　<$80><$12><$80><$10>\n\n修行ハ　キビシイ…ゾ…\n<END>",
+   "en": "\"I wonder\", is it.\n<PAUSE>\nHeh.\n<DPAUSE>\nVery well\n<DPAUSE>\nI shall\nforge you with my own hands\n<DPAUSE>\nLet's go!\n<CLEAR>\nI'm <$80><$12><$80><$10>\nTraining will be harsh.\n<END>"
+  },
+  {
+   "jp": "ナンダ　ソレハ…\n<PAUSE>\n\n\nマダ修行ガ　足リナイノダナ…　\n<DPAUSE>\nイヤ\n\n修行シテモ　無駄ナノカ！　\n<PAUSE>\nソレナラ　死ネ\n<END>",
+   "en": "What's that.\n<PAUSE>\nYou still haven't\nhad enough training.\n<DPAUSE>\nNo\nIs training useless?!\n<PAUSE>\nThen die\n<END>"
+  },
+  {
+   "jp": "ナンダ…　\n<DPAUSE>\n分カラナイノカ！！\n<PAUSE>\n\n\nフッ…　\n<DPAUSE>\nイイダロウ\n<DPAUSE>\n\n\nオヌシヲ　我ガ手デ　鍛エテヤル　\n<DPAUSE>\nユクゾ！\n<CLEAR>\n我ハ　<$80><$12><$80><$10>\n\n修行ハ　キビシイ…ゾ…\n<END>",
+   "en": "What.\n<DPAUSE>\nYou don't get!!\n<PAUSE>\nHeh.\n<DPAUSE>\nVery well\n<DPAUSE>\nI shall\nforge you with my own hands\n<DPAUSE>\nLet's go!\n<CLEAR>\nI'm <$80><$12><$80><$10>\nTraining is harsh.\n<END>"
+  },
+  {
+   "jp": "ナンダ…　\n<DPAUSE>\n分カラナイノカ！！\n<PAUSE>\n\n\n情ケナイ奴ダナ…\n<DPAUSE>\n\n\n分カラナイノナラ　ココデ死ヌガ　イイ！！\n<END>",
+   "en": "What's it.\n<DPAUSE>\nDon't you get!!\n<PAUSE>\nPitiful\ncreature.\n<DPAUSE>\nDon't you get? Then\nyou might as well die here!!\n<END>"
+  },
+  {
+   "jp": "ナンダ…　\n<DPAUSE>\nソレハ！！\n<PAUSE>\n\n\n情ケナイ奴ダナ…\n<DPAUSE>\n\n\nヨカロウ　教エテヤル　\n<DPAUSE>\nツイテ　来イ！！\n<CLEAR>\n我ハ　<$80><$12><$80><$10>\n\n修行ハ　キビシイ…ゾ…\n<END>",
+   "en": "What's it.\n<DPAUSE>\nThat's!!\n<PAUSE>\nPitiful creature.\n<DPAUSE>\nFine,\nI shall teach you.\n<DPAUSE>\nFollow me!!\n<CLEAR>\nI'm <$80><$12><$80><$10>\nTraining is harsh.\n<END>"
+  },
+  {
+   "jp": "ナンダ…　\n<DPAUSE>\nソレハ！！\n<PAUSE>\n\n\n情ケナイ奴ダナ…\n<DPAUSE>\n\n\nオヌシニ何ヲイッテモ　無駄ダ　\n<DPAUSE>\nココデ死ネ\n<END>",
+   "en": "What's it.\n<DPAUSE>\nThat's!!\n<PAUSE>\nPitiful creature.\n<DPAUSE>\nIt's\nuseless to say anything to you.\n<DPAUSE>\nDie here.\n<END>"
+  },
+  {
+   "jp": "オマエ…　\n<DPAUSE>\n\n\nアノ　トキノ…\n<END>",
+   "en": "You.\n<DPAUSE>\nThat time.\n<END>"
+  },
+  {
+   "jp": "我ガ力ヲ　望ンデ　イルノカ…\n<END>",
+   "en": "Do you desire my power.?\n<END>"
+  },
+  {
+   "jp": "たのむ\n<END>",
+   "en": "Please.\n<END>"
+  },
+  {
+   "jp": "別に…\n<END>",
+   "en": "Not really.\n<END>"
+  },
+  {
+   "jp": "イイダロウ…\n\n我ガ身　滅ブマデ　共ニ　戦オウ！！\n<CLEAR>\n我ハ　<$80><$12><$80><$10>\n\nヨロシク…ナ…\n<END>",
+   "en": "Very well.\nFight with me until my body perishes!!\n<CLEAR>\nI'm <$80><$12><$80><$10>\nNice to meet you.\n<END>"
+  },
+  {
+   "jp": "オヌシ…　\n<DPAUSE>\nマダマダ　修行ガ必要ダ…\n<DPAUSE>\n\n\n我ヲ　アテニ　スルノハ　マダ　早イ！\n<END>",
+   "en": "You.\n<DPAUSE>\nYou still need much training.\n<DPAUSE>\nIt's\ntoo early to count on me!\n<END>"
+  },
+  {
+   "jp": "フッ…　\n<DPAUSE>\n強ガリヲ　言ウナ…\n<DPAUSE>\n\n\nチカラヲ　貸シテ　ヤロウ！！\n<CLEAR>\n我ハ　<$80><$12><$80><$10>\n\nマカセテ…オケ！！\n<END>",
+   "en": "Heh.\n<DPAUSE>\nDon't act tough.\n<DPAUSE>\nI'll\nlend you my strength!!\n<CLEAR>\nI'm <$80><$12><$80><$10>\nLeave it to me!!\n<END>"
+  },
+  {
+   "jp": "ソレナラ　結構\n<PAUSE>\n\n\n修行ニ　イソシムノダ！\n<END>",
+   "en": "If that's so, fine.\n<PAUSE>\nHurry\nwith your training!\n<END>"
+  },
+  {
+   "jp": "オマエ…　\n<DPAUSE>\n\n\nアノ　トキノ…\n\nクレグレモ　注意シロ…！！\n<END>",
+   "en": "You.\n<DPAUSE>\nThat time.\nBe careful, no matter what.!!\n<END>"
+  },
+  {
+   "jp": "オマエ…　\n<DPAUSE>\n\n\nアノ　トキノ…\n<END>",
+   "en": "You.\n<DPAUSE>\nThat time.\n<END>"
+  },
+  {
+   "jp": "ヨクモ　ノコノコト…　\n<DPAUSE>\n覚悟シロ！！\n<END>",
+   "en": "How dare you.\n<DPAUSE>\nPrepare yourself!!\n<END>"
+  },
+  {
+   "jp": "あやまる\n<END>",
+   "en": "Apologize\n<END>"
+  },
+  {
+   "jp": "命乞いする\n<END>",
+   "en": "Beg for life\n<END>"
+  },
+  {
+   "jp": "フッ…　\n<DPAUSE>\n情ケナイ\n\nコンナ　奴ニ　カマッテ　イラレナイ…ナ…\n<END>",
+   "en": "Heh.\n<DPAUSE>\nPitiful.\nI can't be bothered with such a person.\n<END>"
+  },
+  {
+   "jp": "何ヲ　言ッテモ　無駄ダ…\n<DPAUSE>\n\n\nウラミ　晴ラサセテ　モラオウカ！\n<END>",
+   "en": "It's useless to say anything.\n<DPAUSE>\nShall\nI let you vent your grudge!\n<END>"
+  },
+  {
+   "jp": "フッ…　\n<DPAUSE>\n仕方ナイ…\n<PAUSE>\n\n\n早ク　行ケ！！　サア　ドウシタ！！\n<END>",
+   "en": "Heh.\n<DPAUSE>\nNo choice.\n<PAUSE>\nGo quickly!!\nNow, what happened!!\n<END>"
+  },
+  {
+   "jp": "フッ…　\n<DPAUSE>\n甘イ！！\n<PAUSE>\n\n\nコレデモ　クラエ！\n<END>",
+   "en": "Heh.\n<DPAUSE>\nNaive!!\n<PAUSE>\nTake this!\n<END>"
+  },
+  {
+   "jp": "オマエ…　\n<DPAUSE>\n\n\nアノ　トキノ…\n<DPAUSE>\n\n\nコンナ　トコロデ…　\n<DPAUSE>\n奇遇ダナ…\n<END>",
+   "en": "You.\n<DPAUSE>\nThat time.\n<DPAUSE>\nIn a place like\nthis.\n<DPAUSE>\nWhat a coincidence.\n<END>"
+  },
+  {
+   "jp": "何カ　礼ヲ　サセテクレ…\n<END>",
+   "en": "Let me repay you.\n<END>"
+  },
+  {
+   "jp": "何かくれ\n<END>",
+   "en": "Give me that\n<END>"
+  },
+  {
+   "jp": "なにもいらない\n<END>",
+   "en": "I need nothing\n<END>"
+  },
+  {
+   "jp": "イイダロウ…\n<DPAUSE>\n\n\n<$80><$14>ヲ　ヤロウ！\n<END>",
+   "en": "Very well.\n<DPAUSE>\nI'll strike you with <$80><$14>!\n<END>"
+  },
+  {
+   "jp": "残念ダガ…\n<DPAUSE>\n\n\nオヌシノ　欲シガルモノハ\n\n持ッテ　イナイ…\n<END>",
+   "en": "That's a shame, but.\n<DPAUSE>\nWhat you desire\nYou lack.\n<END>"
+  },
+  {
+   "jp": "ナンダ　イラナイノ…カ…\n<PAUSE>\n\n\nソウ言ワズ\n\n<$80><$14>ヲ　持ッテ　イケ！\n<END>",
+   "en": "What, you don't need it.?\n<PAUSE>\nDon't say that\nTake <$80><$14> with you!\n<END>"
+  },
+  {
+   "jp": "ソウカ…\n\nソレハ残念ダ…\n<PAUSE>\n\n\nセッカク　マタ会ッタノニ…ナ…\n<END>",
+   "en": "I see.\nThat's unfortunate.\n<PAUSE>\nAfter we finally met.\n<END>"
+  },
+  {
+   "jp": "残念ダガ…\n<DPAUSE>\n\n\nソレハ　ダメダ…ナ…\n<END>",
+   "en": "That's a shame, but.\n<DPAUSE>\nThat won't do.\n<END>"
+  },
+  {
+   "jp": "ウム…　\n<DPAUSE>\n持テナイ…ノカ…\n\n残念ダナ…\n<DPAUSE>\n\n<END>",
+   "en": "Hmm.\n<DPAUSE>\nYou don't have it.?\nThat's too bad.\n<DPAUSE>\n<END>"
+  },
+  {
+   "jp": "待テ\n<DPAUSE>\n\n\n我ハ　ココダ！\n<END>",
+   "en": "Wait\n<DPAUSE>\nI'm here!\n<END>"
+  },
+  {
+   "jp": "何ヲ　シテイル\n<DPAUSE>\n\n\nオヌシノ　相手ハ　ココダ！\n<END>",
+   "en": "What are you doing?\n<DPAUSE>\nYour\nopponent is here!\n<END>"
+  },
+  {
+   "jp": "待テ！\n<DPAUSE>\n\n\nコチラダ…　\n<DPAUSE>\nドコヲ　向イテイル…\n<END>",
+   "en": "Wait!\n<DPAUSE>\nIt's over here.\n<DPAUSE>\nWhere\nare you looking.?\n<END>"
+  },
+  {
+   "jp": "何ヲ　シテイル！\n<DPAUSE>\n\n\n気付イテ　イナイ…ノカ…\n<END>",
+   "en": "What are you doing!\n<DPAUSE>\nHave\nyou not noticed.?\n<END>"
+  },
+  {
+   "jp": "…セッカク　ダガ…\n<DPAUSE>\n\n\n実ノトコロ\n\n我ラハ　仲魔ニハ　ナレナイ…ノダ…\n<END>",
+   "en": ".It's a shame, but.\n<DPAUSE>\nTo tell you the truth\nWe can't become allies.\n<END>"
+  },
+  {
+   "jp": "…セッカク　ダガ…\n<DPAUSE>\n\n\nオヌシノ　仲魔ニ\n\n気ニ入ラナイ　モノガ　イル…\n<END>",
+   "en": ".It's a shame, but.\n<DPAUSE>\nTo your allies\nThere's something you won't like.\n<END>"
+  },
+  {
+   "jp": "…セッカク　ダガ…\n<DPAUSE>\n\n\nオヌシ　我ト行動ヲ　共ニスルニハ\n\nマダマダ修行ガ　足リヌ　ヨウダ…ナ…\n<END>",
+   "en": "...A pity, but...\n\n\n<DPAUSE>\nYou need far more training\n\nbefore you can travel with me...\n<END>\n"
+  },
+  {
+   "jp": "悪イガ　コレデ　失礼スルト　シヨウ…\n<PAUSE>\n\n\n<$80><$14>ヲ　持ッテイクガ　イイ…\n<END>",
+   "en": "I'm sorry, but I'll take my leave\nnow.\n<PAUSE>\nYou should take <$80><$14> with you.\n<END>"
+  },
+  {
+   "jp": "悪イガ　コレデ　失礼スルト　シヨウ…\n<PAUSE>\n\n\nサラバ…ダ…\n<END>",
+   "en": "I'm sorry, but I'll take\nmy leave now.\n<PAUSE>\nFarewell.\n<END>"
+  },
+  {
+   "jp": "イサギヨク　負ケヲ　認メヨウ…\n<PAUSE>\n\n\nデハ　サラバ…ダ…\n<END>",
+   "en": "Accept your defeat\ngracefully.\n<PAUSE>\nWell then, farewell.\n<END>"
+  },
+  {
+   "jp": "オオワガ同族モイルノカ！\n<PAUSE>\n\n\n気ヲツケテナ…\n<END>",
+   "en": "Are there others of my kind!\n<PAUSE>\nTake care.\n<END>"
+  }
+ ]
+}

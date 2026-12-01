@@ -1,0 +1,761 @@
+{
+  "regdata_sha256": "d9916886ea6bffe13e1eeeaf3558d5602f8b2b2a9f1987acc45a766511cc0bd2",
+  "entries": [
+    {
+      "index": 252,
+      "source_offset": "0x2ea58",
+      "source_hex": "0093007800c7008b00ea009e008e007b00ae801000ae801000ae80108000",
+      "jp": "ホウ、ニゲルノカ・<8010>・<8010>・<8010><8000>",
+      "en": "Oh, fleeing?.<WAIT>.<WAIT>.<WAIT>"
+    },
+    {
+      "index": 253,
+      "source_offset": "0x2ea76",
+      "source_hex": "008b00ea009e00c7008a00f50089008f00ae801000ae801000ae80108000",
+      "jp": "ニゲル、ナドトハ・<8010>・<8010>・<8010><8000>",
+      "en": "You dare flee.<WAIT>.<WAIT>.<WAIT>"
+    },
+    {
+      "index": 254,
+      "source_offset": "0x2ea94",
+      "source_hex": "02e200d00067006100c7005d004e02e300ae801000ae801000ae80108000",
+      "jp": "逃げるも、また策・<8010>・<8010>・<8010><8000>",
+      "en": "Retreat is a tactic.<WAIT>.<WAIT>.<WAIT>"
+    },
+    {
+      "index": 255,
+      "source_offset": "0x2eab2",
+      "source_hex": "00ae00ae00ae0061004102e50169005200ae801000ae801000ae80108000",
+      "jp": "・・・もう二度と・<8010>・<8010>・<8010><8000>",
+      "en": "...Never again.<WAIT>.<WAIT>.<WAIT>"
+    },
+    {
+      "index": 256,
+      "source_offset": "0x2ead0",
+      "source_hex": "004302e200d0005400530067005700b400ae801000ae801000ae80108000",
+      "jp": "お逃げになるの？・<8010>・<8010>・<8010><8000>",
+      "en": "Running away?.<WAIT>.<WAIT>.<WAIT>"
+    },
+    {
+      "index": 257,
+      "source_offset": "0x2eaee",
+      "source_hex": "02e200d0006700cd02e8004f0044004000ae801000ae801000ae80108000",
+      "jp": "逃げるが勝ちかい・<8010>・<8010>・<8010><8000>",
+      "en": "Fleeing to win?.<WAIT>.<WAIT>.<WAIT>"
+    },
+    {
+      "index": 258,
+      "source_offset": "0x2eb0c",
+      "source_hex": "004f007500720052005d00720051006400ae801000ae801000ae80108000",
+      "jp": "ちょっとまってよ・<8010>・<8010>・<8010><8000>",
+      "en": "Hey, wait.<WAIT>.<WAIT>.<WAIT>"
+    },
+    {
+      "index": 259,
+      "source_offset": "0x2eb2a",
+      "source_hex": "02e20049005300400061006c005600b300ae801000ae801000ae80108000",
+      "jp": "逃さないもんね！・<8010>・<8010>・<8010><8000>",
+      "en": "You can't escape!.<WAIT>.<WAIT>.<WAIT>"
+    },
+    {
+      "index": 260,
+      "source_offset": "0x2eb48",
+      "source_hex": "003f00ad00b302e900470077008c00ad00ae801000ae801000ae80108000",
+      "jp": "あー！負けイヌー・<8010>・<8010>・<8010><8000>",
+      "en": "Ah! Coward!.<WAIT>.<WAIT>.<WAIT>"
+    },
+    {
+      "index": 261,
+      "source_offset": "0x2eb66",
+      "source_hex": "003f006500c700db004f0065005b00b400ae801000ae801000ae80108000",
+      "jp": "あら、どちらへ？・<8010>・<8010>・<8010><8000>",
+      "en": "Oh, where to?.<WAIT>.<WAIT>.<WAIT>"
+    },
+    {
+      "index": 262,
+      "source_offset": "0x2eb84",
+      "source_hex": "009c00a3008a007800a700c8007700b300ae801000ae801000ae80108000",
+      "jp": "ランナウェ～イ！・<8010>・<8010>・<8010><8000>",
+      "en": "Run away!.<WAIT>.<WAIT>.<WAIT>"
+    },
+    {
+      "index": 263,
+      "source_offset": "0x2eba2",
+      "source_hex": "00ae00ae00ae00ae02eb004e006c004400ae801000ae801000ae80108000",
+      "jp": "・・・・待たんか・<8010>・<8010>・<8010><8000>",
+      "en": "...Wait!.<WAIT>.<WAIT>.<WAIT>"
+    },
+    {
+      "index": 264,
+      "source_offset": "0x2ebc0",
+      "source_hex": "00ae00ae00ae00ae00ae005a006f006c00ae801000ae801000ae80108000",
+      "jp": "・・・・・ふぅん・<8010>・<8010>・<8010><8000>",
+      "en": "...Hmm.<WAIT>.<WAIT>.<WAIT>"
+    },
+    {
+      "index": 265,
+      "source_offset": "0x2ebde",
+      "source_hex": "00db004800400046006c0062006d00b300ae801000ae801000ae80108000",
+      "jp": "どこいくんやぁ！・<8010>・<8010>・<8010><8000>",
+      "en": "Where ya going?!.<WAIT>.<WAIT>.<WAIT>"
+    },
+    {
+      "index": 266,
+      "source_offset": "0x2ebfc",
+      "source_hex": "00fc008600aa00c700fc008600aa00a900ae801000ae801000ae80108000",
+      "jp": "ピチャ、ピチャッ・<8010>・<8010>・<8010><8000>",
+      "en": "Slurp, slurp.<WAIT>.<WAIT>.<WAIT>"
+    },
+    {
+      "index": 267,
+      "source_offset": "0x2ec1a",
+      "source_hex": "012301168000",
+      "jp": "造魔<8000>",
+      "en": "Zoma"
+    },
+    {
+      "index": 268,
+      "source_offset": "0x2ec20",
+      "source_hex": "00ae00ae00ae00ae00ae00ae00ae00ae00ae801000ae801000ae80108000",
+      "jp": "・・・・・・・・・<8010>・<8010>・<8010><8000>",
+      "en": "..........<WAIT>.<WAIT>.<WAIT>"
+    },
+    {
+      "index": 269,
+      "source_offset": "0x2ec3e",
+      "source_hex": "02eb007600a4008800a7007700a500a500ae801000ae801000ae80108000",
+      "jp": "待アァテェイィィ・<8010>・<8010>・<8010><8000>",
+      "en": "Waaait!.<WAIT>.<WAIT>.<WAIT>"
+    },
+    {
+      "index": 270,
+      "source_offset": "0x2ec5c",
+      "source_hex": "02e200d0006700da0053004000ae801000ae801000ae80108000",
+      "jp": "逃げるでない・<8010>・<8010>・<8010><8000>",
+      "en": "Do not flee.<WAIT>.<WAIT>.<WAIT>"
+    },
+    {
+      "index": 271,
+      "source_offset": "0x2ec76",
+      "source_hex": "008b00e7008000a300f0007a00ad00ae801000ae801000ae80108000",
+      "jp": "ニガサンゾオー・<8010>・<8010>・<8010><8000>",
+      "en": "You won't escape!.<WAIT>.<WAIT>.<WAIT>"
+    },
+    {
+      "index": 272,
+      "source_offset": "0x2ec92",
+      "source_hex": "02e200d000670057004400ae801000ae801000ae80108000",
+      "jp": "逃げるのか・<8010>・<8010>・<8010><8000>",
+      "en": "Running away?.<WAIT>.<WAIT>.<WAIT>"
+    },
+    {
+      "index": 273,
+      "source_offset": "0x2ecaa",
+      "source_hex": "02e200d0006700570044004000ae801000ae801000ae80108000",
+      "jp": "逃げるのかい・<8010>・<8010>・<8010><8000>",
+      "en": "Are you fleeing?.<WAIT>.<WAIT>.<WAIT>"
+    },
+    {
+      "index": 274,
+      "source_offset": "0x2ecc4",
+      "source_hex": "02e20185004b00670057004400ae801000ae801000ae80108000",
+      "jp": "逃亡するのか・<8010>・<8010>・<8010><8000>",
+      "en": "Retreating?.<WAIT>.<WAIT>.<WAIT>"
+    },
+    {
+      "index": 275,
+      "source_offset": "0x2ecde",
+      "source_hex": "02e200d00067005300ae801000ae801000ae80108000",
+      "jp": "逃げるな・<8010>・<8010>・<8010><8000>",
+      "en": "Don't run.<WAIT>.<WAIT>.<WAIT>"
+    },
+    {
+      "index": 276,
+      "source_offset": "0x2ecf4",
+      "source_hex": "0094008800c702e200ea009e008e007b00ae801000ae801000ae80108000",
+      "jp": "マテ、逃ゲルノカ・<8010>・<8010>・<8010><8000>",
+      "en": "Wait! You flee?.<WAIT>.<WAIT>.<WAIT>"
+    },
+    {
+      "index": 277,
+      "source_offset": "0x2ed12",
+      "source_hex": "02e200d000670057007b00ae801000ae801000ae80108000",
+      "jp": "逃げるのカ・<8010>・<8010>・<8010><8000>",
+      "en": "Running away?.<WAIT>.<WAIT>.<WAIT>"
+    },
+    {
+      "index": 278,
+      "source_offset": "0x2ed2a",
+      "source_hex": "0411005802e200d000670057004400ae801000ae801000ae80108000",
+      "jp": "君は逃げるのか・<8010>・<8010>・<8010><8000>",
+      "en": "Will you flee?.<WAIT>.<WAIT>.<WAIT>"
+    },
+    {
+      "index": 279,
+      "source_offset": "0x2ed46",
+      "source_hex": "02e200d0004f00730077009900ad006c00ae801000ae801000ae80108000",
+      "jp": "逃げちゃイヤーん・<8010>・<8010>・<8010><8000>",
+      "en": "Don't leave me!.<WAIT>.<WAIT>.<WAIT>"
+    },
+    {
+      "index": 280,
+      "source_offset": "0x2ed64",
+      "source_hex": "02e200d0006700530064007100ae801000ae801000ae80108000",
+      "jp": "逃げるなよぉ・<8010>・<8010>・<8010><8000>",
+      "en": "Don't run away.<WAIT>.<WAIT>.<WAIT>"
+    },
+    {
+      "index": 281,
+      "source_offset": "0x2ed7e",
+      "source_hex": "02e20185004b0067004400ae801000ae801000ae80108000",
+      "jp": "逃亡するか・<8010>・<8010>・<8010><8000>",
+      "en": "Retreating?.<WAIT>.<WAIT>.<WAIT>"
+    },
+    {
+      "index": 282,
+      "source_offset": "0x2ed96",
+      "source_hex": "02e200cd004b00610057004400ae801000ae801000ae80108000",
+      "jp": "逃がすものか・<8010>・<8010>・<8010><8000>",
+      "en": "I won't let you go.<WAIT>.<WAIT>.<WAIT>"
+    },
+    {
+      "index": 283,
+      "source_offset": "0x2edb0",
+      "source_hex": "0279012000540286006b03620047006700ae801000ae801000ae80108000",
+      "jp": "極道に背を向ける・<8010>・<8010>・<8010><8000>",
+      "en": "Turn on a gangster?.<WAIT>.<WAIT>.<WAIT>"
+    },
+    {
+      "index": 284,
+      "source_offset": "0x2edce",
+      "source_hex": "018b006a00550052004000410057004400ae801000ae801000ae80108000",
+      "jp": "戦わぬというのか・<8010>・<8010>・<8010><8000>",
+      "en": "You refuse to fight?.<WAIT>.<WAIT>.<WAIT>"
+    },
+    {
+      "index": 285,
+      "source_offset": "0x2edec",
+      "source_hex": "02e200d000670057007b00ae801000ae801000ae80108000",
+      "jp": "逃げるのカ・<8010>・<8010>・<8010><8000>",
+      "en": "Running away?.<WAIT>.<WAIT>.<WAIT>"
+    },
+    {
+      "index": 286,
+      "source_offset": "0x2ee04",
+      "source_hex": "02e200d000670057007b00ae801000ae801000ae80108000",
+      "jp": "逃げるのカ・<8010>・<8010>・<8010><8000>",
+      "en": "Running away?.<WAIT>.<WAIT>.<WAIT>"
+    },
+    {
+      "index": 287,
+      "source_offset": "0x2ee1c",
+      "source_hex": "02e200d000670057004400ae801000ae801000ae80108000",
+      "jp": "逃げるのか・<8010>・<8010>・<8010><8000>",
+      "en": "Running away?.<WAIT>.<WAIT>.<WAIT>"
+    },
+    {
+      "index": 288,
+      "source_offset": "0x2ee34",
+      "source_hex": "0084009f0098009b007b00a0007800b580108000",
+      "jp": "ソレモヨカロウ。<8010><8000>",
+      "en": "So be it.<WAIT>"
+    },
+    {
+      "index": 289,
+      "source_offset": "0x2ee48",
+      "source_hex": "007a009800a1008a007b00a9008500b300b380108000",
+      "jp": "オモワナカッタ！！<8010><8000>",
+      "en": "Unthinkable!!<WAIT>"
+    },
+    {
+      "index": 290,
+      "source_offset": "0x2ee5e",
+      "source_hex": "02cd00c702e401a9006b0226005f0053006600b580108000",
+      "jp": "我、再会を望むなり。<8010><8000>",
+      "en": "May we meet again.<WAIT>"
+    },
+    {
+      "index": 291,
+      "source_offset": "0x2ee76",
+      "source_hex": "02d1005701400054019a00680067005300b300b380108000",
+      "jp": "私の前に現れるな！！<8010><8000>",
+      "en": "Never face me again!<WAIT>"
+    },
+    {
+      "index": 292,
+      "source_offset": "0x2ee8e",
+      "source_hex": "0053006500c702e200d0006700cd00400040006a00b580108000",
+      "jp": "なら、逃げるがいいわ。<8010><8000>",
+      "en": "Then run along.<WAIT>"
+    },
+    {
+      "index": 293,
+      "source_offset": "0x2eea8",
+      "source_hex": "02d6014b0058021b02e2004a00510062006700d500b580108000",
+      "jp": "今回は見逃してやるぜ。<8010><8000>",
+      "en": "I'll spare you now.<WAIT>"
+    },
+    {
+      "index": 294,
+      "source_offset": "0x2eec2",
+      "source_hex": "0053006500c7005d004e02d60169005600ae00ae00b580108000",
+      "jp": "なら、また今度ね・・。<8010><8000>",
+      "en": "Till next time...<WAIT>"
+    },
+    {
+      "index": 295,
+      "source_offset": "0x2eedc",
+      "source_hex": "0078008100aa00ad00b3026f00420052004500b380108000",
+      "jp": "ウシャー！覚えとき！<8010><8000>",
+      "en": "Grr! Remember this!<WAIT>"
+    },
+    {
+      "index": 296,
+      "source_offset": "0x2eef4",
+      "source_hex": "01d20072004f0073004200b3004a0072004a007200b380108000",
+      "jp": "行っちゃえ！しっしっ！<8010><8000>",
+      "en": "Go away! Shoo!<WAIT>"
+    },
+    {
+      "index": 297,
+      "source_offset": "0x2ef0e",
+      "source_hex": "0049005e004a004600530067006a005600ae00ae00b580108000",
+      "jp": "さみしくなるわね・・。<8010><8000>",
+      "en": "I'll miss you...<WAIT>"
+    },
+    {
+      "index": 298,
+      "source_offset": "0x2ef28",
+      "source_hex": "007c00aa00ad00ad00ad00b300b380108000",
+      "jp": "キャーーー！！<8010><8000>",
+      "en": "Aaaah!!<WAIT>"
+    },
+    {
+      "index": 299,
+      "source_offset": "0x2ef3a",
+      "source_hex": "02eb00510052004000720052006900ad00cd00b300b380108000",
+      "jp": "待てといっとろーが！！<8010><8000>",
+      "en": "I said wait!!<WAIT>"
+    },
+    {
+      "index": 300,
+      "source_offset": "0x2ef54",
+      "source_hex": "00620058006600c7022b0065006c025200d700b580108000",
+      "jp": "やはり、下らん奴だ。<8010><8000>",
+      "en": "Worthless, as ever.<WAIT>"
+    },
+    {
+      "index": 301,
+      "source_offset": "0x2ef6c",
+      "source_hex": "0048005701940054004a00520040004e0069004400b580108000",
+      "jp": "この辺にしといたろか。<8010><8000>",
+      "en": "That's enough, then.<WAIT>"
+    },
+    {
+      "index": 302,
+      "source_offset": "0x2ef86",
+      "source_hex": "00ee00ee00ad00b580108000",
+      "jp": "ズズー。<8010><8000>",
+      "en": "Slurp.<WAIT>"
+    },
+    {
+      "index": 303,
+      "source_offset": "0x2ef92",
+      "source_hex": "012301168000",
+      "jp": "造魔<8000>",
+      "en": "Zoma"
+    },
+    {
+      "index": 304,
+      "source_offset": "0x2ef98",
+      "source_hex": "8000",
+      "jp": "<8000>",
+      "en": ""
+    },
+    {
+      "index": 305,
+      "source_offset": "0x2ef9a",
+      "source_hex": "8000",
+      "jp": "<8000>",
+      "en": ""
+    },
+    {
+      "index": 306,
+      "source_offset": "0x2ef9c",
+      "source_hex": "8000",
+      "jp": "<8000>",
+      "en": ""
+    },
+    {
+      "index": 307,
+      "source_offset": "0x2ef9e",
+      "source_hex": "8000",
+      "jp": "<8000>",
+      "en": ""
+    },
+    {
+      "index": 308,
+      "source_offset": "0x2efa0",
+      "source_hex": "8000",
+      "jp": "<8000>",
+      "en": ""
+    },
+    {
+      "index": 309,
+      "source_offset": "0x2efa2",
+      "source_hex": "8000",
+      "jp": "<8000>",
+      "en": ""
+    },
+    {
+      "index": 310,
+      "source_offset": "0x2efa4",
+      "source_hex": "8000",
+      "jp": "<8000>",
+      "en": ""
+    },
+    {
+      "index": 311,
+      "source_offset": "0x2efa6",
+      "source_hex": "8000",
+      "jp": "<8000>",
+      "en": ""
+    },
+    {
+      "index": 312,
+      "source_offset": "0x2efa8",
+      "source_hex": "8000",
+      "jp": "<8000>",
+      "en": ""
+    },
+    {
+      "index": 313,
+      "source_offset": "0x2efaa",
+      "source_hex": "8000",
+      "jp": "<8000>",
+      "en": ""
+    },
+    {
+      "index": 314,
+      "source_offset": "0x2efac",
+      "source_hex": "8000",
+      "jp": "<8000>",
+      "en": ""
+    },
+    {
+      "index": 315,
+      "source_offset": "0x2efae",
+      "source_hex": "8000",
+      "jp": "<8000>",
+      "en": ""
+    },
+    {
+      "index": 316,
+      "source_offset": "0x2efb0",
+      "source_hex": "8000",
+      "jp": "<8000>",
+      "en": ""
+    },
+    {
+      "index": 317,
+      "source_offset": "0x2efb2",
+      "source_hex": "8000",
+      "jp": "<8000>",
+      "en": ""
+    },
+    {
+      "index": 318,
+      "source_offset": "0x2efb4",
+      "source_hex": "8000",
+      "jp": "<8000>",
+      "en": ""
+    },
+    {
+      "index": 319,
+      "source_offset": "0x2efb6",
+      "source_hex": "8000",
+      "jp": "<8000>",
+      "en": ""
+    },
+    {
+      "index": 320,
+      "source_offset": "0x2efb8",
+      "source_hex": "8000",
+      "jp": "<8000>",
+      "en": ""
+    },
+    {
+      "index": 321,
+      "source_offset": "0x2efba",
+      "source_hex": "8000",
+      "jp": "<8000>",
+      "en": ""
+    },
+    {
+      "index": 322,
+      "source_offset": "0x2efbc",
+      "source_hex": "8000",
+      "jp": "<8000>",
+      "en": ""
+    },
+    {
+      "index": 323,
+      "source_offset": "0x2efbe",
+      "source_hex": "8000",
+      "jp": "<8000>",
+      "en": ""
+    },
+    {
+      "index": 324,
+      "source_offset": "0x2efc0",
+      "source_hex": "008e00e70080008c00b580108000",
+      "jp": "ノガサヌ。<8010><8000>",
+      "en": "No escape.<WAIT>"
+    },
+    {
+      "index": 325,
+      "source_offset": "0x2efce",
+      "source_hex": "007a00980078008a00b300b380108000",
+      "jp": "オモウナ！！<8010><8000>",
+      "en": "Don't count on it!!<WAIT>"
+    },
+    {
+      "index": 326,
+      "source_offset": "0x2efde",
+      "source_hex": "02e200490055006100c7005d004e02e30053006600b580108000",
+      "jp": "逃さぬも、また策なり。<8010><8000>",
+      "en": "Keeping you is a tactic.<WAIT>"
+    },
+    {
+      "index": 327,
+      "source_offset": "0x2eff8",
+      "source_hex": "01fc00450051005801e0004a005d004c006c00b580108000",
+      "jp": "生きては帰しません。<8010><8000>",
+      "en": "You won't leave alive.<WAIT>"
+    },
+    {
+      "index": 328,
+      "source_offset": "0x2f010",
+      "source_hex": "00400040004400650134005400530049004000b580108000",
+      "jp": "いいから死になさい。<8010><8000>",
+      "en": "Just die already.<WAIT>"
+    },
+    {
+      "index": 329,
+      "source_offset": "0x2f028",
+      "source_hex": "023900400056007000b580108000",
+      "jp": "甘いねぇ。<8010><8000>",
+      "en": "Too naive.<WAIT>"
+    },
+    {
+      "index": 330,
+      "source_offset": "0x2f036",
+      "source_hex": "02e8032f004b00ce0053004000b480108000",
+      "jp": "勝手すぎない？<8010><8000>",
+      "en": "So selfish!<WAIT>"
+    },
+    {
+      "index": 331,
+      "source_offset": "0x2f048",
+      "source_hex": "00db006c00460049006d00c800b580108000",
+      "jp": "どんくさぁ～。<8010><8000>",
+      "en": "Clumsy fool.<WAIT>"
+    },
+    {
+      "index": 332,
+      "source_offset": "0x2f05a",
+      "source_hex": "004800570077008c007200480069006000c800b300b380108000",
+      "jp": "このイヌっころめ～！！<8010><8000>",
+      "en": "You little cur!!<WAIT>"
+    },
+    {
+      "index": 333,
+      "source_offset": "0x2f074",
+      "source_hex": "02d100c7005d00d702ee006600530040006a00b300b380108000",
+      "jp": "私、まだ足りないわ！！<8010><8000>",
+      "en": "I've not had enough!<WAIT>"
+    },
+    {
+      "index": 334,
+      "source_offset": "0x2f08e",
+      "source_hex": "005d00d700d700b300b380108000",
+      "jp": "まだだ！！<8010><8000>",
+      "en": "Not yet!!<WAIT>"
+    },
+    {
+      "index": 335,
+      "source_offset": "0x2f09c",
+      "source_hex": "0064004a0064004a00c700400040024e00d3007300b580108000",
+      "jp": "よしよし、いい子じゃ。<8010><8000>",
+      "en": "Good, good child.<WAIT>"
+    },
+    {
+      "index": 336,
+      "source_offset": "0x2f0b6",
+      "source_hex": "004d006800da00b480108000",
+      "jp": "それで？<8010><8000>",
+      "en": "And?<WAIT>"
+    },
+    {
+      "index": 337,
+      "source_offset": "0x2f0c2",
+      "source_hex": "005400cd0049005b006c00da00c800b300b380108000",
+      "jp": "にがさへんで～！！<8010><8000>",
+      "en": "Ya can't escape!!<WAIT>"
+    },
+    {
+      "index": 338,
+      "source_offset": "0x2f0d8",
+      "source_hex": "008c00ae008c00ae008c009e00b480108000",
+      "jp": "ヌ・ヌ・ヌル？<8010><8000>",
+      "en": "Sl-sl-slurp?<WAIT>"
+    },
+    {
+      "index": 339,
+      "source_offset": "0x2f0ea",
+      "source_hex": "012301168000",
+      "jp": "造魔<8000>",
+      "en": "Zoma"
+    },
+    {
+      "index": 340,
+      "source_offset": "0x2f0f0",
+      "source_hex": "00b300b300b300b300b380108000",
+      "jp": "！！！！！<8010><8000>",
+      "en": "!!!!!<WAIT>"
+    },
+    {
+      "index": 341,
+      "source_offset": "0x2f0fe",
+      "source_hex": "007800a100ad00a9008f00ad00a9008f00ad00a900b580108000",
+      "jp": "ウワーッハーッハーッ。<8010><8000>",
+      "en": "Wahahaha!<WAIT>"
+    },
+    {
+      "index": 342,
+      "source_offset": "0x2f118",
+      "source_hex": "004d0057014300c70196004a0051005e006400b380108000",
+      "jp": "その力、示してみよ！<8010><8000>",
+      "en": "Show me your power!<WAIT>"
+    },
+    {
+      "index": 343,
+      "source_offset": "0x2f130",
+      "source_hex": "008b00ea009c009f00a300f000ad00b380108000",
+      "jp": "ニゲラレンゾー！<8010><8000>",
+      "en": "No escape!<WAIT>"
+    },
+    {
+      "index": 344,
+      "source_offset": "0x2f144",
+      "source_hex": "0162037d00d700c70162037d00d700b580108000",
+      "jp": "無駄だ、無駄だ。<8010><8000>",
+      "en": "Useless, useless.<WAIT>"
+    },
+    {
+      "index": 345,
+      "source_offset": "0x2f158",
+      "source_hex": "0162037d005300480052005800c700430062006000b580108000",
+      "jp": "無駄なことは、おやめ。<8010><8000>",
+      "en": "Stop wasting effort.<WAIT>"
+    },
+    {
+      "index": 346,
+      "source_offset": "0x2f172",
+      "source_hex": "0144014002e20185005801d8015600d700b380108000",
+      "jp": "敵前逃亡は銃殺だ！<8010><8000>",
+      "en": "Deserters get shot!<WAIT>"
+    },
+    {
+      "index": 347,
+      "source_offset": "0x2f188",
+      "source_hex": "0156004b00d600b380108000",
+      "jp": "殺すぞ！<8010><8000>",
+      "en": "I'll kill you!<WAIT>"
+    },
+    {
+      "index": 348,
+      "source_offset": "0x2f194",
+      "source_hex": "007a0094007900a20156008200b580108000",
+      "jp": "オマエヲ殺ス。<8010><8000>",
+      "en": "I will kill you.<WAIT>"
+    },
+    {
+      "index": 349,
+      "source_offset": "0x2f1a6",
+      "source_hex": "02d60169005803f505d3004a005d004c006c009b00b580108000",
+      "jp": "今度は容赦しませんヨ。<8010><8000>",
+      "en": "No mercy this time.<WAIT>"
+    },
+    {
+      "index": 350,
+      "source_offset": "0x2f1c0",
+      "source_hex": "02d100570079008a00ed00ad00520053006800b580108000",
+      "jp": "私のエナジーとなれ。<8010><8000>",
+      "en": "Become my energy.<WAIT>"
+    },
+    {
+      "index": 351,
+      "source_offset": "0x2f1d8",
+      "source_hex": "006a004e004a0057024f006b02d800400051005600b580108000",
+      "jp": "わたしの歌を聞いてね。<8010><8000>",
+      "en": "Listen to my song.<WAIT>"
+    },
+    {
+      "index": 352,
+      "source_offset": "0x2f1f2",
+      "source_hex": "004800570080007800a300f5006b02d80047007000b380108000",
+      "jp": "このサウンドを聞けぇ！<8010><8000>",
+      "en": "Hear this sound!<WAIT>"
+    },
+    {
+      "index": 353,
+      "source_offset": "0x2f20c",
+      "source_hex": "02e2018504e20058013404bb00d700b580108000",
+      "jp": "逃亡犯は死刑だ。<8010><8000>",
+      "en": "Fugitives must die.<WAIT>"
+    },
+    {
+      "index": 354,
+      "source_offset": "0x2f220",
+      "source_hex": "044e029b0057031c00400054004400470051006100b380108000",
+      "jp": "桃園の誓いにかけても！<8010><8000>",
+      "en": "By our sworn oath!<WAIT>"
+    },
+    {
+      "index": 355,
+      "source_offset": "0x2f23a",
+      "source_hex": "004d0041005800400044006c00b580108000",
+      "jp": "そうはいかん。<8010><8000>",
+      "en": "I won't allow it.<WAIT>"
+    },
+    {
+      "index": 356,
+      "source_offset": "0x2f24c",
+      "source_hex": "02e200d000650068005500d600b580108000",
+      "jp": "逃げられぬぞ。<8010><8000>",
+      "en": "You cannot escape.<WAIT>"
+    },
+    {
+      "index": 357,
+      "source_offset": "0x2f25e",
+      "source_hex": "006200580066015f017e0058008b00830184004400b580108000",
+      "jp": "やはり中身はニセ者か。<8010><8000>",
+      "en": "A fraud after all.<WAIT>"
+    },
+    {
+      "index": 358,
+      "source_offset": "0x2f278",
+      "source_hex": "0077008a009e008a054600cd01640181004b006700f080108000",
+      "jp": "イナルナ姫が復活するゾ<8010><8000>",
+      "en": "Princess Inaruna rises!<WAIT>"
+    },
+    {
+      "index": 359,
+      "source_offset": "0x2f292",
+      "source_hex": "006a0065006a00540203006b05d400d0006400b380108000",
+      "jp": "わらわに血を捧げよ！<8010><8000>",
+      "en": "Offer me your blood!<WAIT>"
+    }
+  ]
+}

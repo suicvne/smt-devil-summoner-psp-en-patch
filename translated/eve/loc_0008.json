@@ -1,0 +1,2103 @@
+{
+ "schema": "eve-dialogue/1",
+ "source": "flwdat/eve_files.bin",
+ "location": 8,
+ "entries": [
+  {
+   "jp": "一族の者を、よしなに願いますよ。\n\n\n<PAUSE>\nそれでは、ご武運を。\n<END>",
+   "en": "Please look after my kin.\n\n\n<PAUSE>\nNow, may fortune favor you.\n<END>"
+  },
+  {
+   "jp": "一族の者を、よしなに願いますよ。\n\n\n<PAUSE>\nこれは、私からの気持ちです。\n\nほんの、<$80><$14>ですけれど。\n<CLEAR>\n少ないですが、貴方には十分でしょう。\n\n\n<PAUSE>\nそれでは、ご武運を。\n<END>",
+   "en": "Please look after my kin.\n\n\n<PAUSE>\nThat is my view.\n\nPlease take <$80><$14>.\n<CLEAR>\nIt is little, but enough for you.\n\n\n<PAUSE>\nNow, may fortune favor you.\n<END>"
+  },
+  {
+   "jp": "一族の者を、よしなに願いますよ。\n\n\n<PAUSE>\nこれは、私からの気持ちです。\n\nほんの、<$80><$14>ですけれど。\n<CLEAR>\n少ないですが、貴方には十分でしょう。\n\n\n<PAUSE>\nそれでは、ご武運を。\n<END>",
+   "en": "Please look after my kin.\n\n\n<PAUSE>\nThat is my view.\n\nPlease take <$80><$14>.\n<CLEAR>\nIt is little, but enough for you.\n\n\n<PAUSE>\nNow, may fortune favor you.\n<END>"
+  },
+  {
+   "jp": "一族の者を、よしなに願いますよ。\n<CLEAR>\n我が一族秘伝の傷薬を、\n\n使って差し上げましょう。\n<END>",
+   "en": "Please look after my kin.\n<CLEAR>\nPlease look after my kin.\n\nI see.\n<END>"
+  },
+  {
+   "jp": "なに、ほんの気持ちですよ。\n\n\n<PAUSE>\nそれでは、ご武運を。\n<END>",
+   "en": "I see.\n\n\n<PAUSE>\nNow, may fortune favor you.\n<END>"
+  },
+  {
+   "jp": "ほほう。\n\n貴方でしたか。\n<CLEAR>\nいつもいつも、働いてばかりで。\n\nまったく、感心しますね。\n<CLEAR>\n今日は所用がありますので、\n\n失礼させて頂きますよ。\n\n\n<PAUSE>\nそれでは、ごきげんよう。\n<END>",
+   "en": "Ho ho.\n\nYou understand, yes?\n<CLEAR>\nI see.\n\nI see.\n<CLEAR>\nI see.\n\nI see.\n\n\n<PAUSE>\nFarewell, then.\n<END>"
+  },
+  {
+   "jp": "どうです？\n<END>",
+   "en": "Well?\n<END>"
+  },
+  {
+   "jp": "私を仲魔にする気は、変わっていませんか？\n<END>",
+   "en": "I may become your demon.\n<END>"
+  },
+  {
+   "jp": "もちろん\n<END>",
+   "en": "Of course.\n<END>"
+  },
+  {
+   "jp": "その気はなくなった\n<END>",
+   "en": "Not anymore.\n<END>"
+  },
+  {
+   "jp": "それでは約束通り、\n\n仲魔になって差し上げましょう。\n<END>",
+   "en": "I see.\n\nI may become your demon.\n<END>"
+  },
+  {
+   "jp": "それでは、\n\n改めて契約とまいりましょう。\n<END>",
+   "en": "Then, Let us discuss the contract.\n<END>"
+  },
+  {
+   "jp": "そうですか。\n\n\n<PAUSE>\n残念ですが、仕方がない。\n<CLEAR>\nそれでは、ご武運を。\n<END>",
+   "en": "I see.\n\n\n<PAUSE>\nA pity, but so be it.\n<CLEAR>\nNow, may fortune favor you.\n<END>"
+  },
+  {
+   "jp": "そうですか。\n\n\n<PAUSE>\nせっかくの好意を、無駄にするとは。\n<CLEAR>\n残念ですが、仕方がない。\n<END>",
+   "en": "I see.\n\n\n<PAUSE>\nI see.\n<CLEAR>\nA pity, but so be it.\n<END>"
+  },
+  {
+   "jp": "ほほう。\n\n\n<PAUSE>\n二度と現れるなと、\n\n言っておいたはずですが。\n<CLEAR>\n言葉も解さないとは。\n\n人の子の無教養さには、あきれ果てます。\n\n\n<PAUSE>\n目障りですね。\n<END>",
+   "en": "Ho ho.\n\n\n<PAUSE>\nI see.\n\nI see.\n<CLEAR>\nI see.\n\nChild of man.\n\n\n<PAUSE>\nI see.\n<END>"
+  },
+  {
+   "jp": "私が、引導を渡して差し上げましょう。\n<END>",
+   "en": "That is my view.\n<END>"
+  },
+  {
+   "jp": "死ぬのはお前だ\n<END>",
+   "en": "You are the one who dies.\n<END>"
+  },
+  {
+   "jp": "人違いだ\n<END>",
+   "en": "Wrong person.\n<END>"
+  },
+  {
+   "jp": "じょ、\n<DPAUSE>\n冗談ですよ。\n<CLEAR>\n今日は仲直りの印にと、\n\n<$80><$14>をお持ちしたのです。\n\n\n<PAUSE>\nどうか、受け取って頂きたい。\n<CLEAR>\nそれでは、ご武運を。\n<END>",
+   "en": "I see.\n<DPAUSE>\nIt was a joke.\n<CLEAR>\nI see.\n\nPlease take <$80><$14>.\n\n\n<PAUSE>\nI see.\n<CLEAR>\nNow, may fortune favor you.\n<END>"
+  },
+  {
+   "jp": "ほほう。\n\n威勢が良い。\n<CLEAR>\nその空元気、どこまでもちますかな？\n<END>",
+   "en": "Ho ho.\n\nI see.\n<CLEAR>\nI see.\n<END>"
+  },
+  {
+   "jp": "はっ、これはとんだ失礼を。\n\n知り合いの男に似ていたもので、\n<DPAUSE>\nつい。\n<CLEAR>\nご迷惑を、おかけしました。\n<END>",
+   "en": "I see.\n\nI see.\n<DPAUSE>\nI lost myself.\n<CLEAR>\nI have troubled you.\n<END>"
+  },
+  {
+   "jp": "とぼけても、無駄です。\n\n\n<PAUSE>\nその間抜け顔は、一度見たら忘れませんよ。\n<END>",
+   "en": "Playing dumb is useless.\n\n\n<PAUSE>\nI see.\n<END>"
+  },
+  {
+   "jp": "約束通り、戻って参りましたよ。\n<END>",
+   "en": "I have returned as promised.\n<END>"
+  },
+  {
+   "jp": "さっそく、話の続きを致しましょう。\n<END>",
+   "en": "Let us continue our talk.\n<END>"
+  },
+  {
+   "jp": "いいだろう\n<END>",
+   "en": "Very well.\n<END>"
+  },
+  {
+   "jp": "その気はない\n<END>",
+   "en": "Not interested.\n<END>"
+  },
+  {
+   "jp": "とは言え、一度は命を助けられた身。\n\n\n<PAUSE>\nもう頂くものはありません。\n<END>",
+   "en": "My life is at stake.\n\n\n<PAUSE>\nI have nothing more to take.\n<END>"
+  },
+  {
+   "jp": "そうは言っても、一度は命を助けられた身。\n\n\n<PAUSE>\n受けた恩義を返さずして、\n\n何が騎士道でしょう。\n<CLEAR>\n<$80><$14>を、受け取って下さい。\n\n\n<PAUSE>\n押しつけがましいかもしれませんが、\n\nこうでもしなければ、気が済まないのです。\n<END>",
+   "en": "My life is at stake.\n\n\n<PAUSE>\nI see.\n\nWhat knight would ignore that?\n<CLEAR>\nPlease accept <$80><$14>.\n\n\n<PAUSE>\nI see.\n\nI see.\n<END>"
+  },
+  {
+   "jp": "そうは言っても、一度は命を助けられた身。\n\n\n<PAUSE>\n受けた恩義を返さずして、\n\n何が騎士道でしょう。\n<CLEAR>\n<$80><$14>を、受け取って下さい。\n\n\n<PAUSE>\n押しつけがましいかもしれませんが、\n\nこうでもしなければ、気が済まないのです。\n<END>",
+   "en": "My life is at stake.\n\n\n<PAUSE>\nI see.\n\nWhat knight would ignore that?\n<CLEAR>\nPlease accept <$80><$14>.\n\n\n<PAUSE>\nI see.\n\nI see.\n<END>"
+  },
+  {
+   "jp": "人の子よ。\n<CLEAR>\n私がここにいるのを、\n\nお忘れではありませんか。\n<END>",
+   "en": "Child of man.\n<CLEAR>\nThat is my view.\n\nI see.\n<END>"
+  },
+  {
+   "jp": "人が貴重な時間を割いているというのに。\n\n私は、貴方達ほど暇ではないのですよ。\n<END>",
+   "en": "I see.\n\nYou understand, yes?\n<END>"
+  },
+  {
+   "jp": "人の子よ。\n<CLEAR>\nこんな者と話していても、\n\nらちがあきません。\n\n\n<PAUSE>\n時間の無駄です。\n<END>",
+   "en": "Child of man.\n<CLEAR>\nI see.\n\nI see.\n\n\n<PAUSE>\nIt is a waste of time.\n<END>"
+  },
+  {
+   "jp": "人が貴重な時間を割いているというのに。\n\n\n<PAUSE>\nよた話をするのは、やめて頂きたい。\n<END>",
+   "en": "I see.\n\n\n<PAUSE>\nI see.\n<END>"
+  },
+  {
+   "jp": "待たれよ、サマナー殿。\n<CLEAR>\n誤解は、お互いを真に理解しようとすれば、\n\n未然に防げるもの。\n\n\n<PAUSE>\n私達の場合とて、遅すぎはしますまい。\n<END>",
+   "en": "Wait, honorable Summoner.\n<CLEAR>\nI see.\n\nIt can be prevented.\n\n\n<PAUSE>\nThat is my view.\n<END>"
+  },
+  {
+   "jp": "私を仲魔に引き入れる気は、ありませんか。\n<END>",
+   "en": "Would you invite me as a demon?\n<END>"
+  },
+  {
+   "jp": "ある\n<END>",
+   "en": "Yes.\n<END>"
+  },
+  {
+   "jp": "ない\n<END>",
+   "en": "No.\n<END>"
+  },
+  {
+   "jp": "貴方がゼントルマンで良かった。\n\n\n<PAUSE>\nでは、契約とまいりましょう。\n<END>",
+   "en": "You understand, yes?\n\n\n<PAUSE>\nThen let us make a contract.\n<END>"
+  },
+  {
+   "jp": "貴方がゼントルマンで良かった。\n\n\n<PAUSE>\n一族の者に別れを告げて参りますゆえ、\n\n契約は、またの機会と言う事で。\n<CLEAR>\nご安心下さい。\n\n逃げる訳では、ありませんよ。\n<END>",
+   "en": "You understand, yes?\n\n\n<PAUSE>\nPlease look after my kin.\n\nLet us discuss the contract.\n<CLEAR>\nDo not worry.\n\nI am not running away.\n<END>"
+  },
+  {
+   "jp": "己の甘さ、その体で思い知るが良い！！\n<END>",
+   "en": "Learn your naivete with your body!!\n<END>"
+  },
+  {
+   "jp": "話し合いで解決するものならば、\n\nわざわざ命を捨てるのは、ばからしい事。\n<CLEAR>\n私を殺すより活用した方が、\n\n有益ではありませんかな？\n<END>",
+   "en": "If talk can solve this,\n\nMy life is at stake.\n<CLEAR>\nThat is my view.\n\nwould that not be useful?\n<END>"
+  },
+  {
+   "jp": "ならば、いたしかたない。\n<CLEAR>\n我こそは<$80><$12>の一族、\n\n<$80><$10>！！\n<CLEAR>\nあの世への手土産に、\n\nそなたの首を所望いたす！！\n<END>",
+   "en": "Then it cannot be helped.\n<CLEAR>\nI am of clan <$80><$12>,\n\n<$80><$10>!!\n<CLEAR>\nI see.\n\nI see.\n<END>"
+  },
+  {
+   "jp": "ならば、いたしかたない。\n<CLEAR>\n我こそは<$80><$12>の一族、\n\n<$80><$10>！！\n<CLEAR>\nあの世への手土産に、\n\nそなたの首を所望いたす！！\n<END>",
+   "en": "Then it cannot be helped.\n<CLEAR>\nI am of clan <$80><$12>,\n\n<$80><$10>!!\n<CLEAR>\nI see.\n\nI see.\n<END>"
+  },
+  {
+   "jp": "<$80><$14>を、手に入れた。\n<END>",
+   "en": "Obtained <$80><$14>.\n<END>"
+  },
+  {
+   "jp": "おや。\n\n私が差し上げるまでも、ないようですね。\n<CLEAR>\nそれだけ持っていれば、\n\n貴方には十分でしょう。\n<CLEAR>\nそれでは、ごきげんよう。\n<END>",
+   "en": "Oh?\n\nThat is my view.\n<CLEAR>\nI see.\n\nbut enough for you.\n<CLEAR>\nFarewell, then.\n<END>"
+  },
+  {
+   "jp": "持ってもいない物を、\n\n人に渡す事はできませんよ。\n\n私をばかにしているのですか。\n<END>",
+   "en": "I see.\n\nI see.\n\nThat is my view.\n<END>"
+  },
+  {
+   "jp": "それとも、正直者には見えるとでも。\n\n\n<PAUSE>\n失敬な人だ。\n<END>",
+   "en": "I see.\n\n\n<PAUSE>\nI see.\n<END>"
+  },
+  {
+   "jp": "それとも、正直者には見えるとでも。\n\nそれは、私に対する挑戦ですか。\n<END>",
+   "en": "I see.\n\nThat is my view.\n<END>"
+  },
+  {
+   "jp": "ようこそ、我らが魔の領域へ。\n<END>",
+   "en": "Welcome to our demonic realm.\n<END>"
+  },
+  {
+   "jp": "ご用向きは、何でしょうかな。\n<END>",
+   "en": "What business brings you here?\n<END>"
+  },
+  {
+   "jp": "仲魔になれ\n<END>",
+   "en": "Join me.\n<END>"
+  },
+  {
+   "jp": "なんかくれ\n<END>",
+   "en": "Give me something.\n<END>"
+  },
+  {
+   "jp": "話がある\n<END>",
+   "en": "I want to talk.\n<END>"
+  },
+  {
+   "jp": "去れ\n<END>",
+   "en": "Begone.\n<END>"
+  },
+  {
+   "jp": "ほほう。\n\nいきなり本題ですか。\n\nわずらわしい世間話は、お嫌いと見える。\n<CLEAR>\nまあ、それもいいでしょう。\n<END>",
+   "en": "Ho ho.\n\nStraight to the point, are you?\n\nI see.\n<CLEAR>\nWell, that is fine too.\n<END>"
+  },
+  {
+   "jp": "気の早いお方だ。\n<CLEAR>\nそうあせられても、\n\n\n<DPAUSE>\n私にだって、都合というものがあるのです。\n<END>",
+   "en": "How impatient.\n<CLEAR>\nI see.\n\n\n<DPAUSE>\nThat is my view.\n<END>"
+  },
+  {
+   "jp": "胸が痛みますね。\n\n我が友が物乞いに落ちぶれるのを、\n\n目の当たりにするのは。\n<CLEAR>\n今の言葉、\n\n聞かなかった事にして差し上げましょう。\n<END>",
+   "en": "It pains me.\n\nI shall ignore that begging.\n\nI see.\n<CLEAR>\nI see.\n\nI see.\n<END>"
+  },
+  {
+   "jp": "あぁ、\n<DPAUSE>\nなんという事です。\n\n\n<PAUSE>\n物乞いに身を落とされるとは。\n<CLEAR>\n今の言葉、\n\n聞かなかった事にして差し上げましょう。\n<END>",
+   "en": "Ah,\n<DPAUSE>\nHow dreadful.\n\n\n<PAUSE>\nI shall ignore that begging.\n<CLEAR>\nI see.\n\nI see.\n<END>"
+  },
+  {
+   "jp": "いいでしょう。\n\n会話は、人生をうるおす美酒となるもの。\n\n\n<PAUSE>\n心地良い酔いを、与えてくれます。\n<END>",
+   "en": "Very well.\n\nI see.\n\n\n<PAUSE>\nI see.\n<END>"
+  },
+  {
+   "jp": "いいでしょう。\n\n二・三、こちらから質問しても\n\nよろしいですかな。\n<END>",
+   "en": "Very well.\n\nMay I ask you a few questions?\n\nIs that acceptable?\n<END>"
+  },
+  {
+   "jp": "これは心外なお言葉。\n<CLEAR>\nいいでしょう。\n\n\n<PAUSE>\nここは貴方の意をくんで、引き下がります。\n<END>",
+   "en": "That is offensive.\n<CLEAR>\nVery well.\n\n\n<PAUSE>\nYou understand, yes?\n<END>"
+  },
+  {
+   "jp": "これは心外なお言葉。\n<CLEAR>\n良き友をなくすのは、\n\nいつでも心の痛む事ですが。\n\n\n<PAUSE>\n私の名を汚した以上、仕方ありますまい。\n<CLEAR>\nいざ、\n<DPAUSE>\n剣を抜かれい。\n<END>",
+   "en": "That is offensive.\n<CLEAR>\nI see.\n\nI see.\n\n\n<PAUSE>\nThat is my view.\n<CLEAR>\nNow,\n<DPAUSE>\nDraw your sword.\n<END>"
+  },
+  {
+   "jp": "珍しい客人ですね。\n<END>",
+   "en": "A rare guest.\n<END>"
+  },
+  {
+   "jp": "本日は、何をしに参られたのですか。\n<END>",
+   "en": "What have you come to do today?\n<END>"
+  },
+  {
+   "jp": "仕事\n<END>",
+   "en": "Work.\n<END>"
+  },
+  {
+   "jp": "仲魔探し\n<END>",
+   "en": "Find demons.\n<END>"
+  },
+  {
+   "jp": "鍛練\n<END>",
+   "en": "Training.\n<END>"
+  },
+  {
+   "jp": "悪魔退治\n<END>",
+   "en": "Demon hunting.\n<END>"
+  },
+  {
+   "jp": "よけいなお世話だ\n<END>",
+   "en": "None of your business.\n<END>"
+  },
+  {
+   "jp": "ほほう、\n<DPAUSE>\nこんな所で。\n\n\n<PAUSE>\n因果な商売ですね。\n<CLEAR>\nもう少しまともな考えがあれば、\n\n静かで平和な暮らしが送れたものを。\n<END>",
+   "en": "I see.\n<DPAUSE>\nI see.\n\n\n<PAUSE>\nI see.\n<CLEAR>\nI see.\n\nI see.\n<END>"
+  },
+  {
+   "jp": "ほほう、\n<DPAUSE>\nこんな所で。\n\n\n<PAUSE>\n因果な商売ですね。\n<CLEAR>\nもう少しまともな考えがあれば、\n\n静かで平和な暮らしが送れたものを。\n<END>",
+   "en": "I see.\n<DPAUSE>\nI see.\n\n\n<PAUSE>\nI see.\n<CLEAR>\nI see.\n\nI see.\n<END>"
+  },
+  {
+   "jp": "私に目を付けましたか。\n\n\n<PAUSE>\nさすが\n<DPAUSE>\nとしか、言い様がありません。\n\nいいでしょう。\n<END>",
+   "en": "That is my view.\n\n\n<PAUSE>\nI see.\n<DPAUSE>\nI see.\n\nVery well.\n<END>"
+  },
+  {
+   "jp": "私に目を付けましたか。\n\n\n<PAUSE>\nさすが\n<DPAUSE>\nとしか、言い様がありません。\n<CLEAR>\n人を見る目だけは、あるようですね。\n<END>",
+   "en": "That is my view.\n\n\n<PAUSE>\nI see.\n<DPAUSE>\nI see.\n<CLEAR>\nI see.\n<END>"
+  },
+  {
+   "jp": "他人の家へ上がり込んで、\n\n\n<PAUSE>\n「鍛練だ」\n<DPAUSE>\nと言っては、家人に斬りつける。\n<CLEAR>\nそんな人間が許せますか、貴方は。\n<END>",
+   "en": "I see.\n\n\n<PAUSE>\nTraining, is it?\n<DPAUSE>\nI see.\n<CLEAR>\nYou understand, yes?\n<END>"
+  },
+  {
+   "jp": "他人の家へ上がり込んで、\n\n\n<PAUSE>\n「鍛練だ」\n<DPAUSE>\nと言っては、家人に斬りつける。\n<CLEAR>\nそんな者の言葉は、信用できませんね。\n<END>",
+   "en": "I see.\n\n\n<PAUSE>\nTraining, is it?\n<DPAUSE>\nI see.\n<CLEAR>\nI see.\n<END>"
+  },
+  {
+   "jp": "貴方一人の力で、どうなると言うのです。\n\n\n<PAUSE>\n仕方がない。\n\n私が力を貸すしか、ないようですね。\n<END>",
+   "en": "You understand, yes?\n\n\n<PAUSE>\nIt cannot be helped.\n\nThat is my view.\n<END>"
+  },
+  {
+   "jp": "倒して、その後はどうするのです。\n\n\n<PAUSE>\n次の魔がやって来るだけ、\n<DPAUSE>\nと言うのに。\n<CLEAR>\nこんなばかげた繰り返しは、\n\n早く終わりにしたい。\n\n\n<PAUSE>\nそう思いませんか。\n<END>",
+   "en": "I see.\n\n\n<PAUSE>\nI see.\n<DPAUSE>\nI see.\n<CLEAR>\nI see.\n\nI see.\n\n\n<PAUSE>\nI see.\n<END>"
+  },
+  {
+   "jp": "せっかくのお言葉ですが、\n\n世話を焼かせて頂きますよ。\n<CLEAR>\n…\n<DPAUSE>\n…\n<DPAUSE>\n…\n<DPAUSE>\n…。\n\n\n<PAUSE>\n分かりの悪い御仁ですね。\n<CLEAR>\n仲魔になって差し上げても良い\n<DPAUSE>\nと、\n\n申しているのです。\n\n\n<PAUSE>\nむろん、すべき事はして頂きますが。\n<END>",
+   "en": "I see.\n\nI see.\n<CLEAR>\n...\n<DPAUSE>\n...\n<DPAUSE>\n...\n<DPAUSE>\n....\n\n\n<PAUSE>\nI see.\n<CLEAR>\nI may become your demon.\n<DPAUSE>\nI see.\n\nI see.\n\n\n<PAUSE>\nI see.\n<END>"
+  },
+  {
+   "jp": "これは心外。\n<CLEAR>\n遠路はるばるお越し頂いた訳ですから、\n\n私としましても、\n\n心よりもてなしを致したいだけなのですが。\n<CLEAR>\n私の心、\n<DPAUSE>\n受けて頂けるでしょうね。\n<END>",
+   "en": "How offensive.\n<CLEAR>\nI see.\n\nThat is my view.\n\nI see.\n<CLEAR>\nThat is my view.\n<DPAUSE>\nI see.\n<END>"
+  },
+  {
+   "jp": "困った客人ですね。\n<CLEAR>\nよその方に、勝手に歩かれては迷惑です。\n\n\n<PAUSE>\nここは、観光地ではありませんので。\n<END>",
+   "en": "A troublesome guest.\n<CLEAR>\nI see.\n\n\n<PAUSE>\nI see.\n<END>"
+  },
+  {
+   "jp": "ご用向きは、何でしょうかな。\n<END>",
+   "en": "What business brings you here?\n<END>"
+  },
+  {
+   "jp": "仲魔になれ\n<END>",
+   "en": "Join me.\n<END>"
+  },
+  {
+   "jp": "なんかくれ\n<END>",
+   "en": "Give me something.\n<END>"
+  },
+  {
+   "jp": "話がある\n<END>",
+   "en": "I want to talk.\n<END>"
+  },
+  {
+   "jp": "去れ\n<END>",
+   "en": "Begone.\n<END>"
+  },
+  {
+   "jp": "ほほう。\n\nいきなり本題とは。\n\n\n<PAUSE>\n時には、会話を楽しむ余裕も必要ですよ。\n<CLEAR>\nは、\n<DPAUSE>\nこれは失礼を。\n\n\n<PAUSE>\n貴方にこんな話をしても、\n\n「馬の耳になんとやら」\n<DPAUSE>\nでしたね。\n<END>",
+   "en": "Ho ho.\n\nI see.\n\n\n<PAUSE>\nI see.\n<CLEAR>\nI see.\n<DPAUSE>\nI see.\n\n\n<PAUSE>\nYou understand, yes?\n\nI see.\n<DPAUSE>\nI see.\n<END>"
+  },
+  {
+   "jp": "まあ、落ち着いて。\n<CLEAR>\nそう、いきなり来られたのでは、\n\n考える余裕もないでしょう。\n<CLEAR>\nお互いに、\n\n人生の転機となりかねない取り引きです。\n\n\n<PAUSE>\nじっくり、参ろうではありませんか。\n<END>",
+   "en": "I see.\n<CLEAR>\nI see.\n\nI see.\n<CLEAR>\nI see.\n\nI see.\n\n\n<PAUSE>\nI see.\n<END>"
+  },
+  {
+   "jp": "は\n<DPAUSE>\nは\n<DPAUSE>\nは\n<DPAUSE>\nは。\n\n\n<DPAUSE>\nこれは愉快。\n\n\n<PAUSE>\nデビルサマナーとは、物乞いの事でしたか。\n<END>",
+   "en": "I see.\n<DPAUSE>\nI see.\n<DPAUSE>\nI see.\n<DPAUSE>\nI see.\n\n\n<DPAUSE>\nI see.\n\n\n<PAUSE>\nI shall ignore that begging.\n<END>"
+  },
+  {
+   "jp": "ほほう。\n\n何をおっしゃるかと思えば。\n<CLEAR>\nその口は、物欲を語る事以外に、\n\n使い道がないのですか。\n\n\n<PAUSE>\nあさましい。\n<END>",
+   "en": "Ho ho.\n\nI see.\n<CLEAR>\nI see.\n\nI see.\n\n\n<PAUSE>\nI see.\n<END>"
+  },
+  {
+   "jp": "いいでしょう。\n\n二・三、こちらから質問させて頂きますよ。\n\n\n<PAUSE>\nよろしいですね。\n<END>",
+   "en": "Very well.\n\nAllow me to ask a few questions.\n\n\n<PAUSE>\nThat is acceptable, yes?\n<END>"
+  },
+  {
+   "jp": "果して、身のある話ができるかどうか。\n\n\n<PAUSE>\n物欲に用いる以外の口を、\n\n貴方が持っていれば良いのですが。\n<END>",
+   "en": "I see.\n\n\n<PAUSE>\nI see.\n\nYou understand, yes?\n<END>"
+  },
+  {
+   "jp": "引き止めなくても、よろしいのですかな。\n\n困るのは、貴方のほうではありませんか。\n<CLEAR>\nまあ\n<DPAUSE>\n私は最初から、\n\n相手をする気など、なかったのですが。\n<END>",
+   "en": "I see.\n\nYou understand, yes?\n<CLEAR>\nI see.\n<DPAUSE>\nThat is my view.\n\nI see.\n<END>"
+  },
+  {
+   "jp": "次回お会いする時までに、\n\nご家族への別れのあいさつを\n\n済ませておいて下さいよ。\n<CLEAR>\n永遠の別れとなりますから。\n<END>",
+   "en": "I see.\n\nI see.\n\nI see.\n<CLEAR>\nI see.\n<END>"
+  },
+  {
+   "jp": "ここは貴方の様に、\n\n非力な者の来る場所ではありませんよ。\n<END>",
+   "en": "You understand, yes?\n\nI see.\n<END>"
+  },
+  {
+   "jp": "いったい、何をしているのです。\n<END>",
+   "en": "I see.\n<END>"
+  },
+  {
+   "jp": "仕事\n<END>",
+   "en": "Work.\n<END>"
+  },
+  {
+   "jp": "仲魔探し\n<END>",
+   "en": "Find demons.\n<END>"
+  },
+  {
+   "jp": "鍛練\n<END>",
+   "en": "Training.\n<END>"
+  },
+  {
+   "jp": "悪魔退治\n<END>",
+   "en": "Demon hunting.\n<END>"
+  },
+  {
+   "jp": "よけいなお世話だ\n<END>",
+   "en": "None of your business.\n<END>"
+  },
+  {
+   "jp": "私達の領域で、\n\n勝手に商売をされては困りますね。\n<END>",
+   "en": "That is my view.\n\nI see.\n<END>"
+  },
+  {
+   "jp": "私達の領域で、\n\n勝手に商売をされては困りますね。\n<CLEAR>\n早々に、お立ち退き願いたい。\n<END>",
+   "en": "That is my view.\n\nI see.\n<CLEAR>\nI see.\n<END>"
+  },
+  {
+   "jp": "身分の違う恋というのは、\n\n聞いた事がありますが。\n\n\n<PAUSE>\n身分違いの主従関係とは。\n<CLEAR>\nまあ、それもまた一興。\n<END>",
+   "en": "I see.\n\nI see.\n\n\n<PAUSE>\nI see.\n<CLEAR>\nI see.\n<END>"
+  },
+  {
+   "jp": "身分の違う恋というのは、\n\n聞いた事がありますが。\n\n\n<PAUSE>\n身分違いの主従関係とは。\n<CLEAR>\nナンセンスです。\n<END>",
+   "en": "I see.\n\nI see.\n\n\n<PAUSE>\nI see.\n<CLEAR>\nI see.\n<END>"
+  },
+  {
+   "jp": "そんなもの。\n<CLEAR>\nわざわざここでやらなくても、\n\nよろしいでしょう。\n<END>",
+   "en": "I see.\n<CLEAR>\nI see.\n\nI see.\n<END>"
+  },
+  {
+   "jp": "そうですか。\n\n\n<PAUSE>\nでは私も、\n\n\n<DPAUSE>\n貴方相手に鍛練とやらをしてみますか。\n<END>",
+   "en": "I see.\n\n\n<PAUSE>\nThat is my view.\n\n\n<DPAUSE>\nYou understand, yes?\n<END>"
+  },
+  {
+   "jp": "倒して、その後はどうするのです。\n\n\n<PAUSE>\nその向こうに、何か目的はあるのですか。\n<END>",
+   "en": "I see.\n\n\n<PAUSE>\nI see.\n<END>"
+  },
+  {
+   "jp": "倒して、その後はどうするのです。\n\n\n<PAUSE>\nおやめなさい。\n<CLEAR>\nむなしさをいくら積み重ねたところで、\n\n魂が次なるステージに昇る事は、\n\n\n<DPAUSE>\nありません。\n<END>",
+   "en": "I see.\n\n\n<PAUSE>\nI see.\n<CLEAR>\nI see.\n\nI see.\n\n\n<DPAUSE>\nI see.\n<END>"
+  },
+  {
+   "jp": "よけいな事をするから、\n\n\n<DPAUSE>\n「お世話」\n<DPAUSE>\nと言うのです。\n\n\n<PAUSE>\nまったく、言葉の使い方一つ知らないとは。\n<END>",
+   "en": "I see.\n\n\n<DPAUSE>\nI see.\n<DPAUSE>\nI see.\n\n\n<PAUSE>\nI see.\n<END>"
+  },
+  {
+   "jp": "今の言葉、\n<DPAUSE>\n\n\nそっくり貴方にお返ししましょう。\n<CLEAR>\n私達の日常に首を突っ込む貴方こそ、\n\n「よけいなお世話」なのですよ。\n<END>",
+   "en": "I see.\n<DPAUSE>\n\n\nYou understand, yes?\n<CLEAR>\nYou understand, yes?\n\nI see.\n<END>"
+  },
+  {
+   "jp": "ようこそ、招かれざる侵入者殿。\n<END>",
+   "en": "I see.\n<END>"
+  },
+  {
+   "jp": "ご用向きは、何でしょうかな。\n<END>",
+   "en": "What business brings you here?\n<END>"
+  },
+  {
+   "jp": "仲魔になれ\n<END>",
+   "en": "Join me.\n<END>"
+  },
+  {
+   "jp": "なんかくれ\n<END>",
+   "en": "Give me something.\n<END>"
+  },
+  {
+   "jp": "話がある\n<END>",
+   "en": "I want to talk.\n<END>"
+  },
+  {
+   "jp": "去れ\n<END>",
+   "en": "Begone.\n<END>"
+  },
+  {
+   "jp": "気の早い御仁だ。\n\n会話の楽しみ方を、知らぬとみえる。\n\n\n<PAUSE>\n風情のない。\n<END>",
+   "en": "I see.\n\nI see.\n\n\n<PAUSE>\nI see.\n<END>"
+  },
+  {
+   "jp": "たわむれを。\n<CLEAR>\n己の力量が分かっていれば、\n\n\n<DPAUSE>\nその様な事、口が裂けても言えないはず。\n<END>",
+   "en": "I see.\n<CLEAR>\nI see.\n\n\n<DPAUSE>\nI see.\n<END>"
+  },
+  {
+   "jp": "物乞いになってまで生きようとするとは。\n\nまったく、涙を誘いますね。\n<CLEAR>\nここに、<$80><$14>ほどあります。\n\n\n<PAUSE>\n少ないですが、貴方には十分でしょう。\n\n\n<PAUSE>\n新しい靴でも、買って下さい。\n<END>",
+   "en": "I shall ignore that begging.\n\nI see.\n<CLEAR>\nI have <$80><$14> here.\n\n\n<PAUSE>\nIt is little, but enough for you.\n\n\n<PAUSE>\nI see.\n<END>"
+  },
+  {
+   "jp": "下せんな口からは、\n\n意地汚い言葉しか生まれないのですか。\n<CLEAR>\nやはり、\n<DPAUSE>\n貴方とは話すべきでなかった。\n<END>",
+   "en": "I see.\n\nI see.\n<CLEAR>\nI see.\n<DPAUSE>\nYou understand, yes?\n<END>"
+  },
+  {
+   "jp": "果して、身のある話ができるかどうか。\n<CLEAR>\n物欲に用いる以外の口を、\n\n貴方が持っていれば良いのですが。\n<END>",
+   "en": "I see.\n<CLEAR>\nI see.\n\nYou understand, yes?\n<END>"
+  },
+  {
+   "jp": "もちろんです。\n\nこれ以上、貴重な時間を費やすなど、\n\nばかばかしいにも程がある。\n<END>",
+   "en": "I see.\n\nI see.\n\nI see.\n<END>"
+  },
+  {
+   "jp": "貴重な時間を割いたからには、\n\nただという訳には、いきませんよ。\n<CLEAR>\n多少の犠牲は、覚悟して頂かないと。\n<END>",
+   "en": "I see.\n\nI see.\n<CLEAR>\nI see.\n<END>"
+  },
+  {
+   "jp": "感謝なさい。今日の私は機嫌が良い。\n<CLEAR>\n本来ならば貴方の様な、\n\nちっぽけな虫けらと話す口など、\n\n持ち合わせていないのですが。\n<END>",
+   "en": "That is my view.\n<CLEAR>\nYou understand, yes?\n\nI see.\n\nI see.\n<END>"
+  },
+  {
+   "jp": "ここで何をしているのです、\n<DPAUSE>\n虫けら殿。\n<END>",
+   "en": "I see.\n<DPAUSE>\nI see.\n<END>"
+  },
+  {
+   "jp": "仕事\n<END>",
+   "en": "Work.\n<END>"
+  },
+  {
+   "jp": "仲魔探し\n<END>",
+   "en": "Find demons.\n<END>"
+  },
+  {
+   "jp": "鍛練\n<END>",
+   "en": "Training.\n<END>"
+  },
+  {
+   "jp": "悪魔退治\n<END>",
+   "en": "Demon hunting.\n<END>"
+  },
+  {
+   "jp": "よけいなお世話だ\n<END>",
+   "en": "None of your business.\n<END>"
+  },
+  {
+   "jp": "そのいで立ちを見れば、\n\nどの様な職業かは、見当がつきます。\n<END>",
+   "en": "I see.\n\nI see.\n<END>"
+  },
+  {
+   "jp": "そのいで立ちを見れば、\n\nどの様な職業かは、見当がつきます。\n\n\n<PAUSE>\nかわいそうですが。\n<CLEAR>\n私に出会ったのを不運と思って、\n\nあきらめて下さい。\n<END>",
+   "en": "I see.\n\nI see.\n\n\n<PAUSE>\nI see.\n<CLEAR>\nThat is my view.\n\nI see.\n<END>"
+  },
+  {
+   "jp": "貴方が仲魔を大切に扱うとは、思えません。\n<CLEAR>\n私に声をかけるなど、\n\n見当違いもいいところです。\n<END>",
+   "en": "I may become your demon.\n<CLEAR>\nThat is my view.\n\nI see.\n<END>"
+  },
+  {
+   "jp": "貴方が仲魔を大切に扱うとは、思えません。\n<CLEAR>\n私に声をかけるなど、\n\n見当違いもはなはだしい。\n<END>",
+   "en": "I may become your demon.\n<CLEAR>\nThat is my view.\n\nI see.\n<END>"
+  },
+  {
+   "jp": "そうですか。\n\n\n<PAUSE>\n私には、悪魔を殺しているだけに\n\n見えるのですが。\n<END>",
+   "en": "I see.\n\n\n<PAUSE>\nDemons are the subject.\n\nI see.\n<END>"
+  },
+  {
+   "jp": "そうですか。\n\n\n<PAUSE>\nでは。\n<CLEAR>\n私も貴方相手に、\n\n鍛練とやらをしてみますか。\n<END>",
+   "en": "I see.\n\n\n<PAUSE>\nThen.\n<CLEAR>\nYou understand, yes?\n\nTraining, is it?\n<END>"
+  },
+  {
+   "jp": "ばかげている。\n\n\n<PAUSE>\n私達を殺しても、\n\n根本的な解決にはならないと言うのに。\n<CLEAR>\n倒すべきは、\n<DPAUSE>\n貴方がた人間の心に巣喰う\n\n\n<PAUSE>\n魔、\n<DPAUSE>\nなのですよ。\n<END>",
+   "en": "Absurd.\n\n\n<PAUSE>\nThat is my view.\n\nI see.\n<CLEAR>\nI see.\n<DPAUSE>\nYou understand, yes?\n\n\n<PAUSE>\nI see.\n<DPAUSE>\nI see.\n<END>"
+  },
+  {
+   "jp": "ばかげている。\n\n\n<PAUSE>\n私達を殺しても、\n\n根本的な解決にはならないと言うのに。\n<CLEAR>\n倒すべきは、\n<DPAUSE>\n貴方がた虫けらの心に巣喰う\n\n\n<PAUSE>\n魔、\n<DPAUSE>\nなのですよ。\n<CLEAR>\n微力ながら、\n\nそのお手伝いをさせて頂きましょう。\n<END>",
+   "en": "Absurd.\n\n\n<PAUSE>\nThat is my view.\n\nI see.\n<CLEAR>\nI see.\n<DPAUSE>\nYou understand, yes?\n\n\n<PAUSE>\nI see.\n<DPAUSE>\nI see.\n<CLEAR>\nI see.\n\nI see.\n<END>"
+  },
+  {
+   "jp": "よけいな事をするから、\n\n\n<DPAUSE>\n「お世話」\n<DPAUSE>\nと言うのです。\n\n\n<PAUSE>\nまったく、言葉の使い方一つ知らないとは。\n<END>",
+   "en": "I see.\n\n\n<DPAUSE>\nI see.\n<DPAUSE>\nI see.\n\n\n<PAUSE>\nI see.\n<END>"
+  },
+  {
+   "jp": "今の言葉、\n<DPAUSE>\n\n\nそっくり貴方にお返ししましょう。\n<CLEAR>\n私達の日常に首を突っ込む貴方こそ、\n\n「よけいなお世話」なのですよ。\n<END>",
+   "en": "I see.\n<DPAUSE>\n\n\nYou understand, yes?\n<CLEAR>\nYou understand, yes?\n\nI see.\n<END>"
+  },
+  {
+   "jp": "私は<$80><$12>、<$80><$10>\n\nと申す者。\n<END>",
+   "en": "I am <$80><$12>, <$80><$10>\n\nby name.\n<END>"
+  },
+  {
+   "jp": "どうか、貴方の名をお聞かせ願いたい。\n<END>",
+   "en": "You understand, yes?\n<END>"
+  },
+  {
+   "jp": "名乗る\n<END>",
+   "en": "Give your name.\n<END>"
+  },
+  {
+   "jp": "名乗らない\n<END>",
+   "en": "Do not give it.\n<END>"
+  },
+  {
+   "jp": "ほほう。\n\nでは貴方が、噂の悪魔召喚師殿でしたか。\n<CLEAR>\nそのただならぬ気配。\n\n私も、薄々感づいてはいたのですが。\n<CLEAR>\nどうです。\n\n私を仲魔に加えてみては。\n\n\n<PAUSE>\n損のない取り引きだと思いますが、\n<DPAUSE>\nお互い。\n<END>",
+   "en": "Ho ho.\n\nDemons are the subject.\n<CLEAR>\nI see.\n\nThat is my view.\n<CLEAR>\nI see.\n\nI may become your demon.\n\n\n<PAUSE>\nI see.\n<DPAUSE>\nI see.\n<END>"
+  },
+  {
+   "jp": "ほほう。\n\nでは貴方が、噂の悪魔召喚師殿でしたか。\n<END>",
+   "en": "Ho ho.\n\nDemons are the subject.\n<END>"
+  },
+  {
+   "jp": "ほほう。\n\nでは貴方が、噂の悪魔召喚師殿でしたか。\n<CLEAR>\nどれ程の腕前か、ぜひこの目で確かめたい。\n\n手加減は抜きですよ。\n<CLEAR>\nいざ。\n<END>",
+   "en": "Ho ho.\n\nDemons are the subject.\n<CLEAR>\nI see.\n\nI see.\n<CLEAR>\nI see.\n<END>"
+  },
+  {
+   "jp": "ほほう。\n\nまあ、良しとしましょう。\n\n\n<PAUSE>\nだいたいの見当は、ついています。\n<END>",
+   "en": "Ho ho.\n\nI see.\n\n\n<PAUSE>\nI see.\n<END>"
+  },
+  {
+   "jp": "これは、いささか心外ですね。\n\n\n<PAUSE>\nゼントルマンとしての教育が、\n\n行き届いていないとみえる。\n<CLEAR>\nご両親のお顔を、ぜひ拝見したいものです。\n<END>",
+   "en": "I see.\n\n\n<PAUSE>\nI see.\n\nI see.\n<CLEAR>\nI see.\n<END>"
+  },
+  {
+   "jp": "ほほう。\n\n名乗る名前もないとみえる。\n<CLEAR>\nその様な<$80><$24>馬の骨<$80><$20>を斬ったとあらば、\n\nそれこそ、我が一族の名折れ。\n<CLEAR>\nそれではごきげんよう、\n<PAUSE>\n<$80><$24>馬の骨<$80><$20>殿。\n<END>",
+   "en": "Ho ho.\n\nTell me your name.\n<CLEAR>\nI see.\n\nPlease look after my kin.\n<CLEAR>\nFarewell.\n<PAUSE>\nI see.\n<END>"
+  },
+  {
+   "jp": "貴方にとって、\n\n悪魔の存在とは何なのですか。\n<END>",
+   "en": "You understand, yes?\n\nDemons are the subject.\n<END>"
+  },
+  {
+   "jp": "ぜひ、お聞かせ願いたい。\n<END>",
+   "en": "I see.\n<END>"
+  },
+  {
+   "jp": "共に戦う仲間\n<END>",
+   "en": "Companions in battle.\n<END>"
+  },
+  {
+   "jp": "召使い\n<END>",
+   "en": "Servants.\n<END>"
+  },
+  {
+   "jp": "目的のための手段\n<END>",
+   "en": "Means to an end.\n<END>"
+  },
+  {
+   "jp": "仲間、\n<DPAUSE>\nですか。\n\n\n<PAUSE>\n美しい言葉ですね。\n<CLEAR>\n金では買えぬ何かを求め、\n\n明日をも知れぬ暮らしを続ける男。\n\n私以外にようやく見つけました。\n<CLEAR>\nよろしいでしょう。\n\n私が力を貸して差し上げます。\n<END>",
+   "en": "I see.\n<DPAUSE>\nI see.\n\n\n<PAUSE>\nI see.\n<CLEAR>\nYou think only of money.\n\nI see.\n\nThat is my view.\n<CLEAR>\nI see.\n\nThat is my view.\n<END>"
+  },
+  {
+   "jp": "共に助け合おう、\n<DPAUSE>\nと言うのですか。\n\n\n<PAUSE>\n美しいですね。\n<CLEAR>\nさすが、\n<DPAUSE>\nぬるま湯に首までつかりきった、\n\n人の子の言う事は違う。\n<CLEAR>\n結局最後に頼れるのは、己の力だけ。\n\n違いますかな、\n<DPAUSE>\nぬるま湯の君。\n<END>",
+   "en": "I see.\n<DPAUSE>\nI see.\n\n\n<PAUSE>\nI see.\n<CLEAR>\nI see.\n<DPAUSE>\nI see.\n\nChild of man.\n<CLEAR>\nI see.\n\nI see.\n<DPAUSE>\nI see.\n<END>"
+  },
+  {
+   "jp": "そうです。\n\n尊きお方に仕える事こそ、我が喜び。\n\n\n<PAUSE>\nおっと。\n<CLEAR>\n誤解なさらないで下さい。\n\n\n<PAUSE>\n貴方の事を言っている訳ではありません。\n<END>",
+   "en": "I see.\n\nI see.\n\n\n<PAUSE>\nI see.\n<CLEAR>\nI see.\n\n\n<PAUSE>\nYou understand, yes?\n<END>"
+  },
+  {
+   "jp": "しょせんは、己の手足に過ぎぬ。\n\nそう、おっしゃいますか。\n\n\n<PAUSE>\n氷の様な御仁ですね。\n<CLEAR>\nまさに、\n<DPAUSE>\n「悪魔のごとき」\n<DPAUSE>\nという\n\n形容詞がぴったりだ。\n<END>",
+   "en": "I see.\n\nI see.\n\n\n<PAUSE>\nI see.\n<CLEAR>\nI see.\n<DPAUSE>\nDemons are the subject.\n<DPAUSE>\nI see.\n\nI see.\n<END>"
+  },
+  {
+   "jp": "実に合理的な考えですね。\n\n気に入りました。\n\n\n<PAUSE>\nなる程。\n<CLEAR>\n友情などという絵空事を唱える愚か者には、\n\n命のやり取りなど、できますまい。\n\n\n<PAUSE>\n仲魔になる事、考えてもよさそうですね。\n<END>",
+   "en": "I see.\n\nI like it.\n\n\n<PAUSE>\nI see.\n<CLEAR>\nI see.\n\nMy life is at stake.\n\n\n<PAUSE>\nI may become your demon.\n<END>"
+  },
+  {
+   "jp": "しょせんは、道具に過ぎぬ。\n\nそう、おっしゃいますか。\n<CLEAR>\n「悪魔」\n<DPAUSE>\nという言葉は、\n\n貴方にこそふさわしい。\n<END>",
+   "en": "I see.\n\nI see.\n<CLEAR>\nDemons are the subject.\n<DPAUSE>\nI see.\n\nYou understand, yes?\n<END>"
+  },
+  {
+   "jp": "人の子は何故、\n\n馬小屋のごとき狭く小さな家に、\n\n好んで住むのですか。\n<CLEAR>\n特にこの街の様な、都市の人間です。\n<CLEAR>\n貴方ほどの方ならば、\n\n一国一城の主になれようものを。\n<END>",
+   "en": "Child of man.\n\nI see.\n\nI see.\n<CLEAR>\nI see.\n<CLEAR>\nYou understand, yes?\n\nI see.\n<END>"
+  },
+  {
+   "jp": "貴方は、今の暮らしに満足なのですか。\n<END>",
+   "en": "You understand, yes?\n<END>"
+  },
+  {
+   "jp": "満足している\n<END>",
+   "en": "I am satisfied.\n<END>"
+  },
+  {
+   "jp": "不満だ\n<END>",
+   "en": "I am not satisfied.\n<END>"
+  },
+  {
+   "jp": "住まいの大小など、たいした事ではないと\n\nおおせですか。\n\nもっと、大きな問題があると。\n<CLEAR>\n感服の至りです。\n\n\n<PAUSE>\n私の力、ぜひお役立て頂きたい。\n<END>",
+   "en": "I see.\n\nI see.\n\nI see.\n<CLEAR>\nI see.\n\n\n<PAUSE>\nThat is my view.\n<END>"
+  },
+  {
+   "jp": "これは心外。\n\n\n<PAUSE>\n野心なき者に、成功は訪れません。\n<CLEAR>\nこんな小者に、\n\n希望を見い出そうとしていたとは。\n\n\n<PAUSE>\n私も、焼きが回りましたか。\n<END>",
+   "en": "How offensive.\n\n\n<PAUSE>\nI see.\n<CLEAR>\nI see.\n\nI see.\n\n\n<PAUSE>\nThat is my view.\n<END>"
+  },
+  {
+   "jp": "私が力を貸せば、\n\n貴方を一国一城の主に仕立て上げるなど、\n\nたやすい事。\n<CLEAR>\nそれを考えれば、\n\n今ここで払う代価など、安い物ですよ。\n<END>",
+   "en": "That is my view.\n\nYou understand, yes?\n\nI see.\n<CLEAR>\nI see.\n\nI see.\n<END>"
+  },
+  {
+   "jp": "そうです。\n\nその内なる炎で、\n\n全てを焼いておしまいなさい。\n<END>",
+   "en": "I see.\n\nI see.\n\nI see.\n<END>"
+  },
+  {
+   "jp": "街の急速な発展は、\n\n時に、社会のひずみを引き起こしますね。\n<CLEAR>\nそう、\n<DPAUSE>\n犯罪や貧困のような。\n<CLEAR>\n社会の底辺に住まう者達を見て、\n<END>",
+   "en": "I see.\n\nSociety is distorted.\n<CLEAR>\nI see.\n<DPAUSE>\nI see.\n<CLEAR>\nSociety is distorted.\n<END>"
+  },
+  {
+   "jp": "貴方は、何を感じますか。\n<END>",
+   "en": "You understand, yes?\n<END>"
+  },
+  {
+   "jp": "同情\n<END>",
+   "en": "Pity.\n<END>"
+  },
+  {
+   "jp": "怒り\n<END>",
+   "en": "Anger.\n<END>"
+  },
+  {
+   "jp": "別に何も\n<END>",
+   "en": "Nothing.\n<END>"
+  },
+  {
+   "jp": "貴方が同情するのは、同じ種族である\n\n人間にだけではありませんか。\n<CLEAR>\n自然とて、開発の進む街から見れば\n\n弱者なのですよ。\n\n\n<PAUSE>\n私達魔界の者とて、同じです。\n<END>",
+   "en": "You understand, yes?\n\nI see.\n<CLEAR>\nI see.\n\nI see.\n\n\n<PAUSE>\nThat is my view.\n<END>"
+  },
+  {
+   "jp": "貴方が同情するのは、同じ種族である\n\n人間にだけではありませんか。\n<CLEAR>\n自然とて、開発の進む街から見れば\n\n弱者なのですよ。\n\n\n<PAUSE>\n私達魔界の者とて、同じです。\n<CLEAR>\nそれを、分かって頂けないとは。\n<END>",
+   "en": "You understand, yes?\n\nI see.\n<CLEAR>\nI see.\n\nI see.\n\n\n<PAUSE>\nThat is my view.\n<CLEAR>\nI see.\n<END>"
+  },
+  {
+   "jp": "ほほう。\n\n\n<PAUSE>\n社会を構成する歯車の一つである貴方が、\n\n社会に怒りを持つとは。\n<CLEAR>\nそれともそれは、\n\n\n<DPAUSE>\n歯車になってしまった自分に対する怒り、\n\nですかね。\n<END>",
+   "en": "Ho ho.\n\n\n<PAUSE>\nYou understand, yes?\n\nSociety is distorted.\n<CLEAR>\nI see.\n\n\n<DPAUSE>\nI see.\n\nI see.\n<END>"
+  },
+  {
+   "jp": "ほほう。\n\n\n<PAUSE>\n社会を構成する歯車の一つである貴方が、\n\n社会に怒りを持つとは。\n<END>",
+   "en": "Ho ho.\n\n\n<PAUSE>\nYou understand, yes?\n\nSociety is distorted.\n<END>"
+  },
+  {
+   "jp": "自分の身に火の粉が降りかかるまでは、\n\n高みの見物ですか。\n<CLEAR>\nそのような心根の方には、\n\n私の力、お貸しできません。\n<END>",
+   "en": "I see.\n\nI see.\n<CLEAR>\nI see.\n\nThat is my view.\n<END>"
+  },
+  {
+   "jp": "自分の身に火の粉が降りかかるまでは、\n\n高みの見物ですか。\n<CLEAR>\n貴方も、しょせんは人の子ですね。\n\n\n<PAUSE>\n幻滅しましたよ。\n<END>",
+   "en": "I see.\n\nI see.\n<CLEAR>\nChild of man.\n\n\n<PAUSE>\nI see.\n<END>"
+  },
+  {
+   "jp": "人の子は働き者ですね、感心します。\n\n働いて働いて\n<DPAUSE>\n働いて、\n\n\n<DPAUSE>\nいったい何の得になるのです。\n<CLEAR>\n死んでしまえば、何も残らないのに。\n<END>",
+   "en": "Child of man.\n\nI see.\n<DPAUSE>\nI see.\n\n\n<DPAUSE>\nI see.\n<CLEAR>\nI see.\n<END>"
+  },
+  {
+   "jp": "虚しい限りではありませんか。\n<END>",
+   "en": "I see.\n<END>"
+  },
+  {
+   "jp": "確かに虚しい\n<END>",
+   "en": "It is empty.\n<END>"
+  },
+  {
+   "jp": "生きて行くためだ\n<END>",
+   "en": "To keep living.\n<END>"
+  },
+  {
+   "jp": "そうです。\n\n\n<PAUSE>\n働く者から、頂けば良いのです。\n<CLEAR>\n微力ながら、\n\nお手伝いをして差し上げましょう。\n<END>",
+   "en": "I see.\n\n\n<PAUSE>\nI see.\n<CLEAR>\nI see.\n\nI see.\n<END>"
+  },
+  {
+   "jp": "やっと気が付きましたか。\n\n安心なさい。\n<CLEAR>\n貴方のつまらない人生に、\n\n私が終止符を打って差し上げましょう。\n<END>",
+   "en": "I see.\n\nI see.\n<CLEAR>\nYou understand, yes?\n\nThat is my view.\n<END>"
+  },
+  {
+   "jp": "最近の若者にしては、\n\n立派な心構えですね。\n\n感心します。\n<END>",
+   "en": "I see.\n\nI see.\n\nI see.\n<END>"
+  },
+  {
+   "jp": "働いた者から、少し頂けば良いのですよ。\n<END>",
+   "en": "I see.\n<END>"
+  },
+  {
+   "jp": "真っ暗で、出口の分からない迷宮に、\n\nただ一人、放り込まれたとしましょう。\n<END>",
+   "en": "I see.\n\nI see.\n<END>"
+  },
+  {
+   "jp": "その時、貴方ならどうしますか。\n<END>",
+   "en": "You understand, yes?\n<END>"
+  },
+  {
+   "jp": "出口を探し回る\n<END>",
+   "en": "Search for the exit.\n<END>"
+  },
+  {
+   "jp": "あきらめる\n<END>",
+   "en": "Give up.\n<END>"
+  },
+  {
+   "jp": "助けを求めて叫ぶ\n<END>",
+   "en": "Cry out for help.\n<END>"
+  },
+  {
+   "jp": "やみくもに、\n<DPAUSE>\nですか。\n\n\n<PAUSE>\nまあ、行動力だけはある様ですが。\n<CLEAR>\nそこに私の知恵が加われば、\n\n恐いものはなくなりますよ。\n<END>",
+   "en": "I see.\n<DPAUSE>\nI see.\n\n\n<PAUSE>\nI see.\n<CLEAR>\nThat is my view.\n\nI see.\n<END>"
+  },
+  {
+   "jp": "やみくもに、\n<DPAUSE>\nですか。\n\n\n<PAUSE>\nまあ、何もしないよりは、\n\n幾分ましですが。\n<END>",
+   "en": "I see.\n<DPAUSE>\nI see.\n\n\n<PAUSE>\nI see.\n\nI see.\n<END>"
+  },
+  {
+   "jp": "それでは私を仲間にすることも、\n\nあきらめるといいでしょう。\n<END>",
+   "en": "That is my view.\n\nI see.\n<END>"
+  },
+  {
+   "jp": "貴方は、共に危険を分かち合うべき\n\n人間ではありません。\n<CLEAR>\n私とした事が。\n\n\n<PAUSE>\n見当違いだったようですね。\n<END>",
+   "en": "You understand, yes?\n\nI see.\n<CLEAR>\nThat is my view.\n\n\n<PAUSE>\nI see.\n<END>"
+  },
+  {
+   "jp": "生きるためには何でもする、\n\nそう言われるのですね。\n<END>",
+   "en": "I see.\n\nI see.\n<END>"
+  },
+  {
+   "jp": "そんな事をしたら、\n\nどんな魔物を呼んでしまうか、\n\n分かりませんよ。\n<CLEAR>\nこんな風にね。\n<END>",
+   "en": "I see.\n\nI see.\n\nI see.\n<CLEAR>\nI see.\n<END>"
+  },
+  {
+   "jp": "この辺りでは、見かけない顔ですが。\n<END>",
+   "en": "I see.\n<END>"
+  },
+  {
+   "jp": "名はなんと申すのです。\n<END>",
+   "en": "Tell me your name.\n<END>"
+  },
+  {
+   "jp": "名乗る\n<END>",
+   "en": "Give your name.\n<END>"
+  },
+  {
+   "jp": "名乗らない\n<END>",
+   "en": "Do not give it.\n<END>"
+  },
+  {
+   "jp": "お前から名乗れ\n<END>",
+   "en": "You name yourself first.\n<END>"
+  },
+  {
+   "jp": "ほほう。\n\nでは貴方が、噂の悪魔召喚師殿でしたか。\n<CLEAR>\nそのただならぬ気配。\n\n私も、薄々感づいてはいたのですが。\n<CLEAR>\nどうです。\n\n私を仲魔に加えてみては。\n<END>",
+   "en": "Ho ho.\n\nDemons are the subject.\n<CLEAR>\nI see.\n\nThat is my view.\n<CLEAR>\nI see.\n\nI may become your demon.\n<END>"
+  },
+  {
+   "jp": "ほほう。\n\nでは貴方が、噂の悪魔召喚師殿でしたか。\n<CLEAR>\nどれ程の腕前か、ぜひこの目で確かめたい。\n\n手加減は抜きですよ。\n\n\n<PAUSE>\nいざ。\n<END>",
+   "en": "Ho ho.\n\nDemons are the subject.\n<CLEAR>\nI see.\n\nI see.\n\n\n<PAUSE>\nI see.\n<END>"
+  },
+  {
+   "jp": "ほほう。\n\nまあ、良しとしましょう。\n\n\n<PAUSE>\nだいたいの見当は、ついています。\n<END>",
+   "en": "Ho ho.\n\nI see.\n\n\n<PAUSE>\nI see.\n<END>"
+  },
+  {
+   "jp": "ほほう。\n\n名乗る名前もないとみえる。\n<CLEAR>\nその様な<$80><$24>馬の骨<$80><$20>を斬ったとあらば、\n\nそれこそ、我が一族の名折れ。\n<CLEAR>\nそれではごきげんよう、\n<PAUSE>\n<$80><$24>馬の骨<$80><$20>殿。\n<END>",
+   "en": "Ho ho.\n\nTell me your name.\n<CLEAR>\nI see.\n\nPlease look after my kin.\n<CLEAR>\nFarewell.\n<PAUSE>\nI see.\n<END>"
+  },
+  {
+   "jp": "これはこれは、とんだ失礼を。\n\n私は<$80><$12>、<$80><$10>\n\nと申す者。\n<CLEAR>\nして、貴方は…\n<DPAUSE>\n…\n<DPAUSE>\n…\n<DPAUSE>\n…\n<DPAUSE>\n\n\nなんと！\n\n\n<PAUSE>\n数々の無礼な振る舞い、お許し頂きたい。\n<CLEAR>\n微力ながら、\n\nお手伝いをして差し上げましょう。\n<END>",
+   "en": "I see.\n\nI am <$80><$12>, <$80><$10>\n\nby name.\n<CLEAR>\nYou understand, yes?\n<DPAUSE>\n...\n<DPAUSE>\n...\n<DPAUSE>\n...\n<DPAUSE>\n\n\nI see.\n\n\n<PAUSE>\nI see.\n<CLEAR>\nI see.\n\nI see.\n<END>"
+  },
+  {
+   "jp": "残念ながら、貴方がお聞きになられても、\n\n分かりはしますまい。\n\n\n<PAUSE>\n教養のない、貴方には。\n<END>",
+   "en": "You understand, yes?\n\nI see.\n\n\n<PAUSE>\nYou understand, yes?\n<END>"
+  },
+  {
+   "jp": "この私と、契約したいのですか。\n<END>",
+   "en": "Let us discuss the contract.\n<END>"
+  },
+  {
+   "jp": "そうだ\n<END>",
+   "en": "Yes.\n<END>"
+  },
+  {
+   "jp": "違う\n<END>",
+   "en": "No.\n<END>"
+  },
+  {
+   "jp": "よろしい。\n<END>",
+   "en": "Very well.\n<END>"
+  },
+  {
+   "jp": "では。\n<END>",
+   "en": "Then.\n<END>"
+  },
+  {
+   "jp": "まったく。\n<CLEAR>\n「身の程知らず」\n<DPAUSE>\nとは、\n\n\n<DPAUSE>\n貴方のためにある様な言葉ですね。\n<END>",
+   "en": "Honestly.\n<CLEAR>\nI see.\n<DPAUSE>\nI see.\n\n\n<DPAUSE>\nYou understand, yes?\n<END>"
+  },
+  {
+   "jp": "そうですか。\n\nならば、貴方に用はありません。\n<END>",
+   "en": "I see.\n\nYou understand, yes?\n<END>"
+  },
+  {
+   "jp": "そうですか。\n\nならば、貴方には消えて頂きましょう。\n<END>",
+   "en": "I see.\n\nYou understand, yes?\n<END>"
+  },
+  {
+   "jp": "話し合いの前に、\n\n武器を置くのが礼儀でしょう。\n<END>",
+   "en": "I see.\n\nI see.\n<END>"
+  },
+  {
+   "jp": "銃を外して頂けますね。\n<END>",
+   "en": "Remove your gun.\n<END>"
+  },
+  {
+   "jp": "外す\n<END>",
+   "en": "Remove it.\n<END>"
+  },
+  {
+   "jp": "外さない\n<END>",
+   "en": "Do not remove it.\n<END>"
+  },
+  {
+   "jp": "いいでしょう。\n<END>",
+   "en": "Very well.\n<END>"
+  },
+  {
+   "jp": "いいでしょう。\n<END>",
+   "en": "Very well.\n<END>"
+  },
+  {
+   "jp": "悪く思わないで下さいね。\n\n貴方に生きていられると、迷惑なのです。\n<END>",
+   "en": "I see.\n\nYou understand, yes?\n<END>"
+  },
+  {
+   "jp": "そうですか。\n\nまあ、私を恐ろしいと思う気持ちは、\n\n分からなくもありません。\n<CLEAR>\nいいでしょう。\n<END>",
+   "en": "I see.\n\nThat is my view.\n\nI see.\n<CLEAR>\nVery well.\n<END>"
+  },
+  {
+   "jp": "そうですか。\n<CLEAR>\n悪く思わないで下さいね。\n\n貴方に生きていられると、迷惑なのです。\n<END>",
+   "en": "I see.\n<CLEAR>\nI see.\n\nYou understand, yes?\n<END>"
+  },
+  {
+   "jp": "貴方と遊んでいる時間は、ないのです。\n<END>",
+   "en": "You understand, yes?\n<END>"
+  },
+  {
+   "jp": "そこをどいて頂けますね。\n<END>",
+   "en": "I see.\n<END>"
+  },
+  {
+   "jp": "道を開ける\n<END>",
+   "en": "Open the way.\n<END>"
+  },
+  {
+   "jp": "どかない\n<END>",
+   "en": "Do not move.\n<END>"
+  },
+  {
+   "jp": "攻撃\n<END>",
+   "en": "Attack.\n<END>"
+  },
+  {
+   "jp": "なかなか物分かりの良い御仁だ。\n\n<$80><$14>を、差し上げましょう。\n\n\n<PAUSE>\nつまらない物ですが、貴方には十分です。\n<END>",
+   "en": "I see.\n\nI shall give you <$80><$14>.\n\n\n<PAUSE>\nIt is trivial, but enough for you.\n<END>"
+  },
+  {
+   "jp": "なかなか物分かりの良い御仁だ。\n\n\n<PAUSE>\n己の身分を、わきまえていらっしゃる。\n<END>",
+   "en": "I see.\n\n\n<PAUSE>\nI see.\n<END>"
+  },
+  {
+   "jp": "もう二度と、\n\nその汚らわしい顔を、見せないで下さい。\n<END>",
+   "en": "I see.\n\nI see.\n<END>"
+  },
+  {
+   "jp": "まだ話は終わっていない。\n\nそう、\n<DPAUSE>\nおっしゃるのですか。\n<END>",
+   "en": "I see.\n\nI see.\n<DPAUSE>\nI see.\n<END>"
+  },
+  {
+   "jp": "まだ話は終わっていない。\n\nそう、\n<DPAUSE>\nおっしゃるのですか。\n<END>",
+   "en": "I see.\n\nI see.\n<DPAUSE>\nI see.\n<END>"
+  },
+  {
+   "jp": "貴方は、自分の身分をわきまえていない。\n\n本来なら、剣のサビにするのも\n\n嫌なのですが。\n<END>",
+   "en": "You understand, yes?\n\nDraw your sword.\n\nI see.\n<END>"
+  },
+  {
+   "jp": "ひきょうな。\n<END>",
+   "en": "I see.\n<END>"
+  },
+  {
+   "jp": "ひきょうな。\n<END>",
+   "en": "I see.\n<END>"
+  },
+  {
+   "jp": "私の力を、あてにしているのですか。\n<END>",
+   "en": "That is my view.\n<END>"
+  },
+  {
+   "jp": "そうだ\n<END>",
+   "en": "Yes.\n<END>"
+  },
+  {
+   "jp": "違う\n<END>",
+   "en": "No.\n<END>"
+  },
+  {
+   "jp": "やはりそうでしたか。\n\n\n<PAUSE>\nいいでしょう。\n<END>",
+   "en": "I see.\n\n\n<PAUSE>\nVery well.\n<END>"
+  },
+  {
+   "jp": "やはりそうでしたか。\n\n\n<PAUSE>\nいいでしょう。\n<END>",
+   "en": "I see.\n\n\n<PAUSE>\nVery well.\n<END>"
+  },
+  {
+   "jp": "やはりそうでしたか。\n\nまあ、悪くない話ですね。\n\n\n<PAUSE>\n考えてみましょう。\n<END>",
+   "en": "I see.\n\nI see.\n\n\n<PAUSE>\nI see.\n<END>"
+  },
+  {
+   "jp": "そうでしたか。\n<CLEAR>\n私としては、\n\n力を貸して差し上げても良かったのですが。\n<END>",
+   "en": "I see.\n<CLEAR>\nThat is my view.\n\nI see.\n<END>"
+  },
+  {
+   "jp": "そうでしたか。\n<CLEAR>\nそれでは、\n\n気持ちだけでも受け取って下さいますか。\n<CLEAR>\n<$80><$14>です。\n\n\n<PAUSE>\nささやかですが、貴方には十分でしょう。\n<END>",
+   "en": "I see.\n<CLEAR>\nThen, I see.\n<CLEAR>\nIt is <$80><$14>.\n\n\n<PAUSE>\nYou understand, yes?\n<END>"
+  },
+  {
+   "jp": "そうでしたか。\n\nそれでは、私はこの辺で。\n\n\n<PAUSE>\nご武運を。\n<END>",
+   "en": "I see.\n\nThat is my view.\n\n\n<PAUSE>\nMay fortune favor you.\n<END>"
+  },
+  {
+   "jp": "話し合いに、ＳＷＯＲＤは必要ないはず。\n<CLEAR>\n私としても、\n\n貴方に傷を負わせるつもりはありません。\n\n紳士的に、事を進めましょう。\n<END>",
+   "en": "Show me that SWORD.\n<CLEAR>\nThat is my view.\n\nYou understand, yes?\n\nI see.\n<END>"
+  },
+  {
+   "jp": "お互いに武器を置く。\n<PAUSE>\nよろしいですか。\n<END>",
+   "en": "I see.\n<PAUSE>\nI see.\n<END>"
+  },
+  {
+   "jp": "いいだろう\n<END>",
+   "en": "Very well.\n<END>"
+  },
+  {
+   "jp": "断る\n<END>",
+   "en": "Refuse.\n<END>"
+  },
+  {
+   "jp": "油断させて攻撃\n<END>",
+   "en": "Attack while he is off guard.\n<END>"
+  },
+  {
+   "jp": "貴方の気持ちは、分かりました。\n<CLEAR>\nいいでしょう。\n\n仲魔になって差し上げます。\n<END>",
+   "en": "You understand, yes?\n<CLEAR>\nVery well.\n\nI may become your demon.\n<END>"
+  },
+  {
+   "jp": "いいでしょう。\n<END>",
+   "en": "Very well.\n<END>"
+  },
+  {
+   "jp": "こんな事は、したくなかったのですが。\n<CLEAR>\n悪く思わないで下さい。\n\n貴方に生きていられては、迷惑なのです。\n<END>",
+   "en": "I see.\n<CLEAR>\nI see.\n\nYou understand, yes?\n<END>"
+  },
+  {
+   "jp": "私を、お疑いですか。\n\n貴方に信用して頂けないとは。\n<CLEAR>\nここに、<$80><$14>だけあります。\n\nこれで私の気持ち、理解して頂けますね。\n<END>",
+   "en": "That is my view.\n\nYou understand, yes?\n<CLEAR>\nI have <$80><$14> here.\n\nThat is my view.\n<END>"
+  },
+  {
+   "jp": "まあ確かに、\n\n\n<DPAUSE>\n見ず知らずの他人を信じろと言うのは、\n\n無理な相談でしたね。\n<CLEAR>\n特に、こんな場所では。\n<END>",
+   "en": "I see.\n\n\n<DPAUSE>\nI see.\n\nI see.\n<CLEAR>\nI see.\n<END>"
+  },
+  {
+   "jp": "貴方がその気なら、仕方がありませんね。\n<CLEAR>\n私は<$80><$12>、<$80><$10>。\n\n我が名誉に賭けて、貴方を討ち取ります。\n<END>",
+   "en": "You understand, yes?\n<CLEAR>\nI am <$80><$12>, <$80><$10>.\n\nYou understand, yes?\n<END>"
+  },
+  {
+   "jp": "人の子め！\n<END>",
+   "en": "Child of man!\n<END>"
+  },
+  {
+   "jp": "おろかな。\n\n\n<PAUSE>\n人の子の考えなど、全てお見通しです。\n<CLEAR>\n私を裏切った罪、その体でつぐなうが良い！\n<END>",
+   "en": "Foolish.\n\n\n<PAUSE>\nChild of man.\n<CLEAR>\nThat is my view.\n<END>"
+  },
+  {
+   "jp": "うるおいのない生活は、\n\n人の心を暗く沈ませるものですね。\n<CLEAR>\n日々の生活に張りを持たせる意味でも、\n<END>",
+   "en": "I see.\n\nI see.\n<CLEAR>\nI see.\n<END>"
+  },
+  {
+   "jp": "貴方は何か、趣味を持っておられますか。\n<END>",
+   "en": "You understand, yes?\n<END>"
+  },
+  {
+   "jp": "お茶を少々\n<END>",
+   "en": "A little tea.\n<END>"
+  },
+  {
+   "jp": "剣術を少々\n<END>",
+   "en": "A little swordplay.\n<END>"
+  },
+  {
+   "jp": "ゲームを少々\n<END>",
+   "en": "A few games.\n<END>"
+  },
+  {
+   "jp": "趣味はない\n<END>",
+   "en": "No hobby.\n<END>"
+  },
+  {
+   "jp": "ほほう。\n\n顔に似合わず、風流な趣味をお持ちだ。\n\n\n<PAUSE>\nいや、これは失言。\n<CLEAR>\n貴方とは、話が合いそうですね。\n\n\n<PAUSE>\n仲魔になる事、考えてもよさそうです。\n<END>",
+   "en": "Ho ho.\n\nWhat is your hobby?\n\n\n<PAUSE>\nI see.\n<CLEAR>\nYou understand, yes?\n\n\n<PAUSE>\nI may become your demon.\n<END>"
+  },
+  {
+   "jp": "ほほう。\n\n顔に似合わず、風流な趣味をお持ちだ。\n<END>",
+   "en": "Ho ho.\n\nWhat is your hobby?\n<END>"
+  },
+  {
+   "jp": "ほほう。\n\n趣味と実益を兼ねていらっしゃるのですか。\n<END>",
+   "en": "Ho ho.\n\nWhat is your hobby?\n<END>"
+  },
+  {
+   "jp": "ほほう。\n\n趣味と実益を兼ねていらっしゃるのですか。\n\n\n<PAUSE>\nそれとも。\n<CLEAR>\n悪魔を斬るのが、趣味とでも。\n<END>",
+   "en": "Ho ho.\n\nWhat is your hobby?\n\n\n<PAUSE>\nI see.\n<CLEAR>\nDemons are the subject.\n<END>"
+  },
+  {
+   "jp": "ほほう。\n\nゲームとは。\n\n\n<PAUSE>\n実は、ここだけの話。\n<CLEAR>\n私も少々たしなむのです。\n\n貴方とは、気が合いそうですね。\n\n\n<PAUSE>\n仲魔になって差し上げても、よさそうです。\n<END>",
+   "en": "Ho ho.\n\nI see.\n\n\n<PAUSE>\nI see.\n<CLEAR>\nThat is my view.\n\nYou understand, yes?\n\n\n<PAUSE>\nI may become your demon.\n<END>"
+  },
+  {
+   "jp": "ほほう。\n\n恐ろしい人の子にも、\n\nその様な側面があったとは。\n<CLEAR>\n人は、見かけによらぬものですね。\n<END>",
+   "en": "Ho ho.\n\nChild of man.\n\nI see.\n<CLEAR>\nI see.\n<END>"
+  },
+  {
+   "jp": "つまらない人ですね。\n\n何が楽しくて、生きているのです。\n<END>",
+   "en": "I see.\n\nI see.\n<END>"
+  },
+  {
+   "jp": "ほほう。\n\n趣味が持てぬ程、\n\n悪魔殺しで忙しいのですか。\n<CLEAR>\nでは私が、暇を作って差し上げましょう。\n\n\n<PAUSE>\nあの世で、五目並べでもしていなさい。\n<END>",
+   "en": "Ho ho.\n\nWhat is your hobby?\n\nDemons are the subject.\n<CLEAR>\nThat is my view.\n\n\n<PAUSE>\nI see.\n<END>"
+  },
+  {
+   "jp": "何か、私をうならせる様な\n<END>",
+   "en": "That is my view.\n<END>"
+  },
+  {
+   "jp": "技を見せては頂けませんか。\n<END>",
+   "en": "I see.\n<END>"
+  },
+  {
+   "jp": "１人バックドロップ\n<END>",
+   "en": "Solo back drop.\n<END>"
+  },
+  {
+   "jp": "剣舞\n<END>",
+   "en": "Sword dance.\n<END>"
+  },
+  {
+   "jp": "詩吟\n<END>",
+   "en": "Poetry chant.\n<END>"
+  },
+  {
+   "jp": "岩石割り\n<END>",
+   "en": "Rock breaking.\n<END>"
+  },
+  {
+   "jp": "ヒンドゥスクワット\n<END>",
+   "en": "Hindu squats.\n<END>"
+  },
+  {
+   "jp": "なんとシンプル\n<DPAUSE>\nかつ\n<DPAUSE>\n大胆。\n<CLEAR>\n感服致しました。\n<END>",
+   "en": "I see.\n<DPAUSE>\nI see.\n<DPAUSE>\nI see.\n<CLEAR>\nI am impressed.\n<END>"
+  },
+  {
+   "jp": "なんとまあ、\n<DPAUSE>\n思い切った芸なのでしょう。\n\n\n<PAUSE>\nですが。\n<CLEAR>\nいったい何の役に立つのです。\n<END>",
+   "en": "I see.\n<DPAUSE>\nI see.\n\n\n<PAUSE>\nI see.\n<CLEAR>\nI see.\n<END>"
+  },
+  {
+   "jp": "ほほう。\n\nこれはお見事。\n<CLEAR>\n貴方は優れた剣士であると同時に、\n\nすばらしい文化人でもあるようだ。\n\n\n<PAUSE>\n感服致しました。\n<CLEAR>\nさすがは、私の主君となるお方。\n\n\n<PAUSE>\nこの意味は、お分かりですね。\n<END>",
+   "en": "Ho ho.\n\nI see.\n<CLEAR>\nDraw your sword.\n\nI see.\n\n\n<PAUSE>\nI am impressed.\n<CLEAR>\nThat is my view.\n\n\n<PAUSE>\nI see.\n<END>"
+  },
+  {
+   "jp": "ほほう。\n\n鋭い振りですね。\n\n\n<PAUSE>\n殺気をはらんでいる。\n<CLEAR>\nその剣で、どれだけの悪魔が斬られた事か。\n<END>",
+   "en": "Ho ho.\n\nI see.\n\n\n<PAUSE>\nI see.\n<CLEAR>\nDraw your sword.\n<END>"
+  },
+  {
+   "jp": "ほほう。\n\nこれはお見事。\n<CLEAR>\n貴方は優れた剣士であると同時に、\n\nすばらしい文化人でもあるようだ。\n\n\n<PAUSE>\n感服致しました。\n<CLEAR>\n仲魔になる事、考えてもよさそうですね。\n<END>",
+   "en": "Ho ho.\n\nI see.\n<CLEAR>\nDraw your sword.\n\nI see.\n\n\n<PAUSE>\nI am impressed.\n<CLEAR>\nI may become your demon.\n<END>"
+  },
+  {
+   "jp": "う、\n<DPAUSE>\nこれは。\n\n\n<PAUSE>\n貴方のお手並みの程は、分かりました。\n\n\n<PAUSE>\n分かりましたので、\n<DPAUSE>\nう。\n<CLEAR>\nその、\n<DPAUSE>\nしばし休まれてはいかがですか。\n\n\n<PAUSE>\nあ、あまり張り叫んでばかりいると、\n\nのどにも、\n<DPAUSE>\nう、\n<DPAUSE>\n悪いですよ。\n<CLEAR>\nあぁ。\n\n\n<PAUSE>\n<$80><$14>を差し上げます。\n\nど、どうか、ごようしゃを。\n<END>",
+   "en": "I see.\n<DPAUSE>\nI see.\n\n\n<PAUSE>\nYou understand, yes?\n\n\n<PAUSE>\nI see.\n<DPAUSE>\nI see.\n<CLEAR>\nI see.\n<DPAUSE>\nI see.\n\n\n<PAUSE>\nI see.\n\nI see.\n<DPAUSE>\nI see.\n<DPAUSE>\nI see.\n<CLEAR>\nI see.\n\n\n<PAUSE>\nPlease take <$80><$14>.\n\nI see.\n<END>"
+  },
+  {
+   "jp": "・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\nほほう。\n\n\n<PAUSE>\nお見事。\n\n感服致しました。\n<CLEAR>\n条件しだいでは、助力をおしみませんよ。\n<END>",
+   "en": "...\n<DPAUSE>\n...\n<DPAUSE>\n...\n<DPAUSE>\nHo ho.\n\n\n<PAUSE>\nI see.\n\nI am impressed.\n<CLEAR>\nI see.\n<END>"
+  },
+  {
+   "jp": "・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\nどうされました。\n\n\n<PAUSE>\nうずくまって。\n<CLEAR>\nここに、<$80><$14>だけあります。\n\nこれで、ばんそうこうでも買われると良い。\n\n\n<PAUSE>\nお大事になされよ。\n<END>",
+   "en": "...\n<DPAUSE>\n...\n<DPAUSE>\n...\n<DPAUSE>\nI see.\n\n\n<PAUSE>\nI see.\n<CLEAR>\nI have <$80><$14> here.\n\nI see.\n\n\n<PAUSE>\nI see.\n<END>"
+  },
+  {
+   "jp": "・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\nほほう。\n\n\n<PAUSE>\n見事な足腰ですな、\n<PAUSE>\nまったく。\n<CLEAR>\nはぁ……\n\n\n<PAUSE>\n貴方に期待した私が、あさはかでした。\n<END>",
+   "en": "...\n<DPAUSE>\n...\n<DPAUSE>\n...\n<DPAUSE>\nHo ho.\n\n\n<PAUSE>\nI see.\n<PAUSE>\nHonestly.\n<CLEAR>\nI see.\n\n\n<PAUSE>\nYou understand, yes?\n<END>"
+  },
+  {
+   "jp": "・\n<DPAUSE>\n・\n<DPAUSE>\n・\n<DPAUSE>\n準備体操は、終わりましたか。\n<CLEAR>\nそれでは、参られよ。\n\nいざ。\n<END>",
+   "en": "...\n<DPAUSE>\n...\n<DPAUSE>\n...\n<DPAUSE>\nI see.\n<CLEAR>\nI see.\n\nI see.\n<END>"
+  },
+  {
+   "jp": "先程から気になっていたのですが。\n<END>",
+   "en": "I see.\n<END>"
+  },
+  {
+   "jp": "そちらの貴婦人は、貴方の恋人なのですか。\n<END>",
+   "en": "You understand, yes?\n<END>"
+  },
+  {
+   "jp": "そうだ\n<END>",
+   "en": "Yes.\n<END>"
+  },
+  {
+   "jp": "違う\n<END>",
+   "en": "No.\n<END>"
+  },
+  {
+   "jp": "誰がこんな女\n<END>",
+   "en": "Who would take this woman?\n<END>"
+  },
+  {
+   "jp": "<$80><$17>：ちょ、\n<DPAUSE>\nちょっと！\n\n\n<DPAUSE>\nいつから、そうなったのよ！\n\n\n<PAUSE>\n勘違いしないで！！\n<CLEAR>\nおやおや。\n\n仲のおよろしい事で。\n\n\n<PAUSE>\n私は邪魔者ですかな。\n<END>",
+   "en": "<$80><$17>: W-wait,\n<DPAUSE>\nI see.\n\n\n<DPAUSE>\nI see.\n\n\n<PAUSE>\nI see.\n<CLEAR>\nI see.\n\nI see.\n\n\n<PAUSE>\nThat is my view.\n<END>"
+  },
+  {
+   "jp": "<$80><$17>：ちょ、\n<DPAUSE>\nちょっと！\n\n\n<DPAUSE>\nいつから、そうなったのよ！\n\n\n<PAUSE>\n勘違いしないで！！\n<CLEAR>\n<$80><$25>ビターーーーン！！<$80><$20>\n<CLEAR>\n仲のおよろしい事で。\n\n\n<PAUSE>\nおやおや。\n\n殿方が、うずくまっておいでですよ。\n<END>",
+   "en": "<$80><$17>: W-wait,\n<DPAUSE>\nI see.\n\n\n<DPAUSE>\nI see.\n\n\n<PAUSE>\nI see.\n<CLEAR>\n<$80><$25>SLAAAP!!<$80><$20>\n<CLEAR>\nI see.\n\n\n<PAUSE>\nI see.\n\nI see.\n<END>"
+  },
+  {
+   "jp": "そうですか。\n\n\n<PAUSE>\nこの様に美しい方がおられるのなら、\n\nぜひお仲魔に加えて頂きたい。\n<END>",
+   "en": "I see.\n\n\n<PAUSE>\nI see.\n\nI may become your demon.\n<END>"
+  },
+  {
+   "jp": "そうですか。\n\nそれでは、この方は頂いて行きますよ。\n<CLEAR>\n<$80><$17>：じょうだんじゃないよ！\n\n\n<PAUSE>\n誰が、こんな奴と。\n\nふざけないで！\n<CLEAR>\n何と言う、はしたない言葉。\n\n\n<PAUSE>\n黙ってたたずんでいれば、美しいものを。\n<CLEAR>\n<$80><$17>：言ったわね！\n<END>",
+   "en": "I see.\n\nI see.\n<CLEAR>\n<$80><$17>: Not a chance!\n\n\n<PAUSE>\nI see.\n\nI see.\n<CLEAR>\nI see.\n\n\n<PAUSE>\nI see.\n<CLEAR>\n<$80><$17>: You said it!\n<END>"
+  },
+  {
+   "jp": "<$80><$17>：ちょっと待ちなさいよ。\n\n\n<PAUSE>\nあたしのこと、そういう目で見てたわけ？\n\n\n<PAUSE>\nいくらあんたでも、\n<DPAUSE>\n許さないわよ！\n<CLEAR>\n仲のよろしい事だ。\n\n私は、邪魔者の様ですね。\n<END>",
+   "en": "<$80><$17>: W-wait,\n\n\n<PAUSE>\nI see.\n\n\n<PAUSE>\nI see.\n<DPAUSE>\nI see.\n<CLEAR>\nI see.\n\nThat is my view.\n<END>"
+  },
+  {
+   "jp": "<$80><$17>：ちょっと待ちなさいよ。\n\n\n<PAUSE>\nあたしのこと、そういう目で見てたわけ？\n\n\n<PAUSE>\nいくらあんたでも、\n<DPAUSE>\n許さないわよ！\n<CLEAR>\n敵前で仲間割れとは、おろかな。\n<END>",
+   "en": "<$80><$17>: W-wait,\n\n\n<PAUSE>\nI see.\n\n\n<PAUSE>\nI see.\n<DPAUSE>\nI see.\n<CLEAR>\nI see.\n<END>"
+  },
+  {
+   "jp": "貴方は剣と銃、どちらがお好みですか。\n<END>",
+   "en": "Draw your sword.\n<END>"
+  },
+  {
+   "jp": "剣\n<END>",
+   "en": "Sword.\n<END>"
+  },
+  {
+   "jp": "銃\n<END>",
+   "en": "Gun.\n<END>"
+  },
+  {
+   "jp": "そうでしょう、そうでしょう。\n<CLEAR>\n剣が敵の肉体に沈む時の、\n\nあの感触は、何物にも代え難い。\n<CLEAR>\n貴方とは、気が合いそうです。\n\n\n<PAUSE>\n仲魔になる事、考えてもよさそうですね。\n<END>",
+   "en": "I see.\n<CLEAR>\nDraw your sword.\n\nI see.\n<CLEAR>\nYou understand, yes?\n\n\n<PAUSE>\nI may become your demon.\n<END>"
+  },
+  {
+   "jp": "ほほう。\n\n\n<PAUSE>\nそれでは、\n\n<NNAME>陽皇覇剣<$80><$20>をご存じですか。\n<CLEAR>\nそのやいばの前では、\n\nいかなる守りも役に立たないと、\n\n伝えられております。\n<CLEAR>\nやはり武人として生まれたからには、\n\n一度は名剣を手にしてみたいものです。\n<END>",
+   "en": "Ho ho.\n\n\n<PAUSE>\nThen,\n\n<NNAME> Sun King Sword<$80><$20>, do you know it?\n<CLEAR>\nI see.\n\nI see.\n\nI see.\n<CLEAR>\nI see.\n\nDraw your sword.\n<END>"
+  },
+  {
+   "jp": "そうですか。\n\nそれでは、我が剣を受けるがよろしい。\n<END>",
+   "en": "I see.\n\nDraw your sword.\n<END>"
+  },
+  {
+   "jp": "そうですか。\n\n\n<PAUSE>\nあいにく銃には興味がないのですが。\n<CLEAR>\nここに、<$80><$14>だけあります。\n\n新しい銃を買う時の、たしにして下さい。\n\n\n<PAUSE>\nそれでは、\n<DPAUSE>\nご武運を。\n<END>",
+   "en": "I see.\n\n\n<PAUSE>\nRemove your gun.\n<CLEAR>\nI have <$80><$14> here.\n\nRemove your gun.\n\n\n<PAUSE>\nThen,\n<DPAUSE>\nMay fortune favor you.\n<END>"
+  },
+  {
+   "jp": "そうですか。\n\n\n<PAUSE>\n私は、あまり好きになれません。\n<CLEAR>\n確かに、実用的ではありますが。\n\nこの手で敵を倒したという実感がないので。\n\n\n<PAUSE>\n時代に沿わない美意識ですがね。\n<END>",
+   "en": "I see.\n\n\n<PAUSE>\nThat is my view.\n<CLEAR>\nI see.\n\nI see.\n\n\n<PAUSE>\nI see.\n<END>"
+  },
+  {
+   "jp": "最近では人の子も、\n\nなかなかの料理通になったと聞きます。\n<END>",
+   "en": "Child of man.\n\nWhat food do you prefer?\n<END>"
+  },
+  {
+   "jp": "貴方は、どの様な料理がお好みですか。\n<END>",
+   "en": "You understand, yes?\n<END>"
+  },
+  {
+   "jp": "ステーキ\n<END>",
+   "en": "Steak.\n<END>"
+  },
+  {
+   "jp": "魚料理\n<END>",
+   "en": "Fish dishes.\n<END>"
+  },
+  {
+   "jp": "ラーメン\n<END>",
+   "en": "Ramen.\n<END>"
+  },
+  {
+   "jp": "携帯固形食料\n<END>",
+   "en": "Portable rations.\n<END>"
+  },
+  {
+   "jp": "その様な犬のえさ、\n\n私は食べる口を持っていません。\n<CLEAR>\nだいたい肉ばかり食べるから、\n\nその様に血の気が多くなるのです。\n<CLEAR>\n少しはつつしんだ方が、良いのでは。\n<END>",
+   "en": "I see.\n\nThat is my view.\n<CLEAR>\nI see.\n\nBlood may be spilled tonight.\n<CLEAR>\nI see.\n<END>"
+  },
+  {
+   "jp": "その様な犬のえさ、\n\n私は食べる口を持っていません。\n<CLEAR>\nまったく。\n\n\n<PAUSE>\n肉ばかり食べるから、凶暴になるのです。\n<END>",
+   "en": "I see.\n\nThat is my view.\n<CLEAR>\nHonestly.\n\n\n<PAUSE>\nI see.\n<END>"
+  },
+  {
+   "jp": "ほほう、好みが合いますね。\n\nフカヒレやキャビアは、絶品ですからね。\n<CLEAR>\n至福の時とは、\n\nああいう物を食す時間を指すのでしょう。\n<END>",
+   "en": "I see.\n\nI see.\n<CLEAR>\nI see.\n\nI see.\n<END>"
+  },
+  {
+   "jp": "ほほう、好みが合いますね。\n<CLEAR>\nおおかた貴方の場合は、\n\nシラスやニボシでしょうけれど。\n<CLEAR>\nお、\n<DPAUSE>\nこれは失言を。\n<END>",
+   "en": "I see.\n<CLEAR>\nYou understand, yes?\n\nI see.\n<CLEAR>\nI see.\n<DPAUSE>\nI see.\n<END>"
+  },
+  {
+   "jp": "ほほう、好みが合いますね。\n\n\n<PAUSE>\n十年に一度くらいは、\n\n庶民の味も食しておきませぬと。\n<CLEAR>\n何事も、勉強ですから。\n<END>",
+   "en": "I see.\n\n\n<PAUSE>\nI see.\n\nI see.\n<CLEAR>\nI see.\n<END>"
+  },
+  {
+   "jp": "ほほう。\n\n\n<PAUSE>\n風のうわさでは聞き及んでいますが、\n\nいかんせん庶民の料理。\n<CLEAR>\n私の手元には、届きません。\n\n\n<PAUSE>\nさぞかし、美味なのでしょうね。\n<CLEAR>\nいい機会です。\n\nこれから食して来ましょう。\n<END>",
+   "en": "Ho ho.\n\n\n<PAUSE>\nI see.\n\nWhat food do you prefer?\n<CLEAR>\nThat is my view.\n\n\n<PAUSE>\nI see.\n<CLEAR>\nI see.\n\nI see.\n<END>"
+  },
+  {
+   "jp": "ほほう。\n\nこれは変った趣味をお持ちだ。\n\n貴方とは、気が合いそうです。\n<END>",
+   "en": "Ho ho.\n\nWhat is your hobby?\n\nYou understand, yes?\n<END>"
+  },
+  {
+   "jp": "ふうむ。\n\n\n<PAUSE>\nあれはあれで、趣深いのですが。\n<END>",
+   "en": "I see.\n\n\n<PAUSE>\nI see.\n<END>"
+  },
+  {
+   "jp": "これ以上貴方と話していても、\n\n身のある会話はできそうにないですね。\n<END>",
+   "en": "You understand, yes?\n\nI see.\n<END>"
+  },
+  {
+   "jp": "それでは、ごきげんよう。\n<END>",
+   "en": "Farewell, then.\n<END>"
+  },
+  {
+   "jp": "別れを言う\n<END>",
+   "en": "Say farewell.\n<END>"
+  },
+  {
+   "jp": "引き止める\n<END>",
+   "en": "Stop him.\n<END>"
+  },
+  {
+   "jp": "ご武運を。\n<END>",
+   "en": "May fortune favor you.\n<END>"
+  },
+  {
+   "jp": "もう二度と。\n\n\n<PAUSE>\n私の前に現われないで下さい。\n<END>",
+   "en": "I see.\n\n\n<PAUSE>\nThat is my view.\n<END>"
+  },
+  {
+   "jp": "しつこい人ですね。\n\n\n<PAUSE>\n分かりました。\n\n貴方の熱意には、負けましたよ。\n<END>",
+   "en": "I see.\n\n\n<PAUSE>\nI see.\n\nYou understand, yes?\n<END>"
+  },
+  {
+   "jp": "なんですか。\n\nこれ以上、何の話があると言うのです。\n\n\n<PAUSE>\nさては、物乞いですか。\n<CLEAR>\nここに、<$80><$14>だけあります。\n\n少ないですが、貴方には十分でしょう。\n<END>",
+   "en": "I see.\n\nI see.\n\n\n<PAUSE>\nI shall ignore that begging.\n<CLEAR>\nI have <$80><$14> here.\n\nIt is little, but enough for you.\n<END>"
+  },
+  {
+   "jp": "しつこい人ですね。\n\n\n<PAUSE>\nいいでしょう。\n\n剣をお取りなさい。\n<CLEAR>\n相手になって差し上げます。\n<END>",
+   "en": "I see.\n\n\n<PAUSE>\nVery well.\n\nTake up your sword.\n<CLEAR>\nI see.\n<END>"
+  },
+  {
+   "jp": "その物騒な物を、外しては頂けませんか。\n<END>",
+   "en": "I see.\n<END>"
+  },
+  {
+   "jp": "そう、そのＳＷＯＲＤです。\n<END>",
+   "en": "Show me that SWORD.\n<END>"
+  },
+  {
+   "jp": "外す\n<END>",
+   "en": "Remove it.\n<END>"
+  },
+  {
+   "jp": "外さない\n<END>",
+   "en": "Do not remove it.\n<END>"
+  },
+  {
+   "jp": "いいでしょう。\n\n\n<PAUSE>\n仲魔になる事、考えてもよさそうですね。\n<END>",
+   "en": "Very well.\n\n\n<PAUSE>\nI may become your demon.\n<END>"
+  },
+  {
+   "jp": "いいでしょう。\n<END>",
+   "en": "Very well.\n<END>"
+  },
+  {
+   "jp": "悪く思わないで下さいね。\n\n貴方に生きていられると、迷惑なのです。\n<END>",
+   "en": "I see.\n\nYou understand, yes?\n<END>"
+  },
+  {
+   "jp": "そうですか。\n<CLEAR>\nまあ、私を恐ろしいと思う気持ちは、\n\n分からないこともありません。\n\nいいでしょう。\n<END>",
+   "en": "I see.\n<CLEAR>\nThat is my view.\n\nI see.\n\nVery well.\n<END>"
+  },
+  {
+   "jp": "そうですか。\n<CLEAR>\n悪く思わないで下さいね。\n\n貴方に生きていられると、迷惑なのです。\n<END>",
+   "en": "I see.\n<CLEAR>\nI see.\n\nYou understand, yes?\n<END>"
+  },
+  {
+   "jp": "この契約書にサインする勇気が、\n<END>",
+   "en": "Let us discuss the contract.\n<END>"
+  },
+  {
+   "jp": "貴方には、ありますかな。\n<END>",
+   "en": "You understand, yes?\n<END>"
+  },
+  {
+   "jp": "サインする\n<END>",
+   "en": "Sign.\n<END>"
+  },
+  {
+   "jp": "やめておく\n<END>",
+   "en": "Do not sign.\n<END>"
+  },
+  {
+   "jp": "後悔は、\n<DPAUSE>\nしないのですね。\n\n\n<PAUSE>\nいいでしょう。\n<END>",
+   "en": "I see.\n<DPAUSE>\nI see.\n\n\n<PAUSE>\nVery well.\n<END>"
+  },
+  {
+   "jp": "後悔は、\n<DPAUSE>\nしないのですね。\n<END>",
+   "en": "I see.\n<DPAUSE>\nI see.\n<END>"
+  },
+  {
+   "jp": "後悔は、\n<DPAUSE>\nしないのですね。\n\n\n<PAUSE>\nでは契約通り、\n\n貴方の魂を頂きます。\n<END>",
+   "en": "I see.\n<DPAUSE>\nI see.\n\n\n<PAUSE>\nLet us discuss the contract.\n\nYou understand, yes?\n<END>"
+  },
+  {
+   "jp": "そうですか。\n\nでは貴方の望みは、何なのです。\n<END>",
+   "en": "I see.\n\nYou understand, yes?\n<END>"
+  },
+  {
+   "jp": "そうですか。\n\nならば、貴方に用はありません。\n<END>",
+   "en": "I see.\n\nYou understand, yes?\n<END>"
+  },
+  {
+   "jp": "人の子よ。\n\n\n<PAUSE>\nここは異界。\n\n貴方は、招かれざる訪問者なのですよ。\n<CLEAR>\n血生臭いあまたの危険が、\n\n舌なめずりして待っています。\n<END>",
+   "en": "Child of man.\n\n\n<PAUSE>\nI see.\n\nYou understand, yes?\n<CLEAR>\nBlood may be spilled tonight.\n\nI see.\n<END>"
+  },
+  {
+   "jp": "それでも、探索を続けるのですか。\n<END>",
+   "en": "I see.\n<END>"
+  },
+  {
+   "jp": "その通り\n<END>",
+   "en": "That is right.\n<END>"
+  },
+  {
+   "jp": "続けたくはないが\n<END>",
+   "en": "I do not want to, but...\n<END>"
+  },
+  {
+   "jp": "何が、貴方をそうさせるのです。\n<CLEAR>\n暗く長い迷宮の向こうに、\n\nいったい何があると言うのです。\n<CLEAR>\n何を言っても、無駄の様ですね。\n\n\n<PAUSE>\nよろしい。\n\n私が力を貸して差し上げましょう。\n<END>",
+   "en": "You understand, yes?\n<CLEAR>\nI see.\n\nI see.\n<CLEAR>\nI see.\n\n\n<PAUSE>\nVery well.\n\nThat is my view.\n<END>"
+  },
+  {
+   "jp": "何が、貴方をそうさせるのです。\n<CLEAR>\n暗く長い迷宮の向こうに、\n\nいったい何があると言うのです。\n<CLEAR>\n何を言っても、無駄の様ですね。\n\n\n<PAUSE>\n分かりました。\n\n<$80><$14>を、差し上げましょう。\n<CLEAR>\n道中、お役立て下さい。\n\n\n<PAUSE>\nそれでは、\n<DPAUSE>\nご武運を。\n<END>",
+   "en": "You understand, yes?\n<CLEAR>\nI see.\n\nI see.\n<CLEAR>\nI see.\n\n\n<PAUSE>\nI see.\n\nI shall give you <$80><$14>.\n<CLEAR>\nI see.\n\n\n<PAUSE>\nThen,\n<DPAUSE>\nMay fortune favor you.\n<END>"
+  },
+  {
+   "jp": "ははは、正直な御仁だ。\n\n\n<PAUSE>\nその素直さ、気に入りました。\n<CLEAR>\n仲魔になる事、考えてもよさそうですね。\n<END>",
+   "en": "Ha ha ha, an honest person.\n\n\n<PAUSE>\nI see.\n<CLEAR>\nI may become your demon.\n<END>"
+  },
+  {
+   "jp": "ここで弱音を吐いて、どうするのです。\n\n顔を上げなさい。\n\n\n<PAUSE>\nうむ、目は光を失っていない様子。\n<CLEAR>\nその光で、\n\n暗く険しい道のりを照らすのです。\n<CLEAR>\nご武運を祈っておりますよ。\n<END>",
+   "en": "I see.\n\nI see.\n\n\n<PAUSE>\nI see.\n<CLEAR>\nI see.\n\nI see.\n<CLEAR>\nMay fortune favor you.\n<END>"
+  },
+  {
+   "jp": "この先も、道のりは険しそうですね。\n<CLEAR>\n私が力を貸して差し上げても、\n\nよろしいのですよ。\n<END>",
+   "en": "I see.\n<CLEAR>\nThat is my view.\n\nI see.\n<END>"
+  },
+  {
+   "jp": "貴方が、どうしてもと言うのなら。\n<END>",
+   "en": "You understand, yes?\n<END>"
+  },
+  {
+   "jp": "どうしても\n<END>",
+   "en": "I insist.\n<END>"
+  },
+  {
+   "jp": "お断りだ\n<END>",
+   "en": "No thanks.\n<END>"
+  },
+  {
+   "jp": "いいでしょう。\n<END>",
+   "en": "Very well.\n<END>"
+  },
+  {
+   "jp": "よろしい。\n<END>",
+   "en": "Very well.\n<END>"
+  },
+  {
+   "jp": "よろしい。\n<END>",
+   "en": "Very well.\n<END>"
+  },
+  {
+   "jp": "あまり、身のある話はできませんでしたが。\n\n\n<PAUSE>\n楽しい一時を過ごさせて頂きました。\n<CLEAR>\nこれはただの<$80><$14>ですが、\n\n受け取ってくれませんか。\n\n気持ちです。\n<END>",
+   "en": "I see.\n\n\n<PAUSE>\nI see.\n<CLEAR>\nPlease take <$80><$14>.\n\nI see.\n\nI see.\n<END>"
+  },
+  {
+   "jp": "どうやら、時間の無駄だった様ですね。\n\nごきげんよう、デビルサマナー殿。\n<END>",
+   "en": "I see.\n\nFarewell.\n<END>"
+  },
+  {
+   "jp": "この先はサマナーとしてではなく、\n\n貴方個人の意見としてお聞きしたい。\n<END>",
+   "en": "I see.\n\nYou understand, yes?\n<END>"
+  },
+  {
+   "jp": "貴方にとって、悪魔とはどんな存在ですか。\n<END>",
+   "en": "Demons are the subject.\n<END>"
+  },
+  {
+   "jp": "人間と同じ\n<END>",
+   "en": "Same as humans.\n<END>"
+  },
+  {
+   "jp": "優れた生き物\n<END>",
+   "en": "Superior beings.\n<END>"
+  },
+  {
+   "jp": "下僕\n<END>",
+   "en": "Servants.\n<END>"
+  },
+  {
+   "jp": "勘違いも、いいところだ。\n<CLEAR>\n貴方達の様に下等な生物と一緒にされては、\n\nいい迷惑です。\n\n\n<PAUSE>\n少しは、わきまえた方かと思いましたが。\n<END>",
+   "en": "I see.\n<CLEAR>\nYou understand, yes?\n\nI see.\n\n\n<PAUSE>\nI see.\n<END>"
+  },
+  {
+   "jp": "千年早い。\n<CLEAR>\n剣をお抜きなさい。\n\n己の未熟さ、その体で思い知るが良い。\n<END>",
+   "en": "I see.\n<CLEAR>\nDraw your sword.\n\nI see.\n<END>"
+  },
+  {
+   "jp": "良く分かっていらっしゃる。\n\n気に入りました。\n\n\n<PAUSE>\n仲魔になる事、考えてもよさそうですね。\n<END>",
+   "en": "I see.\n\nI like it.\n\n\n<PAUSE>\nI may become your demon.\n<END>"
+  },
+  {
+   "jp": "良く分かっていらっしゃる。\n\n気に入りました。\n\n\n<PAUSE>\n仲魔になる事、考えてもよさそうですね。\n<END>",
+   "en": "I see.\n\nI like it.\n\n\n<PAUSE>\nI may become your demon.\n<END>"
+  },
+  {
+   "jp": "当たり前です。\n\n\n<PAUSE>\n貴方達と一緒にされては、たまりません。\n<END>",
+   "en": "I see.\n\n\n<PAUSE>\nYou understand, yes?\n<END>"
+  },
+  {
+   "jp": "それが貴方の本心ですか。\n\n\n<PAUSE>\n貴方とは、相入れませんね。\n<END>",
+   "en": "You understand, yes?\n\n\n<PAUSE>\nYou understand, yes?\n<END>"
+  },
+  {
+   "jp": "私に対する挑戦ですね。\n\nいいでしょう。\n<END>",
+   "en": "That is my view.\n\nVery well.\n<END>"
+  },
+  {
+   "jp": "いい武器をお持ちだ。\n\nまさに、貴方の様な武人にふさわしい。\n<END>",
+   "en": "I see.\n\nYou understand, yes?\n<END>"
+  },
+  {
+   "jp": "そのＳＷＯＲＤ、見せて頂けませんか。\n<END>",
+   "en": "Show me that SWORD.\n<END>"
+  },
+  {
+   "jp": "渡す\n<END>",
+   "en": "Hand it over.\n<END>"
+  },
+  {
+   "jp": "見せるだけ\n<END>",
+   "en": "Only show it.\n<END>"
+  },
+  {
+   "jp": "見せない\n<END>",
+   "en": "Do not show it.\n<END>"
+  },
+  {
+   "jp": "見事だ。\n\nこの様な得物を手にできた事、\n\n武人としてのほまれです。\n<CLEAR>\nこれは、お返しします。\n\nそれから、<$80><$14>を。\n\n\n<PAUSE>\nすばらしい物を見せて頂いたお礼ですよ。\n<END>",
+   "en": "I see.\n\nI see.\n\nI see.\n<CLEAR>\nI see.\n\nPlease take <$80><$14>.\n\n\n<PAUSE>\nI see.\n<END>"
+  },
+  {
+   "jp": "敵前で武器を外すとは、おろかな。\n\nお命、頂きますよ。\n<END>",
+   "en": "I see.\n\nMy life is at stake.\n<END>"
+  },
+  {
+   "jp": "見事だ。\n\n\n<PAUSE>\nこの様な得物を手にできるとは、\n\n貴方は運が良い。\n<END>",
+   "en": "I see.\n\n\n<PAUSE>\nI see.\n\nYou understand, yes?\n<END>"
+  },
+  {
+   "jp": "見事だ。\n\n\n<PAUSE>\nこの様な得物、\n\n貴方にはもったいない。\n<END>",
+   "en": "I see.\n\n\n<PAUSE>\nI see.\n\nYou understand, yes?\n<END>"
+  },
+  {
+   "jp": "心の狭い御仁だ。\n\n私が奪うとでも、思ったのですか。\n\n\n<PAUSE>\n失望しました。\n<END>",
+   "en": "I see.\n\nThat is my view.\n\n\n<PAUSE>\nI see.\n<END>"
+  },
+  {
+   "jp": "心の狭い御仁だ。\n\n私が奪うとでも、思ったのですか。\n\n\n<PAUSE>\nその通りです。\n<END>",
+   "en": "I see.\n\nThat is my view.\n\n\n<PAUSE>\nI see.\n<END>"
+  },
+  {
+   "jp": "貴方、何か臭いますね。\n\n\n<PAUSE>\nそれに、\n<DPAUSE>\nそのみすぼらしい格好ときたら。\n\n見るに耐えかねます。\n<CLEAR>\n<$80><$14>を、差し上げましょう。\n<END>",
+   "en": "You understand, yes?\n\n\n<PAUSE>\nI see.\n<DPAUSE>\nI see.\n\nI see.\n<CLEAR>\nI shall give you <$80><$14>.\n<END>"
+  },
+  {
+   "jp": "新しい靴でも、お買いなさい。\n<END>",
+   "en": "I see.\n<END>"
+  },
+  {
+   "jp": "受け取る\n<END>",
+   "en": "Accept it.\n<END>"
+  },
+  {
+   "jp": "投げ返す\n<END>",
+   "en": "Throw it back.\n<END>"
+  },
+  {
+   "jp": "貴方の仲魔にだけは、\n\nなりたくありませんね。\n<CLEAR>\nその、あさましい心はともかく。\n\n\n<PAUSE>\n身なりだけでも、\n\nきちんと整えるがよろしい。\n<END>",
+   "en": "I may become your demon.\n\nI see.\n<CLEAR>\nI see.\n\n\n<PAUSE>\nI see.\n\nI see.\n<END>"
+  },
+  {
+   "jp": "あぁ、\n<DPAUSE>\nそこまで落ちぶれていようとは。\n\n\n<PAUSE>\n貴方には、\n\nプライドというものがないのですか。\n<END>",
+   "en": "Ah,\n<DPAUSE>\nI see.\n\n\n<PAUSE>\nYou understand, yes?\n\nI see.\n<END>"
+  },
+  {
+   "jp": "あぁ、\n<DPAUSE>\nそこまで落ちぶれていようとは。\n\n\n<PAUSE>\nあの世で、\n\nかせいだ金の使い道でも考えていれば良い！\n<END>",
+   "en": "Ah,\n<DPAUSE>\nI see.\n\n\n<PAUSE>\nI see.\n\nYou think only of money.\n<END>"
+  },
+  {
+   "jp": "ほほう。\n\n少しは、骨があるようですね。\n<CLEAR>\n私が仕えようというお方だ。\n\n\n<PAUSE>\nそうでなくては、困ります。\n<END>",
+   "en": "Ho ho.\n\nI see.\n<CLEAR>\nThat is my view.\n\n\n<PAUSE>\nI see.\n<END>"
+  },
+  {
+   "jp": "ほほう。\n\n少しは、骨があるようですね。\n<CLEAR>\n私が仕えようというお方だ。\n\n\n<PAUSE>\nそうでなくては、困ります。\n<END>",
+   "en": "Ho ho.\n\nI see.\n<CLEAR>\nThat is my view.\n\n\n<PAUSE>\nI see.\n<END>"
+  },
+  {
+   "jp": "ほほう。\n\n\n<PAUSE>\nそれは、私に対する挑戦ですか。\n<END>",
+   "en": "Ho ho.\n\n\n<PAUSE>\nThat is my view.\n<END>"
+  },
+  {
+   "jp": "私に、何を求めるのです。\n<END>",
+   "en": "That is my view.\n<END>"
+  },
+  {
+   "jp": "仲魔\n<END>",
+   "en": "Demon.\n<END>"
+  },
+  {
+   "jp": "金\n<END>",
+   "en": "Money.\n<END>"
+  },
+  {
+   "jp": "マグネタイト\n<END>",
+   "en": "Magnetite.\n<END>"
+  },
+  {
+   "jp": "いいでしょう。\n<END>",
+   "en": "Very well.\n<END>"
+  },
+  {
+   "jp": "よろしい。\n<END>",
+   "en": "Very well.\n<END>"
+  },
+  {
+   "jp": "おろかな。\n\n\n<PAUSE>\n死すべき定めの人の子に、\n\nこの命、預けるわけにはまいりません。\n<END>",
+   "en": "Foolish.\n\n\n<PAUSE>\nChild of man.\n\nMy life is at stake.\n<END>"
+  },
+  {
+   "jp": "やはり、金の事しか頭にない様ですね。\n\n\n<PAUSE>\nいいでしょう。\n\n<$80><$14>を、差し上げます。\n<CLEAR>\n少ないですが、貴方には十分すぎる。\n<END>",
+   "en": "You think only of money.\n\n\n<PAUSE>\nVery well.\n\nPlease take <$80><$14>.\n<CLEAR>\nIt is little, but more than enough.\n<END>"
+  },
+  {
+   "jp": "やはり、金の事しか頭にない様ですね。\n\n\n<PAUSE>\n汚らわしい。\n<END>",
+   "en": "You think only of money.\n\n\n<PAUSE>\nFilthy.\n<END>"
+  },
+  {
+   "jp": "いいでしょう。\n\n<$80><$14>を、差し上げます。\n<CLEAR>\n少ないですが、貴方には十分すぎる。\n<END>",
+   "en": "Very well.\n\nPlease take <$80><$14>.\n<CLEAR>\nIt is little, but more than enough.\n<END>"
+  },
+  {
+   "jp": "物欲のかたまりですね、\n<DPAUSE>\n貴方は。\n<END>",
+   "en": "I see.\n<DPAUSE>\nYou understand, yes?\n<END>"
+  },
+  {
+   "jp": "物欲のかたまりが！\n\n\n<PAUSE>\n汚らわしい！！\n<END>",
+   "en": "You mass of greed!\n\n\n<PAUSE>\nFilthy!!\n<END>"
+  },
+  {
+   "jp": "貴方、ずい分と腕が立ちそうですね。\n<END>",
+   "en": "You understand, yes?\n<END>"
+  },
+  {
+   "jp": "ぜひ、お手合わせを。\n<END>",
+   "en": "I see.\n<END>"
+  },
+  {
+   "jp": "受けて立つ\n<END>",
+   "en": "I accept.\n<END>"
+  },
+  {
+   "jp": "断る\n<END>",
+   "en": "Refuse.\n<END>"
+  },
+  {
+   "jp": "それでは！\n<CLEAR>\n我こそは<$80><$12>の一族、\n\n<$80><$10>と申す者。\n\n\n<PAUSE>\nいざ、\n<DPAUSE>\nお手並み拝見！\n<END>",
+   "en": "I see.\n<CLEAR>\nI am of clan <$80><$12>, I am called <$80><$10>.\n\n\n<PAUSE>\nNow,\n<DPAUSE>\nI see.\n<END>"
+  },
+  {
+   "jp": "ならば、貴方に用はありません。\n<CLEAR>\nもう二度と、私の前に現れないで頂きたい。\n\n\n<PAUSE>\n時間を無駄にしたくないので。\n<END>",
+   "en": "You understand, yes?\n<CLEAR>\nThat is my view.\n\n\n<PAUSE>\nI see.\n<END>"
+  },
+  {
+   "jp": "その物々しい出で立ちは、\n\n見かけ倒しですか。\n<END>",
+   "en": "I see.\n\nI see.\n<END>"
+  },
+  {
+   "jp": "ほほう。\n\n後世まで、汚名を残すおつもりですかな。\n\n\n<PAUSE>\nもっとも。\n<CLEAR>\n死んでゆく貴方にとっては、\n\n\n<DPAUSE>\n関係のない事ですが。\n<END>",
+   "en": "Ho ho.\n\nTell me your name.\n\n\n<PAUSE>\nI see.\n<CLEAR>\nYou understand, yes?\n\n\n<DPAUSE>\nI see.\n<END>"
+  },
+  {
+   "jp": "貴方、何か臭いますね。\n\n\n<PAUSE>\nそれに、\n<DPAUSE>\nそのみすぼらしい格好ときたら。\n\n見るに耐えかねます。\n<CLEAR>\n<$80><$14>を、差し上げましょう。\n<END>",
+   "en": "You understand, yes?\n\n\n<PAUSE>\nI see.\n<DPAUSE>\nI see.\n\nI see.\n<CLEAR>\nI shall give you <$80><$14>.\n<END>"
+  },
+  {
+   "jp": "新しい靴でも、お買いなさい。\n<END>",
+   "en": "I see.\n<END>"
+  },
+  {
+   "jp": "受け取る\n<END>",
+   "en": "Accept it.\n<END>"
+  },
+  {
+   "jp": "投げ返す\n<END>",
+   "en": "Throw it back.\n<END>"
+  },
+  {
+   "jp": "貴方の仲魔にだけは、\n\nなりたくありませんね。\n<CLEAR>\nその、あさましい心はともかく。\n\n\n<PAUSE>\n身なりだけでも、\n\nきちんと整えるがよろしい。\n<END>",
+   "en": "I may become your demon.\n\nI see.\n<CLEAR>\nI see.\n\n\n<PAUSE>\nI see.\n\nI see.\n<END>"
+  },
+  {
+   "jp": "あぁ、\n<DPAUSE>\nそこまで落ちぶれていようとは。\n\n\n<PAUSE>\n貴方には、\n\nプライドというものがないのですか。\n<END>",
+   "en": "Ah,\n<DPAUSE>\nI see.\n\n\n<PAUSE>\nYou understand, yes?\n\nI see.\n<END>"
+  },
+  {
+   "jp": "あぁ、\n<DPAUSE>\nそこまで落ちぶれていようとは。\n\n\n<PAUSE>\nあの世で、\n\nかせいだ金の使い道でも考えていれば良い！\n<END>",
+   "en": "Ah,\n<DPAUSE>\nI see.\n\n\n<PAUSE>\nI see.\n\nYou think only of money.\n<END>"
+  },
+  {
+   "jp": "ほほう。\n\n少しは、骨があるようですね。\n<CLEAR>\n私が仕えようというお方だ。\n\n\n<PAUSE>\nそうでなくては、困ります。\n<END>",
+   "en": "Ho ho.\n\nI see.\n<CLEAR>\nThat is my view.\n\n\n<PAUSE>\nI see.\n<END>"
+  },
+  {
+   "jp": "おやおや。\n\n\n<PAUSE>\n貴方にも、\n\nプライドのかけらは残っていましたか。\n<END>",
+   "en": "I see.\n\n\n<PAUSE>\nYou understand, yes?\n\nI see.\n<END>"
+  },
+  {
+   "jp": "ほほう。\n\n\n<PAUSE>\nそれは、私に対する挑戦ですか。\n<END>",
+   "en": "Ho ho.\n\n\n<PAUSE>\nThat is my view.\n<END>"
+  },
+  {
+   "jp": "最近、ちょろちょろとうるさい虫けらが、\n\nこの辺りを歩き回っているようで。\n<CLEAR>\n退治してやりたかったのですが。\n\nなかなか、すばしっこい奴でしてね。\n\n\n<PAUSE>\nしかし、ようやく捕まえましたよ。\n<CLEAR>\nさて、\n<DPAUSE>\nそろそろ。\n\n\n<PAUSE>\nおしゃべりも、終わりにしましょう。\n<END>",
+   "en": "I see.\n\nI see.\n<CLEAR>\nDemon hunting, is it?\n\nI see.\n\n\n<PAUSE>\nI see.\n<CLEAR>\nNow,\n<DPAUSE>\nIt is time.\n\n\n<PAUSE>\nI see.\n<END>"
+  },
+  {
+   "jp": "剣をお抜きなさい。\n<END>",
+   "en": "Draw your sword.\n<END>"
+  },
+  {
+   "jp": "応じる\n<END>",
+   "en": "Accept.\n<END>"
+  },
+  {
+   "jp": "命乞いをする\n<END>",
+   "en": "Beg for your life.\n<END>"
+  },
+  {
+   "jp": "せいぜい、\n<DPAUSE>\n楽しませて下さいよ。\n<END>",
+   "en": "I see.\n<DPAUSE>\nI see.\n<END>"
+  },
+  {
+   "jp": "そうですね。\n\n\n<PAUSE>\n虫けらを斬ったとあらば、\n\n我が剣が汚れてしまう。\n<CLEAR>\nご忠告、感謝します。\n<END>",
+   "en": "I see.\n\n\n<PAUSE>\nI see.\n\nDraw your sword.\n<CLEAR>\nI see.\n<END>"
+  },
+  {
+   "jp": "ほほう。\n\n\n<PAUSE>\nこの虫けらは、\n\nなかなか美しい音をかなでる様だ。\n<END>",
+   "en": "Ho ho.\n\n\n<PAUSE>\nI see.\n\nI see.\n<END>"
+  },
+  {
+   "jp": "この期に及んで。\n\n\n<PAUSE>\n虫は虫らしく、\n\nはいつくばっていれば良いのです。\n<END>",
+   "en": "I see.\n\n\n<PAUSE>\nI see.\n\nI see.\n<END>"
+  },
+  {
+   "jp": "ほほう。\n\n\n<PAUSE>\nこの虫けらは、\n\nなかなか美しい音をかなでる様だ。\n<END>",
+   "en": "Ho ho.\n\n\n<PAUSE>\nI see.\n\nI see.\n<END>"
+  },
+  {
+   "jp": "人の子よ。\n\n\n<PAUSE>\nここは異界。\n\n貴方は、招かれざる訪問者なのですよ。\n<CLEAR>\n血生臭いあまたの危険が、\n\n舌なめずりして待っています。\n<END>",
+   "en": "Child of man.\n\n\n<PAUSE>\nI see.\n\nYou understand, yes?\n<CLEAR>\nBlood may be spilled tonight.\n\nI see.\n<END>"
+  },
+  {
+   "jp": "それでも、探索を続けるのですか。\n<END>",
+   "en": "I see.\n<END>"
+  },
+  {
+   "jp": "その通り\n<END>",
+   "en": "That is right.\n<END>"
+  },
+  {
+   "jp": "続けたくはないが\n<END>",
+   "en": "I do not want to, but...\n<END>"
+  },
+  {
+   "jp": "何が、貴方をそうさせるのです。\n<CLEAR>\n暗く長い迷宮の向こうに、\n\nいったい何があると言うのです。\n<CLEAR>\n何を言っても、無駄の様ですね。\n\n\n<PAUSE>\n好きにするがよろしい。\n<END>",
+   "en": "You understand, yes?\n<CLEAR>\nI see.\n\nI see.\n<CLEAR>\nI see.\n\n\n<PAUSE>\nI see.\n<END>"
+  },
+  {
+   "jp": "なんと！\n\n\n<PAUSE>\nそれは一大事。\n\n今すぐやめて頂かなくては。\n<END>",
+   "en": "I see.\n\n\n<PAUSE>\nI see.\n\nI see.\n<END>"
+  },
+  {
+   "jp": "ははは、正直な御仁だ。\n<CLEAR>\nその真っ直ぐさ、\n\n死につながらなければ良いが。\n<END>",
+   "en": "Ha ha ha, an honest person.\n<CLEAR>\nI see.\n\nI see.\n<END>"
+  },
+  {
+   "jp": "弱音を吐いているようでは、\n\nこの先長くはありますまい。\n<CLEAR>\nいっその事、\n\nここで終わった方が幸せかもしれませんよ。\n<END>",
+   "en": "I see.\n\nI see.\n<CLEAR>\nI see.\n\nI see.\n<END>"
+  },
+  {
+   "jp": "それでは、契約とまいりましょう。\n<END>",
+   "en": "Then let us make the contract.\n<END>"
+  },
+  {
+   "jp": "<$80><$13>を、所望します。\n<END>",
+   "en": "I desire <$80><$13>.\n<END>"
+  },
+  {
+   "jp": "持ってもいない物を、\n\n人に渡す事はできませんよ。\n\n私をばかにしているのですか。\n<END>",
+   "en": "I see.\n\nI see.\n\nThat is my view.\n<END>"
+  },
+  {
+   "jp": "これ以上話していても、\n\n得る物はなさそうですね。\n\n\n<PAUSE>\nそれでは、私はこの辺で。\n<CLEAR>\nごきげんよう。\n<END>",
+   "en": "I see.\n\nI see.\n\n\n<PAUSE>\nThat is my view.\n<CLEAR>\nFarewell.\n<END>"
+  },
+  {
+   "jp": "これだけでは、話になりませんな。\n\nなにせ、命がかかっていますので。\n<END>",
+   "en": "I see.\n\nMy life is at stake.\n<END>"
+  },
+  {
+   "jp": "はて。\n\nどうしたものか。\n<END>",
+   "en": "Well now.\n\nWhat should I do?\n<END>"
+  },
+  {
+   "jp": "もう、結構です。\n\nお話になりません。\n<END>",
+   "en": "Enough.\n\nThis is not worth discussion.\n<END>"
+  },
+  {
+   "jp": "何か頂いておきましょうか。\n<END>",
+   "en": "I see.\n<END>"
+  },
+  {
+   "jp": "おやおや。\n\n何も持っていないのですか。\n<END>",
+   "en": "I see.\n\nYou have nothing?\n<END>"
+  },
+  {
+   "jp": "この程度で、命を預けろ\n<DPAUSE>\nとでも。\n<END>",
+   "en": "My life is at stake.\n<DPAUSE>\nI see.\n<END>"
+  },
+  {
+   "jp": "期待した私が、おろかでした。\n<END>",
+   "en": "That is my view.\n<END>"
+  },
+  {
+   "jp": "それは、私に対する挑戦ですか。\n<END>",
+   "en": "That is my view.\n<END>"
+  },
+  {
+   "jp": "この辺で、手を打ちますか。\n<CLEAR>\n私は<$80><$12>、<$80><$10>。\n\n\n<DPAUSE>\nいざ、我が命果つるまで。\n<END>",
+   "en": "I see.\n<CLEAR>\nI am <$80><$12>, <$80><$10>.\n\n\n<DPAUSE>\nMy life is at stake.\n<END>"
+  },
+  {
+   "jp": "おや。\n<CLEAR>\nご自分の仲魔の数も、\n\n管理できないようですね。\n<CLEAR>\nもう少し人数を減らしてから、\n\n声をかけて下さい。\n<CLEAR>\nそれまで、しばしのお別れです。\n<END>",
+   "en": "Oh?\n<CLEAR>\nI may become your demon.\n\nI see.\n<CLEAR>\nI see.\n\nI see.\n<CLEAR>\nI see.\n<END>"
+  },
+  {
+   "jp": "いいでしょう。\n\n代わりと言ってはなんですが、\n\n<$80><$14>を、どうぞ。\n<CLEAR>\n楽しい一時でしたよ。\n\n\n<PAUSE>\nそれでは、ごきげんよう。\n<END>",
+   "en": "Very well.\n\nI see.\n\nPlease take <$80><$14>.\n<CLEAR>\nI see.\n\n\n<PAUSE>\nFarewell, then.\n<END>"
+  },
+  {
+   "jp": "もう少し、考える時間を下さい。\n\n人生の転機となる、取り引きなので。\n<CLEAR>\nそれでは、ごきげんよう。\n<END>",
+   "en": "I see.\n\nI see.\n<CLEAR>\nFarewell, then.\n<END>"
+  },
+  {
+   "jp": "悪く思わないで下さいね。\n\n貴方に生きていられると、迷惑なのです。\n<END>",
+   "en": "I see.\n\nYou understand, yes?\n<END>"
+  },
+  {
+   "jp": "帰らせて頂きます。\n<END>",
+   "en": "I shall take my leave.\n<END>"
+  },
+  {
+   "jp": "剣をお抜きなさい。\n<END>",
+   "en": "Draw your sword.\n<END>"
+  },
+  {
+   "jp": "剣をお抜きなさい。\n<END>",
+   "en": "Draw your sword.\n<END>"
+  },
+  {
+   "jp": "貴方とは、話したくありません。\n<CLEAR>\nもう二度と。\n\n\n<PAUSE>\n私の前に現われないで下さい。\n<END>",
+   "en": "You understand, yes?\n<CLEAR>\nI see.\n\n\n<PAUSE>\nThat is my view.\n<END>"
+  },
+  {
+   "jp": "渡す\n<END>",
+   "en": "Hand it over.\n<END>"
+  },
+  {
+   "jp": "ことわる\n<END>",
+   "en": "Refuse.\n<END>"
+  },
+  {
+   "jp": "おや。\n\n\n<PAUSE>\nご自分の仲魔の数も、\n\n管理できないようですね。\n<CLEAR>\nもう少し人数を減らしてから、\n\n声をかけて下さい。\n<CLEAR>\nそれまで、しばしのお別れです。\n<END>",
+   "en": "Oh?\n\n\n<PAUSE>\nI may become your demon.\n\nI see.\n<CLEAR>\nI see.\n\nI see.\n<CLEAR>\nI see.\n<END>"
+  },
+  {
+   "jp": "私は<$80><$12>、<$80><$10>。\n\n\n<DPAUSE>\nいざ、共に倒れ逝く\n<DPAUSE>\nその時まで。\n<END>",
+   "en": "I am <$80><$12>, <$80><$10>.\n\n\n<DPAUSE>\nI see.\n<DPAUSE>\nI see.\n<END>"
+  },
+  {
+   "jp": "うむ。\n\n\n<PAUSE>\n人の子に指図されるのは、\n\nやはり抵抗がありますね。\n<CLEAR>\n私も、<$80><$12>のはしくれ。\n\n我が一族の名を汚す事はできません。\n<CLEAR>\n代わりと言ってはなんですが、\n\n<$80><$14>を、どうぞ。\n\n\n<PAUSE>\nそれでは、ご武運を。\n<END>",
+   "en": "Hmm.\n\n\n<PAUSE>\nChild of man.\n\nI see.\n<CLEAR>\nI am of clan <$80><$12>.\n\nPlease look after my kin.\n<CLEAR>\nI see.\n\nPlease take <$80><$14>.\n\n\n<PAUSE>\nNow, may fortune favor you.\n<END>"
+  },
+  {
+   "jp": "うむ。\n\n\n<PAUSE>\n人の子に指図されるのは、\n\nやはり抵抗がありますね。\n<CLEAR>\n私も、<$80><$12>のはしくれ。\n\n我が一族の名を汚す事はできません。\n\n\n<PAUSE>\n申し訳ありませんが、そういうことです。\n<END>",
+   "en": "Hmm.\n\n\n<PAUSE>\nChild of man.\n\nI see.\n<CLEAR>\nI am of clan <$80><$12>.\n\nPlease look after my kin.\n\n\n<PAUSE>\nI see.\n<END>"
+  },
+  {
+   "jp": "嫌な月だ。\n\n\n<PAUSE>\n胸騒ぎがします。\n\n何かが起こりそうな予感が。\n<END>",
+   "en": "The moon feels ominous.\n\n\n<PAUSE>\nI see.\n\nI see.\n<END>"
+  },
+  {
+   "jp": "争い事は、嫌ですね。\n<END>",
+   "en": "I see.\n<END>"
+  },
+  {
+   "jp": "まったくその通り\n<END>",
+   "en": "Exactly right.\n<END>"
+  },
+  {
+   "jp": "そうでもない\n<END>",
+   "en": "Not really.\n<END>"
+  },
+  {
+   "jp": "争い事は好きだ\n<END>",
+   "en": "I like conflict.\n<END>"
+  },
+  {
+   "jp": "かと言って、黙って見ているだけでは、\n\n進歩がありません。\n<CLEAR>\n貴方は、\n\nその辺りを心得ていらっしゃる様だ。\n\n\n<PAUSE>\n気が合いそうですね。\n<END>",
+   "en": "I see.\n\nI see.\n<CLEAR>\nYou understand, yes?\n\nI see.\n\n\n<PAUSE>\nI see.\n<END>"
+  },
+  {
+   "jp": "やはり、これ以上火種が大きくなる前に、\n\n消してしまった方がいいのでしょうか。\n<END>",
+   "en": "I see.\n\nI see.\n<END>"
+  },
+  {
+   "jp": "貴方といる所を他の者に見られでもしたら、\n\nそれこそトラブルの元です。\n<CLEAR>\nこの辺で、おいとましましょうか。\n<END>",
+   "en": "You understand, yes?\n\nI see.\n<CLEAR>\nI see.\n<END>"
+  },
+  {
+   "jp": "これだから、教養のない人種とは\n\n関わり合いたくないのです。\n<CLEAR>\n貴方の様な害虫は、\n\n大きくなる前につぶす他ないですね。\n<END>",
+   "en": "I see.\n\nI see.\n<CLEAR>\nYou understand, yes?\n\nI see.\n<END>"
+  },
+  {
+   "jp": "恐ろしいお方だ。\n\n\n<PAUSE>\nここに、\n\n<$80><$14>だけ置いていきます。\n<CLEAR>\nこれを持って、早々に立ち去って下さい。\n<END>",
+   "en": "I see.\n\n\n<PAUSE>\nI see.\n\nI will leave <$80><$14>.\n<CLEAR>\nI see.\n<END>"
+  },
+  {
+   "jp": "これだから、教養のない人種とは\n\n関わり合いたくないのです。\n<CLEAR>\n貴方の様な害虫は、\n\n大きくなる前につぶす他ないですね。\n<END>",
+   "en": "I see.\n\nI see.\n<CLEAR>\nYou understand, yes?\n\nI see.\n<END>"
+  },
+  {
+   "jp": "嫌な月だ。\n\n\n<PAUSE>\n胸騒ぎがします。\n\n何かが起こりそうな予感が。\n<END>",
+   "en": "The moon feels ominous.\n\n\n<PAUSE>\nI see.\n\nI see.\n<END>"
+  },
+  {
+   "jp": "今宵あたり、ここで血が流れそうですね。\n<END>",
+   "en": "Blood may be spilled tonight.\n<END>"
+  },
+  {
+   "jp": "言われてみれば\n<END>",
+   "en": "Now that you mention it.\n<END>"
+  },
+  {
+   "jp": "気のせいだ\n<END>",
+   "en": "It is your imagination.\n<END>"
+  },
+  {
+   "jp": "やっかい事には、\n\n巻き込まれたくないものです。\n\n\n<PAUSE>\n貴方も、早くお帰りなさい。\n<END>",
+   "en": "I see.\n\nI see.\n\n\n<PAUSE>\nYou understand, yes?\n<END>"
+  },
+  {
+   "jp": "察しの良いお方だ。\n<END>",
+   "en": "You are perceptive.\n<END>"
+  },
+  {
+   "jp": "察しの良いお方だ。\n<END>",
+   "en": "You are perceptive.\n<END>"
+  },
+  {
+   "jp": "満月の夜に出歩くなど、\n\n無謀にも程があります。\n<CLEAR>\n私がついて行って差し上げた方が、\n\nよろしい様ですね。\n<END>",
+   "en": "The moon feels ominous.\n\nI see.\n<CLEAR>\nThat is my view.\n\nI see.\n<END>"
+  },
+  {
+   "jp": "満月の夜に出歩くなど、\n\n無謀にも程があります。\n<CLEAR>\n気の立った連中が、\n\n犠牲者を探して歩き回っているのですよ。\n<END>",
+   "en": "The moon feels ominous.\n\nI see.\n<CLEAR>\nI see.\n\nI see.\n<END>"
+  },
+  {
+   "jp": "満月の夜に出歩くなど、\n\n無謀にも程があります。\n<CLEAR>\n気の立った連中が、\n\n犠牲者を探して歩き回っているのですよ。\n<CLEAR>\nいつ襲われても、おかしくないというのに。\n\n\n<PAUSE>\nこんな風にね。\n<END>",
+   "en": "The moon feels ominous.\n\nI see.\n<CLEAR>\nI see.\n\nI see.\n<CLEAR>\nI see.\n\n\n<PAUSE>\nI see.\n<END>"
+  },
+  {
+   "jp": "血の気を失ったかの様に、おぼろげな月だ。\n<CLEAR>\n貴方の血で、真っ赤に染め上げたら、\n\n夜の闇が、もっと引き立つでしょうに。\n<END>",
+   "en": "The moon feels ominous.\n<CLEAR>\nYou understand, yes?\n\nI see.\n<END>"
+  },
+  {
+   "jp": "気の利かない人ですね。\n<END>",
+   "en": "How tactless you are.\n<END>"
+  },
+  {
+   "jp": "なるほど\n<END>",
+   "en": "I see.\n<END>"
+  },
+  {
+   "jp": "じょうだんじゃない\n<END>",
+   "en": "No way.\n<END>"
+  },
+  {
+   "jp": "なるほど、\n<DPAUSE>\nではありません。\n\n\n<PAUSE>\nまったく、大物なのやら鈍いのやら。\n\n\n<PAUSE>\nどのみち、放ってはおけませんね。\n<CLEAR>\n仕方がない。\n\n\n<PAUSE>\n仲魔になって差し上げます。\n<END>",
+   "en": "I see.\n<DPAUSE>\nI see.\n\n\n<PAUSE>\nI see.\n\n\n<PAUSE>\nI see.\n<CLEAR>\nIt cannot be helped.\n\n\n<PAUSE>\nI may become your demon.\n<END>"
+  },
+  {
+   "jp": "まったく、今頃気付くとは。\n\n\n<PAUSE>\nでは、行きますよ。\n<END>",
+   "en": "I see.\n\n\n<PAUSE>\nThen, let us begin.\n<END>"
+  },
+  {
+   "jp": "まったく、今頃気付くとは。\n<END>",
+   "en": "I see.\n<END>"
+  },
+  {
+   "jp": "ははは。\n\nむきにならずとも、良いではありませんか。\n<CLEAR>\nちょっと、冗談が過ぎましたか。\n\n\n<PAUSE>\n<$80><$14>を、置いて行きます。\n<CLEAR>\nつまらない物ですが、\n\n貴方には十分でしょう。\n\n\n<PAUSE>\nどうか、機嫌を直して下さい。\n<END>",
+   "en": "Ha ha ha.\n\nI see.\n<CLEAR>\nI see.\n\n\n<PAUSE>\nI will leave <$80><$14>.\n<CLEAR>\nIt is trivial, but enough for you.\n\n\n<PAUSE>\nI see.\n<END>"
+  },
+  {
+   "jp": "ははは。\n\nむきにならずとも、良いではありませんか。\n<CLEAR>\n一文の値打ちもない貴方に、\n\n存在意義を見い出して\n\n差し上げたというのに。\n<END>",
+   "en": "Ha ha ha.\n\nI see.\n<CLEAR>\nYou understand, yes?\n\nI see.\n\nI see.\n<END>"
+  },
+  {
+   "jp": "いえ。\n\n\n<PAUSE>\n冗談で申している訳ではありません。\n<END>",
+   "en": "I see.\n\n\n<PAUSE>\nI see.\n<END>"
+  },
+  {
+   "jp": "ほほう、\n<DPAUSE>\nこれは良い所に。\n<CLEAR>\n貴方とは、いずれ決着をつけねばと\n\n思っていましたが。\n\nちょうど良い機会だ。\n<END>",
+   "en": "I see.\n<DPAUSE>\nI see.\n<CLEAR>\nYou understand, yes?\n\nI see.\n\nI see.\n<END>"
+  },
+  {
+   "jp": "さあ、\n<DPAUSE>\n剣をお取りなさい。\n<END>",
+   "en": "Now,\n<DPAUSE>\nTake up your sword.\n<END>"
+  },
+  {
+   "jp": "勝負をつける\n<END>",
+   "en": "Settle this.\n<END>"
+  },
+  {
+   "jp": "その気はない\n<END>",
+   "en": "Not interested.\n<END>"
+  },
+  {
+   "jp": "では、行きますよ。\n<END>",
+   "en": "Then, let us begin.\n<END>"
+  },
+  {
+   "jp": "では、行きますよ。\n<END>",
+   "en": "Then, let us begin.\n<END>"
+  },
+  {
+   "jp": "おや。\n\n怖じ気づきましたか。\n<CLEAR>\nまあ、仕方がないですかね。\n\n\n<PAUSE>\n相手が私だけに。\n<CLEAR>\n<$80><$14>を、置いて行きます。\n\nこれで、まともな装備でも買いなさい。\n<END>",
+   "en": "Oh?\n\nDid fear take you?\n<CLEAR>\nI see.\n\n\n<PAUSE>\nThat is my view.\n<CLEAR>\nI will leave <$80><$14>.\n\nI see.\n<END>"
+  },
+  {
+   "jp": "おや。\n\n怖じ気づきましたか。\n<CLEAR>\nまあ、仕方がないですね。\n\n\n<PAUSE>\n相手が私だけに。\n\n\n<PAUSE>\nは\n<DPAUSE>\nは\n<DPAUSE>\nは\n<DPAUSE>\nは\n<DPAUSE>\n。\n<END>",
+   "en": "Oh?\n\nDid fear take you?\n<CLEAR>\nI see.\n\n\n<PAUSE>\nThat is my view.\n\n\n<PAUSE>\nI see.\n<DPAUSE>\nI see.\n<DPAUSE>\nI see.\n<DPAUSE>\nI see.\n<DPAUSE>\n.\n<END>"
+  },
+  {
+   "jp": "問\n<DPAUSE>\n答\n<DPAUSE>\n無用！！\n<END>",
+   "en": "Question.\n<DPAUSE>\nAnswer.\n<DPAUSE>\nNo need!!\n<END>"
+  },
+  {
+   "jp": "貴方と行動を共にするのは、\n\n確かに魅力的な話ですが。\n\n\n<DPAUSE>\nお仲魔が、どうも……\n<CLEAR>\n代わりと言ってはなんですが、\n\n<$80><$14>を、どうぞ。\n\n\n<PAUSE>\nそれでは、ご武運を。\n<END>",
+   "en": "You understand, yes?\n\nI see.\n\n\n<DPAUSE>\nI may become your demon.\n<CLEAR>\nI see.\n\nPlease take <$80><$14>.\n\n\n<PAUSE>\nNow, may fortune favor you.\n<END>"
+  },
+  {
+   "jp": "貴方と行動を共にするのは、\n\n確かに魅力的な話ですが。\n\n\n<DPAUSE>\nお仲魔が、どうも……\n<CLEAR>\n申し訳ありませんが、そういうことです。\n<END>",
+   "en": "You understand, yes?\n\nI see.\n\n\n<DPAUSE>\nI may become your demon.\n<CLEAR>\nI see.\n<END>"
+  },
+  {
+   "jp": "貴方と行動を共にするのは、\n\n確かに魅力的な話ですが。\n\n\n<PAUSE>\nその程度の実力では、やはり……\n<CLEAR>\n私と同レベルの力を持ってからでも、\n\n遅くはないでしょう。\n<CLEAR>\n<$80><$14>を、差し上げます。\n\n\n<PAUSE>\n修行に役立てて下さい。\n<END>",
+   "en": "You understand, yes?\n\nI see.\n\n\n<PAUSE>\nI see.\n<CLEAR>\nThat is my view.\n\nI see.\n<CLEAR>\nPlease take <$80><$14>.\n\n\n<PAUSE>\nI see.\n<END>"
+  },
+  {
+   "jp": "貴方と行動を共にするのは、\n\n確かに魅力的な話ですが。\n\n\n<PAUSE>\nその程度の実力では、やはり……\n<CLEAR>\n私と同レベルの力を持ってからでも、\n\n遅くはないでしょう。\n<CLEAR>\n貴方には良き友、\n\nそして\n<DPAUSE>\n良きライバルであって欲しいのです。\n<END>",
+   "en": "You understand, yes?\n\nI see.\n\n\n<PAUSE>\nI see.\n<CLEAR>\nThat is my view.\n\nI see.\n<CLEAR>\nYou understand, yes?\n\nI see.\n<DPAUSE>\nI see.\n<END>"
+  },
+  {
+   "jp": "何かが起こりそうな　夜ですね\n<END>",
+   "en": "I see.\n<END>"
+  },
+  {
+   "jp": "少々、よろしいですかな。\n\n\n<PAUSE>\n同族の者が、\n\nお世話になっている様子なので。\n<CLEAR>\n一言あいさつを、\n<DPAUSE>\nと思いまして。\n<END>",
+   "en": "I see.\n\n\n<PAUSE>\nI see.\n\nI see.\n<CLEAR>\nI see.\n<DPAUSE>\nI see.\n<END>"
+  },
+  {
+   "jp": "待たれよ、サマナー殿。\n<CLEAR>\n誤解は、お互いを真に理解しようとすれば、\n\n未然に防げるもの。\n\n\n<PAUSE>\n私達の場合とて、遅すぎはしますまい。\n<CLEAR>\n<$80><$14>を、差し上げます。\n\n\n<PAUSE>\nこれで、和解と致しましょう。\n<END>",
+   "en": "Wait, honorable Summoner.\n<CLEAR>\nI see.\n\nIt can be prevented.\n\n\n<PAUSE>\nThat is my view.\n<CLEAR>\nPlease take <$80><$14>.\n\n\n<PAUSE>\nLet us call this reconciliation.\n<END>"
+  }
+ ]
+}

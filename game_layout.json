@@ -1,0 +1,184 @@
+{
+  "_comment": [
+    "Layout of the original Japanese game: where things live inside the retail",
+    "files, and what a correct copy hashes to. Source-asset metadata, not",
+    "translation content -- English text lives in translated/.",
+    "All addresses are hex strings; parse with int(value, 0)."
+  ],
+  "base_files": {
+    "iso": {
+      "filename": "Shin Megami Tensei - Devil Summoner (Japan, Asia).iso",
+      "sha256": "48e53b79dffc0ae4ed10a94328f6447278c1669d7acaa130f7b287fae86b6c9c"
+    },
+    "eboot": {
+      "filename": "ULJM05053_EBOOT.BIN",
+      "sha256": "740350f0dc9969662475633f6fceee148d98214256b762aaa7f8efd612f3ca60",
+      "note": "decrypted executable from PSP_GAME/SYSDIR/"
+    }
+  },
+  "iso_extents": {
+    "_comment": "Byte ranges the build may rewrite. Everything outside these is verified unchanged.",
+    "eboot": {
+      "offset": "0x28000",
+      "size": "0x24B250"
+    },
+    "eve": {
+      "offset": "0x2DA8000",
+      "size": "0x2B3130"
+    },
+    "datapack": {
+      "offset": "0x64C0000",
+      "size": "0xDF470"
+    },
+    "regdata": {
+      "offset": "0x6480000",
+      "size": "0x3CB10"
+    },
+    "statusw": {
+      "offset": "0x62F0000",
+      "size": "0x127320"
+    }
+  },
+  "eve_files": {
+    "sha256": "d524fa3cd1ecb575d346b143f10ed5618a5b79842076840fdaa2fe16244000b7",
+    "_comment": "The 21 dialogue locations in flwdat/eve_files.bin. Array position is the location index and is load-bearing: loc_0000 is locations[0]. Each entry gives a pointer block and the text block it addresses.",
+    "locations": [
+      {
+        "pointer_start": "0x16880",
+        "pointer_end": "0x16C2F",
+        "text_start": "0x17080",
+        "text_end": "0x220B7"
+      },
+      {
+        "pointer_start": "0x487E",
+        "pointer_end": "0x4EDD",
+        "text_start": "0x5080",
+        "text_end": "0xCA1D"
+      },
+      {
+        "pointer_start": "0x28880",
+        "pointer_end": "0x28B11",
+        "text_start": "0x29080",
+        "text_end": "0x32D81"
+      },
+      {
+        "pointer_start": "0x3A880",
+        "pointer_end": "0x3AA5F",
+        "text_start": "0x3B080",
+        "text_end": "0x44D77"
+      },
+      {
+        "pointer_start": "0x4C880",
+        "pointer_end": "0x4C933",
+        "text_start": "0x4D080",
+        "text_end": "0x4F717"
+      },
+      {
+        "pointer_start": "0x1528C0",
+        "pointer_end": "0x152D49",
+        "text_start": "0x1530C0",
+        "text_end": "0x159637"
+      },
+      {
+        "pointer_start": "0x1648C0",
+        "pointer_end": "0x164CFD",
+        "text_start": "0x1650C0",
+        "text_end": "0x16C5AD"
+      },
+      {
+        "pointer_start": "0x1768C0",
+        "pointer_end": "0x176D0F",
+        "text_start": "0x1770C0",
+        "text_end": "0x17D31B"
+      },
+      {
+        "pointer_start": "0x1888C0",
+        "pointer_end": "0x188CD7",
+        "text_start": "0x1890C0",
+        "text_end": "0x191A4F"
+      },
+      {
+        "pointer_start": "0x19A8C0",
+        "pointer_end": "0x19AD45",
+        "text_start": "0x19B0C0",
+        "text_end": "0x1A31D5"
+      },
+      {
+        "pointer_start": "0x1AC8C0",
+        "pointer_end": "0x1ACD6F",
+        "text_start": "0x1AD0C0",
+        "text_end": "0x1B4BE1"
+      },
+      {
+        "pointer_start": "0x1BE8C0",
+        "pointer_end": "0x1BED13",
+        "text_start": "0x1BF0C0",
+        "text_end": "0x1C74F3"
+      },
+      {
+        "pointer_start": "0x1D08C0",
+        "pointer_end": "0x1D0D1D",
+        "text_start": "0x1D10C0",
+        "text_end": "0x1D809B"
+      },
+      {
+        "pointer_start": "0x1E28C0",
+        "pointer_end": "0x1E2CF7",
+        "text_start": "0x1E30C0",
+        "text_end": "0x1EA6C3"
+      },
+      {
+        "pointer_start": "0x1F48C0",
+        "pointer_end": "0x1F4D65",
+        "text_start": "0x1F50C0",
+        "text_end": "0x1FC1AD"
+      },
+      {
+        "pointer_start": "0x2068C0",
+        "pointer_end": "0x206D31",
+        "text_start": "0x2070C0",
+        "text_end": "0x20F6F7"
+      },
+      {
+        "pointer_start": "0x2188C0",
+        "pointer_end": "0x218CFD",
+        "text_start": "0x2190C0",
+        "text_end": "0x221325"
+      },
+      {
+        "pointer_start": "0x22A8C0",
+        "pointer_end": "0x22AD11",
+        "text_start": "0x22B0C0",
+        "text_end": "0x2336FD"
+      },
+      {
+        "pointer_start": "0x23C8C0",
+        "pointer_end": "0x23CD29",
+        "text_start": "0x23D0C0",
+        "text_end": "0x2447FF"
+      },
+      {
+        "pointer_start": "0x24E8C0",
+        "pointer_end": "0x24EBBF",
+        "text_start": "0x24F0C0",
+        "text_end": "0x253CE7"
+      },
+      {
+        "pointer_start": "0x2608C0",
+        "pointer_end": "0x2608DF",
+        "text_start": "0x2610C0",
+        "text_end": "0x261399"
+      }
+    ]
+  },
+  "frame_type4": {
+    "iso_path": "/PSP_GAME/USRDIR/FRAME.BIN",
+    "source_offset": "0x6418000",
+    "source_size": "0x60990",
+    "source_sha256": "92380e8efa6a6bce4b4cf186a3433d4bd50656eac6ccbf1e83a43b1c3eb393fb",
+    "directory_record_sha256": "ccccf8c73a0882195f9b197faacd035795465f78380d7157f4fa50b6b2d76e88",
+    "destination_offset": "0x5DF800",
+    "reserved_size": "0x81000",
+    "note": "Relocated fourth-frame archive; source extent remains intact. Destination reserves 258 sectors."
+  }
+}

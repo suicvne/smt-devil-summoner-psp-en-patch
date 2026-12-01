@@ -1,0 +1,33 @@
+{
+  "format": "rr-native-grid-v1",
+  "source_sha256": "740350f0dc9969662475633f6fceee148d98214256b762aaa7f8efd612f3ca60",
+  "entries": [
+    {
+      "source_offset": "0x1908a4",
+      "cells": 14,
+      "source_hex": "c500c702440040006700b500aa014a00440047005d004b004400b400",
+      "jp": "＞誰かいる。話しかけますか？",
+      "en": "Someone is here. Talk?",
+      "max_pixels": 224,
+      "group": "street"
+    },
+    {
+      "source_offset": "0x190890",
+      "cells": 3,
+      "source_hex": "23000f001d00",
+      "jp": "ＹＥＳ",
+      "en": "Yes",
+      "max_pixels": 48,
+      "group": "street"
+    },
+    {
+      "source_offset": "0x190896",
+      "cells": 3,
+      "source_hex": "180019000000",
+      "jp": "ＮＯ　",
+      "en": "No",
+      "max_pixels": 48,
+      "group": "street"
+    }
+  ]
+}

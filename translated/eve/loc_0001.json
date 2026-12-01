@@ -1,0 +1,3271 @@
+{
+ "schema": "eve-dialogue/1",
+ "source": "flwdat/eve_files.bin",
+ "location": 1,
+ "entries": [
+  {
+   "jp": "０１２３４５６７８９０１２３４５６７８９",
+   "en": "01234567890123456789"
+  },
+  {
+   "jp": "ヴィクトル：悪魔が集いし業魔殿にようこそ\n<PAUSE>\n\n<END>",
+   "en": "Victor: Welcome to the Goumaden, \nwhere demons gather.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ヴィクトル：どんな用かな？\n<END>",
+   "en": "Victor: What business have you?\n<END>"
+  },
+  {
+   "jp": "ヴィクトル：仲魔を集めてまた来るがよい\n<PAUSE>\n\n<END>",
+   "en": "Victor: Gather more demons, \nthen return.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ヴィクトル：今は話すことはない\n<PAUSE>\n\n<END>",
+   "en": "Victor: I have nothing to say now.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "合体\n<END>",
+   "en": "Fusion\n<END>"
+  },
+  {
+   "jp": "ＥＸＩＴ\n<END>",
+   "en": "Exit\n<END>"
+  },
+  {
+   "jp": "話をする\n<END>",
+   "en": "Talk\n<END>"
+  },
+  {
+   "jp": "\n<CLEAR>\nヴィクトル：これでよいか？\n<END>",
+   "en": "\n<CLEAR>\nVictor: Is this acceptable?\n<END>"
+  },
+  {
+   "jp": "ＹＥＳ\n<END>",
+   "en": "YES\n<END>"
+  },
+  {
+   "jp": "ＮＯ\n<END>",
+   "en": "NO\n<END>"
+  },
+  {
+   "jp": "攻撃力：\n<END>",
+   "en": "Attack:\n<END>"
+  },
+  {
+   "jp": "命中　：\n<END>",
+   "en": "Hit:\n<END>"
+  },
+  {
+   "jp": "防御力：\n<END>",
+   "en": "Defense:\n<END>"
+  },
+  {
+   "jp": "回避　：\n<END>",
+   "en": "Evade:\n<END>"
+  },
+  {
+   "jp": "追加効果：\n<END>",
+   "en": "Effect:\n<END>"
+  },
+  {
+   "jp": "装備時ステータス\n<END>",
+   "en": "Equip Status\n<END>"
+  },
+  {
+   "jp": "性別：\n<END>",
+   "en": "Sex:\n<END>"
+  },
+  {
+   "jp": "アビリティＵＰ\n<END>",
+   "en": "Ability UP\n<END>"
+  },
+  {
+   "jp": "力：\n<END>",
+   "en": "Str:\n<END>"
+  },
+  {
+   "jp": "知：\n<END>",
+   "en": "Int:\n<END>"
+  },
+  {
+   "jp": "魔：\n<END>",
+   "en": "Mag:\n<END>"
+  },
+  {
+   "jp": "耐：\n<END>",
+   "en": "Vit:\n<END>"
+  },
+  {
+   "jp": "速：\n<END>",
+   "en": "Agi:\n<END>"
+  },
+  {
+   "jp": "運：\n<END>",
+   "en": "Luck:\n<END>"
+  },
+  {
+   "jp": "ＤＥＡＤ\n<END>",
+   "en": "DEAD\n<END>"
+  },
+  {
+   "jp": "ＵＮＤＥＡＤ\n<END>",
+   "en": "UNDEAD\n<END>"
+  },
+  {
+   "jp": "ＳＴＯＮＥ\n<END>",
+   "en": "STONE\n<END>"
+  },
+  {
+   "jp": "ＰＡＬＹＺＥ\n<END>",
+   "en": "PARALYZE\n<END>"
+  },
+  {
+   "jp": "ＶＡＭＰ\n<END>",
+   "en": "VAMP\n<END>"
+  },
+  {
+   "jp": "ＭＩＲＲＯＲ\n<END>",
+   "en": "MIRROR\n<END>"
+  },
+  {
+   "jp": "ＣＡＲＤ\n<END>",
+   "en": "CARD\n<END>"
+  },
+  {
+   "jp": "ＣＨＡＲＭ\n<END>",
+   "en": "CHARM\n<END>"
+  },
+  {
+   "jp": "ＦＲＥＥＺＥ\n<END>",
+   "en": "FREEZE\n<END>"
+  },
+  {
+   "jp": "ＳＨＯＣＫ\n<END>",
+   "en": "SHOCK\n<END>"
+  },
+  {
+   "jp": "ＳＬＥＥＰ\n<END>",
+   "en": "SLEEP\n<END>"
+  },
+  {
+   "jp": "ＢＩＮＤ\n<END>",
+   "en": "BIND\n<END>"
+  },
+  {
+   "jp": "ＰＡＮＩＣ\n<END>",
+   "en": "PANIC\n<END>"
+  },
+  {
+   "jp": "ＨＡＰＰＹ\n<END>",
+   "en": "HAPPY\n<END>"
+  },
+  {
+   "jp": "ＰＯＩＳＯＮ\n<END>",
+   "en": "POISON\n<END>"
+  },
+  {
+   "jp": "ＣＬＯＳＥ\n<END>",
+   "en": "CLOSE\n<END>"
+  },
+  {
+   "jp": "ＣＵＲＳＥ\n<END>",
+   "en": "CURSE\n<END>"
+  },
+  {
+   "jp": "ＧＯＯＤ\n<END>",
+   "en": "GOOD\n<END>"
+  },
+  {
+   "jp": "−−−−−−\n<END>",
+   "en": "------\n<END>"
+  },
+  {
+   "jp": "男用\n<END>",
+   "en": "Male\n<END>"
+  },
+  {
+   "jp": "女用\n<END>",
+   "en": "Female\n<END>"
+  },
+  {
+   "jp": "男女両用\n<END>",
+   "en": "Unisex\n<END>"
+  },
+  {
+   "jp": "武器：\n<END>",
+   "en": "Weapon:\n<END>"
+  },
+  {
+   "jp": "防具：\n<END>",
+   "en": "Armor:\n<END>"
+  },
+  {
+   "jp": "\n<CLEAR>\n\n\nイベントよていちです\n<PAUSE>\n\n<END>",
+   "en": "\n<CLEAR>\nEvent placeholder.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "\n<CLEAR>\nこのイベント（<$80><$22>）は\n\nできていません\n<PAUSE>\n\n<END>",
+   "en": "\n<CLEAR>\nThis event (<$80><$22>) is not ready.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "Ｌ−Ｒ後電石員\n<END>",
+   "en": "Fusion Label 1\n<END>"
+  },
+  {
+   "jp": "氷妖喚月後電\n<END>",
+   "en": "Fusion Label 2\n<END>"
+  },
+  {
+   "jp": "氷妖後電\n<END>",
+   "en": "Fusion Label 3\n<END>"
+  },
+  {
+   "jp": "氷妖商品後電\n<END>",
+   "en": "Fusion Label 4\n<END>"
+  },
+  {
+   "jp": "商品後電\n<END>",
+   "en": "Fusion Label 5\n<END>"
+  },
+  {
+   "jp": "力敵後電\n<END>",
+   "en": "Fusion Label 6\n<END>"
+  },
+  {
+   "jp": "屍悪後電石員\n<END>",
+   "en": "Fusion Label 7\n<END>"
+  },
+  {
+   "jp": "屍悪後電＋１\n<END>",
+   "en": "Fusion Label 8\n<END>"
+  },
+  {
+   "jp": "屍悪後電＋２\n<END>",
+   "en": "Fusion Label 9\n<END>"
+  },
+  {
+   "jp": "屍悪後電−１\n<END>",
+   "en": "Fusion Label 10\n<END>"
+  },
+  {
+   "jp": "状態後電\n<END>",
+   "en": "Fusion Label 11\n<END>"
+  },
+  {
+   "jp": "　能眠後電\n<END>",
+   "en": "Fusion Label 12\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "Fusion Label 13\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "Fusion Label 14\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "Fusion Label 15\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "Fusion Label 16\n<END>"
+  },
+  {
+   "jp": "ゾウマくん１ごう\n<END>",
+   "en": "Fusion Label 17\n<END>"
+  },
+  {
+   "jp": "２復後電\n<END>",
+   "en": "Fusion Label 18\n<END>"
+  },
+  {
+   "jp": "３復後電\n<END>",
+   "en": "Fusion Label 19\n<END>"
+  },
+  {
+   "jp": "相・相後電\n<END>",
+   "en": "Fusion Label 20\n<END>"
+  },
+  {
+   "jp": "相・火妖後電\n<END>",
+   "en": "Fusion Label 21\n<END>"
+  },
+  {
+   "jp": "相・火妖×２後電\n<END>",
+   "en": "Fusion Label 22\n<END>"
+  },
+  {
+   "jp": "氷妖をつくる\n<END>",
+   "en": "Create Spirit\n<END>"
+  },
+  {
+   "jp": "妖召福話\n<END>",
+   "en": "Fusion Label 24\n<END>"
+  },
+  {
+   "jp": "後電効果の命中\n<END>",
+   "en": "Fusion Label 25\n<END>"
+  },
+  {
+   "jp": "後電味方\n<END>",
+   "en": "Fusion Label 26\n<END>"
+  },
+  {
+   "jp": "ステータスをみる\n<END>",
+   "en": "View Status\n<END>"
+  },
+  {
+   "jp": "少へもどる\n<END>",
+   "en": "Back\n<END>"
+  },
+  {
+   "jp": "火妖×１\n<END>",
+   "en": "Fusion Label 29\n<END>"
+  },
+  {
+   "jp": "火妖×２\n<END>",
+   "en": "Fusion Label 30\n<END>"
+  },
+  {
+   "jp": "後電程度\n<END>",
+   "en": "Fusion Label 31\n<END>"
+  },
+  {
+   "jp": "後電員毒な火妖\n<END>",
+   "en": "Fusion Label 32\n<END>"
+  },
+  {
+   "jp": "状態の２復後電治\n<END>",
+   "en": "Fusion Label 33\n<END>"
+  },
+  {
+   "jp": "状態の３復後電治\n<END>",
+   "en": "Fusion Label 34\n<END>"
+  },
+  {
+   "jp": "ダーク２復後電治\n<END>",
+   "en": "Fusion Label 35\n<END>"
+  },
+  {
+   "jp": "ダーク３復後電治\n<END>",
+   "en": "Fusion Label 36\n<END>"
+  },
+  {
+   "jp": "治の命中\n<END>",
+   "en": "Fusion Label 37\n<END>"
+  },
+  {
+   "jp": "療混治乱\n<END>",
+   "en": "Fusion Label 38\n<END>"
+  },
+  {
+   "jp": "至び中の福睡\n<END>",
+   "en": "Fusion Label 39\n<END>"
+  },
+  {
+   "jp": "能眠示\n<END>",
+   "en": "Fusion Label 40\n<END>"
+  },
+  {
+   "jp": "ＬＡＷ亡止示\n<END>",
+   "en": "Fusion Label 41\n<END>"
+  },
+  {
+   "jp": "ＣＨＡＯＳ亡止示\n<END>",
+   "en": "Fusion Label 42\n<END>"
+  },
+  {
+   "jp": "脱レベル示\n<END>",
+   "en": "Fusion Label 43\n<END>"
+  },
+  {
+   "jp": "出レベル示\n<END>",
+   "en": "Fusion Label 44\n<END>"
+  },
+  {
+   "jp": "低物現示\n<END>",
+   "en": "Fusion Label 45\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "Fusion Label 46\n<END>"
+  },
+  {
+   "jp": "抑仲\n<END>",
+   "en": "Fusion Label 47\n<END>"
+  },
+  {
+   "jp": "詳細場\n<END>",
+   "en": "Fusion Label 48\n<END>"
+  },
+  {
+   "jp": "パートナー\n<END>",
+   "en": "Partner\n<END>"
+  },
+  {
+   "jp": "詳細離\n<END>",
+   "en": "Fusion Label 50\n<END>"
+  },
+  {
+   "jp": "後電石毒\n<END>",
+   "en": "Fusion Label 51\n<END>"
+  },
+  {
+   "jp": "至び中\n<END>",
+   "en": "Fusion Label 52\n<END>"
+  },
+  {
+   "jp": "後電の能値\n<END>",
+   "en": "Fusion Label 53\n<END>"
+  },
+  {
+   "jp": "後電動の火妖\n<END>",
+   "en": "Fusion Label 54\n<END>"
+  },
+  {
+   "jp": "＃\n<END>",
+   "en": "Fusion Label 55\n<END>"
+  },
+  {
+   "jp": "補助\n<END>",
+   "en": "Support\n<END>"
+  },
+  {
+   "jp": "能眠\n<END>",
+   "en": "Sleep\n<END>"
+  },
+  {
+   "jp": "魅了\n<END>",
+   "en": "Charm\n<END>"
+  },
+  {
+   "jp": "ヴィクトル：１電衝はどの火妖だ？\n<END>",
+   "en": "Victor: First demon?\n<END>"
+  },
+  {
+   "jp": "ヴィクトル：２電衝はどいつだ？\n<END>",
+   "en": "Victor: Second demon?\n<END>"
+  },
+  {
+   "jp": "ヴィクトル：念動の３電衝は？\n<END>",
+   "en": "Victor: Third demon?\n<END>"
+  },
+  {
+   "jp": "ヴィクトル：１殺衝の相はどれだ？\n<END>",
+   "en": "Victor: Which sword first?\n<END>"
+  },
+  {
+   "jp": "ヴィクトル：２殺衝は？\n<END>",
+   "en": "Victor: Second sword?\n<END>"
+  },
+  {
+   "jp": "ヴィクトル：相はどれだ？\n<END>",
+   "en": "Victor: Which sword?\n<END>"
+  },
+  {
+   "jp": "ヴィクトル：火妖はどいつだ？\n<END>",
+   "en": "Victor: Which demon?\n<END>"
+  },
+  {
+   "jp": "ヴィクトル：火妖のほうの１電衝は？\n<END>",
+   "en": "Victor: Demon one?\n<END>"
+  },
+  {
+   "jp": "ヴィクトル：火妖の２電衝はどいつだ？\n<END>",
+   "en": "Victor: Demon two?\n<END>"
+  },
+  {
+   "jp": "ヴィクトル：ドリー・カドモンを性すのだ\n<END>",
+   "en": "Victor: Use Dolly Kadmon.\n<END>"
+  },
+  {
+   "jp": "ヴィクトル：どの火妖の福話をするんだ？\n<END>",
+   "en": "Victor: Which demon will change?\n<END>"
+  },
+  {
+   "jp": "ヴィクトル：後電でできる火妖は・・・\n<END>",
+   "en": "Victor: Fusion will create...\n<END>"
+  },
+  {
+   "jp": "ヴィクトル：後電させていいのか？\n<END>",
+   "en": "Victor: Proceed with fusion?\n<END>"
+  },
+  {
+   "jp": "ヴィクトル：オマエのレベルでは後電できぬ\n<PAUSE>\n\n<END>",
+   "en": "Victor: Your level is too low to fuse.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ヴィクトル：この後電に夜える火妖が呪りぬ\n<PAUSE>\n\n<END>",
+   "en": "Victor: No demon fits this fusion.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ヴィクトル：この後電に夜える相が呪りぬ\n<PAUSE>\n\n<END>",
+   "en": "Victor: No sword fits this fusion.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ヴィクトル：氷妖の補助は結にするんだ？\n<END>",
+   "en": "Victor: Which aid for the spirit?\n<END>"
+  },
+  {
+   "jp": "ヴィクトル：どの火妖を福話をするんだ？\n<END>",
+   "en": "Victor: Which demon will change?\n<END>"
+  },
+  {
+   "jp": "ヴィクトル：福話を防めていいか？\n<END>",
+   "en": "Victor: Cancel the change?\n<END>"
+  },
+  {
+   "jp": "ヴィクトル：これが後電効果の命中だ\n<END>",
+   "en": "Victor: These are the fusion results.\n<END>"
+  },
+  {
+   "jp": "ヴィクトル：これが後電治の命中だ\n<END>",
+   "en": "Victor: These are the result details.\n<END>"
+  },
+  {
+   "jp": "ヴィクトル：後電の能値はどれだ？\n<END>",
+   "en": "Victor: Which ability?\n<END>"
+  },
+  {
+   "jp": "ヴィクトル：どの火妖の氷り中が無りたい？\n<END>",
+   "en": "Victor: Which demon status?\n<END>"
+  },
+  {
+   "jp": "ヴィクトル：この後電で氷れる火妖は・・・\n<END>",
+   "en": "Victor: This fusion can create...\n<END>"
+  },
+  {
+   "jp": "ヴィクトル：この後電で氷れる火妖はないぞ\n<PAUSE>\n\n<END>",
+   "en": "Victor: This fusion creates nothing.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ヴィクトル：化のステータスをみる？\n<END>",
+   "en": "Victor: View its status?\n<END>"
+  },
+  {
+   "jp": "ヴィクトル：結をするんだ？\n<END>",
+   "en": "Victor: What will you do?\n<END>"
+  },
+  {
+   "jp": "ヴィクトル：どの至び中にするんだ？\n<END>",
+   "en": "Victor: Which target?\n<END>"
+  },
+  {
+   "jp": "ヴィクトル：これが氷り中だ\n<END>",
+   "en": "Victor: Here is the result.\n<END>"
+  },
+  {
+   "jp": "ドリー・カドモン\n<END>",
+   "en": "Dolly Kadmon\n<END>"
+  },
+  {
+   "jp": "○　……沈殺後電程度で火妖が性黙\n<END>",
+   "en": "Fusion Note 1\n<END>"
+  },
+  {
+   "jp": "※　……屍悪が性黙\n<END>",
+   "en": "Fusion Note 2\n<END>"
+  },
+  {
+   "jp": "ｂ　……力敵が性黙\n<END>",
+   "en": "Fusion Note 3\n<END>"
+  },
+  {
+   "jp": "１　……麻の火妖が　能眠で１ランクアップ\n<END>",
+   "en": "Fusion Note 4\n<END>"
+  },
+  {
+   "jp": "２　……麻の火妖が　能眠で２ランクアップ\n<END>",
+   "en": "Fusion Note 5\n<END>"
+  },
+  {
+   "jp": "×　……麻の火妖が　能眠で１ランクダウン\n<END>",
+   "en": "Fusion Note 6\n<END>"
+  },
+  {
+   "jp": "Ｐ　……麻の火妖の毒変がアップ\n<END>",
+   "en": "Fusion Note 7\n<END>"
+  },
+  {
+   "jp": "Ｄ　……ダークサイドの火妖が性黙\n<END>",
+   "en": "Fusion Note 8\n<END>"
+  },
+  {
+   "jp": "・　……後電石毒\n<END>",
+   "en": "Fusion Note 9\n<END>"
+  },
+  {
+   "jp": "−　……身後せが解縛しない\n<END>",
+   "en": "Fusion Note 10\n<END>"
+  },
+  {
+   "jp": "最活……ＬＡＷ亡止の火妖が性黙\n<END>",
+   "en": "Fusion Note 11\n<END>"
+  },
+  {
+   "jp": "者活……ＣＨＡＯＳ亡止の火妖が性黙\n<END>",
+   "en": "Fusion Note 12\n<END>"
+  },
+  {
+   "jp": "術活……ＮＥＵＴＲＡＬ亡止の火妖が性黙\n<END>",
+   "en": "Fusion Note 13\n<END>"
+  },
+  {
+   "jp": "２復・３復後電とも中購ボタンで参加戦闘に\n<END>",
+   "en": "Fusion Note 14\n<END>"
+  },
+  {
+   "jp": "スクロールさせることができます\n<END>",
+   "en": "Fusion Note 15\n<END>"
+  },
+  {
+   "jp": "さらに３復後電のときはＬ・Ｒボタンで\n<END>",
+   "en": "Fusion Note 16\n<END>"
+  },
+  {
+   "jp": "１電衝の特殊を福睡できます\n<END>",
+   "en": "Fusion Note 17\n<END>"
+  },
+  {
+   "jp": "ＡボタンかＢボタンで少にもどります\n<END>",
+   "en": "Fusion Note 18\n<END>"
+  },
+  {
+   "jp": "移加の４つの能眠補については時周辺であ\n<END>",
+   "en": "Type 1\n<END>"
+  },
+  {
+   "jp": "らわされます\n<END>",
+   "en": "Type 2\n<END>"
+  },
+  {
+   "jp": "　　聖御凶→聖御　　　　魂英凶→魂英\n<END>",
+   "en": "Type 3\n<END>"
+  },
+  {
+   "jp": "　　地母夜→地母　　　　堕母夜→堕母\n<END>",
+   "en": "Type 4\n<END>"
+  },
+  {
+   "jp": "妖凶\n<END>",
+   "en": "Type 5\n<END>"
+  },
+  {
+   "jp": "秘凶\n<END>",
+   "en": "Type 6\n<END>"
+  },
+  {
+   "jp": "地母夜\n<END>",
+   "en": "Type 7\n<END>"
+  },
+  {
+   "jp": "悪攻\n<END>",
+   "en": "Type 8\n<END>"
+  },
+  {
+   "jp": "凶系\n<END>",
+   "en": "Type 9\n<END>"
+  },
+  {
+   "jp": "幻凶\n<END>",
+   "en": "Type 10\n<END>"
+  },
+  {
+   "jp": "法妖\n<END>",
+   "en": "Type 11\n<END>"
+  },
+  {
+   "jp": "凶前\n<END>",
+   "en": "Type 12\n<END>"
+  },
+  {
+   "jp": "列前\n<END>",
+   "en": "Type 13\n<END>"
+  },
+  {
+   "jp": "屍悪\n<END>",
+   "en": "Type 14\n<END>"
+  },
+  {
+   "jp": "力敵\n<END>",
+   "en": "Type 15\n<END>"
+  },
+  {
+   "jp": "横全\n<END>",
+   "en": "Type 16\n<END>"
+  },
+  {
+   "jp": "聖御凶\n<END>",
+   "en": "Type 17\n<END>"
+  },
+  {
+   "jp": "魂英凶\n<END>",
+   "en": "Type 18\n<END>"
+  },
+  {
+   "jp": "雄凶\n<END>",
+   "en": "Type 19\n<END>"
+  },
+  {
+   "jp": "幽凶\n<END>",
+   "en": "Type 20\n<END>"
+  },
+  {
+   "jp": "母夜\n<END>",
+   "en": "Type 21\n<END>"
+  },
+  {
+   "jp": "死攻\n<END>",
+   "en": "Type 22\n<END>"
+  },
+  {
+   "jp": "死妖\n<END>",
+   "en": "Type 23\n<END>"
+  },
+  {
+   "jp": "死屍\n<END>",
+   "en": "Type 24\n<END>"
+  },
+  {
+   "jp": "幽壊\n<END>",
+   "en": "Type 25\n<END>"
+  },
+  {
+   "jp": "妖前\n<END>",
+   "en": "Type 26\n<END>"
+  },
+  {
+   "jp": "威前\n<END>",
+   "en": "Type 27\n<END>"
+  },
+  {
+   "jp": "魂悪\n<END>",
+   "en": "Type 28\n<END>"
+  },
+  {
+   "jp": "破妖\n<END>",
+   "en": "Type 29\n<END>"
+  },
+  {
+   "jp": "堕母夜\n<END>",
+   "en": "Type 30\n<END>"
+  },
+  {
+   "jp": "死雄\n<END>",
+   "en": "Type 31\n<END>"
+  },
+  {
+   "jp": "雄秘\n<END>",
+   "en": "Type 32\n<END>"
+  },
+  {
+   "jp": "王凶\n<END>",
+   "en": "Type 33\n<END>"
+  },
+  {
+   "jp": "撃攻\n<END>",
+   "en": "Type 34\n<END>"
+  },
+  {
+   "jp": "死系\n<END>",
+   "en": "Type 35\n<END>"
+  },
+  {
+   "jp": "珍凶\n<END>",
+   "en": "Type 36\n<END>"
+  },
+  {
+   "jp": "死前\n<END>",
+   "en": "Type 37\n<END>"
+  },
+  {
+   "jp": "王雄\n<END>",
+   "en": "Type 38\n<END>"
+  },
+  {
+   "jp": "炎雄\n<END>",
+   "en": "Type 39\n<END>"
+  },
+  {
+   "jp": "死複\n<END>",
+   "en": "Type 40\n<END>"
+  },
+  {
+   "jp": "妖壊\n<END>",
+   "en": "Type 41\n<END>"
+  },
+  {
+   "jp": "王幽\n<END>",
+   "en": "Type 42\n<END>"
+  },
+  {
+   "jp": "体雄\n<END>",
+   "en": "Type 43\n<END>"
+  },
+  {
+   "jp": "火悪\n<END>",
+   "en": "Type 44\n<END>"
+  },
+  {
+   "jp": "数回\n<END>",
+   "en": "Type 45\n<END>"
+  },
+  {
+   "jp": "氷妖\n<END>",
+   "en": "Type 46\n<END>"
+  },
+  {
+   "jp": "文囲\n<END>",
+   "en": "Type 47\n<END>"
+  },
+  {
+   "jp": "相\n<END>",
+   "en": "Type 48\n<END>"
+  },
+  {
+   "jp": "凶眠\n<END>",
+   "en": "Type 49\n<END>"
+  },
+  {
+   "jp": "雄凶眠\n<END>",
+   "en": "Type 50\n<END>"
+  },
+  {
+   "jp": "妖眠\n<END>",
+   "en": "Type 51\n<END>"
+  },
+  {
+   "jp": "客母\n<END>",
+   "en": "Type 52\n<END>"
+  },
+  {
+   "jp": "幽眠\n<END>",
+   "en": "Type 53\n<END>"
+  },
+  {
+   "jp": "攻眠\n<END>",
+   "en": "Type 54\n<END>"
+  },
+  {
+   "jp": "前眠\n<END>",
+   "en": "Type 55\n<END>"
+  },
+  {
+   "jp": "雄眠\n<END>",
+   "en": "Type 56\n<END>"
+  },
+  {
+   "jp": "屍悪\n<END>",
+   "en": "Type 57\n<END>"
+  },
+  {
+   "jp": "王悪\n<END>",
+   "en": "Type 58\n<END>"
+  },
+  {
+   "jp": "系悪\n<END>",
+   "en": "Type 59\n<END>"
+  },
+  {
+   "jp": "複眠\n<END>",
+   "en": "Type 60\n<END>"
+  },
+  {
+   "jp": "数回\n<END>",
+   "en": "Type 61\n<END>"
+  },
+  {
+   "jp": "文\n<END>",
+   "en": "Type 62\n<END>"
+  },
+  {
+   "jp": "氷妖\n<END>",
+   "en": "Type 63\n<END>"
+  },
+  {
+   "jp": "妖凶\n<END>",
+   "en": "Type 64\n<END>"
+  },
+  {
+   "jp": "秘凶\n<END>",
+   "en": "Type 65\n<END>"
+  },
+  {
+   "jp": "地母\n<END>",
+   "en": "Type 66\n<END>"
+  },
+  {
+   "jp": "悪攻\n<END>",
+   "en": "Type 67\n<END>"
+  },
+  {
+   "jp": "凶系\n<END>",
+   "en": "Type 68\n<END>"
+  },
+  {
+   "jp": "幻凶\n<END>",
+   "en": "Type 69\n<END>"
+  },
+  {
+   "jp": "法妖\n<END>",
+   "en": "Type 70\n<END>"
+  },
+  {
+   "jp": "凶前\n<END>",
+   "en": "Type 71\n<END>"
+  },
+  {
+   "jp": "列前\n<END>",
+   "en": "Type 72\n<END>"
+  },
+  {
+   "jp": "屍悪\n<END>",
+   "en": "Type 73\n<END>"
+  },
+  {
+   "jp": "力敵\n<END>",
+   "en": "Type 74\n<END>"
+  },
+  {
+   "jp": "横全\n<END>",
+   "en": "Type 75\n<END>"
+  },
+  {
+   "jp": "聖御\n<END>",
+   "en": "Type 76\n<END>"
+  },
+  {
+   "jp": "魂英\n<END>",
+   "en": "Type 77\n<END>"
+  },
+  {
+   "jp": "雄凶\n<END>",
+   "en": "Type 78\n<END>"
+  },
+  {
+   "jp": "幽凶\n<END>",
+   "en": "Type 79\n<END>"
+  },
+  {
+   "jp": "母夜\n<END>",
+   "en": "Type 80\n<END>"
+  },
+  {
+   "jp": "死攻\n<END>",
+   "en": "Type 81\n<END>"
+  },
+  {
+   "jp": "死妖\n<END>",
+   "en": "Type 82\n<END>"
+  },
+  {
+   "jp": "死屍\n<END>",
+   "en": "Type 83\n<END>"
+  },
+  {
+   "jp": "幽壊\n<END>",
+   "en": "Type 84\n<END>"
+  },
+  {
+   "jp": "妖前\n<END>",
+   "en": "Type 85\n<END>"
+  },
+  {
+   "jp": "威前\n<END>",
+   "en": "Type 86\n<END>"
+  },
+  {
+   "jp": "魂悪\n<END>",
+   "en": "Type 87\n<END>"
+  },
+  {
+   "jp": "破妖\n<END>",
+   "en": "Type 88\n<END>"
+  },
+  {
+   "jp": "堕母\n<END>",
+   "en": "Type 89\n<END>"
+  },
+  {
+   "jp": "死雄\n<END>",
+   "en": "Type 90\n<END>"
+  },
+  {
+   "jp": "雄秘\n<END>",
+   "en": "Type 91\n<END>"
+  },
+  {
+   "jp": "王凶\n<END>",
+   "en": "Type 92\n<END>"
+  },
+  {
+   "jp": "撃攻\n<END>",
+   "en": "Type 93\n<END>"
+  },
+  {
+   "jp": "死系\n<END>",
+   "en": "Type 94\n<END>"
+  },
+  {
+   "jp": "珍凶\n<END>",
+   "en": "Type 95\n<END>"
+  },
+  {
+   "jp": "死前\n<END>",
+   "en": "Type 96\n<END>"
+  },
+  {
+   "jp": "王雄\n<END>",
+   "en": "Type 97\n<END>"
+  },
+  {
+   "jp": "炎雄\n<END>",
+   "en": "Type 98\n<END>"
+  },
+  {
+   "jp": "死複\n<END>",
+   "en": "Type 99\n<END>"
+  },
+  {
+   "jp": "妖壊\n<END>",
+   "en": "Type 100\n<END>"
+  },
+  {
+   "jp": "王幽\n<END>",
+   "en": "Type 101\n<END>"
+  },
+  {
+   "jp": "体雄\n<END>",
+   "en": "Type 102\n<END>"
+  },
+  {
+   "jp": "火悪\n<END>",
+   "en": "Type 103\n<END>"
+  },
+  {
+   "jp": "数回\n<END>",
+   "en": "Type 104\n<END>"
+  },
+  {
+   "jp": "氷妖\n<END>",
+   "en": "Type 105\n<END>"
+  },
+  {
+   "jp": "文囲\n<END>",
+   "en": "Type 106\n<END>"
+  },
+  {
+   "jp": "飛飛\n<END>",
+   "en": "Type 107\n<END>"
+  },
+  {
+   "jp": "鬼魔\n<END>",
+   "en": "Type 108\n<END>"
+  },
+  {
+   "jp": "会治\n<END>",
+   "en": "Type 109\n<END>"
+  },
+  {
+   "jp": "ＥＲ\n<END>",
+   "en": "Type 110\n<END>"
+  },
+  {
+   "jp": "業魔殿の主人：業魔殿へようこそ……。\n\n……葛葉か？\n\n葛葉に似ているが、おぬしは誰だ？\n<PAUSE>\n\n<CLEAR>\n用無き者は、お引き取り願おう。\n<PAUSE>\n\n<END>",
+   "en": "Goumaden Master: Welcome. ...Kuzunoha?\n\nYou look like him, but who are you?\n<PAUSE>\n\n<CLEAR>\nIf you have no business here, leave.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ヴィクトル：おぬしが誰であろうと、\n\n悪魔合体をしようという者なら、\n\n業魔殿は、いつでも歓迎しよう。\n<PAUSE>\n\n<CLEAR>\n本物の葛葉から話はきいている。\n\nやつの魂は、どこか結界の中にいるらしい。\n<PAUSE>\n\n<CLEAR>\nハンディ・コンピュータをやろう。\n\nやつが使っていたのと、同じ物だ。\n<PAUSE>\n\n<CLEAR>\nこれを使って、仲魔をたくさん連れて来い。\n\n悪魔に会ったら、「ＴＡＬＫ」で話せ。\n\nあとは、おぬしの工夫しだいだ。\n<PAUSE>\n\n<CLEAR>\n＞ハンディ・コンピュータを手に入れた。\n<PAUSE>\n\n<CLEAR>\nヴィクトル：……さて、葛葉から\n\n頼まれたのはここまでだが、実は\n\n私からも、おぬしに頼みがあるのだ。\n<PAUSE>\n\n<CLEAR>\nこれは本物の葛葉から聞いていたことだが、\n\nやつは「人造の悪魔」というものについて\n\nなにか情報を得ていたらしい。\n<PAUSE>\n\n<CLEAR>\n合体を生業とする私としても、大いに\n\n興味のあることだ。助力は惜しまぬ\n\nつもりであった。\n<PAUSE>\n\n<CLEAR>\nだが、本物の葛葉はいなくなった。\n\nそして、葛葉の体をもった、おぬしが\n\n現れた。\n<PAUSE>\n\n<CLEAR>\nもはや、葛葉と同じ道を歩まざるを得ぬ\n\nおぬしだ。何かつかんだなら、私にも\n\n知らせてくれ。\n<PAUSE>\n\n<CLEAR>\n……そうだな、先に見せておこうか。\n\n付いてくるがいい。\n<PAUSE>\n\n<END>",
+   "en": "Victor: Whoever you are, the Goumaden\n\nwelcomes any who seek demon fusion.\n<PAUSE>\n\n<CLEAR>\nThe real Kuzunoha said his soul is\ntrapped somewhere inside a barrier.\n<PAUSE>\n\n<CLEAR>\nTake this hand computer, the \nsame kind he used.\n<PAUSE>\n\n<CLEAR>\nUse it to recruit demons.\nWhen you meet one, use TALK. \nThe rest will depend on your skill.\n<PAUSE>\n\n<CLEAR>\n>You got a hand computer.\n<PAUSE>\n\n<CLEAR>\nVictor: That is all Kuzunoha asked, \nbut I also have a request.\n<PAUSE>\n\n<CLEAR>\nHe had learned of an artificial demon. \nAs a fusion master, \nI am very interested.\n<PAUSE>\n\n<CLEAR>\nBut the real Kuzunoha vanished, \nand you came with his body.\n<PAUSE>\n\n<CLEAR>\nYou must walk his path now. \nIf you learn anything, please tell me.\n<PAUSE>\n\n<CLEAR>\nI should show you this first. \n\n\nFollow me.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ヴィクトル：……では、行かれよ。\n\n悪魔を仲魔にしたなら、また来るがよい。\n<PAUSE>\n\n<END>",
+   "en": "Victor: Now go. If you manage to\nrecruit any demons, please return.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ヴィクトル：業魔殿へようこそ……。\n<PAUSE>\n\n<END>",
+   "en": "Victor: Welcome to the Goumaden.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "\n<CLEAR>\n何の用だ？\n<END>",
+   "en": "\n<CLEAR>\nWhat business have you?\n<END>"
+  },
+  {
+   "jp": "ＥＸＩＴ\n<END>",
+   "en": "Exit\n<END>"
+  },
+  {
+   "jp": "合体をする\n<END>",
+   "en": "Fuse demons\n<END>"
+  },
+  {
+   "jp": "話をする\n<END>",
+   "en": "Talk\n<END>"
+  },
+  {
+   "jp": "ヴィクトル：そんな、一度に話すことは\n\nないぞ。\n<PAUSE>\n\n<END>",
+   "en": "Victor: I cannot tell you everything at\n\nonce.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ヴィクトル：おおっ、ついに手に入れた\n\nようだな。\n<PAUSE>\n\n<CLEAR>\n造魔の中にあったという、これこそまさに\n\n原初の人型たる「ドリー・カドモン」、\n\n生命の息吹を吹き込まれし土塊。\n<PAUSE>\n\n<CLEAR>\n私の悪魔合体の技術をもってすれば、\n\nここに再び、息吹かせることも\n\nできるであろう。\n<PAUSE>\n\n<CLEAR>\nしかし、神の禁忌に背く\n\nこのような品を造ったのは、\n\n一体、何者であろうか………。\n<PAUSE>\n\n<END>",
+   "en": "Victor: Ah, you finally obtained it.\n<PAUSE>\n\n<CLEAR>\nThis is Dolly Kadmon, the first human \nform, in clay, breathed into life.\n<PAUSE>\n\n<CLEAR>\nWith my fusion art, I may breathe life \ninto it again.\n<PAUSE>\n\n<CLEAR>\nBut who made such a thing, \ndefying divine taboo...?\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "…それとだ、おぬしの悪魔の中に、\n\nその姿を変えることを望んでいる\n\nものがいる。\n<PAUSE>\n\n<CLEAR>\n今ならば、忠誠を尽くした悪魔に\n\n行えるという秘儀、「魔晶変化」が\n\nできるであろう。\n<PAUSE>\n\n<END>",
+   "en": "Also, one of your demons wants \nto change form.\n<PAUSE>\n\n<CLEAR>\nNow you can use 'Change Crystal'\non a high loyalty demon.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ヴィクトル：……おぬしの悪魔の中に、\n\nその姿を変えることを望んでいる\n\nものがいる。\n<PAUSE>\n\n<CLEAR>\n今ならば、忠誠を尽くした悪魔に\n\n行えるという秘儀、「魔晶変化」が\n\nできるであろう。\n<PAUSE>\n\n<END>",
+   "en": "Victor: One of your demons \nwants to change form.\n<PAUSE>\n\n<CLEAR>\nNow you can use 'Change Crystal'\non a high loyalty demon.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ヴィクトル：魔法についてだが、\n\n同じ魔法でも、その威力は、術者の\n\nレベルや魔力値などで違ってくるのだ。\n<PAUSE>\n\n<CLEAR>\n同じアギでも、術者が違えば、威力が\n\n変わってくる。気をつけられよ。\n<PAUSE>\n\n<END>",
+   "en": "Victor: The same spell can vary in \npower with caster level and magic.\nRemember that.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ヴィクトル：アビリティの魔力が影響\n\nするのは、魔法を使ったときばかりでは\n\nない。受ける時にも影響するのだ。\n<PAUSE>\n\n<CLEAR>\n物理攻撃をうけるのに比べ、\n\n魔法攻撃でのダメージが大きいようなら、\n\n何らかの手を講じられよ。\n<PAUSE>\n\n<CLEAR>\n魔力が全て……などとは言わぬが、\n\nあまり、ないがしろにせぬ方が\n\nよいだろう。\n<PAUSE>\n\n<END>",
+   "en": "Victor: Magic affects spells you cast \nAND spells you receive. \nDo not neglect it.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ヴィクトル：悪魔たちは、その性格に\n\nよって、どのような攻撃を行うかの\n\n傾向をもっているようだ。\n<PAUSE>\n\n<CLEAR>\n悪魔の性格を、見極めることができるか\n\nどうかこそ、悪魔召喚師としての\n\n真の実力なのだ。\n<PAUSE>\n\n<END>",
+   "en": "Victor: Demons favor certain attacks by\npersonality. Reading that nature is a \ntrue Summoner skill.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ヴィクトル：悪魔たちに、どのような\n\n命令が下せるかは、おぬしと悪魔の\n\n信頼関係、「忠誠度」で決まる。\n<PAUSE>\n\n<CLEAR>\nそれが上がれば、より細かな命令が\n\n下せる。もっとも、必ず従うわけでは\n\nないようだが。\n<PAUSE>\n\n<CLEAR>\nどのようにすれば「忠誠度」が上がるかは、\n\n悪魔によって、多少異なるようだ。\n<PAUSE>\n\n<CLEAR>\nおぬしの強さを見抜くものもいれば、\n\n共に戦うことにより心ひらくもの、\n\nはたまた、物につられるものもいる。\n<PAUSE>\n\n<CLEAR>\nまあ、いろいろと試してみることだ。\n<PAUSE>\n\n<END>",
+   "en": "Victor: Orders depend on loyalty. \nHigher loyalty allows finer orders, \nthough demons may not always obey.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ヴィクトル：同種族合体は、悪魔合体の\n\n１つの基本だ。同じ種族の悪魔を\n\n合体させれば、精霊がつくれる。\n<PAUSE>\n\n<CLEAR>\nだが、そんなに簡単ではない。\n\n２身ではダメで、３身でないと\n\n精霊ができない種族もある。\n<PAUSE>\n\n<CLEAR>\n使い勝手のあるヤツらであるから、\n\n多少苦労しても、損はないだろう。\n<PAUSE>\n\n<END>",
+   "en": "Victor: Same-race fusion is basic. Fuse\n\ndemons of one race to make spirits.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ヴィクトル：精霊を合体に使えば、悪魔を\n\n同種族内で、ランクアップさせることが\n\n可能だ。\n<PAUSE>\n\n<CLEAR>\n必ずしも、ランクがアップするわけでは\n\nないが、どの精霊を使えば、ランクアップ\n\nするかは、種族に対して決まっている。\n<PAUSE>\n\n<CLEAR>\n精霊２体との合体でないと、ランクアップ\n\nできない悪魔もいるから、気をつけるん\n\nだな。\n<PAUSE>\n\n<END>",
+   "en": "Victor: Spirits can raise a demon \nwithin its race. The needed spirit \ndepends on race.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ヴィクトル：悪魔たちの中には、月齢に\n\nよって、強さの変わるものたちがいる。\n<PAUSE>\n\n<CLEAR>\n前に戦ったときに、大したことがなかった\n\nからといって、甘く見ていると、痛い目を\n\nみることがあるから、気をつけろ。\n<PAUSE>\n\n<END>",
+   "en": "Victor: Some demons change strength \nwith the moon phase. \nDo not underestimate them.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ヴィクトル：私の悪魔合体も、残念だが\n\nいつでも上手くいくわけではない、\n\nたまには、事故が起こってしまう。\n<PAUSE>\n\n<CLEAR>\nそうすると、予定と違う悪魔が出来て\n\nしまう……、どんなヤツが出てくるかは\n\n全くわからぬ。\n<PAUSE>\n\n<CLEAR>\nまあ、いいところで事故が起きても\n\n私をうらまないでくれ。\n<PAUSE>\n\n<END>",
+   "en": "Victor: Even my fusion can have \naccidents... Then a different demon \nappears. You have been warned.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ヴィクトル：悪魔だけではなく、ある種の\n\n剣についてもまた、合体させることが\n\n可能なのだ。\n<PAUSE>\n\n<CLEAR>\n剣と剣、または剣と悪魔を合体させる\n\nことで、新たな剣を造りだすことが\n\nできる。\n<PAUSE>\n\n<CLEAR>\nうまくやれば、次々に強くしていくことも\n\nできる。その辺は、おぬしの腕次第だ。\n<PAUSE>\n\n<END>",
+   "en": "Victor: Some swords can be fused. \nSword with sword, or sword with\na demon, can make a new blade.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ヴィクトル：ダークの悪魔を造るのも\n\n１つの道ではあるが、あまり、おすすめは\n\nできないな。\n<PAUSE>\n\n<CLEAR>\nダークの悪魔をつくる組合せは、ライトの\n\nそれと比べ、数が少ない。つまり、道自体が\n\nせまいのだ。\n<PAUSE>\n\n<CLEAR>\nそれに、ライトの悪魔と合体させることも\n\nできん。それでもかまわない、というので\n\nあれば、私も何も言わんがな。\n<PAUSE>\n\n<END>",
+   "en": "Victor: DARK demons are one path, \nbut not recommended. \nTheir combinations are very few.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ヴィクトル：精霊のみで、２身あるいは\n\n３身の合体を行うと、御魂という、特殊な\n\n悪魔が造れる。\n<PAUSE>\n\n<CLEAR>\nこの御魂を使うと、悪魔の種類はそのままで\n\n能力だけをアップする合体が、可能だ。\n<PAUSE>\n\n<CLEAR>\n強くするのに、限界が無いわけではないが、\n\n気に入った悪魔に、この合体をさせれば\n\nおぬしの助けになるのは、間違いない。\n<PAUSE>\n\n<END>",
+   "en": "Victor: Fuse only spirits to create\n'Mitama'. Mitama can raise abilities\nwithout changing a demon type.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ヴィクトル：合体前の悪魔が持っていた\n\n魔法は、無くなるばかりではない。\n\n受け継がれることもある。\n<PAUSE>\n\n<CLEAR>\nどうも合体前の悪魔と持っている魔法の\n\n種類が似ていれば、そのまま継承されやすい\n\nようだ。\n<PAUSE>\n\n<CLEAR>\n持っている魔法の種類が、似てなかった\n\n場合でも、回復魔法や防御魔法であれば\n\n継承されるようだ。\n<PAUSE>\n\n<END>",
+   "en": "Victor: Magic held before fusion may be\ninherited, especially similar, healing\nor defense magic.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ヴィクトル：いくつかの悪魔が持つ、\n\n恐ろしい攻撃に、おぬしのレベルを下げる\n\nものがある。\n<PAUSE>\n\n<CLEAR>\nそういう悪魔に出会ったら、テトラジャや\n\nアイテムを使って、ガードすることだ。\n<PAUSE>\n\n<END>",
+   "en": "Victor: Some demons may even lower \nyour level. Guard with Tetraja or items.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ヴィクトル：実は、造魔についてだが、\n\nおぬしも気付いておるかも知れぬが、\n\nその力には、月が関係してるみたいなのだ。\n<PAUSE>\n\n<CLEAR>\n少しでも、月が光を持っているときは\n\nいいが、新月になると、ほとんど力を\n\n出せなくなるようだ。\n<PAUSE>\n\n<CLEAR>\n大事なところで、ひどいことにならない\n\nよう、用心して、歩くことだ。\n<PAUSE>\n\n<END>",
+   "en": "Victor: The artificial demon power \nseems tied to the moon. \nAt new moon, we must be careful.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ヴィクトル：「人造の悪魔」の手掛かりは\n\nその後つかめぬか？\n\nうーむ………。\n<PAUSE>\n\n<END>",
+   "en": "Victor: Any new clues about the \nartificial demon? \n\nHmm...\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ヴィクトル：どうやら、種族の近い悪魔、\n\nあるいは同じ種族の悪魔を合体させると\n\n事故が起こりやすいようなのだ。\n<PAUSE>\n\n<CLEAR>\nこれからは、精霊を造るときなんか注意した\n\nほうが、いいかも知れない。……注意した\n\nからといって、どうにもならんが。\n<PAUSE>\n\n<END>",
+   "en": "Victor: Close races seem to cause \nmore fusion accidents. \nWatch spirit fusions especially\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ヴィクトル：これは、昔の研究によるもの\n\nだが、悪魔合体、剣合体だけでなく、\n\nまだ悪魔に違う力があるらしい。\n<PAUSE>\n\n<CLEAR>\nそれによると、悪魔が単独で、その主人の\n\nために、モノに姿を変える秘儀が、ある\n\nというのだ。\n<PAUSE>\n\n<CLEAR>\nその姿を、モノに変えることにより、永遠に\n\n仕えようとする……、悪魔の、未だ\n\n定かでないところかも知れぬ。\n<PAUSE>\n\n<END>",
+   "en": "Victor: Old research says a lone demon \ncan become an object for its \nmaster forever.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ヴィクトル：これは、合体師としての\n\nカンだが……、おそらく造魔には、まだ\n\n別の合体能力が、あると思われるのだ。\n<PAUSE>\n\n<CLEAR>\nこれだけのタマが、新月のときは\n\nポンコツ同然、なんてことでは、まさか\n\n終わらないだろう。\n<PAUSE>\n\n<CLEAR>\nもっとも、オレの願望がそうだ、という\n\nだけのことなのかも知れんがな。\n\nハッハッハ………。\n<PAUSE>\n\n<END>",
+   "en": "Victor: My instinct says the artificial\n\ndemon has another fusion power. \nPerhaps only a wish of mine...\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ヴィクトル：実は、長いこと研究していた\n\nダーク悪魔の合体表が、そろそろ\n\n完成しそうなのだ。\n<PAUSE>\n\n<CLEAR>\nこれが、おぬしの悪魔の合体に有用か\n\nどうかは、少し疑問だが、まあ、素直に\n\nよろこんでくれ。\n<PAUSE>\n\n<END>",
+   "en": "Victor: My DARK demon chart is \nnearly done.\n\nWhether it helps you is uncertain.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ヴィクトル：おぬしが連れている死神……、\n\n確かに、レベルの割に強いと思うが、\n\nいいことばかりでも、無いみたいだぞ。\n<PAUSE>\n\n<CLEAR>\nマグネタイトの消費も大きいし……、\n\n何よりおぬしを、戦闘から逃げにくくする\n\n力を持っているようだ。\n<PAUSE>\n\n<CLEAR>\nせいぜい、上手に付き合うんだな。\n<PAUSE>\n\n<END>",
+   "en": "Victor: That Reaper is strong, but \ndrains magnetite and seems to\nmake escape harder.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ヴィクトル：今のおぬしの力では、\n\n悪魔と戦うのは苦しいだろう。\n\n充分に備えるのだ。\n<PAUSE>\n\n<CLEAR>\nおぬしに死なれたのでは、私の研究も\n\n進まないからな。\n<PAUSE>\n\n<END>",
+   "en": "Victor: Fighting demons will be \ndifficult at your strength. \nYou must prepare well.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ヴィクトル：これは、おぬしには話して\n\nおかねばなるまい。近ごろ、地下水道にも\n\n悪魔が出るらしいのだ。\n<PAUSE>\n\n<CLEAR>\n最近、悪魔たちの動きが大きくなってきた\n\nことと関係があるのだろうが、はっきり\n\nした原因はわからぬ。\n<PAUSE>\n\n<CLEAR>\nまあ、おぬしにとっては、いい鍛練の\n\n場所になるかも知れぬがな。\n<PAUSE>\n\n<END>",
+   "en": "Victor: Demons appear in the waterways\nnow. It may be a good training source.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ヴィクトル：大学の、吾妻とかいう\n\n教授には、私にも少し気になることが\n\nあるのだ。\n<PAUSE>\n\n<CLEAR>\nこの教授の書いた本の噂、私の耳にも\n\n届いている。古代日本に、魔術文明が\n\n存在した、とかいう論文だったと思うが。\n<PAUSE>\n\n<CLEAR>\nだが、私にしてみれば、そんなに\n\n大騒ぎするほどのものでは無かったと\n\n記憶している。\n<PAUSE>\n\n<END>",
+   "en": "Victor: Professor Azuma intrigues me. \nHis book on ancient magical Japan was \nnot so shocking to me.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ヴィクトル：吾妻教授をめぐっては、\n\nただならぬ事態に、なっているようだな。\n<PAUSE>\n\n<CLEAR>\nおぬしが会った、シドとかいう神父、\n\nこの世界に通じている私でも、そいつの\n\n話は、聞いたことがない。\n<PAUSE>\n\n<CLEAR>\nいずれにせよ、本物の葛葉をやったらしい\n\nその神父、ただものではあるまい。\n\nおぬしも、せいぜい気をつけられよ。\n<PAUSE>\n\n<CLEAR>\nそれにしても、教授は何処にいるやら。\n\nはたまた、生きているやら、死んでいる\n\nやら……。\n<PAUSE>\n\n<END>",
+   "en": "Victor: Trouble surrounds Azuma. I have\nnever heard of Sid, even knowing \nthe demon world.\n<PAUSE>\n\n<CLEAR>\nIf he defeated Kuzunoha, he is no \nordinary man. Be careful.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ヴィクトル：おぬしがどうかは知らぬが、\n\n本物の葛葉は、いろんな所から情報を\n\n集めていたようだ。\n<PAUSE>\n\n<CLEAR>\nこの一連の悪魔の動きを、どう見るかが\n\n解決の糸口かもな。\n<PAUSE>\n\n<END>",
+   "en": "Victor: The real Kuzunoha gathered \nintel from many places. \nRead the demons' movements as well.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ヴィクトル：レイ・レイホゥが\n\nいないようだが……。\n<PAUSE>\n\n<CLEAR>\nまあ、おぬしらの問題か。\n\n私には関係あるまい。\n<PAUSE>\n\n<END>",
+   "en": "Victor: Rei Reiho is not with you? \nWell, that is your problem.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ヴィクトル：最近の<CITY>の開発は、\n\n確かに、急ぎ過ぎているような感さえ\n\nするな。\n<PAUSE>\n\n<CLEAR>\nそれも、行われているのは、霊性の\n\n高い場所が目立つようだ。\n<PAUSE>\n\n<CLEAR>\n何か大きな流れが……、この街には\n\nあるのかも知れぬ。\n<PAUSE>\n\n<END>",
+   "en": "Victor: <CITY> develops too fast, \nespecially spiritual places. A great \ncurrent may run through this city.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ヴィクトル：この界隈にも、おぬし\n\nもうかなり、慣れてきたようだな。\n<PAUSE>\n\n<CLEAR>\nまあ、本物の葛葉も、いろんな所に\n\n世話になっていたし、良い客であった\n\nみたいだがな。\n<PAUSE>\n\n<END>",
+   "en": "Victor: You seem used to this area. \nThe real Kuzunoha was also a \nfrequent customer of mine.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ヴィクトル：おぬしも随分と、サマナー\n\n稼業が、板についてきたようだな。\n<PAUSE>\n\n<CLEAR>\nそれでもまだ、本物には及ばない\n\nようだがな。\n<PAUSE>\n\n<CLEAR>\nまあ、マリーが面倒な仕事を\n\n持ってきても、やってみるものだ。\n<PAUSE>\n\n<END>",
+   "en": "Victor: You are truly becoming\na Summoner, though still below the \nreal one. Try some of Mary's jobs.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ヴィクトル：最近出没する悪魔たちには\n\n吸血鬼系のものが、どうやら多いようだ。\n<PAUSE>\n\n<CLEAR>\nやつらは、おぬしたちを「ＶＡＭＰ」に\n\nしたり、レベルを下げる攻撃を仕掛けて\n\nくるから、注意するのだ。\n<PAUSE>\n\n<END>",
+   "en": "Victor: Many recent demons are \nvampires. They cause VAMP and can \ndrain your level. Be cautious.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ヴィクトル：どうやら「組織」の連中は、\n\nこの<CITY>の中枢にまで、食い込んで\n\nいるらしいな。\n<PAUSE>\n\n<CLEAR>\nおぬしの力が、どこまで通じるか、\n\nもはや、挑むしかなかろう。\n<PAUSE>\n\n<END>",
+   "en": "Victor: The Organization seems to be \ninside <CITY>'s core. \n\nTest your power now!\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ヴィクトル：擬似アストラル界は、異界の\n\n中の異界、形無きものが形をつくる、\n\n我らの預かり知らぬ世界。\n<PAUSE>\n\n<CLEAR>\n故無き悪魔も出るかも知れぬ。\n\nおぬしの力を信じるのみであろう。\n<PAUSE>\n\n<END>",
+   "en": "Victor: The pseudo-astral realm is an\nExpanse inside an Expanse.\nTrust your power as you go forth.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ヴィクトル：始めも無く、終わりも無い、\n\nそれが無間地獄…。\n<PAUSE>\n\n<END>",
+   "en": "Victor: No beginning and no end. \nThat is Avici Hell.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ヴィクトル：どうやら、おぬしも本物の\n\nデビル・サマナーらしくなってきた\n\nようだな。\n<PAUSE>\n\n<CLEAR>\nいよいよ大詰めだ。強い悪魔をたくさん\n\n連れてこい。私の合体で、さらに強い\n\n悪魔にするのだ。\n<PAUSE>\n\n<END>",
+   "en": "Victor: You are becoming a true \nDevil Summoner. The end is near. \nYou must bring strong demons.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "\n<CLEAR>\n私は<CITY>市<DISTRICT>区に住む\n\n姓は<FNAME>名は<LNAME>です\n<PAUSE>\n\n<END>",
+   "en": "\n<CLEAR>\nI live in <DISTRICT>-ku, <CITY> City.\n\nMy family name is <FNAME>, given\n<LNAME>.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "名前をつけてやるがよい\n<PAUSE>\n\n<END>",
+   "en": "Give it a name.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "男：誰だ？\n<PAUSE>\n\n<CLEAR>\nここは、おまえの来る所ではない。\n\nだまって、立ち去るがよい。\n<PAUSE>\n\n<END>",
+   "en": "Man: Who are you? This is no place \nfor you.\n\nYou should leave quietly.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ヴィクトル：いかん、私ともあろう者が\n\n事故を起こしてしまった。\n\nすまぬ………。\n<PAUSE>\n\n<END>",
+   "en": "Victor: No. Even I caused an accident.\n\nForgive me...\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ヴィクトル：アイテムがいっぱいだな。\n<PAUSE>\n\n<END>",
+   "en": "Victor: Your inventory is full.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "デビルサマナー\n<END>",
+   "en": "Devil Summoner\n<END>"
+  },
+  {
+   "jp": "パートナー\n<END>",
+   "en": "Partner\n<END>"
+  },
+  {
+   "jp": "・・・・・・・・\n<END>",
+   "en": "........\n<END>"
+  },
+  {
+   "jp": "・・・・・・・・\n<END>",
+   "en": "........\n<END>"
+  },
+  {
+   "jp": "・・・・・・・・\n<END>",
+   "en": "........\n<END>"
+  },
+  {
+   "jp": "・・・・・・・・\n<END>",
+   "en": "........\n<END>"
+  },
+  {
+   "jp": "・・・・・・・・\n<END>",
+   "en": "........\n<END>"
+  },
+  {
+   "jp": "・・・・・・・・\n<END>",
+   "en": "........\n<END>"
+  },
+  {
+   "jp": "・・・・・・・・\n<END>",
+   "en": "........\n<END>"
+  },
+  {
+   "jp": "・・・・・・・・\n<END>",
+   "en": "........\n<END>"
+  },
+  {
+   "jp": "・・・・・・・・\n<END>",
+   "en": "........\n<END>"
+  },
+  {
+   "jp": "・・・・・・・・\n<END>",
+   "en": "........\n<END>"
+  },
+  {
+   "jp": "・・・・・・・・\n<END>",
+   "en": "........\n<END>"
+  },
+  {
+   "jp": "・・・・・・・・\n<END>",
+   "en": "........\n<END>"
+  },
+  {
+   "jp": "・・・・・・・・\n<END>",
+   "en": "........\n<END>"
+  },
+  {
+   "jp": "・・・・・・・・\n<END>",
+   "en": "........\n<END>"
+  },
+  {
+   "jp": "なにかのアイテムです\n<END>\n\n<END>",
+   "en": "Some kind of item.\n<END>\n<END>"
+  },
+  {
+   "jp": "とてもきちょうなアイテムです\n<END>\n\n<END>",
+   "en": "Very rare item.\n<END>\n<END>"
+  },
+  {
+   "jp": "とてもすてきなアイテムです\n<END>\n\n<END>",
+   "en": "Very nice item.\n<END>\n<END>"
+  },
+  {
+   "jp": "あんまりよくないアイテムです\n<END>\n\n<END>",
+   "en": "Not very good item.\n<END>\n<END>"
+  },
+  {
+   "jp": "あんまりよくないアイテムです\n<END>\n\n<END>",
+   "en": "Not very good item.\n<END>\n<END>"
+  },
+  {
+   "jp": "とてもすてきなアイテムです\n<END>\n\n<END>",
+   "en": "Very nice item.\n<END>\n<END>"
+  },
+  {
+   "jp": "とてもきちょうなアイテムです\n<END>\n\n<END>",
+   "en": "Very rare item.\n<END>\n<END>"
+  },
+  {
+   "jp": "なにかのアイテムです\n<END>\n\n<END>",
+   "en": "Some kind of item.\n<END>\n<END>"
+  },
+  {
+   "jp": "あんまりよくないアイテムです\n<END>\n\n<END>",
+   "en": "Not very good item.\n<END>\n<END>"
+  },
+  {
+   "jp": "とてもすてきなアイテムです\n<END>\n\n<END>",
+   "en": "Very nice item.\n<END>\n<END>"
+  },
+  {
+   "jp": "とてもきちょうなアイテムです\n<END>\n\n<END>",
+   "en": "Very rare item.\n<END>\n<END>"
+  },
+  {
+   "jp": "なにかのアイテムです\n<END>\n\n<END>",
+   "en": "Some kind of item.\n<END>\n<END>"
+  },
+  {
+   "jp": "あんまりよくないアイテムです\n<END>\n\n<END>",
+   "en": "Not very good item.\n<END>\n<END>"
+  },
+  {
+   "jp": "とてもすてきなアイテムです\n<END>\n\n<END>",
+   "en": "Very nice item.\n<END>\n<END>"
+  },
+  {
+   "jp": "とてもきちょうなアイテムです\n<END>\n\n<END>",
+   "en": "Very rare item.\n<END>\n<END>"
+  },
+  {
+   "jp": "なにかのアイテムです\n<END>\n\n<END>",
+   "en": "Some kind of item.\n<END>\n<END>"
+  },
+  {
+   "jp": "あんまりよくないアイテムです\n<END>\n\n<END>",
+   "en": "Not very good item.\n<END>\n<END>"
+  },
+  {
+   "jp": "とてもすてきなアイテムです\n<END>\n\n<END>",
+   "en": "Very nice item.\n<END>\n<END>"
+  },
+  {
+   "jp": "とてもきちょうなアイテムです\n<END>\n\n<END>",
+   "en": "Very rare item.\n<END>\n<END>"
+  },
+  {
+   "jp": "なにかのアイテムです\n<END>\n\n<END>",
+   "en": "Some kind of item.\n<END>\n<END>"
+  },
+  {
+   "jp": "あんまりよくないアイテムです\n<END>\n\n<END>",
+   "en": "Not very good item.\n<END>\n<END>"
+  },
+  {
+   "jp": "とてもすてきなアイテムです\n<END>\n\n<END>",
+   "en": "Very nice item.\n<END>\n<END>"
+  },
+  {
+   "jp": "とてもきちょうなアイテムです\n<END>\n\n<END>",
+   "en": "Very rare item.\n<END>\n<END>"
+  },
+  {
+   "jp": "なにかのアイテムです\n<END>\n\n<END>",
+   "en": "Some kind of item.\n<END>\n<END>"
+  },
+  {
+   "jp": "あんまりよくないアイテムです\n<END>\n\n<END>",
+   "en": "Not very good item.\n<END>\n<END>"
+  },
+  {
+   "jp": "とてもすてきなアイテムです\n<END>\n\n<END>",
+   "en": "Very nice item.\n<END>\n<END>"
+  },
+  {
+   "jp": "とてもきちょうなアイテムです\n<END>\n\n<END>",
+   "en": "Very rare item.\n<END>\n<END>"
+  },
+  {
+   "jp": "なにかのアイテムです\n<END>\n\n<END>",
+   "en": "Some kind of item.\n<END>\n<END>"
+  },
+  {
+   "jp": "あんまりよくないアイテムです\n<END>\n\n<END>",
+   "en": "Not very good item.\n<END>\n<END>"
+  },
+  {
+   "jp": "とてもすてきなアイテムです\n<END>\n\n<END>",
+   "en": "Very nice item.\n<END>\n<END>"
+  },
+  {
+   "jp": "とてもきちょうなアイテムです\n<END>\n\n<END>",
+   "en": "Very rare item.\n<END>\n<END>"
+  },
+  {
+   "jp": "なにかのアイテムです\n<END>\n\n<END>",
+   "en": "Some kind of item.\n<END>\n<END>"
+  },
+  {
+   "jp": "あんまりよくないアイテムです\n<END>\n\n<END>",
+   "en": "Not very good item.\n<END>\n<END>"
+  },
+  {
+   "jp": "とてもすてきなアイテムです\n<END>\n\n<END>",
+   "en": "Very nice item.\n<END>\n<END>"
+  },
+  {
+   "jp": "とてもきちょうなアイテムです\n<END>\n\n<END>",
+   "en": "Very rare item.\n<END>\n<END>"
+  },
+  {
+   "jp": "なにかのアイテムです\n<END>\n\n<END>",
+   "en": "Some kind of item.\n<END>\n<END>"
+  },
+  {
+   "jp": "なにかのアイテムです\n<END>\n\n<END>",
+   "en": "Some kind of item.\n<END>\n<END>"
+  },
+  {
+   "jp": "とてもきちょうなアイテムです\n<END>\n\n<END>",
+   "en": "Very rare item.\n<END>\n<END>"
+  },
+  {
+   "jp": "とてもすてきなアイテムです\n<END>\n\n<END>",
+   "en": "Very nice item.\n<END>\n<END>"
+  },
+  {
+   "jp": "あんまりよくないアイテムです\n<END>\n\n<END>",
+   "en": "Not very good item.\n<END>\n<END>"
+  },
+  {
+   "jp": "なにかのアイテムです\n<END>\n\n<END>",
+   "en": "Some kind of item.\n<END>\n<END>"
+  },
+  {
+   "jp": "とてもきちょうなアイテムです\n<END>\n\n<END>",
+   "en": "Very rare item.\n<END>\n<END>"
+  },
+  {
+   "jp": "とてもすてきなアイテムです\n<END>\n\n<END>",
+   "en": "Very nice item.\n<END>\n<END>"
+  },
+  {
+   "jp": "あんまりよくないアイテムです\n<END>\n\n<END>",
+   "en": "Not very good item.\n<END>\n<END>"
+  },
+  {
+   "jp": "なにかのアイテムです\n<END>\n\n<END>",
+   "en": "Some kind of item.\n<END>\n<END>"
+  },
+  {
+   "jp": "とてもきちょうなアイテムです\n<END>\n\n<END>",
+   "en": "Very rare item.\n<END>\n<END>"
+  },
+  {
+   "jp": "とてもすてきなアイテムです\n<END>\n\n<END>",
+   "en": "Very nice item.\n<END>\n<END>"
+  },
+  {
+   "jp": "あんまりよくないアイテムです\n<END>\n\n<END>",
+   "en": "Not very good item.\n<END>\n<END>"
+  },
+  {
+   "jp": "なにかのアイテムです\n<END>\n\n<END>",
+   "en": "Some kind of item.\n<END>\n<END>"
+  },
+  {
+   "jp": "とてもきちょうなアイテムです\n<END>\n\n<END>",
+   "en": "Very rare item.\n<END>\n<END>"
+  },
+  {
+   "jp": "とてもすてきなアイテムです\n<END>\n\n<END>",
+   "en": "Very nice item.\n<END>\n<END>"
+  },
+  {
+   "jp": "あんまりよくないアイテムです\n<END>\n\n<END>",
+   "en": "Not very good item.\n<END>\n<END>"
+  },
+  {
+   "jp": "なにかのアイテムです\n<END>\n\n<END>",
+   "en": "Some kind of item.\n<END>\n<END>"
+  },
+  {
+   "jp": "とてもきちょうなアイテムです\n<END>\n\n<END>",
+   "en": "Very rare item.\n<END>\n<END>"
+  },
+  {
+   "jp": "とてもすてきなアイテムです\n<END>\n\n<END>",
+   "en": "Very nice item.\n<END>\n<END>"
+  },
+  {
+   "jp": "あんまりよくないアイテムです\n<END>\n\n<END>",
+   "en": "Not very good item.\n<END>\n<END>"
+  },
+  {
+   "jp": "なにかのアイテムです\n<END>\n\n<END>",
+   "en": "Some kind of item.\n<END>\n<END>"
+  },
+  {
+   "jp": "とてもきちょうなアイテムです\n<END>\n\n<END>",
+   "en": "Very rare item.\n<END>\n<END>"
+  },
+  {
+   "jp": "とてもすてきなアイテムです\n<END>\n\n<END>",
+   "en": "Very nice item.\n<END>\n<END>"
+  },
+  {
+   "jp": "あんまりよくないアイテムです\n<END>\n\n<END>",
+   "en": "Not very good item.\n<END>\n<END>"
+  },
+  {
+   "jp": "なにかのアイテムです\n<END>\n\n<END>",
+   "en": "Some kind of item.\n<END>\n<END>"
+  },
+  {
+   "jp": "とてもきちょうなアイテムです\n<END>\n\n<END>",
+   "en": "Very rare item.\n<END>\n<END>"
+  },
+  {
+   "jp": "とてもすてきなアイテムです\n<END>\n\n<END>",
+   "en": "Very nice item.\n<END>\n<END>"
+  },
+  {
+   "jp": "あんまりよくないアイテムです\n<END>\n\n<END>",
+   "en": "Not very good item.\n<END>\n<END>"
+  },
+  {
+   "jp": "あんまりよくないアイテムです\n<END>\n\n<END>",
+   "en": "Not very good item.\n<END>\n<END>"
+  },
+  {
+   "jp": "とてもすてきなアイテムです\n<END>\n\n<END>",
+   "en": "Very nice item.\n<END>\n<END>"
+  },
+  {
+   "jp": "とてもきちょうなアイテムです\n<END>\n\n<END>",
+   "en": "Very rare item.\n<END>\n<END>"
+  },
+  {
+   "jp": "なにかのアイテムです\n<END>\n\n<END>",
+   "en": "Some kind of item.\n<END>\n<END>"
+  },
+  {
+   "jp": "やたらといいものです\n<END>\n\n<END>",
+   "en": "Extremely good item.\n<END>\n<END>"
+  },
+  {
+   "jp": "やたらといいものです\n<END>\n\n<END>",
+   "en": "Extremely good item.\n<END>\n<END>"
+  },
+  {
+   "jp": "やたらといいものです\n<END>\n\n<END>",
+   "en": "Extremely good item.\n<END>\n<END>"
+  },
+  {
+   "jp": "やたらといいものです\n<END>\n\n<END>",
+   "en": "Extremely good item.\n<END>\n<END>"
+  },
+  {
+   "jp": "やたらといいものです\n<END>\n\n<END>",
+   "en": "Extremely good item.\n<END>\n<END>"
+  },
+  {
+   "jp": "やたらといいものです\n<END>\n\n<END>",
+   "en": "Extremely good item.\n<END>\n<END>"
+  },
+  {
+   "jp": "やたらといいものです\n<END>\n\n<END>",
+   "en": "Extremely good item.\n<END>\n<END>"
+  },
+  {
+   "jp": "やたらといいものです\n<END>\n\n<END>",
+   "en": "Extremely good item.\n<END>\n<END>"
+  },
+  {
+   "jp": "やたらといいものです\n<END>\n\n<END>",
+   "en": "Extremely good item.\n<END>\n<END>"
+  },
+  {
+   "jp": "やたらといいものです\n<END>\n\n<END>",
+   "en": "Extremely good item.\n<END>\n<END>"
+  },
+  {
+   "jp": "やたらといいものです\n<END>\n\n<END>",
+   "en": "Extremely good item.\n<END>\n<END>"
+  },
+  {
+   "jp": "やたらといいものです\n<END>\n\n<END>",
+   "en": "Extremely good item.\n<END>\n<END>"
+  },
+  {
+   "jp": "やたらといいものです\n<END>\n\n<END>",
+   "en": "Extremely good item.\n<END>\n<END>"
+  },
+  {
+   "jp": "やたらといいものです\n<END>\n\n<END>",
+   "en": "Extremely good item.\n<END>\n<END>"
+  },
+  {
+   "jp": "やたらといいものです\n<END>\n\n<END>",
+   "en": "Extremely good item.\n<END>\n<END>"
+  },
+  {
+   "jp": "やたらといいものです\n<END>\n\n<END>",
+   "en": "Extremely good item.\n<END>\n<END>"
+  },
+  {
+   "jp": "やたらといいものです\n<END>\n\n<END>",
+   "en": "Extremely good item.\n<END>\n<END>"
+  },
+  {
+   "jp": "やたらといいものです\n<END>\n\n<END>",
+   "en": "Extremely good item.\n<END>\n<END>"
+  },
+  {
+   "jp": "さいきょうのぶきです\n<END>\n\n<END>",
+   "en": "Ultimate weapon.\n<END>\n<END>"
+  },
+  {
+   "jp": "たいしたものです\n<END>\n\n<END>",
+   "en": "Impressive item.\n<END>\n<END>"
+  },
+  {
+   "jp": "たいしたものです\n<END>\n\n<END>",
+   "en": "Impressive item.\n<END>\n<END>"
+  },
+  {
+   "jp": "たいしたものです\n<END>\n\n<END>",
+   "en": "Impressive item.\n<END>\n<END>"
+  },
+  {
+   "jp": "たいしたものです\n<END>\n\n<END>",
+   "en": "Impressive item.\n<END>\n<END>"
+  },
+  {
+   "jp": "たいしたものです\n<END>\n\n<END>",
+   "en": "Impressive item.\n<END>\n<END>"
+  },
+  {
+   "jp": "たいしたものです\n<END>\n\n<END>",
+   "en": "Impressive item.\n<END>\n<END>"
+  },
+  {
+   "jp": "たいしたものです\n<END>\n\n<END>",
+   "en": "Impressive item.\n<END>\n<END>"
+  },
+  {
+   "jp": "たいしたものです\n<END>\n\n<END>",
+   "en": "Impressive item.\n<END>\n<END>"
+  },
+  {
+   "jp": "たいしたものです\n<END>\n\n<END>",
+   "en": "Impressive item.\n<END>\n<END>"
+  },
+  {
+   "jp": "さいきょうのぶきです\n<END>\n\n<END>",
+   "en": "Ultimate weapon.\n<END>\n<END>"
+  },
+  {
+   "jp": "さいきょうのぶきです\n<END>\n\n<END>",
+   "en": "Ultimate weapon.\n<END>\n<END>"
+  },
+  {
+   "jp": "さいきょうのぶきです\n<END>\n\n<END>",
+   "en": "Ultimate weapon.\n<END>\n<END>"
+  },
+  {
+   "jp": "さいきょうのぶきです\n<END>\n\n<END>",
+   "en": "Ultimate weapon.\n<END>\n<END>"
+  },
+  {
+   "jp": "さいきょうのぶきです\n<END>\n\n<END>",
+   "en": "Ultimate weapon.\n<END>\n<END>"
+  },
+  {
+   "jp": "さいきょうのぶきです\n<END>\n\n<END>",
+   "en": "Ultimate weapon.\n<END>\n<END>"
+  },
+  {
+   "jp": "さいきょうのぶきです\n<END>\n\n<END>",
+   "en": "Ultimate weapon.\n<END>\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "\n<END>",
+   "en": "\n<END>"
+  },
+  {
+   "jp": "やたらといいものです\n<END>\n\n<END>",
+   "en": "Extremely good item.\n<END>\n<END>"
+  },
+  {
+   "jp": "呪いを除いた全てを回復します\n<END>",
+   "en": "Text 590\n<END>"
+  },
+  {
+   "jp": "ＨＰ・ＭＰを回復します\n<END>",
+   "en": "Text 591\n<END>"
+  },
+  {
+   "jp": "バッドステータスを回復します\n<END>",
+   "en": "Text 592\n<END>"
+  },
+  {
+   "jp": "呪いを解きます。呪い装備品は捨てられます\n<END>",
+   "en": "Text 593\n<END>"
+  },
+  {
+   "jp": "蘇生します\n<END>",
+   "en": "Text 594\n<END>"
+  },
+  {
+   "jp": "ステータスを表示します\n<END>",
+   "en": "Text 595\n<END>"
+  },
+  {
+   "jp": "ここから出ます\n<END>",
+   "en": "Text 596\n<END>"
+  },
+  {
+   "jp": "用があるなら奥にきな\n<PAUSE>\n\n<END>",
+   "en": "Text 597\n<PAUSE>\n<END>"
+  },
+  {
+   "jp": "何の用だ？\n<PAUSE>\n\n<END>",
+   "en": "Text 598\n<PAUSE>\n<END>"
+  },
+  {
+   "jp": "また来るがよい・・・\n<PAUSE>\n\n<END>",
+   "en": "Text 599\n<PAUSE>\n<END>"
+  },
+  {
+   "jp": "＞不思議な力があふれている・・・\n<PAUSE>\n\n<END>",
+   "en": "Text 600\n<PAUSE>\n<END>"
+  },
+  {
+   "jp": "ＥＸＩＴ\n<END>",
+   "en": "Text 601\n<END>"
+  },
+  {
+   "jp": "ＭＡＧ→金の交換\n<END>",
+   "en": "Text 602\n<END>"
+  },
+  {
+   "jp": "金→ＭＡＧの交換\n<END>",
+   "en": "Text 603\n<END>"
+  },
+  {
+   "jp": "マスター：申し訳ありません。\n\nまだ、準備中なんですよ。\n<PAUSE>\n\n<END>",
+   "en": "Text 604\n<PAUSE>\n<END>"
+  },
+  {
+   "jp": "いらっしゃいませ。\n<PAUSE>\n\n<END>",
+   "en": "Welcome!\n<PAUSE>\n<END>"
+  },
+  {
+   "jp": "時間を気にすることなく、\n\nどうぞ、ごゆっくり。\n<PAUSE>\n\n<END>",
+   "en": "Text 606\n<PAUSE>\n<END>"
+  },
+  {
+   "jp": "時間を気にすることなく、\n\nどうぞ、ごゆっくり。\n<PAUSE>\n\n<CLEAR>\nここは誰もが無邪気に話が出来る、\n\n罪を背負うことのない場所ですから。\n<PAUSE>\n\n<END>",
+   "en": "Text 607\n<PAUSE>\n<CLEAR>\n<PAUSE>\n<END>"
+  },
+  {
+   "jp": "なんなんだ、あのバカデッカイ市庁舎は。\n\nゼイ金払ってる俺らの身にもなれってんだ。\n\nそうだろう？\n<PAUSE>\n\n<END>",
+   "en": "Text 608\n<PAUSE>\n<END>"
+  },
+  {
+   "jp": "バーに入ったら、とりあえずは\n\nオーダーするのが礼儀ってものよ。\n\n私のおすすめはクールスライダーかな。\n<PAUSE>\n\n<END>",
+   "en": "Text 609\n<PAUSE>\n<END>"
+  },
+  {
+   "jp": "モーロックのコンサート楽しみだわ。\n\n彼らは私の青春だったのよ。\n<PAUSE>\n\n<END>",
+   "en": "Text 610\n<PAUSE>\n<END>"
+  },
+  {
+   "jp": "おひさしぶりです。\n\n時間を気にすることなく、\n\nどうぞ、ごゆっくり。\n<PAUSE>\n\n<END>",
+   "en": "Text 611\n<PAUSE>\n<END>"
+  },
+  {
+   "jp": "新市庁舎って、まじでデカイ。\n\n建物に、あれほど金かける必要あるのか？\n\nゼイ金払ってる俺らの身にもなれってんだ。\n<PAUSE>\n\n<CLEAR>\nとは言うものの、もし自分が新市庁舎で\n\n働いてたら、そんな不満もなくて、\n\nすげえ鼻高々になってるんだろうな………\n<PAUSE>\n\n<CLEAR>\n俺ってイヤ。\n<PAUSE>\n\n<END>",
+   "en": "Text 612\n<PAUSE>\n<CLEAR>\n<PAUSE>\n<CLEAR>\n<PAUSE>\n<END>"
+  },
+  {
+   "jp": "カーサ乾に引っ越そうかしら。\n\n環境いいんでしょ、<DISTRICT>区って。\n<PAUSE>\n\n<CLEAR>\n今、無理して雲雀ヶ丘に部屋を借りて\n\nいるんだけど、さらに値上がったのよ。\n\n天堂家もあるし、なんとなくね……\n<PAUSE>\n\n<END>",
+   "en": "Text 613\n<DISTRICT>\n<PAUSE>\n<CLEAR>\n<PAUSE>\n<END>"
+  },
+  {
+   "jp": "日本古代文明論という学説は、かなり\n\n危険なんですよ。内容を御存知ですか？\n<PAUSE>\n\n<CLEAR>\n世間では異端扱いされていますが、\n\n一度、書いた本人の吾妻教授から話を\n\n聞いてみれば、その怖さがわかりますよ。\n<PAUSE>\n\n<END>",
+   "en": "Text 614\n<PAUSE>\n<CLEAR>\n<PAUSE>\n<END>"
+  },
+  {
+   "jp": "バーに入ったら、とりあえずは\n\nオーダーするのが礼儀ってものよ。\n\n私のおすすめはクールスライダーかな。\n<PAUSE>\n\n<END>",
+   "en": "Text 615\n<PAUSE>\n<END>"
+  },
+  {
+   "jp": "<DISTRICT>区で家が爆発したそうですね。\n\nやっぱり原因はガスでしょうか？\n<PAUSE>\n\n<CLEAR>\n季節がら、私たちも\n\n気をつけないと、いけませんね。\n<PAUSE>\n\n<END>",
+   "en": "Text 616\n<DISTRICT>\n<PAUSE>\n<CLEAR>\n<PAUSE>\n<END>"
+  },
+  {
+   "jp": "あら、やっぱり生きてたのね。\n\n死を偽装してまで、探偵さんが\n\n追ってる事件て何かしら？\n<PAUSE>\n\n<CLEAR>\n例えば、大学の化物騒ぎ………\n<PAUSE>\n\n<CLEAR>\nクス…、どうやら図星みたいね。\n\n大丈夫よ、邪魔はしませんから。\n\nそれじゃ、がんばってね、探偵さん。\n<PAUSE>\n\n<END>",
+   "en": "Text 617\n<PAUSE>\n<CLEAR>\n<PAUSE>\n<CLEAR>\n<PAUSE>\n<END>"
+  },
+  {
+   "jp": "大学のあたりが騒がしいようですが、\n\n何か事件でも、あったのでしょうか？\n<PAUSE>\n\n<END>",
+   "en": "Text 618\n<PAUSE>\n<END>"
+  },
+  {
+   "jp": "あら探偵さん、あなたも探し人？\n\n吾妻教授ならシドという神父さんも\n\n探していましたわよ。\n<PAUSE>\n\n<CLEAR>\n神父さんは、教授は<CITY>市の外に\n\nいると、考えていたようでしたが\n\n私はまだ大学の近辺にいると思います。\n<PAUSE>\n\n<CLEAR>\nなんとかの元は暗しって言いますでしょ。\n\n真実って、わりと単純だったりするのよね。\n<PAUSE>\n\n<END>",
+   "en": "Text 619\n<PAUSE>\n<CLEAR>\n<CITY>\n<PAUSE>\n<CLEAR>\n<PAUSE>\n<END>"
+  },
+  {
+   "jp": "私も雲雀ヶ丘あたりに、\n\n店をかまえてみたいものです。\n<PAUSE>\n\n<CLEAR>\nでもそれって、遠い遠い\n\n夢物語なのでしょうねぇ。ふう……\n\n最近の土地の値上りには参りますよ。\n<PAUSE>\n\n<END>",
+   "en": "Text 620\n<PAUSE>\n<CLEAR>\n<PAUSE>\n<END>"
+  },
+  {
+   "jp": "カーサ乾に引っ越すのやめたわ。\n\n私、幽霊とかの話、苦手なのよね。\n<PAUSE>\n\n<CLEAR>\nアパートでもいいから、心から休める\n\n部屋が欲しいのよ。緑も欲しいから、\n\n最近は笠置山のアパートを下見してるの。\n<PAUSE>\n\n<END>",
+   "en": "Text 621\n<PAUSE>\n<CLEAR>\n<PAUSE>\n<END>"
+  },
+  {
+   "jp": "銃犯罪の裏には一部の\n\n米軍兵士が、からんでいるらしい。\n\nネタの出どころは不明だがね。\n<PAUSE>\n\n<END>",
+   "en": "Text 622\n<PAUSE>\n<END>"
+  },
+  {
+   "jp": "近頃、治安が悪くなりましたね。\n\nだからといって警察の方々に\n\n文句を言って、どうにかなるとは……\n<PAUSE>\n\n<CLEAR>\n警部さんは熱心な方なんですが、\n\nあの人だけでは、どうにもこうにも……\n\nふう、困ったものです。\n<PAUSE>\n\n<END>",
+   "en": "Text 623\n<PAUSE>\n<CLEAR>\n<PAUSE>\n<END>"
+  },
+  {
+   "jp": "かさぎ荘には何かがいるわね。\n\n占い師なら、妖気があふれていて\n\n危険だ、とでも言うのかしら？\n<PAUSE>\n\n<CLEAR>\nともかく、あなたの出番なんでしょ？\n\nねぇ、探偵さん。\n<PAUSE>\n\n<END>",
+   "en": "Text 624\n<PAUSE>\n<CLEAR>\n<PAUSE>\n<END>"
+  },
+  {
+   "jp": "アメリカではミサイルが誤って\n\n発射されそうになったらしいですね。\n\n近頃の米軍は何を考えているのやら……\n<PAUSE>\n\n<END>",
+   "en": "Text 625\n<PAUSE>\n<END>"
+  },
+  {
+   "jp": "秦野家って旧家なんでしょう。\n\n由緒ある家系って、うらやましいわ………\n<PAUSE>\n\n<CLEAR>\nべ、別にお金が欲しいんじゃないのよ。\n\nなんか、お嬢様っていうだけで、\n\nロマンス感じちゃうのよ、ワタシ。\n<PAUSE>\n\n<END>",
+   "en": "Text 626\n<PAUSE>\n<CLEAR>\n<PAUSE>\n<END>"
+  },
+  {
+   "jp": "<CITY>市長と天堂組の親分の間には、\n\n交友関係があるらしい。\n\nこれは確かな情報ではないがね。\n<PAUSE>\n\n<CLEAR>\nだが、市長は市議会員の操り人形だし、\n\nなんらかの裏組織があることは、\n\n十分、考えられることだな。\n<PAUSE>\n\n<END>",
+   "en": "Text 627\n<CITY>\n<PAUSE>\n<CLEAR>\n<PAUSE>\n<END>"
+  },
+  {
+   "jp": "市議会で決まった再開発計画は、\n\n残念ながら進んでいるみたいですね。\n<PAUSE>\n\n<CLEAR>\n古いものには、古いなりの\n\n価値があるということが、\n\n議員さんには、わからないんでしょうか。\n<PAUSE>\n\n<END>",
+   "en": "Text 628\n<PAUSE>\n<CLEAR>\n<PAUSE>\n<END>"
+  },
+  {
+   "jp": "氷川神社の様子がおかしいわね。\n\nあのスサノオを弱らせるほどの、\n\n大きな力が働いているとしたら………\n<PAUSE>\n\n<CLEAR>\n今回の１件、かなり、やっかいな相手が\n\nバックにいるのは間違いない。\n\nそうでしょう、探偵さん？\n<PAUSE>\n\n<END>",
+   "en": "Text 629\n<PAUSE>\n<CLEAR>\n<PAUSE>\n<END>"
+  },
+  {
+   "jp": "再開発計画で空き地のままになっている、\n\n笠置山の更地に幽霊が出たそうですよ。\n<PAUSE>\n\n<CLEAR>\nかなりの人が見たそうですから、\n\nあながち嘘だとは言えませんね。\n<PAUSE>\n\n<END>",
+   "en": "Text 630\n<PAUSE>\n<CLEAR>\n<PAUSE>\n<END>"
+  },
+  {
+   "jp": "あの新市庁舎を建てるとき、\n\nかなりの裏金が動いたんだろうな。\n\nまったく、ふざけた話だぜ。\n<PAUSE>\n\n<END>",
+   "en": "Text 631\n<PAUSE>\n<END>"
+  },
+  {
+   "jp": "米軍から横流しされた武器が、\n\nそろそろ市場に出回るころだな。\n<PAUSE>\n\n<CLEAR>\nバンソーコーの親父は、\n\nうまいこと、やったのだろうか。\n<PAUSE>\n\n<END>",
+   "en": "Text 632\n<PAUSE>\n<CLEAR>\n<PAUSE>\n<END>"
+  },
+  {
+   "jp": "氷川神社のお祭り、中止なのかしら？\n<PAUSE>\n\n<CLEAR>\n何かトラブルがあったみたいなのよね。\n\n楽しみにしていたのに残念だわ。\n<PAUSE>\n\n<END>",
+   "en": "Text 633\n<PAUSE>\n<CLEAR>\n<PAUSE>\n<END>"
+  },
+  {
+   "jp": "今度は警察署で騒動ですか………\n<PAUSE>\n\n<CLEAR>\n最近、街全体に落ち着きがないように\n\n思えてしまって……私も歳ですかね。\n<PAUSE>\n\n<END>",
+   "en": "Text 634\n<PAUSE>\n<CLEAR>\n<PAUSE>\n<END>"
+  },
+  {
+   "jp": "よく、天堂家と警察の関わりが\n\n噂されてたけど、どうやら\n\n現実のものに、なってしまったようね。\n<PAUSE>\n\n<CLEAR>\n今、警察署に行けば、\n\n裏の顔が見られるんでしょう？\n\nねぇ、探偵さん。\n<PAUSE>\n\n<END>",
+   "en": "Text 635\n<PAUSE>\n<CLEAR>\n<PAUSE>\n<END>"
+  },
+  {
+   "jp": "嫌な世の中ですね。\n\n警察がダメなら、他に誰を信じれば\n\nいいんでしょうか。\n<PAUSE>\n\n<END>",
+   "en": "Text 636\n<PAUSE>\n<END>"
+  },
+  {
+   "jp": "まったく、警察の署長が天堂家と\n\nつながっていたなんて世も末だぜ。\n\n<CITY>市って、なんだかダークな所だな。\n<PAUSE>\n\n<END>",
+   "en": "Text 637\n<CITY>\n<PAUSE>\n<END>"
+  },
+  {
+   "jp": "季節はずれの、おばけブームも\n\nようやく、おさまったみたいで\n\n本当にほっとしたわ。\n<PAUSE>\n\n<CLEAR>\n嘘だとわかっていても怖いんですもの。\n\nでも、ミキヤがＴＶに映ったのは、\n\n本当に彼の幽霊かもしれないわね。\n<PAUSE>\n\n<END>",
+   "en": "Text 638\n<PAUSE>\n<CLEAR>\n<PAUSE>\n<END>"
+  },
+  {
+   "jp": "たまには中華街に行ってみようかしら。\n\nでもここみたいな、いいバーがないのよね。\n<PAUSE>\n\n<END>",
+   "en": "Text 639\n<PAUSE>\n<END>"
+  },
+  {
+   "jp": "ここしばらくの騒ぎで、\n\n外出をひかえる人も、いるみたいですね。\n<PAUSE>\n\n<END>",
+   "en": "Text 640\n<PAUSE>\n<END>"
+  },
+  {
+   "jp": "ついに影の組織の中心部が動き始めたか。\n\n最後の決戦は近い、そんな感じだな。\n<PAUSE>\n\n<CLEAR>\nよし、次の特集は決まった。\n\n議員にピッタリ張りついて、\n\n今度こそ特ダネをものにするぞ。\n<PAUSE>\n\n<END>",
+   "en": "Text 641\n<PAUSE>\n<CLEAR>\n<PAUSE>\n<END>"
+  },
+  {
+   "jp": "新市庁舎に不穏な動きがあるわ。\n\n今までとは違う、恐ろしい何かがいるわね。\n<PAUSE>\n\n<CLEAR>\n今回も、あなたの出番なんでしょ？\n\nねぇ、探偵さん。\n<PAUSE>\n\n<END>",
+   "en": "Text 642\n<PAUSE>\n<CLEAR>\n<PAUSE>\n<END>"
+  },
+  {
+   "jp": "＞<$80><$16>は<$80><$17>を\n\n飲んだ\n<PAUSE>\n\n<END>",
+   "en": "Text 643\n<$80>\n<$16>\n<$80>\n<$17>\n<PAUSE>\n<END>"
+  },
+  {
+   "jp": "＞お金が足りません\n<PAUSE>\n\n<END>",
+   "en": ">Not enough money.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "＞お酒を飲める状態ではありません\n<PAUSE>\n\n<END>",
+   "en": ">You cannot drink alcohol now.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "飲み物をを注文\n<END>",
+   "en": "Order drinks\n<END>"
+  },
+  {
+   "jp": "周囲の人々と会話\n<END>",
+   "en": "Talk to people nearby\n<END>"
+  },
+  {
+   "jp": "ＳＴＡＴＵＳ表示\n<END>",
+   "en": "Show STATUS\n<END>"
+  },
+  {
+   "jp": "ここから出ます\n<END>",
+   "en": "Leave this place\n<END>"
+  },
+  {
+   "jp": "マスター：何か用かい？\n<PAUSE>\n\n<END>",
+   "en": "Master: Need something?\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ＯＬ：最近、怪しい人を見かけるのよ\n<PAUSE>\n\n<END>",
+   "en": "Office Lady: I saw a suspicious person\n\nlately.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "若い女：何かおごってくださらなぁい\n<PAUSE>\n\n<END>",
+   "en": "Young Woman: Won't you buy \nme something?\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "いらっしゃいませ\n<PAUSE>\n\n\nどうぞこちらへ\n<PAUSE>\n\n<END>",
+   "en": "Welcome.\n<PAUSE>\n\nPlease come this way.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "何にいたしますか？\n<PAUSE>\n\n<END>",
+   "en": "What will you have?\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "またいらしてください\n<PAUSE>\n\n<END>",
+   "en": "Please come again.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "いらっしゃいませ\n<PAUSE>\n\n\nどうぞこちらへ\n<PAUSE>\n\n<END>",
+   "en": "Welcome.\n<PAUSE>\n\nPlease come this way.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "＞何を飲みますか？\n<PAUSE>\n\n<END>",
+   "en": ">What will you drink?\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "＞帰ることにした\n<PAUSE>\n\n<END>",
+   "en": ">You decided to leave.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ＤＤＳネットです\n<PAUSE>\n\n<END>",
+   "en": "This is DDS-NET.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ぼくのへやです\n<PAUSE>\n\n<END>",
+   "en": "This is my room.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "げんかんです\n<PAUSE>\n\n<END>",
+   "en": "This is the entry.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "リビングです\n<PAUSE>\n\n<END>",
+   "en": "This is the living room.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "おやじです\n<PAUSE>\n\n<END>",
+   "en": "This is dad.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "おふくろです\n<PAUSE>\n\n<END>",
+   "en": "This is mom.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "私はメッセンジャーです。\n<PAUSE>\n\n\nこれが出ているということは\n\nプログラムは正しく動いています。\n<PAUSE>\n\n<END>",
+   "en": "I am the messenger.\n<PAUSE>\n\nIf this appears, the program is working.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "何をしますか？\n<END>",
+   "en": "What will you do?\n<END>"
+  },
+  {
+   "jp": "それでは、さようなら\n<PAUSE>\n\n<END>",
+   "en": "Goodbye.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "話す\n<END>",
+   "en": "Talk\n<END>"
+  },
+  {
+   "jp": "見る\n<END>",
+   "en": "Look\n<END>"
+  },
+  {
+   "jp": "さわる\n<END>",
+   "en": "Touch\n<END>"
+  },
+  {
+   "jp": "おわる\n<END>",
+   "en": "End\n<END>"
+  },
+  {
+   "jp": "いまは、話せません。\n<PAUSE>\n\n<END>",
+   "en": "You cannot talk now.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "いまは、見れません。\n<PAUSE>\n\n<END>",
+   "en": "You cannot look now.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "いまは、さわれません。\n<PAUSE>\n\n<END>",
+   "en": "You cannot touch now.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ワレハ<$80><$1F>　<DNAME>\n\nコンゴトモ　ヨロシク\n<PAUSE>\n\n<END>",
+   "en": "I am <$80><$1F> <DNAME>.\n\nI will lend you my power.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "オレサマハ<$80><$1F>　<DNAME>\n\nコノ　オレノチカラ　ミセテヤロウ\n<PAUSE>\n\n<END>",
+   "en": "I am <$80><$1F> <DNAME>.\n\nI will lend you my power.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "我は<DNAME>　<$80><$1F>なり\n\nそなたに加勢して　進ぜよう\n<PAUSE>\n\n<END>",
+   "en": "I am <$80><$1F> <DNAME>.\n\nI will lend you my power.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "私は<$80><$1F>　<DNAME>\n\n貴方を主とし　力戦すること\n\nこの名に懸けて誓いましょう\n<PAUSE>\n\n<END>",
+   "en": "I am <$80><$1F> <DNAME>.\n\nI will lend you my power.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "わたくしは<$80><$1F>　<DNAME>\n\n貴方の命運のため　御助力いたしましょう\n<PAUSE>\n\n<END>",
+   "en": "I am <$80><$1F> <DNAME>.\n\nI will lend you my power.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "俺は<$80><$1F>　<DNAME>だ\n\nま　今後とも　よろしく頼むぜ\n<PAUSE>\n\n<END>",
+   "en": "I am <$80><$1F> <DNAME>.\n\nI will lend you my power.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "<DNAME>は　<$80><$1F>なの\n\n<LNAME>さん　よろしくネ\n<PAUSE>\n\n<END>",
+   "en": "I am <$80><$1F> <DNAME>.\n\nI will lend you my power.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ボク<$80><$1F>　<DNAME>！\n\n今後とも　よろしくー！\n<PAUSE>\n\n<END>",
+   "en": "I am <$80><$1F> <DNAME>.\n\nI will lend you my power.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "あたし<$80><$1F>　<DNAME>！\n\n女の子なんだから　やさしくしてね\n<PAUSE>\n\n<END>",
+   "en": "I am <$80><$1F> <DNAME>.\n\nI will lend you my power.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "アタシは<$80><$1F>　<DNAME>\n\nどーぞ　今後とも　よろしく\n<PAUSE>\n\n<END>",
+   "en": "I am <$80><$1F> <DNAME>.\n\nI will lend you my power.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "オレは<$80><$1F>　<DNAME>だ！\n\nオレは<$80><$1F>　<DNAME>だ！\n\nオレが<$80><$1F>　<DNAME>だ！！\n<PAUSE>\n\n<END>",
+   "en": "I am <$80><$1F> <DNAME>.\n\nI will lend you my power.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "わしは<$80><$1F>　<DNAME>\n\nお若いの　よろしくな\n<PAUSE>\n\n<END>",
+   "en": "I am <$80><$1F> <DNAME>.\n\nI will lend you my power.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "俺は<$80><$1F>　<DNAME>\n\nあんまり　ムチャさせんなよ\n<PAUSE>\n\n<END>",
+   "en": "I am <$80><$1F> <DNAME>.\n\nI will lend you my power.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "わいが<$80><$1F>　<DNAME>や！\n\n文句あんのか　おんどれ！！\n<PAUSE>\n\n<END>",
+   "en": "I am <$80><$1F> <DNAME>.\n\nI will lend you my power.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ズル・・・・・・ズル・・・・・・・・\n\nズズ・・・ズズー・・・・・\n<PAUSE>\n\n<END>",
+   "en": "I am <$80><$1F> <DNAME>.\n\nI will lend you my power.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ワタシハ<$80><$1F>　<DNAME>\n\nアナタノ命令ニ　シタガイマス\n<PAUSE>\n\n<END>\n\n<END>",
+   "en": "I am <$80><$1F> <DNAME>.\n\nI will obey your orders.\n<PAUSE>\n\n<END>\n<END>"
+  },
+  {
+   "jp": "われは　<DNAME>\n\n幸なる力にて　そなたを助けん\n<PAUSE>\n\n<END>",
+   "en": "I am <$80><$1F> <DNAME>.\n\nI will lend you my power.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "われは　<DNAME>\n\n奇なる力にて　そなたを助けん\n<PAUSE>\n\n<END>",
+   "en": "I am <$80><$1F> <DNAME>.\n\nI will lend you my power.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "われは　<DNAME>\n\n荒ぶる力にて　そなたを助けん\n<PAUSE>\n\n<END>",
+   "en": "I am <$80><$1F> <DNAME>.\n\nI will lend you my power.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "われは　<DNAME>\n\n和なる力にて　そなたを助けん\n<PAUSE>\n\n<END>",
+   "en": "I am <$80><$1F> <DNAME>.\n\nI will lend you my power.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "私は<$80><$1F>　<DNAME>\n\nいつでもあなたと　共にあり\n\n全ての　邪悪を滅しましょう\n<PAUSE>\n\n<END>",
+   "en": "I am <$80><$1F> <DNAME>.\n\nI will lend you my power.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "我は<$80><$1F>　<DNAME>\n\nここに誓いを立て　貴殿を我が主君とし\n\n身命懸けて　御守り致しましょう\n<PAUSE>\n\n<END>",
+   "en": "I am <$80><$1F> <DNAME>.\n\nI will lend you my power.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "我は<$80><$1F>　<DNAME>\n\n我が降魔の力　そなたに御貸しいたそう\n<PAUSE>\n\n<END>",
+   "en": "I am <$80><$1F> <DNAME>.\n\nI will lend you my power.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "<DNAME>見参！！\n<PAUSE>\n\n<END>",
+   "en": "I am <$80><$1F> <DNAME>.\n\nI will lend you my power.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "わたしは<$80><$1F>　<DNAME>\n\nわが自由も　わが平等も　わが博愛も\n\nあなたのお手に預けましょう\n<PAUSE>\n\n<END>",
+   "en": "I am <$80><$1F> <DNAME>.\n\nI will lend you my power.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "我は<$80><$1F>　<DNAME>\n\n黄泉に生きる者の力　お目にかけよう\n<PAUSE>\n\n<END>",
+   "en": "I am <$80><$1F> <DNAME>.\n\nI will lend you my power.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "わしは<$80><$1F>　<DNAME>じゃ\n\n地獄の案内なら　おまかせくだされ\n<PAUSE>\n\n<END>",
+   "en": "I am <$80><$1F> <DNAME>.\n\nI will lend you my power.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "オレは<$80><$1F>　<DNAME>\n\n冥府の淵より　ここに参上\n<PAUSE>\n\n<END>",
+   "en": "I am <$80><$1F> <DNAME>.\n\nI will lend you my power.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "私は<$80><$1F>　<DNAME>\n\n奈落の声を　聞くがよい・・・\n<PAUSE>\n\n<END>",
+   "en": "I am <$80><$1F> <DNAME>.\n\nI will lend you my power.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "わたしは<$80><$1F>　<DNAME>・・・\n\n死の安らぎを　全てのものに・・・・・・\n<PAUSE>\n\n<END>",
+   "en": "I am <$80><$1F> <DNAME>.\n\nI will lend you my power.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "本官は屍鬼　ゾンビコップであります！\n\n今後ともよろしく　お願いするであります！\n<PAUSE>\n\n<END>",
+   "en": "I am <$80><$1F> <DNAME>.\n\nI will lend you my power.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "これが、<$80><$18>だ。\n\n持ってゆくがよい\n<PAUSE>\n\n<END>",
+   "en": "This is <$80><$18>.\n\nTake it with you.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "＜注意！＞\n\n現在装備中のアイテムの売却を入力\n<END>",
+   "en": "Warning:\n\nYou selected equipped gear to sell.\n<END>"
+  },
+  {
+   "jp": "＜個数未入力＞\n\n←→で購入数を指定後、決定キーを入力\n<END>",
+   "en": "No quantity:\n\nSet amount, then confirm.\n<END>"
+  },
+  {
+   "jp": "＜対象未入力＞\n\n←→で対象指定後、決定キーを入力\n<END>",
+   "en": "No target:\n\nSelect a target, then confirm.\n<END>"
+  },
+  {
+   "jp": "\n\n↑↓で交換数量を指定後、決定して下さい。\n<END>",
+   "en": "\n\nSet exchange amount, then confirm.\n<END>"
+  },
+  {
+   "jp": "\n\nそんなに交換しても持てないようですね…。\n<END>",
+   "en": "\n\nYou cannot carry that much.\n<END>"
+  },
+  {
+   "jp": "\n\n交換できるだけのＭＡＧがないようですね。\n<PAUSE>\n\n<END>",
+   "en": "\n\nNot enough MAG to exchange.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "\n\n交換できるだけのお金がないようですね。\n<PAUSE>\n\n<END>",
+   "en": "\n\nNot enough money to exchange.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "←→で購入数を指定後、決定キーを入力\n<PAUSE>\n\n<END>",
+   "en": "Set purchase amount, then confirm.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "「呪い」以外をすべて回復\n<END>",
+   "en": "Recover all except curse.\n<END>"
+  },
+  {
+   "jp": "ＨＰ＆ＭＰを回復\n<END>",
+   "en": "Recover HP and MP.\n<END>"
+  },
+  {
+   "jp": "バッドステータスを治療\n<END>",
+   "en": "Cure bad status.\n<END>"
+  },
+  {
+   "jp": "「呪い」の状態を治療\n<END>",
+   "en": "Cure curse status.\n<END>"
+  },
+  {
+   "jp": "「ＤＥＡＤ」のメンバーを復活\n<END>",
+   "en": "Revive DEAD members.\n<END>"
+  },
+  {
+   "jp": "メンバーの詳細ステータスを表示\n<END>",
+   "en": "Show member details.\n<END>"
+  },
+  {
+   "jp": "この場を離れ外へ\n<END>",
+   "en": "Leave outside.\n<END>"
+  },
+  {
+   "jp": "ドリンクを注文\n<END>",
+   "en": "Order drink.\n<END>"
+  },
+  {
+   "jp": "周囲の人々との会話\n<END>",
+   "en": "Talk to nearby people.\n<END>"
+  },
+  {
+   "jp": "商品を購入\n<END>",
+   "en": "Buy goods.\n<END>"
+  },
+  {
+   "jp": "商品を売却\n<END>",
+   "en": "Sell goods.\n<END>"
+  },
+  {
+   "jp": "新規装備／装備の変更\n<END>",
+   "en": "New/change equipment.\n<END>"
+  },
+  {
+   "jp": "最高の攻撃力・防御力のアイテムを装備\n<END>",
+   "en": "Equip best attack/defense items.\n<END>"
+  },
+  {
+   "jp": "決定後　部位を選択\n<END>",
+   "en": "After confirm, choose part.\n<END>"
+  },
+  {
+   "jp": "丸瀬：おまえ、葛葉か？\n<PAUSE>\n\n\nいっ生きていたのか…\n<PAUSE>\n\n<END>",
+   "en": "Maruse: Are you Kuzunoha?\nYou were alive?\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "おまえに言うまでもないことだが、\n\nウチは、他じゃお目にかかれないものまで\n\n扱っている。\n<PAUSE>\n\n<CLEAR>\nまあ、じっくり選んでいってくれ。\n<PAUSE>\n\n<END>",
+   "en": "We handle rare goods. Take your time.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "丸瀬：なんだ、葛葉か…。\n<PAUSE>\n\n<END>",
+   "en": "Maruse: Oh, Kuzunoha.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "まあ、じっくり選んでいってくれ。\n<PAUSE>\n\n<END>",
+   "en": "Take your time choosing.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "丸瀬：じゃあ、またな。\n\nなんか、めずらしい物が\n\n手に入ったら、出しておくよ。\n<PAUSE>\n\n<END>",
+   "en": "Maruse: See you. I\nwill stock rare items.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "丸瀬：じゃあ、またな。\n\n気をつけてな…。\n<PAUSE>\n\n<END>",
+   "en": "Maruse: See you. Be careful.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "丸瀬：いらっしゃいませ。\n\nウチは、数多くの物件を扱っております。\n<PAUSE>\n\n<END>",
+   "en": "Maruse: Welcome. We\nhandle many properties.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "新居をお求めの際には、\n\nぜひ我が丸瀬不動産へ。\n<PAUSE>\n\n\n…お待ちしてますよ。\n<PAUSE>\n\n<END>",
+   "en": "If you need a new home,\nvisit Maruse Realty.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "グーフィー：いや〜、\n\n葛葉さんやおまへんかあ〜。\n\nなんや、生きてたんか〜。\n<PAUSE>\n\n<END>",
+   "en": "Goofy: Well, Kuzunoha. You are alive.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "あんたは、最高のお得意様やからなあ〜。\n\nところで、今日は何をお求めで。\n<PAUSE>\n\n\nまとめてドーンと買うて行ってや〜！！\n<PAUSE>\n\n<END>",
+   "en": "You are my best customer.\nWhat do you need?\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "グーフィー：いや〜、\n\nこれはこれは葛葉さん。\n<PAUSE>\n\n<END>",
+   "en": "Goofy: Well, well, Kuzunoha.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ウチの商品は、最高でっしゃろ？\n\nところで、今日は何をお求めで。\n<PAUSE>\n\n<END>",
+   "en": "Our goods are the best.\nWhat do you need?\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "グーフィー：おおきに。\n<PAUSE>\n\n\nたまに品ぞろえ変えるから、\n\nちょくちょく寄ってや〜。\n<PAUSE>\n\n<END>",
+   "en": "Goofy: Thanks. I change\nstock, so come often.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "グーフィー：おおきに。\n\nまた、どうぞ〜。\n<PAUSE>\n\n<END>",
+   "en": "Goofy: Thanks. Come again.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "店主：いや〜、\n\nよういらっしゃいましたなあ〜！！\n<PAUSE>\n\n\nところで、何をお求めで。\n<PAUSE>\n\n<END>",
+   "en": "Shopkeeper: Welcome. \n\n\nWhat do you need?\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "なに？　違うんかあ？\n\nそれやったら、帰ってもらおか〜！！\n<PAUSE>\n\n<END>",
+   "en": "What? Not buying? Then leave.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "大佐：おお、ミスタ・キョウジ・クズノハ。\n\nよく来たな。\n<PAUSE>\n\n<END>",
+   "en": "Colonel: Mr. Kyouji Kuzunoha. Welcome.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "これは秘密の取り引きだ。手早く済ませよう\n\n欲しいものを言ってくれ。\n<PAUSE>\n\n<END>",
+   "en": "This is a secret deal.\nTell me what you want.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "大佐：グッドラック。\n\nミスタ・キョウジ・クズノハ。\n<PAUSE>\n\n<END>",
+   "en": "Colonel: Good luck, \nMr. Kyouji Kuzunoha.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "大佐：なんだ、貴様は！！\n\nここは貴様のような者が、\n\nのこのこと、立ち入る場所ではない！！\n<PAUSE>\n\n<END>",
+   "en": "Colonel: Who are you? This\nis no place for you.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "さあ、早く出て行け！！\n<PAUSE>\n\n<END>",
+   "en": "Now get out.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "店主：いらっしゃい。\n<PAUSE>\n\n\n…あんた、葛葉なのか？\n\nひっ、なにもワシのところに出なくても…。\n<PAUSE>\n\n<END>",
+   "en": "Shopkeeper: Welcome. \n\n\nAre you Kuzunoha?\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ヴィクトルの所とか、\n\n占いババアの所とか、\n\nいろいろ、あるだろうが…。\n<PAUSE>\n\n<CLEAR>\nとにかく、成仏してくれよ！\n<PAUSE>\n\n\n…えっ、生きてる？\n\nそうか、そうなのか…。\n<PAUSE>\n\n<CLEAR>\n…で、何を買ってくれるんだ？\n<PAUSE>\n\n<END>",
+   "en": "Go haunt Victor or the\nfortune hag. What, alive?\n\nThen what will you buy?\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "店主：いらっしゃい。\n\n…今のご時勢、あんたぐらいだ。\n\nうちの物を買ってくれるのは。\n<PAUSE>\n\n<END>",
+   "en": "Shopkeeper: Welcome. Few\npeople buy my goods now.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "今日は、何を持って行ってくれるんだ？\n<PAUSE>\n\n<END>",
+   "en": "What will you take today?\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "店主：うちの物の価値が分かるのは、\n\nあんただけだ。\n\nまた、頼むよ。\n<PAUSE>\n\n<END>",
+   "en": "Shopkeeper: Only you know\nmy goods value. Come again.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "店主：また、持って行ってくれ。\n\n頼んだよ。\n<PAUSE>\n\n<END>",
+   "en": "Shopkeeper: Come take more.\nI am counting on you.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "店主：いらっしゃい。\n<PAUSE>\n\n\n…なんか用かい？\n<PAUSE>\n\n<END>",
+   "en": "Shopkeeper: Welcome. Need something?\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ここは、あんたみたいに若い人が\n\n来るとこじゃないよ。\n\nさあ、帰った、帰った。\n<PAUSE>\n\n<END>",
+   "en": "This is no place for\nyoung people. Go home.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "女主人：あら、いらっしゃい。\n\nあたしゃ、アンタが死ぬ訳ないって\n\n思ってたんだよ。\n<PAUSE>\n\n<END>",
+   "en": "Mistress: I knew you weren't dead!!\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "また、いつものように買っておくれ。\n<PAUSE>\n\n<END>",
+   "en": "Buy from me like always.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "女主人：あら、いらっしゃい。\n<PAUSE>\n\n<END>",
+   "en": "Mistress: Welcome.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "いつも、すまないねぇ。\n<PAUSE>\n\n<END>",
+   "en": "Thanks as always.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "女主人：はい、ありがとうね。\n<PAUSE>\n\n<END>",
+   "en": "Mistress: Thank you.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "女主人：はい、ありがとうね。\n<PAUSE>\n\n<END>",
+   "en": "Mistress: Thank you.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "女主人：いらっしゃいませ。\n\n何を、お探し？\n<PAUSE>\n\n<END>",
+   "en": "Mistress: Welcome. What\nare you looking for?\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "あっ、そういうこと…\n\nムフフ…\n\n若いって、いいわね。\n<PAUSE>\n\n<CLEAR>\nあら、何もいらないの？\n\nそう…。\n<PAUSE>\n\n<END>",
+   "en": "Oh, is that it? Youth\nis nice. Need nothing?\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "男：ようこそ、生体エナジー協会へ。\n<PAUSE>\n\n<CLEAR>\nおや、あなたは…\n<PAUSE>\n\n\nいいでしょう。\n<PAUSE>\n\n<END>",
+   "en": "Man: Welcome to the\nBio-Energy Association.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ご用件を、うかがいましょう。\n<PAUSE>\n\n<END>",
+   "en": "What is your business?\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "男：くれぐれも、お気をつけて。\n\nマグネタイトがなくなると、\n\n悪魔は生きてゆけないのですから…。\n<PAUSE>\n\n<END>",
+   "en": "Man: Take care...\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "男：ようこそ、生体エナジー協会へ。\n<PAUSE>\n\n<CLEAR>\nまた、お会いできて光栄です…。\n<PAUSE>\n\n<END>",
+   "en": "Man: Welcome again to the\nBio-Energy Association.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ご用件を、うかがいましょうか。\n<PAUSE>\n\n<END>",
+   "en": "What is your business?\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "男：また、お立ち寄り下さい。\n\nお会いできる日を楽しみにしています…。\n<PAUSE>\n\n<END>",
+   "en": "Man: Please visit again.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "男：ようこそ、生体エナジー協会へ。\n<PAUSE>\n\n\nわたくしどもの活動に、興味を持った方の\n\n入会を、お待ちしているのですよ…。\n<PAUSE>\n\n<CLEAR>\nあなたも、入会希望の方ですか？\n\nフフフフフ…。\n<PAUSE>\n\n<END>",
+   "en": "Man: Welcome. Interested in our\nwork? Do you wish to join?\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ＭＡＧ→金の交換\n<END>",
+   "en": "MAG to Money\n<END>"
+  },
+  {
+   "jp": "金→ＭＡＧの交換\n<END>",
+   "en": "Money to MAG\n<END>"
+  },
+  {
+   "jp": "おや、金が足りないようですね…。\n<END>",
+   "en": "You lack money.\n<END>"
+  },
+  {
+   "jp": "おや、ＭＡＧが足りないようですね…。\n<END>",
+   "en": "You lack MAG.\n<END>"
+  },
+  {
+   "jp": "これ以上、金は持てないようですね…。\n<END>",
+   "en": "You cannot hold more money.\n<END>"
+  },
+  {
+   "jp": "これ以上、ＭＡＧは持てないようですね…。\n<END>",
+   "en": "You cannot hold more MAG.\n<END>"
+  },
+  {
+   "jp": "ＥＸＩＴ\n<END>",
+   "en": "Exit\n<END>"
+  },
+  {
+   "jp": "\n<PAUSE>\n\n<END>",
+   "en": "\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "三平：おまえ、キョウジかっ！\n\n…生きていやがったのか、この野郎！！\n<PAUSE>\n\n<END>",
+   "en": "Sanpei: Kyouji? You were\nalive, you bastard.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "とにかく、奥へ来いよ！\n\nどうせ、いつものヤツだろう？\n<PAUSE>\n\n<END>",
+   "en": "Come to the back. \nSame as always, right?\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "はやく、見せてみろよ！\n<PAUSE>\n\n<END>",
+   "en": "Hurry and show me.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "三平：なんだ、キョウジか。\n<PAUSE>\n\n<END>",
+   "en": "Sanpei: Oh, Kyouji.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ほら、早く来いよ！！\n<PAUSE>\n\n<END>",
+   "en": "Come on, hurry.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "今日はどうしたんだ？\n<PAUSE>\n\n<END>",
+   "en": "What happened today?\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "三平：キョウジ！\n\nおまえが死んだと聞かされて\n\n俺は本当に驚いた。\n<PAUSE>\n\n<CLEAR>\nなにせ、ヤバい仕事をやっつけられるのは\n\nおまえだけだからな。\n<PAUSE>\n\n<CLEAR>\nそうそう、最近、市立病院の友人に頼まれて\n\n原因不明の病気ってヤツにかかった青年を\n\n診にいったんだが、\n<PAUSE>\n\n<CLEAR>\n結局、俺にも分からずじまいだった…。\n<PAUSE>\n\n\nキョウジ、おまえが追っかけてる仕事と\n\n何か関係あるのか？\n<PAUSE>\n\n<CLEAR>\nとにかくだ、いいかキョウジ！\n\n傷を負ったら、無理をしないで\n\n俺のところへ戻って来い。分かったな！\n<PAUSE>\n\n<END>",
+   "en": "Sanpei: I was shocked to hear you died.\n<PAUSE>\n\n<CLEAR>\nOnly you can handle some jobs.\nIf hurt, come back here.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "三平：キョウジ、あまり無理をするなよ！\n\nいいか、これは友人としての忠告だからな！\n<PAUSE>\n\n<END>",
+   "en": "Sanpei: Do not overdo it.\nAdvice from a friend.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "オーナー：ん？\n\n入会希望者か？\n<PAUSE>\n\n<END>",
+   "en": "Owner: Hm? Want to join?\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "今なら、私がビシビシしごいてやるぞ！\n\nハッハッハッハ！！\n<PAUSE>\n\n<END>",
+   "en": "If so, I will train you hard. Ha ha ha.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "六甲のわき水でつくった氷と\n\nウイスキーが織りなす絶妙のハーモニー\n<END>",
+   "en": "Drink description 1.\n<END>"
+  },
+  {
+   "jp": "オクラホマからやってきた\n\n陽気なアメリカンワイン\n<END>",
+   "en": "Drink description 2.\n<END>"
+  },
+  {
+   "jp": "湘南の風は僕らの子守歌\n\n期間限定のさわやかな奴\n<END>",
+   "en": "Drink description 3.\n<END>"
+  },
+  {
+   "jp": "くつろぎのひとときを\n\nオシャレに演出してはいかが？\n<END>",
+   "en": "Drink description 4.\n<END>"
+  },
+  {
+   "jp": "疲れた精神をリフレッシュさせる\n\n常習性のあるカクテル\n<END>",
+   "en": "Drink description 5.\n<END>"
+  },
+  {
+   "jp": "飲めばたちまち不思議な色彩に包まれる\n\n危険な香りが魅力のしょうちゅう割り\n<END>",
+   "en": "Drink description 6.\n<END>"
+  },
+  {
+   "jp": "体内のアドレナリンの働きを増幅させる\n\n真っ赤なアルコール飲料\n<END>",
+   "en": "Drink description 7.\n<END>"
+  },
+  {
+   "jp": "飲んだ者に安眠を約束する\n\nふしぎなビール\n<END>",
+   "en": "Drink description 8.\n<END>"
+  },
+  {
+   "jp": "工業用としても使える便利なお酒\n\n極寒の地方で愛飲される\n<END>",
+   "en": "Drink description 9.\n<END>"
+  },
+  {
+   "jp": "少々ねばり気のある甘いドリンク\n\nコーヒーと混ぜてもおいしい\n<END>",
+   "en": "Drink description 10.\n<END>"
+  },
+  {
+   "jp": "エメラルドグリーンの輝きが\n\nグラスの中でかすかにうごめく\n<END>",
+   "en": "Drink description 11.\n<END>"
+  },
+  {
+   "jp": "第３の目を覚醒させる\n\nチベット生まれの秘酒\n<END>",
+   "en": "Drink description 12.\n<END>"
+  },
+  {
+   "jp": "鬼肉エキス入り\n\n滋養強壮・病中病後の体力回復に\n<END>",
+   "en": "Drink description 13.\n<END>"
+  },
+  {
+   "jp": "ひだの山奥で年に１本だけ作られる\n\nこだわりの逸品\n<END>",
+   "en": "Drink description 14.\n<END>"
+  },
+  {
+   "jp": "世界のトップアスリートが絶賛\n\nひとくち飲むだけで風になれる\n<END>",
+   "en": "Drink description 15.\n<END>"
+  },
+  {
+   "jp": "悪魔の好む鉱物を\n\n特別のリキュールに溶かした秘薬\n<END>",
+   "en": "Drink description 16.\n<END>"
+  },
+  {
+   "jp": "デバッグモード\n<END>",
+   "en": "Debug Mode\n<END>"
+  },
+  {
+   "jp": "ＥＸＩＴ\n<END>",
+   "en": "Exit\n<END>"
+  },
+  {
+   "jp": "ＢＩＴ変更\n<END>",
+   "en": "Change BIT\n<END>"
+  },
+  {
+   "jp": "イベントＮｏ変更\n<END>",
+   "en": "Change Event No\n<END>"
+  },
+  {
+   "jp": "ＢＩＴ　Ｎｏ\n<END>",
+   "en": "BIT No\n<END>"
+  },
+  {
+   "jp": "ＯＮ\n<END>",
+   "en": "ON\n<END>"
+  },
+  {
+   "jp": "ＯＦＦ\n<END>",
+   "en": "OFF\n<END>"
+  },
+  {
+   "jp": "イベントＮｏ\n<END>",
+   "en": "Event No\n<END>"
+  },
+  {
+   "jp": "ここが我が合体場。\n\n悪魔らを合体させ、新たな悪魔を作り出す\n\n儀式の場だ。\n<PAUSE>\n\n<CLEAR>\nどの悪魔を合体させるかを選ぶのは\n\nおぬしだ。強い悪魔を作るがいい。\n\n私はそれに従おう。\n<PAUSE>\n\n<CLEAR>\nそして、もう１つ。\n\nここで、おぬしは「悪魔全書」を使う\n\nことができる。\n<PAUSE>\n\n<CLEAR>\nこれは、仲魔にしたことのある悪魔を\n\nＭＡＧを対価に再度、仲魔にすると\n\nいう術だ。\n<PAUSE>\n\n<CLEAR>\n「登録」を使えば、強くした悪魔データで\n\n上書きができ、「閲覧」では悪魔らの\n\n説明が得られ、購入ができる。\n<PAUSE>\n\n<CLEAR>\n葛葉が残した悪魔らの情報をいくつか\n\n転載しておこう。良ければ使うがいい。\n<PAUSE>\n\n<END>",
+   "en": "Here demons are fused together to \ncreate new demons.\n<PAUSE>\n\n<CLEAR>\nYou choose which demons to fuse, \nI make it happen.\n<PAUSE>\n\n<CLEAR>\nYou may also use the \nDemon Compendium to summon prior\ndemons once again.\n<PAUSE>\n\n<CLEAR>\nYou must pay MAG to summon \nprior demons.\n<PAUSE>\n\n<END>"
+  }
+ ]
+}

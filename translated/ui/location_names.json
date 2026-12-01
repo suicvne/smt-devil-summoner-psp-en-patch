@@ -1,0 +1,319 @@
+{
+  "source_sha256": "740350f0dc9969662475633f6fceee148d98214256b762aaa7f8efd612f3ca60",
+  "table_start": "0x17d900",
+  "table_end": "0x17eb00",
+  "entries": [
+    {
+      "jp": "図書館",
+      "en": "Library",
+      "source_hex": "a3028902a5020000",
+      "source_offsets": [
+        "0x17d902",
+        "0x17da22",
+        "0x17da42",
+        "0x17da62",
+        "0x17da82",
+        "0x17daa2"
+      ]
+    },
+    {
+      "jp": "矢東ビル",
+      "en": "Yatoh Building",
+      "source_hex": "9c02a602f7009e00",
+      "source_offsets": [
+        "0x17d922",
+        "0x17d942",
+        "0x17d962",
+        "0x17d982",
+        "0x17dac2",
+        "0x17db02",
+        "0x17dbc2",
+        "0x17dc62",
+        "0x17dd02",
+        "0x17de62",
+        "0x17e082",
+        "0x17e1c2",
+        "0x17e2e2",
+        "0x17e462",
+        "0x17e4a2",
+        "0x17e6a2",
+        "0x17e922",
+        "0x17eac2",
+        "0x17eae2"
+      ]
+    },
+    {
+      "jp": "工事現場",
+      "en": "Construction",
+      "source_hex": "7502f9019a01a301",
+      "source_offsets": [
+        "0x17d9a2"
+      ]
+    },
+    {
+      "jp": "臨海病院",
+      "en": "Rinkai Hospital",
+      "source_hex": "990212026202a902",
+      "source_offsets": [
+        "0x17d9c2",
+        "0x17d9e2"
+      ]
+    },
+    {
+      "jp": "矢来銀座",
+      "en": "Yarai Ginza",
+      "source_hex": "9c020d02c202c302",
+      "source_offsets": [
+        "0x17da02"
+      ]
+    },
+    {
+      "jp": "異界",
+      "en": "Otherworld",
+      "source_hex": "93028d0200000000",
+      "source_offsets": [
+        "0x17dae2",
+        "0x17de42",
+        "0x17eaa2"
+      ]
+    },
+    {
+      "jp": "警察署",
+      "en": "Police Station",
+      "source_hex": "aa02ab02ac020000",
+      "source_offsets": [
+        "0x17db22",
+        "0x17e3e2",
+        "0x17e402",
+        "0x17e422",
+        "0x17e442"
+      ]
+    },
+    {
+      "jp": "カーサ乾",
+      "en": "Casa Inui",
+      "source_hex": "7b00ad008000af02",
+      "source_offsets": [
+        "0x17db42",
+        "0x17db62",
+        "0x17db82",
+        "0x17dba2",
+        "0x17dbe2"
+      ]
+    },
+    {
+      "jp": "北山大学",
+      "en": "Kitayama Univ.",
+      "source_hex": "d50354021101ad02",
+      "source_offsets": [
+        "0x17dc02",
+        "0x17dc22",
+        "0x17dc42"
+      ]
+    },
+    {
+      "jp": "大学本館",
+      "en": "Main Building",
+      "source_hex": "1101ad024202a502",
+      "source_offsets": [
+        "0x17dc82",
+        "0x17dca2",
+        "0x17dcc2",
+        "0x17dce2",
+        "0x17dd22",
+        "0x17dd42"
+      ]
+    },
+    {
+      "jp": "地下水道",
+      "en": "Sewers",
+      "source_hex": "38012b0234022001",
+      "source_offsets": [
+        "0x17dd62",
+        "0x17dd82",
+        "0x17dda2",
+        "0x17ddc2",
+        "0x17dde2",
+        "0x17df62",
+        "0x17df82",
+        "0x17dfa2",
+        "0x17dfc2",
+        "0x17dfe2",
+        "0x17e342",
+        "0x17e362",
+        "0x17e382",
+        "0x17e3a2",
+        "0x17e3c2",
+        "0x17e4e2",
+        "0x17e502",
+        "0x17e522",
+        "0x17e542",
+        "0x17e562",
+        "0x17e6c2",
+        "0x17e6e2",
+        "0x17e702",
+        "0x17e722",
+        "0x17e742"
+      ]
+    },
+    {
+      "jp": "笠置山",
+      "en": "Mt. Kasagi",
+      "source_hex": "9d02ec0154020000",
+      "source_offsets": [
+        "0x17de02",
+        "0x17de22"
+      ]
+    },
+    {
+      "jp": "かさぎ荘",
+      "en": "Kasagi Lodge",
+      "source_hex": "44004900ce00d603",
+      "source_offsets": [
+        "0x17de82",
+        "0x17dea2",
+        "0x17dec2",
+        "0x17dee2",
+        "0x17df02"
+      ]
+    },
+    {
+      "jp": "氷川神社",
+      "en": "Hikawa Shrine",
+      "source_hex": "4e0132021401b002",
+      "source_offsets": [
+        "0x17df22",
+        "0x17df42"
+      ]
+    },
+    {
+      "jp": "博物館",
+      "en": "Museum",
+      "source_hex": "b2028701a5020000",
+      "source_offsets": [
+        "0x17e002",
+        "0x17e022",
+        "0x17e042",
+        "0x17e062",
+        "0x17e0a2"
+      ]
+    },
+    {
+      "jp": "東亜ＴＶ",
+      "en": "Toa TV",
+      "source_hex": "a602a7021e002000",
+      "source_offsets": [
+        "0x17e0c2",
+        "0x17e0e2",
+        "0x17e102",
+        "0x17e122",
+        "0x17e142",
+        "0x17e162",
+        "0x17e182",
+        "0x17e1a2"
+      ]
+    },
+    {
+      "jp": "電波塔",
+      "en": "Radio Tower",
+      "source_hex": "5101d703d8030000",
+      "source_offsets": [
+        "0x17e1e2",
+        "0x17e202",
+        "0x17e222",
+        "0x17e242",
+        "0x17e262",
+        "0x17e282",
+        "0x17e2a2",
+        "0x17e2c2",
+        "0x17e302",
+        "0x17e322"
+      ]
+    },
+    {
+      "jp": "中華街",
+      "en": "Chinatown",
+      "source_hex": "5f01b302b4020000",
+      "source_offsets": [
+        "0x17e482",
+        "0x17e4c2"
+      ]
+    },
+    {
+      "jp": "首領邸",
+      "en": "Boss Mansion",
+      "source_hex": "b502b602b7020000",
+      "source_offsets": [
+        "0x17e582",
+        "0x17e5a2",
+        "0x17e5c2",
+        "0x17e5e2",
+        "0x17e602",
+        "0x17e622",
+        "0x17e642",
+        "0x17e662",
+        "0x17e682"
+      ]
+    },
+    {
+      "jp": "擬似異界",
+      "en": "Pseudo Realm",
+      "source_hex": "ba02bb0293028d02",
+      "source_offsets": [
+        "0x17e762"
+      ]
+    },
+    {
+      "jp": "無間地獄",
+      "en": "Avici Hell",
+      "source_hex": "620125013801bc02",
+      "source_offsets": [
+        "0x17e782"
+      ]
+    },
+    {
+      "jp": "新市庁舎",
+      "en": "New City Hall",
+      "source_hex": "b1019602b802b902",
+      "source_offsets": [
+        "0x17e7a2",
+        "0x17e7c2",
+        "0x17e7e2",
+        "0x17e802",
+        "0x17e822",
+        "0x17e842",
+        "0x17e862",
+        "0x17e882",
+        "0x17e8a2",
+        "0x17e8c2",
+        "0x17e8e2",
+        "0x17e902"
+      ]
+    },
+    {
+      "jp": "妖樹林",
+      "en": "Demon Forest",
+      "source_hex": "28012101c4020000",
+      "source_offsets": [
+        "0x17e942"
+      ]
+    },
+    {
+      "jp": "古墳迷宮",
+      "en": "Tomb Labyrinth",
+      "source_hex": "0c02bd02be02bf02",
+      "source_offsets": [
+        "0x17e962",
+        "0x17e982",
+        "0x17e9a2",
+        "0x17e9c2",
+        "0x17e9e2",
+        "0x17ea02",
+        "0x17ea22",
+        "0x17ea42",
+        "0x17ea62",
+        "0x17ea82"
+      ]
+    }
+  ]
+}

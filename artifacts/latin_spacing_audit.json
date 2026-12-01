@@ -1,0 +1,861 @@
+{
+  "iso": "smtds-psp-base/Shin Megami Tensei - Devil Summoner (Japan, Asia).iso",
+  "datapack_sha256": "0be5851b575c52eccce21b6e76a2961b08b2f4426645600b6bac84358e9e2219",
+  "section9_sha256": "fa8ba4f7b7bd2eafec104a69ca8ebb842cc2cbf540435bd80d3122b963077951",
+  "alpha_threshold": 32,
+  "glyphs": {
+    "0": {
+      "code": 1,
+      "advance": 8,
+      "ink_bbox": [
+        4,
+        2,
+        12,
+        13
+      ]
+    },
+    "1": {
+      "code": 2,
+      "advance": 8,
+      "ink_bbox": [
+        6,
+        2,
+        11,
+        13
+      ]
+    },
+    "2": {
+      "code": 3,
+      "advance": 8,
+      "ink_bbox": [
+        5,
+        2,
+        11,
+        13
+      ]
+    },
+    "3": {
+      "code": 4,
+      "advance": 8,
+      "ink_bbox": [
+        4,
+        2,
+        11,
+        13
+      ]
+    },
+    "4": {
+      "code": 5,
+      "advance": 8,
+      "ink_bbox": [
+        4,
+        2,
+        12,
+        13
+      ]
+    },
+    "5": {
+      "code": 6,
+      "advance": 8,
+      "ink_bbox": [
+        5,
+        2,
+        12,
+        13
+      ]
+    },
+    "6": {
+      "code": 7,
+      "advance": 8,
+      "ink_bbox": [
+        5,
+        2,
+        12,
+        13
+      ]
+    },
+    "7": {
+      "code": 8,
+      "advance": 8,
+      "ink_bbox": [
+        5,
+        2,
+        12,
+        13
+      ]
+    },
+    "8": {
+      "code": 9,
+      "advance": 8,
+      "ink_bbox": [
+        4,
+        2,
+        12,
+        13
+      ]
+    },
+    "9": {
+      "code": 10,
+      "advance": 8,
+      "ink_bbox": [
+        5,
+        2,
+        12,
+        13
+      ]
+    },
+    "A": {
+      "code": 11,
+      "advance": 8,
+      "ink_bbox": [
+        3,
+        2,
+        13,
+        13
+      ]
+    },
+    "B": {
+      "code": 12,
+      "advance": 8,
+      "ink_bbox": [
+        4,
+        2,
+        13,
+        13
+      ]
+    },
+    "C": {
+      "code": 13,
+      "advance": 8,
+      "ink_bbox": [
+        4,
+        2,
+        13,
+        13
+      ]
+    },
+    "D": {
+      "code": 14,
+      "advance": 8,
+      "ink_bbox": [
+        3,
+        2,
+        14,
+        13
+      ]
+    },
+    "E": {
+      "code": 15,
+      "advance": 8,
+      "ink_bbox": [
+        4,
+        2,
+        13,
+        13
+      ]
+    },
+    "F": {
+      "code": 16,
+      "advance": 8,
+      "ink_bbox": [
+        4,
+        2,
+        12,
+        13
+      ]
+    },
+    "G": {
+      "code": 17,
+      "advance": 8,
+      "ink_bbox": [
+        3,
+        2,
+        13,
+        13
+      ]
+    },
+    "H": {
+      "code": 18,
+      "advance": 8,
+      "ink_bbox": [
+        2,
+        2,
+        14,
+        13
+      ]
+    },
+    "I": {
+      "code": 19,
+      "advance": 4,
+      "ink_bbox": [
+        6,
+        2,
+        10,
+        13
+      ]
+    },
+    "J": {
+      "code": 20,
+      "advance": 8,
+      "ink_bbox": [
+        5,
+        2,
+        11,
+        13
+      ]
+    },
+    "K": {
+      "code": 21,
+      "advance": 8,
+      "ink_bbox": [
+        4,
+        2,
+        13,
+        13
+      ]
+    },
+    "L": {
+      "code": 22,
+      "advance": 8,
+      "ink_bbox": [
+        4,
+        2,
+        13,
+        13
+      ]
+    },
+    "M": {
+      "code": 23,
+      "advance": 8,
+      "ink_bbox": [
+        1,
+        2,
+        14,
+        13
+      ]
+    },
+    "N": {
+      "code": 24,
+      "advance": 8,
+      "ink_bbox": [
+        3,
+        2,
+        14,
+        13
+      ]
+    },
+    "O": {
+      "code": 25,
+      "advance": 8,
+      "ink_bbox": [
+        3,
+        2,
+        13,
+        13
+      ]
+    },
+    "P": {
+      "code": 26,
+      "advance": 8,
+      "ink_bbox": [
+        4,
+        2,
+        13,
+        13
+      ]
+    },
+    "Q": {
+      "code": 27,
+      "advance": 8,
+      "ink_bbox": [
+        3,
+        2,
+        14,
+        14
+      ]
+    },
+    "R": {
+      "code": 28,
+      "advance": 8,
+      "ink_bbox": [
+        4,
+        2,
+        14,
+        13
+      ]
+    },
+    "S": {
+      "code": 29,
+      "advance": 8,
+      "ink_bbox": [
+        4,
+        2,
+        12,
+        13
+      ]
+    },
+    "T": {
+      "code": 30,
+      "advance": 8,
+      "ink_bbox": [
+        3,
+        2,
+        13,
+        13
+      ]
+    },
+    "U": {
+      "code": 31,
+      "advance": 8,
+      "ink_bbox": [
+        3,
+        2,
+        14,
+        13
+      ]
+    },
+    "V": {
+      "code": 32,
+      "advance": 8,
+      "ink_bbox": [
+        3,
+        2,
+        13,
+        13
+      ]
+    },
+    "W": {
+      "code": 33,
+      "advance": 8,
+      "ink_bbox": [
+        1,
+        2,
+        15,
+        13
+      ]
+    },
+    "X": {
+      "code": 34,
+      "advance": 8,
+      "ink_bbox": [
+        3,
+        2,
+        13,
+        13
+      ]
+    },
+    "Y": {
+      "code": 35,
+      "advance": 8,
+      "ink_bbox": [
+        3,
+        2,
+        13,
+        13
+      ]
+    },
+    "Z": {
+      "code": 36,
+      "advance": 8,
+      "ink_bbox": [
+        4,
+        2,
+        13,
+        13
+      ]
+    },
+    "a": {
+      "code": 37,
+      "advance": 6,
+      "ink_bbox": [
+        5,
+        6,
+        11,
+        13
+      ]
+    },
+    "b": {
+      "code": 38,
+      "advance": 8,
+      "ink_bbox": [
+        5,
+        2,
+        12,
+        13
+      ]
+    },
+    "c": {
+      "code": 39,
+      "advance": 6,
+      "ink_bbox": [
+        5,
+        6,
+        11,
+        13
+      ]
+    },
+    "d": {
+      "code": 40,
+      "advance": 6,
+      "ink_bbox": [
+        4,
+        2,
+        12,
+        13
+      ]
+    },
+    "e": {
+      "code": 41,
+      "advance": 6,
+      "ink_bbox": [
+        5,
+        6,
+        12,
+        13
+      ]
+    },
+    "f": {
+      "code": 42,
+      "advance": 4,
+      "ink_bbox": [
+        6,
+        2,
+        11,
+        13
+      ]
+    },
+    "g": {
+      "code": 43,
+      "advance": 6,
+      "ink_bbox": [
+        5,
+        5,
+        12,
+        15
+      ]
+    },
+    "h": {
+      "code": 44,
+      "advance": 6,
+      "ink_bbox": [
+        5,
+        2,
+        12,
+        13
+      ]
+    },
+    "i": {
+      "code": 45,
+      "advance": 6,
+      "ink_bbox": [
+        7,
+        2,
+        10,
+        13
+      ]
+    },
+    "j": {
+      "code": 46,
+      "advance": 4,
+      "ink_bbox": [
+        6,
+        2,
+        10,
+        15
+      ]
+    },
+    "k": {
+      "code": 47,
+      "advance": 8,
+      "ink_bbox": [
+        5,
+        2,
+        12,
+        13
+      ]
+    },
+    "l": {
+      "code": 48,
+      "advance": 4,
+      "ink_bbox": [
+        6,
+        2,
+        9,
+        13
+      ]
+    },
+    "m": {
+      "code": 49,
+      "advance": 8,
+      "ink_bbox": [
+        2,
+        6,
+        14,
+        13
+      ]
+    },
+    "n": {
+      "code": 50,
+      "advance": 6,
+      "ink_bbox": [
+        4,
+        6,
+        12,
+        13
+      ]
+    },
+    "o": {
+      "code": 51,
+      "advance": 8,
+      "ink_bbox": [
+        4,
+        6,
+        12,
+        13
+      ]
+    },
+    "p": {
+      "code": 52,
+      "advance": 8,
+      "ink_bbox": [
+        4,
+        6,
+        12,
+        15
+      ]
+    },
+    "q": {
+      "code": 53,
+      "advance": 8,
+      "ink_bbox": [
+        4,
+        6,
+        12,
+        15
+      ]
+    },
+    "r": {
+      "code": 54,
+      "advance": 6,
+      "ink_bbox": [
+        6,
+        6,
+        11,
+        13
+      ]
+    },
+    "s": {
+      "code": 55,
+      "advance": 6,
+      "ink_bbox": [
+        6,
+        6,
+        11,
+        13
+      ]
+    },
+    "t": {
+      "code": 56,
+      "advance": 4,
+      "ink_bbox": [
+        6,
+        5,
+        10,
+        13
+      ]
+    },
+    "u": {
+      "code": 57,
+      "advance": 6,
+      "ink_bbox": [
+        5,
+        6,
+        12,
+        13
+      ]
+    },
+    "v": {
+      "code": 58,
+      "advance": 6,
+      "ink_bbox": [
+        4,
+        6,
+        12,
+        13
+      ]
+    },
+    "w": {
+      "code": 59,
+      "advance": 8,
+      "ink_bbox": [
+        2,
+        6,
+        14,
+        13
+      ]
+    },
+    "x": {
+      "code": 60,
+      "advance": 8,
+      "ink_bbox": [
+        4,
+        6,
+        12,
+        13
+      ]
+    },
+    "y": {
+      "code": 61,
+      "advance": 6,
+      "ink_bbox": [
+        4,
+        6,
+        12,
+        15
+      ]
+    },
+    "z": {
+      "code": 62,
+      "advance": 8,
+      "ink_bbox": [
+        5,
+        6,
+        11,
+        13
+      ]
+    }
+  },
+  "phrases": [
+    {
+      "text": "Formation",
+      "pairs": [
+        {
+          "pair": "Fo",
+          "bbox_gap": 0,
+          "overlapping_ink_pixels": 0
+        },
+        {
+          "pair": "or",
+          "bbox_gap": 2,
+          "overlapping_ink_pixels": 0
+        },
+        {
+          "pair": "rm",
+          "bbox_gap": -3,
+          "overlapping_ink_pixels": 6
+        },
+        {
+          "pair": "ma",
+          "bbox_gap": -1,
+          "overlapping_ink_pixels": 1
+        },
+        {
+          "pair": "at",
+          "bbox_gap": 1,
+          "overlapping_ink_pixels": 0
+        },
+        {
+          "pair": "ti",
+          "bbox_gap": 1,
+          "overlapping_ink_pixels": 0
+        },
+        {
+          "pair": "io",
+          "bbox_gap": 0,
+          "overlapping_ink_pixels": 0
+        },
+        {
+          "pair": "on",
+          "bbox_gap": 0,
+          "overlapping_ink_pixels": 0
+        }
+      ]
+    },
+    {
+      "text": "Form",
+      "pairs": [
+        {
+          "pair": "Fo",
+          "bbox_gap": 0,
+          "overlapping_ink_pixels": 0
+        },
+        {
+          "pair": "or",
+          "bbox_gap": 2,
+          "overlapping_ink_pixels": 0
+        },
+        {
+          "pair": "rm",
+          "bbox_gap": -3,
+          "overlapping_ink_pixels": 6
+        }
+      ]
+    },
+    {
+      "text": "Buy items",
+      "pairs": [
+        {
+          "pair": "Bu",
+          "bbox_gap": 0,
+          "overlapping_ink_pixels": 0
+        },
+        {
+          "pair": "uy",
+          "bbox_gap": -2,
+          "overlapping_ink_pixels": 1
+        },
+        {
+          "pair": "it",
+          "bbox_gap": 2,
+          "overlapping_ink_pixels": 0
+        },
+        {
+          "pair": "te",
+          "bbox_gap": -1,
+          "overlapping_ink_pixels": 0
+        },
+        {
+          "pair": "em",
+          "bbox_gap": -4,
+          "overlapping_ink_pixels": 10
+        },
+        {
+          "pair": "ms",
+          "bbox_gap": 0,
+          "overlapping_ink_pixels": 0
+        }
+      ]
+    },
+    {
+      "text": "Start Button",
+      "pairs": [
+        {
+          "pair": "St",
+          "bbox_gap": 2,
+          "overlapping_ink_pixels": 0
+        },
+        {
+          "pair": "ta",
+          "bbox_gap": -1,
+          "overlapping_ink_pixels": 1
+        },
+        {
+          "pair": "ar",
+          "bbox_gap": 1,
+          "overlapping_ink_pixels": 0
+        },
+        {
+          "pair": "rt",
+          "bbox_gap": 1,
+          "overlapping_ink_pixels": 0
+        },
+        {
+          "pair": "Bu",
+          "bbox_gap": 0,
+          "overlapping_ink_pixels": 0
+        },
+        {
+          "pair": "ut",
+          "bbox_gap": 0,
+          "overlapping_ink_pixels": 0
+        },
+        {
+          "pair": "tt",
+          "bbox_gap": 0,
+          "overlapping_ink_pixels": 0
+        },
+        {
+          "pair": "to",
+          "bbox_gap": -2,
+          "overlapping_ink_pixels": 1
+        },
+        {
+          "pair": "on",
+          "bbox_gap": 0,
+          "overlapping_ink_pixels": 0
+        }
+      ]
+    },
+    {
+      "text": "2-Demon Fusion",
+      "pairs": [
+        {
+          "pair": "De",
+          "bbox_gap": -1,
+          "overlapping_ink_pixels": 2
+        },
+        {
+          "pair": "em",
+          "bbox_gap": -4,
+          "overlapping_ink_pixels": 10
+        },
+        {
+          "pair": "mo",
+          "bbox_gap": -2,
+          "overlapping_ink_pixels": 1
+        },
+        {
+          "pair": "on",
+          "bbox_gap": 0,
+          "overlapping_ink_pixels": 0
+        },
+        {
+          "pair": "Fu",
+          "bbox_gap": 1,
+          "overlapping_ink_pixels": 0
+        },
+        {
+          "pair": "us",
+          "bbox_gap": 0,
+          "overlapping_ink_pixels": 0
+        },
+        {
+          "pair": "si",
+          "bbox_gap": 2,
+          "overlapping_ink_pixels": 0
+        },
+        {
+          "pair": "io",
+          "bbox_gap": 0,
+          "overlapping_ink_pixels": 0
+        },
+        {
+          "pair": "on",
+          "bbox_gap": 0,
+          "overlapping_ink_pixels": 0
+        }
+      ]
+    },
+    {
+      "text": "Normal",
+      "pairs": [
+        {
+          "pair": "No",
+          "bbox_gap": -2,
+          "overlapping_ink_pixels": 0
+        },
+        {
+          "pair": "or",
+          "bbox_gap": 2,
+          "overlapping_ink_pixels": 0
+        },
+        {
+          "pair": "rm",
+          "bbox_gap": -3,
+          "overlapping_ink_pixels": 6
+        },
+        {
+          "pair": "ma",
+          "bbox_gap": -1,
+          "overlapping_ink_pixels": 1
+        },
+        {
+          "pair": "al",
+          "bbox_gap": 1,
+          "overlapping_ink_pixels": 0
+        }
+      ]
+    }
+  ],
+  "interpretation": "Negative bbox_gap means bounding boxes overlap. overlapping_ink_pixels counts coincident nontransparent pixels. This measures source pixels at current cursor advances, not GPU filtering or runtime appearance."
+}

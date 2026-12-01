@@ -1,0 +1,3111 @@
+{
+  "format": "rr-demon-analysis-v1",
+  "source_sha256": "740350f0dc9969662475633f6fceee148d98214256b762aaa7f8efd612f3ca60",
+  "regdata_sha256": "d9916886ea6bffe13e1eeeaf3558d5602f8b2b2a9f1987acc45a766511cc0bd2",
+  "spell_catalog": "translated/regdata/names_compact.json",
+  "spell_catalog_sha256": "2a7e0d84e920192e4621eace1852305b3048666593912793285119bba6fb9a65",
+  "spells": [
+    {
+      "index": 1,
+      "jp": "アギ",
+      "source_offset": "0x16e74",
+      "source_hex": "007600e8000000000000000000000000",
+      "en": "Agi",
+      "display": "Agi",
+      "catalog_index": 48
+    },
+    {
+      "index": 2,
+      "jp": "アギラオ",
+      "source_offset": "0x16edc",
+      "source_hex": "007600e8009c007a0000000000000000",
+      "en": "Agilao",
+      "display": "Agilao",
+      "catalog_index": 49
+    },
+    {
+      "index": 3,
+      "jp": "マハ・ラギ",
+      "source_offset": "0x16f44",
+      "source_hex": "0094008f00ae009c00e8000000000000",
+      "en": "Maragi",
+      "display": "Maragi",
+      "catalog_index": 50
+    },
+    {
+      "index": 4,
+      "jp": "マハ・ラギオン",
+      "source_offset": "0x16fac",
+      "source_hex": "0094008f00ae009c00e8007a00a30000",
+      "en": "Maragion",
+      "display": "Maragion",
+      "catalog_index": 51
+    },
+    {
+      "index": 5,
+      "jp": "ブフ",
+      "source_offset": "0x17014",
+      "source_hex": "00f80091000000000000000000000000",
+      "en": "Bufu",
+      "display": "Bufu",
+      "catalog_index": 52
+    },
+    {
+      "index": 6,
+      "jp": "ブフーラ",
+      "source_offset": "0x1707c",
+      "source_hex": "00f8009100ad009c0000000000000000",
+      "en": "Bufula",
+      "display": "Bufula",
+      "catalog_index": 53
+    },
+    {
+      "index": 7,
+      "jp": "マハ・ブフ",
+      "source_offset": "0x170e4",
+      "source_hex": "0094008f00ae00f80091000000000000",
+      "en": "Mabufu",
+      "display": "Mabufu",
+      "catalog_index": 54
+    },
+    {
+      "index": 8,
+      "jp": "マハ・ブフーラ",
+      "source_offset": "0x1714c",
+      "source_hex": "0094008f00ae00f8009100ad009c0000",
+      "en": "Mabufula",
+      "display": "Mabufula",
+      "catalog_index": 55
+    },
+    {
+      "index": 9,
+      "jp": "ジオ",
+      "source_offset": "0x171b4",
+      "source_hex": "00ed007a000000000000000000000000",
+      "en": "Zio",
+      "display": "Zio",
+      "catalog_index": 56
+    },
+    {
+      "index": 10,
+      "jp": "ジオンガ",
+      "source_offset": "0x1721c",
+      "source_hex": "00ed007a00a300e70000000000000000",
+      "en": "Zionga",
+      "display": "Zionga",
+      "catalog_index": 57
+    },
+    {
+      "index": 11,
+      "jp": "マハ・ジオ",
+      "source_offset": "0x17284",
+      "source_hex": "0094008f00ae00ed007a000000000000",
+      "en": "Mazio",
+      "display": "Mazio",
+      "catalog_index": 58
+    },
+    {
+      "index": 12,
+      "jp": "マハ・ジオンガ",
+      "source_offset": "0x172ec",
+      "source_hex": "0094008f00ae00ed007a00a300e70000",
+      "en": "Mazionga",
+      "display": "Mazionga",
+      "catalog_index": 59
+    },
+    {
+      "index": 13,
+      "jp": "ザン",
+      "source_offset": "0x17354",
+      "source_hex": "00ec00a3000000000000000000000000",
+      "en": "Zan",
+      "display": "Zan",
+      "catalog_index": 60
+    },
+    {
+      "index": 14,
+      "jp": "ザンマ",
+      "source_offset": "0x173bc",
+      "source_hex": "00ec00a3009400000000000000000000",
+      "en": "Zanma",
+      "display": "Zanma",
+      "catalog_index": 61
+    },
+    {
+      "index": 15,
+      "jp": "マハ・ザン",
+      "source_offset": "0x17424",
+      "source_hex": "0094008f00ae00ec00a3000000000000",
+      "en": "Mazan",
+      "display": "Mazan",
+      "catalog_index": 62
+    },
+    {
+      "index": 16,
+      "jp": "マハ・ザンマ",
+      "source_offset": "0x1748c",
+      "source_hex": "0094008f00ae00ec00a3009400000000",
+      "en": "Mazanma",
+      "display": "Mazanma",
+      "catalog_index": 63
+    },
+    {
+      "index": 17,
+      "jp": "サイ",
+      "source_offset": "0x174f4",
+      "source_hex": "00800077000000000000000000000000",
+      "en": "Psy",
+      "display": "Psy",
+      "catalog_index": 64
+    },
+    {
+      "index": 18,
+      "jp": "サイオ",
+      "source_offset": "0x1755c",
+      "source_hex": "00800077007a00000000000000000000",
+      "en": "Psyo",
+      "display": "Psyo",
+      "catalog_index": 65
+    },
+    {
+      "index": 19,
+      "jp": "マハ・サイ",
+      "source_offset": "0x175c4",
+      "source_hex": "0094008f00ae00800077000000000000",
+      "en": "Mapsy",
+      "display": "Mapsy",
+      "catalog_index": 66
+    },
+    {
+      "index": 20,
+      "jp": "マハ・サイオ",
+      "source_offset": "0x1762c",
+      "source_hex": "0094008f00ae00800077007a00000000",
+      "en": "Mapsyo",
+      "display": "Mapsyo",
+      "catalog_index": 67
+    },
+    {
+      "index": 21,
+      "jp": "ハマ",
+      "source_offset": "0x17694",
+      "source_hex": "008f0094000000000000000000000000",
+      "en": "Hama",
+      "display": "Hama",
+      "catalog_index": 68
+    },
+    {
+      "index": 22,
+      "jp": "ハンマ",
+      "source_offset": "0x176fc",
+      "source_hex": "008f00a3009400000000000000000000",
+      "en": "Hanma",
+      "display": "Hanma",
+      "catalog_index": 69
+    },
+    {
+      "index": 23,
+      "jp": "ハマオン",
+      "source_offset": "0x17764",
+      "source_hex": "008f0094007a00a30000000000000000",
+      "en": "Hamaon",
+      "display": "Hamaon",
+      "catalog_index": 70
+    },
+    {
+      "index": 24,
+      "jp": "ムド",
+      "source_offset": "0x177cc",
+      "source_hex": "009600f5000000000000000000000000",
+      "en": "Mudo",
+      "display": "Mudo",
+      "catalog_index": 71
+    },
+    {
+      "index": 25,
+      "jp": "ムドラ",
+      "source_offset": "0x17834",
+      "source_hex": "009600f5009c00000000000000000000",
+      "en": "Mudora",
+      "display": "Mudora",
+      "catalog_index": 72
+    },
+    {
+      "index": 26,
+      "jp": "ムドオン",
+      "source_offset": "0x1789c",
+      "source_hex": "009600f5007a00a30000000000000000",
+      "en": "Mudoon",
+      "display": "Mudoon",
+      "catalog_index": 73
+    },
+    {
+      "index": 27,
+      "jp": "メギド",
+      "source_offset": "0x17904",
+      "source_hex": "009700e800f500000000000000000000",
+      "en": "Megido",
+      "display": "Megido",
+      "catalog_index": 74
+    },
+    {
+      "index": 28,
+      "jp": "メギドラ",
+      "source_offset": "0x1796c",
+      "source_hex": "009700e800f5009c0000000000000000",
+      "en": "Megidola",
+      "display": "Megidola",
+      "catalog_index": 75
+    },
+    {
+      "index": 29,
+      "jp": "メギドラオン",
+      "source_offset": "0x179d4",
+      "source_hex": "009700e800f5009c007a00a300000000",
+      "en": "Megidolaon",
+      "display": "Megidolaon",
+      "catalog_index": 76
+    },
+    {
+      "index": 30,
+      "jp": "ドルミナー",
+      "source_offset": "0x17a3c",
+      "source_hex": "00f5009e0095008a00ad000000000000",
+      "en": "Doluminer",
+      "display": "Doluminer",
+      "catalog_index": 77
+    },
+    {
+      "index": 31,
+      "jp": "マリンカリン",
+      "source_offset": "0x17aa4",
+      "source_hex": "0094009d00a3007b009d00a300000000",
+      "en": "Marin Karin",
+      "display": "Marin Karin",
+      "catalog_index": 78
+    },
+    {
+      "index": 32,
+      "jp": "シバブー",
+      "source_offset": "0x17b0c",
+      "source_hex": "008100f600f800ad0000000000000000",
+      "en": "Sibabu",
+      "display": "Sibabu",
+      "catalog_index": 79
+    },
+    {
+      "index": 33,
+      "jp": "シャッフ",
+      "source_offset": "0x17b74",
+      "source_hex": "008100aa00a900910000000000000000",
+      "en": "Shuff",
+      "display": "Shuff",
+      "catalog_index": 80
+    },
+    {
+      "index": 34,
+      "jp": "シャッフル",
+      "source_offset": "0x17bdc",
+      "source_hex": "008100aa00a90091009e000000000000",
+      "en": "Shuffle",
+      "display": "Shuffle",
+      "catalog_index": 81
+    },
+    {
+      "index": 35,
+      "jp": "シャッフラー",
+      "source_offset": "0x17c44",
+      "source_hex": "008100aa00a90091009c00ad00000000",
+      "en": "Shuffler",
+      "display": "Shuffler",
+      "catalog_index": 82
+    },
+    {
+      "index": 36,
+      "jp": "キョウ",
+      "source_offset": "0x17cac",
+      "source_hex": "007c00ac007800000000000000000000",
+      "en": "Kyo",
+      "display": "Kyo",
+      "catalog_index": 83
+    },
+    {
+      "index": 37,
+      "jp": "ハ・キョウ",
+      "source_offset": "0x17d14",
+      "source_hex": "008f00ae007c00ac0078000000000000",
+      "en": "Ha Kyo",
+      "display": "Ha Kyo",
+      "catalog_index": 84
+    },
+    {
+      "index": 38,
+      "jp": "シ・キョウ",
+      "source_offset": "0x17d7c",
+      "source_hex": "008100ae007c00ac0078000000000000",
+      "en": "Si Kyo",
+      "display": "Si Kyo",
+      "catalog_index": 85
+    },
+    {
+      "index": 39,
+      "jp": "シパニ",
+      "source_offset": "0x17de4",
+      "source_hex": "008100fb008b00000000000000000000",
+      "en": "Sipani",
+      "display": "Sipani",
+      "catalog_index": 86
+    },
+    {
+      "index": 40,
+      "jp": "ハピルマ",
+      "source_offset": "0x17e4c",
+      "source_hex": "008f00fc009e00940000000000000000",
+      "en": "Hapiruma",
+      "display": "Hapiruma",
+      "catalog_index": 87
+    },
+    {
+      "index": 41,
+      "jp": "マカフージ",
+      "source_offset": "0x17eb4",
+      "source_hex": "0094007b009100ad00ed000000000000",
+      "en": "Maka Fuji",
+      "display": "Maka Fuji",
+      "catalog_index": 88
+    },
+    {
+      "index": 42,
+      "jp": "タル・ンダ",
+      "source_offset": "0x17f1c",
+      "source_hex": "0085009e00ae00a300f1000000000000",
+      "en": "Tarunda",
+      "display": "Tarunda",
+      "catalog_index": 89
+    },
+    {
+      "index": 43,
+      "jp": "ラク・ンダ",
+      "source_offset": "0x17f84",
+      "source_hex": "009c007d00ae00a300f1000000000000",
+      "en": "Rakunda",
+      "display": "Rakunda",
+      "catalog_index": 90
+    },
+    {
+      "index": 44,
+      "jp": "スク・ンダ",
+      "source_offset": "0x17fec",
+      "source_hex": "0082007d00ae00a300f1000000000000",
+      "en": "Sukunda",
+      "display": "Sukunda",
+      "catalog_index": 91
+    },
+    {
+      "index": 45,
+      "jp": "デ・カジャ",
+      "source_offset": "0x18054",
+      "source_hex": "00f400ae007b00ed00aa000000000000",
+      "en": "Dekaja",
+      "display": "Dekaja",
+      "catalog_index": 92
+    },
+    {
+      "index": 46,
+      "jp": "ディア",
+      "source_offset": "0x180bc",
+      "source_hex": "00f400a5007600000000000000000000",
+      "en": "Dia",
+      "display": "Dia",
+      "catalog_index": 93
+    },
+    {
+      "index": 47,
+      "jp": "ディアラマ",
+      "source_offset": "0x18124",
+      "source_hex": "00f400a50076009c0094000000000000",
+      "en": "Diarama",
+      "display": "Diarama",
+      "catalog_index": 94
+    },
+    {
+      "index": 48,
+      "jp": "ディアラハン",
+      "source_offset": "0x1818c",
+      "source_hex": "00f400a50076009c008f00a300000000",
+      "en": "Diarahan",
+      "display": "Diarahan",
+      "catalog_index": 95
+    },
+    {
+      "index": 49,
+      "jp": "メ・ディア",
+      "source_offset": "0x181f4",
+      "source_hex": "009700ae00f400a50076000000000000",
+      "en": "Media",
+      "display": "Media",
+      "catalog_index": 96
+    },
+    {
+      "index": 50,
+      "jp": "メ・ディアラマ",
+      "source_offset": "0x1825c",
+      "source_hex": "009700ae00f400a50076009c00940000",
+      "en": "Mediarama",
+      "display": "Mediarama",
+      "catalog_index": 97
+    },
+    {
+      "index": 51,
+      "jp": "メ・ディアラハン",
+      "source_offset": "0x182c4",
+      "source_hex": "009700ae00f400a50076009c008f00a3",
+      "en": "Mediarahan",
+      "display": "Mediarahan",
+      "catalog_index": 98
+    },
+    {
+      "index": 52,
+      "jp": "ポズムディ",
+      "source_offset": "0x1832c",
+      "source_hex": "00ff00ee009600f400a5000000000000",
+      "en": "Posmudi",
+      "display": "Posmudi",
+      "catalog_index": 99
+    },
+    {
+      "index": 53,
+      "jp": "パァスディ",
+      "source_offset": "0x18394",
+      "source_hex": "00fb00a4008200f400a5000000000000",
+      "en": "Phasudi",
+      "display": "Phasudi",
+      "catalog_index": 100
+    },
+    {
+      "index": 54,
+      "jp": "カルムディ",
+      "source_offset": "0x183fc",
+      "source_hex": "007b009e009600f400a5000000000000",
+      "en": "Carmdi",
+      "display": "Carmdi",
+      "catalog_index": 101
+    },
+    {
+      "index": 55,
+      "jp": "ペトラディ",
+      "source_offset": "0x18464",
+      "source_hex": "00fe0089009c00f400a5000000000000",
+      "en": "Petradi",
+      "display": "Petradi",
+      "catalog_index": 102
+    },
+    {
+      "index": 56,
+      "jp": "クロズディ",
+      "source_offset": "0x184cc",
+      "source_hex": "007d00a000ee00f400a5000000000000",
+      "en": "Closdi",
+      "display": "Closdi",
+      "catalog_index": 103
+    },
+    {
+      "index": 57,
+      "jp": "パララディ",
+      "source_offset": "0x18534",
+      "source_hex": "00fb009c009c00f400a5000000000000",
+      "en": "Palyladi",
+      "display": "Palyladi",
+      "catalog_index": 104
+    },
+    {
+      "index": 58,
+      "jp": "メタモディ",
+      "source_offset": "0x1859c",
+      "source_hex": "00970085009800f400a5000000000000",
+      "en": "Metamodi",
+      "display": "Metamodi",
+      "catalog_index": 105
+    },
+    {
+      "index": 59,
+      "jp": "パトラ",
+      "source_offset": "0x18604",
+      "source_hex": "00fb0089009c00000000000000000000",
+      "en": "Patora",
+      "display": "Patora",
+      "catalog_index": 106
+    },
+    {
+      "index": 60,
+      "jp": "メ・パトラ",
+      "source_offset": "0x1866c",
+      "source_hex": "009700ae00fb0089009c000000000000",
+      "en": "Mepatora",
+      "display": "Mepatora",
+      "catalog_index": 107
+    },
+    {
+      "index": 61,
+      "jp": "リカーム",
+      "source_offset": "0x186d4",
+      "source_hex": "009d007b00ad00960000000000000000",
+      "en": "Recarm",
+      "display": "Recarm",
+      "catalog_index": 108
+    },
+    {
+      "index": 62,
+      "jp": "サマリカーム",
+      "source_offset": "0x1873c",
+      "source_hex": "00800094009d007b00ad009600000000",
+      "en": "Samrecarm",
+      "display": "Samrecarm",
+      "catalog_index": 109
+    },
+    {
+      "index": 63,
+      "jp": "リカーム・ドラ",
+      "source_offset": "0x187a4",
+      "source_hex": "009d007b00ad009600ae00f5009c0000",
+      "en": "Recarmdora",
+      "display": "Recarmdora",
+      "catalog_index": 110
+    },
+    {
+      "index": 64,
+      "jp": "テトラジャ",
+      "source_offset": "0x1880c",
+      "source_hex": "00880089009c00ed00aa000000000000",
+      "en": "Tetraja",
+      "display": "Tetraja",
+      "catalog_index": 111
+    },
+    {
+      "index": 65,
+      "jp": "テトラカーン",
+      "source_offset": "0x18874",
+      "source_hex": "00880089009c007b00ad00a300000000",
+      "en": "Tetrakarn",
+      "display": "Tetrakarn",
+      "catalog_index": 112
+    },
+    {
+      "index": 66,
+      "jp": "マカラカーン",
+      "source_offset": "0x188dc",
+      "source_hex": "0094007b009c007b00ad00a300000000",
+      "en": "Makarakarn",
+      "display": "Makarakarn",
+      "catalog_index": 113
+    },
+    {
+      "index": 67,
+      "jp": "タル・カジャ",
+      "source_offset": "0x18944",
+      "source_hex": "0085009e00ae007b00ed00aa00000000",
+      "en": "Tarukaja",
+      "display": "Tarukaja",
+      "catalog_index": 114
+    },
+    {
+      "index": 68,
+      "jp": "ラク・カジャ",
+      "source_offset": "0x189ac",
+      "source_hex": "009c007d00ae007b00ed00aa00000000",
+      "en": "Rakukaja",
+      "display": "Rakukaja",
+      "catalog_index": 115
+    },
+    {
+      "index": 69,
+      "jp": "スク・カジャ",
+      "source_offset": "0x18a14",
+      "source_hex": "0082007d00ae007b00ed00aa00000000",
+      "en": "Sukukaja",
+      "display": "Sukukaja",
+      "catalog_index": 116
+    },
+    {
+      "index": 70,
+      "jp": "マカ・カジャ",
+      "source_offset": "0x18a7c",
+      "source_hex": "0094007b00ae007b00ed00aa00000000",
+      "en": "Makakaja",
+      "display": "Makakaja",
+      "catalog_index": 117
+    },
+    {
+      "index": 71,
+      "jp": "デ・クンダ",
+      "source_offset": "0x18ae4",
+      "source_hex": "00f400ae007d00a300f1000000000000",
+      "en": "Dekunda",
+      "display": "Dekunda",
+      "catalog_index": 118
+    },
+    {
+      "index": 72,
+      "jp": "ネクロマ",
+      "source_offset": "0x18b4c",
+      "source_hex": "008d007d00a000940000000000000000",
+      "en": "Necroma",
+      "display": "Necroma",
+      "catalog_index": 119
+    },
+    {
+      "index": 73,
+      "jp": "サバト",
+      "source_offset": "0x18bb4",
+      "source_hex": "008000f6008900000000000000000000",
+      "en": "Sabbath",
+      "display": "Sabbath",
+      "catalog_index": 120
+    },
+    {
+      "index": 74,
+      "jp": "トラエスト",
+      "source_offset": "0x18c1c",
+      "source_hex": "0089009c007900820089000000000000",
+      "en": "Traesto",
+      "display": "Traesto",
+      "catalog_index": null
+    },
+    {
+      "index": 75,
+      "jp": "エストマ",
+      "source_offset": "0x18c84",
+      "source_hex": "00790082008900940000000000000000",
+      "en": "Estoma",
+      "display": "Estoma",
+      "catalog_index": null
+    },
+    {
+      "index": 76,
+      "jp": "マッパー",
+      "source_offset": "0x18cec",
+      "source_hex": "009400a900fb00ad0000000000000000",
+      "en": "Mapper",
+      "display": "Mapper",
+      "catalog_index": null
+    },
+    {
+      "index": 77,
+      "jp": "リフトマ",
+      "source_offset": "0x18d54",
+      "source_hex": "009d0091008900940000000000000000",
+      "en": "Liftoma",
+      "display": "Liftoma",
+      "catalog_index": null
+    },
+    {
+      "index": 80,
+      "jp": "ファイヤーブレス",
+      "source_offset": "0x18e8c",
+      "source_hex": "009100a40077009900ad00f8009f0082",
+      "en": "Fire Breath",
+      "display": "Fire Breath",
+      "catalog_index": 127
+    },
+    {
+      "index": 81,
+      "jp": "却火召喚",
+      "source_offset": "0x18ef4",
+      "source_hex": "01b00146019d019e0000000000000000",
+      "en": "Hellish Flame",
+      "display": "Hellish Flame",
+      "catalog_index": 128
+    },
+    {
+      "index": 82,
+      "jp": "ブリザードブレス",
+      "source_offset": "0x18f5c",
+      "source_hex": "00f8009d00ec00ad00f500f8009f0082",
+      "en": "Blizzard Breath",
+      "display": "Blizzard Breath",
+      "catalog_index": 129
+    },
+    {
+      "index": 83,
+      "jp": "絶対<0x05F9>度",
+      "source_offset": "0x18fc4",
+      "source_hex": "023f01ca05f901690000000000000000",
+      "en": "Absolute Zero",
+      "display": "Absolute Zero",
+      "catalog_index": 130
+    },
+    {
+      "index": 84,
+      "jp": "放電",
+      "source_offset": "0x1902c",
+      "source_hex": "026c0151000000000000000000000000",
+      "en": "Swing Thunder",
+      "display": "Swing Thunder",
+      "catalog_index": 131
+    },
+    {
+      "index": 85,
+      "jp": "サンダーブレイク",
+      "source_offset": "0x19094",
+      "source_hex": "008000a300f100ad00f8009f0077007d",
+      "en": "Thunder Break",
+      "display": "Thunder Break",
+      "catalog_index": 132
+    },
+    {
+      "index": 86,
+      "jp": "ブレインバースト",
+      "source_offset": "0x190fc",
+      "source_hex": "00f8009f007700a300f600ad00820089",
+      "en": "Brain Burst",
+      "display": "Brain Burst",
+      "catalog_index": 133
+    },
+    {
+      "index": 87,
+      "jp": "外道の法",
+      "source_offset": "0x19164",
+      "source_hex": "011f0120005701330000000000000000",
+      "en": "Outsider's Law",
+      "display": "Outsider's Law",
+      "catalog_index": 134
+    },
+    {
+      "index": 88,
+      "jp": "毒の光",
+      "source_offset": "0x191cc",
+      "source_hex": "016b0057046d00000000000000000000",
+      "en": "Venom Flash",
+      "display": "Venom Flash",
+      "catalog_index": 135
+    },
+    {
+      "index": 89,
+      "jp": "ブラフマーストラ",
+      "source_offset": "0x19234",
+      "source_hex": "00f8009c0091009400ad00820089009c",
+      "en": "Brahma-sutra",
+      "display": "Brahma-sutra",
+      "catalog_index": 136
+    },
+    {
+      "index": 90,
+      "jp": "バインドボイス",
+      "source_offset": "0x1929c",
+      "source_hex": "00f6007700a300f500fa007700820000",
+      "en": "Bind Voice",
+      "display": "Bind Voice",
+      "catalog_index": 137
+    },
+    {
+      "index": 91,
+      "jp": "マグネストーム",
+      "source_offset": "0x19304",
+      "source_hex": "009400e9008d0082008900ad00960000",
+      "en": "Magnetic Storm",
+      "display": "Magnet Storm",
+      "catalog_index": 138
+    },
+    {
+      "index": 92,
+      "jp": "パニックボイス",
+      "source_offset": "0x1936c",
+      "source_hex": "00fb008b00a9007d00fa007700820000",
+      "en": "Panic Voice",
+      "display": "Panic Voice",
+      "catalog_index": 139
+    },
+    {
+      "index": 93,
+      "jp": "ハッピーダンス",
+      "source_offset": "0x193d4",
+      "source_hex": "008f00a900fc00ad00f100a300820000",
+      "en": "Happy Dance",
+      "display": "Happy Dance",
+      "catalog_index": 140
+    },
+    {
+      "index": 94,
+      "jp": "薬師仏笑",
+      "source_offset": "0x1943c",
+      "source_hex": "0284032a05b3034a0000000000000000",
+      "en": "Laughing Yakusi",
+      "display": "Yakusi Laugh",
+      "catalog_index": 141
+    },
+    {
+      "index": 95,
+      "jp": "ベノンブレス",
+      "source_offset": "0x194a4",
+      "source_hex": "00f9008e00a300f8009f008200000000",
+      "en": "Venom Breath",
+      "display": "Venom Breath",
+      "catalog_index": 142
+    },
+    {
+      "index": 96,
+      "jp": "インサニティアイ",
+      "source_offset": "0x1950c",
+      "source_hex": "007700a30080008b008800a500760077",
+      "en": "Insanity Eye",
+      "display": "Insanity Eye",
+      "catalog_index": 143
+    },
+    {
+      "index": 97,
+      "jp": "セクシーダンス",
+      "source_offset": "0x19574",
+      "source_hex": "0083007d008100ad00f100a300820000",
+      "en": "Sexy Dance",
+      "display": "Sexy Dance",
+      "catalog_index": 144
+    },
+    {
+      "index": 98,
+      "jp": "子守<0x05FB>",
+      "source_offset": "0x195dc",
+      "source_hex": "024e01fe05fb00000000000000000000",
+      "en": "Cradle Song",
+      "display": "Cradle Song",
+      "catalog_index": 145
+    },
+    {
+      "index": 99,
+      "jp": "麻<0x05FC>にらみ",
+      "source_offset": "0x19644",
+      "source_hex": "017b05fc00540065005e000000000000",
+      "en": "Palyze Eye",
+      "display": "Palyze Eye",
+      "catalog_index": 146
+    },
+    {
+      "index": 100,
+      "jp": "アラクノワイヤー",
+      "source_offset": "0x196ac",
+      "source_hex": "0076009c007d008e00a10077009900ad",
+      "en": "Arachno Wire",
+      "display": "Arachno Wire",
+      "catalog_index": 147
+    },
+    {
+      "index": 101,
+      "jp": "石化にらみ",
+      "source_offset": "0x19714",
+      "source_hex": "0178016300540065005e000000000000",
+      "en": "Petra Eye",
+      "display": "Petra Eye",
+      "catalog_index": 148
+    },
+    {
+      "index": 102,
+      "jp": "介抱",
+      "source_offset": "0x1977c",
+      "source_hex": "04a7038f000000000000000000000000",
+      "en": "Nurse",
+      "display": "Nurse",
+      "catalog_index": 149
+    },
+    {
+      "index": 103,
+      "jp": "聖者の歌",
+      "source_offset": "0x197e4",
+      "source_hex": "012c01840057024f0000000000000000",
+      "en": "Saint Song",
+      "display": "Saint Song",
+      "catalog_index": 150
+    },
+    {
+      "index": 104,
+      "jp": "熱い抱<0x05FE>",
+      "source_offset": "0x1984c",
+      "source_hex": "021c0040038f05fe0000000000000000",
+      "en": "Hold in my Arms",
+      "display": "Hot Embrace",
+      "catalog_index": 151
+    },
+    {
+      "index": 105,
+      "jp": "結界",
+      "source_offset": "0x198b4",
+      "source_hex": "014f028d000000000000000000000000",
+      "en": "Untouched Zone",
+      "display": "Barrier",
+      "catalog_index": 152
+    },
+    {
+      "index": 106,
+      "jp": "大地の壁",
+      "source_offset": "0x1991c",
+      "source_hex": "01110138005705ba0000000000000000",
+      "en": "Gaea Wall",
+      "display": "Gaea Wall",
+      "catalog_index": 153
+    },
+    {
+      "index": 107,
+      "jp": "ペンタウォール",
+      "source_offset": "0x19984",
+      "source_hex": "00fe00a30085007800a800ad009e0000",
+      "en": "Penta Wall",
+      "display": "Penta Wall",
+      "catalog_index": 154
+    },
+    {
+      "index": 108,
+      "jp": "吸血",
+      "source_offset": "0x199ec",
+      "source_hex": "01e90203000000000000000000000000",
+      "en": "Blood Sucker",
+      "display": "Blood Sucker",
+      "catalog_index": 155
+    },
+    {
+      "index": 109,
+      "jp": "ミラープリズン",
+      "source_offset": "0x19a54",
+      "source_hex": "0095009c00ad00fd009d00ee00a30000",
+      "en": "Mirror Prison",
+      "display": "Mirror Prison",
+      "catalog_index": 156
+    },
+    {
+      "index": 110,
+      "jp": "フォトンショット",
+      "source_offset": "0x19abc",
+      "source_hex": "009100a8008900a3008100ac00a90089",
+      "en": "Photon Shot",
+      "display": "Photon Shot",
+      "catalog_index": 157
+    },
+    {
+      "index": 111,
+      "jp": "外法幻花陣",
+      "source_offset": "0x19b24",
+      "source_hex": "011f0133012b031705bf000000000000",
+      "en": "Fiore Splendido",
+      "display": "Fiore Splend.",
+      "catalog_index": 158
+    },
+    {
+      "index": 112,
+      "jp": "イーヴィルアイ",
+      "source_offset": "0x19b8c",
+      "source_hex": "007700ad00e600a5009e007600770000",
+      "en": "Evil Eye",
+      "display": "Evil Eye",
+      "catalog_index": 159
+    },
+    {
+      "index": 113,
+      "jp": "デスリング",
+      "source_offset": "0x19bf4",
+      "source_hex": "00f40082009d00a300e9000000000000",
+      "en": "Death Ring",
+      "display": "Death Ring",
+      "catalog_index": 160
+    },
+    {
+      "index": 114,
+      "jp": "悪魔の誘惑",
+      "source_offset": "0x19c5c",
+      "source_hex": "013d0116005704d3026d000000000000",
+      "en": "Demon's Lure",
+      "display": "Demon's Lure",
+      "catalog_index": 161
+    },
+    {
+      "index": 115,
+      "jp": "<0x05FF>みの<0x0600><0x0601>",
+      "source_offset": "0x19cc4",
+      "source_hex": "05ff005e005706000601000000000000",
+      "en": "Spite Shout",
+      "display": "Spite Shout",
+      "catalog_index": 162
+    },
+    {
+      "index": 116,
+      "jp": "水の壁",
+      "source_offset": "0x19d2c",
+      "source_hex": "0234005705ba00000000000000000000",
+      "en": "Aqua Wall",
+      "display": "Aqua Wall",
+      "catalog_index": 163
+    },
+    {
+      "index": 117,
+      "jp": "炎の壁",
+      "source_offset": "0x19d94",
+      "source_hex": "0147005705ba00000000000000000000",
+      "en": "Flame Wall",
+      "display": "Flame Wall",
+      "catalog_index": 164
+    },
+    {
+      "index": 118,
+      "jp": "サイコバリアー",
+      "source_offset": "0x19dfc",
+      "source_hex": "00800077007f00f6009d007600ad0000",
+      "en": "Psycho Barrier",
+      "display": "Psycho Barrier",
+      "catalog_index": 165
+    },
+    {
+      "index": 119,
+      "jp": "ジャッジメント",
+      "source_offset": "0x19e64",
+      "source_hex": "00ed00aa00a900ed009700a300890000",
+      "en": "JUDGMENT",
+      "display": "JUDGMENT",
+      "catalog_index": 166
+    },
+    {
+      "index": 120,
+      "jp": "天罰",
+      "source_offset": "0x19ecc",
+      "source_hex": "0118048c000000000000000000000000",
+      "en": "Justice Heaven",
+      "display": "Justice Heaven",
+      "catalog_index": 167
+    },
+    {
+      "index": 121,
+      "jp": "ヴァンパイアキス",
+      "source_offset": "0x19f34",
+      "source_hex": "00e600a400a300fb00770076007c0082",
+      "en": "Vampire Kiss",
+      "display": "Vampire Kiss",
+      "catalog_index": 168
+    },
+    {
+      "index": 122,
+      "jp": "ソウルジャック",
+      "source_offset": "0x19f9c",
+      "source_hex": "00840078009e00ed00aa00a9007d0000",
+      "en": "Soul Jack",
+      "display": "Soul Jack",
+      "catalog_index": 169
+    },
+    {
+      "index": 123,
+      "jp": "悪魔の誘惑",
+      "source_offset": "0x1a004",
+      "source_hex": "013d0116005704d3026d000000000000",
+      "en": "Demon's Lure",
+      "display": "Demon's Lure",
+      "catalog_index": 170
+    },
+    {
+      "index": 124,
+      "jp": "ボルカニッカー",
+      "source_offset": "0x1a06c",
+      "source_hex": "00fa009e007b008b00a9007b00ad0000",
+      "en": "Volcanicker",
+      "display": "Volcanicker",
+      "catalog_index": 171
+    },
+    {
+      "index": 125,
+      "jp": "地獄流し",
+      "source_offset": "0x1a0d4",
+      "source_hex": "013802bc03d1004a0000000000000000",
+      "en": "Hell Flow",
+      "display": "Hell Flow",
+      "catalog_index": null
+    },
+    {
+      "index": 126,
+      "jp": "嘆きの<0x0602><0x0603>",
+      "source_offset": "0x1a13c",
+      "source_hex": "03440045005706020603000000000000",
+      "en": "Crying Scream",
+      "display": "Crying Scream",
+      "catalog_index": 173
+    },
+    {
+      "index": 128,
+      "jp": "魔<0x0604>弾",
+      "source_offset": "0x1a20c",
+      "source_hex": "0116060401e800000000000000000000",
+      "en": "Magic Bullet",
+      "display": "Magic Bullet",
+      "catalog_index": 175
+    },
+    {
+      "index": 129,
+      "jp": "イーヴィルアイ",
+      "source_offset": "0x1a274",
+      "source_hex": "007700ad00e600a5009e007600770000",
+      "en": "Evil Eye",
+      "display": "Evil Eye",
+      "catalog_index": null
+    },
+    {
+      "index": 130,
+      "jp": "天使のキス",
+      "source_offset": "0x1a2dc",
+      "source_hex": "011801270057007c0082000000000000",
+      "en": "Angel's Kiss",
+      "display": "Angel's Kiss",
+      "catalog_index": 177
+    },
+    {
+      "index": 131,
+      "jp": "悪魔のキス",
+      "source_offset": "0x1a344",
+      "source_hex": "013d01160057007c0082000000000000",
+      "en": "Demon's Kiss",
+      "display": "Demon's Kiss",
+      "catalog_index": 178
+    },
+    {
+      "index": 132,
+      "jp": "<0x0669>女の祈り",
+      "source_offset": "0x1a3ac",
+      "source_hex": "06690126005705020066000000000000",
+      "en": "Virgin Pray",
+      "display": "Virgin Pray",
+      "catalog_index": 179
+    },
+    {
+      "index": 133,
+      "jp": "サイコブラスト",
+      "source_offset": "0x1a414",
+      "source_hex": "00800077007f00f8009c008200890000",
+      "en": "Psycho Burst",
+      "display": "Psycho Burst",
+      "catalog_index": 180
+    },
+    {
+      "index": 134,
+      "jp": "ラッキーステップ",
+      "source_offset": "0x1a47c",
+      "source_hex": "009c00a9007c00ad0082008800a900fd",
+      "en": "Lucky Step",
+      "display": "Lucky Step",
+      "catalog_index": 181
+    },
+    {
+      "index": 135,
+      "jp": "真空破",
+      "source_offset": "0x1a4e4",
+      "source_hex": "027202a8013600000000000000000000",
+      "en": "Sonic Boom",
+      "display": "Sonic Boom",
+      "catalog_index": 182
+    },
+    {
+      "index": 136,
+      "jp": "挑発",
+      "source_offset": "0x1a54c",
+      "source_hex": "038901dd000000000000000000000000",
+      "en": "Hey Hey Hey",
+      "display": "Hey Hey Hey",
+      "catalog_index": 183
+    },
+    {
+      "index": 137,
+      "jp": "威<0x0605>",
+      "source_offset": "0x1a5b4",
+      "source_hex": "01420605000000000000000000000000",
+      "en": "Ora Ora Ora",
+      "display": "Ora Ora Ora",
+      "catalog_index": 184
+    },
+    {
+      "index": 138,
+      "jp": "<0x0606>ぶりの歌",
+      "source_offset": "0x1a61c",
+      "source_hex": "060600de00660057024f000000000000",
+      "en": "Active Song",
+      "display": "Active Song",
+      "catalog_index": 185
+    },
+    {
+      "index": 139,
+      "jp": "ダイ・ハード",
+      "source_offset": "0x1a684",
+      "source_hex": "00f1007700ae008f00ad00f500000000",
+      "en": "DIE HARD",
+      "display": "DIE HARD",
+      "catalog_index": 186
+    },
+    {
+      "index": 140,
+      "jp": "バイス・ゴスペル",
+      "source_offset": "0x1a6ec",
+      "source_hex": "00f60077008200ae00eb008200fe009e",
+      "en": "Vice Gospel",
+      "display": "Vice Gospel",
+      "catalog_index": 187
+    },
+    {
+      "index": 141,
+      "jp": "デスリング",
+      "source_offset": "0x1a754",
+      "source_hex": "00f40082009d00a300e9000000000000",
+      "en": "Death Ring",
+      "display": "Death Ring",
+      "catalog_index": null
+    },
+    {
+      "index": 142,
+      "jp": "<0x0637>星降天",
+      "source_offset": "0x1a7bc",
+      "source_hex": "0637056b04e701180000000000000000",
+      "en": "Shooting Stars",
+      "display": "Shooting Stars",
+      "catalog_index": 189
+    },
+    {
+      "index": 143,
+      "jp": "六星輝<0x0607>",
+      "source_offset": "0x1a824",
+      "source_hex": "023c056b020706070000000000000000",
+      "en": "Brighten Stars",
+      "display": "Brighten Stars",
+      "catalog_index": 190
+    },
+    {
+      "index": 160,
+      "jp": "両腕落とし",
+      "source_offset": "0x1af0c",
+      "source_hex": "0528038402c60052004a000000000000",
+      "en": "Cutting Edge",
+      "display": "Cutting Edge",
+      "catalog_index": 207
+    },
+    {
+      "index": 161,
+      "jp": "回転斬り",
+      "source_offset": "0x1af74",
+      "source_hex": "014b032b05cd00660000000000000000",
+      "en": "Deadly Go Round",
+      "display": "Deadly Spin",
+      "catalog_index": 208
+    },
+    {
+      "index": 162,
+      "jp": "スカルクラック",
+      "source_offset": "0x1afdc",
+      "source_hex": "0082007b009e007d009c00a9007d0000",
+      "en": "Skull Clack",
+      "display": "Skull Clack",
+      "catalog_index": 209
+    },
+    {
+      "index": 163,
+      "jp": "デスバウンド",
+      "source_offset": "0x1b044",
+      "source_hex": "00f4008200f6007800a300f500000000",
+      "en": "Deathbound",
+      "display": "Deathbound",
+      "catalog_index": 210
+    },
+    {
+      "index": 164,
+      "jp": "ベノンザッパー",
+      "source_offset": "0x1b0ac",
+      "source_hex": "00f9008e00a300ec00a900fb00ad0000",
+      "en": "Venom Zapper",
+      "display": "Venom Zapper",
+      "catalog_index": 211
+    },
+    {
+      "index": 165,
+      "jp": "大切断",
+      "source_offset": "0x1b114",
+      "source_hex": "0111033202ff00000000000000000000",
+      "en": "Schneiden Axe",
+      "display": "Schneiden Axe",
+      "catalog_index": 212
+    },
+    {
+      "index": 166,
+      "jp": "マッハ突き",
+      "source_offset": "0x1b17c",
+      "source_hex": "009400a9008f03c50045000000000000",
+      "en": "Mach Strike",
+      "display": "Mach Strike",
+      "catalog_index": 213
+    },
+    {
+      "index": 167,
+      "jp": "<0x0608>刺し",
+      "source_offset": "0x1b1e4",
+      "source_hex": "060804ac004a00000000000000000000",
+      "en": "Barbecue",
+      "display": "Barbecue",
+      "catalog_index": 214
+    },
+    {
+      "index": 168,
+      "jp": "木っ端みじん斬り",
+      "source_offset": "0x1b24c",
+      "source_hex": "045000720549005e00d3006c05cd0066",
+      "en": "Mince Master",
+      "display": "Mince Master",
+      "catalog_index": 215
+    },
+    {
+      "index": 169,
+      "jp": "<0x0609>斬り",
+      "source_offset": "0x1b2b4",
+      "source_hex": "060905cd006600000000000000000000",
+      "en": "Misty Blade",
+      "display": "Misty Blade",
+      "catalog_index": 216
+    },
+    {
+      "index": 170,
+      "jp": "<0x060A>妻斬り",
+      "source_offset": "0x1b31c",
+      "source_hex": "060a045705cd00660000000000000000",
+      "en": "Lightning Blade",
+      "display": "Lightning Cut",
+      "catalog_index": 217
+    },
+    {
+      "index": 171,
+      "jp": "<0x060B>風<0x060C><0x060D>",
+      "source_offset": "0x1b384",
+      "source_hex": "060b024c060c060d0000000000000000",
+      "en": "Quick Murder",
+      "display": "Quick Murder",
+      "catalog_index": 218
+    },
+    {
+      "index": 172,
+      "jp": "百人斬り",
+      "source_offset": "0x1b3ec",
+      "source_hex": "0533012405cd00660000000000000000",
+      "en": "Mass Genocide",
+      "display": "Mass Genocide",
+      "catalog_index": 219
+    },
+    {
+      "index": 173,
+      "jp": "虚空斬破",
+      "source_offset": "0x1b454",
+      "source_hex": "037502a805cd01360000000000000000",
+      "en": "Phantom Edge",
+      "display": "Phantom Edge",
+      "catalog_index": 220
+    },
+    {
+      "index": 174,
+      "jp": "ジャンピングニー",
+      "source_offset": "0x1b4bc",
+      "source_hex": "00ed00aa00a300fc00a300e9008b00ad",
+      "en": "Jamping Knee",
+      "display": "Jamping Knee",
+      "catalog_index": 221
+    },
+    {
+      "index": 175,
+      "jp": "バルカンキック",
+      "source_offset": "0x1b524",
+      "source_hex": "00f6009e007b00a3007c00a9007d0000",
+      "en": "Vulcan Kick",
+      "display": "Vulcan Kick",
+      "catalog_index": 222
+    },
+    {
+      "index": 176,
+      "jp": "スタンクラッシュ",
+      "source_offset": "0x1b58c",
+      "source_hex": "0082008500a3007d009c00a9008100ab",
+      "en": "Stun Crash",
+      "display": "Stun Crash",
+      "catalog_index": 223
+    },
+    {
+      "index": 177,
+      "jp": "飛び<0x060E><0x060F>り",
+      "source_offset": "0x1b5f4",
+      "source_hex": "011700dd060e060f0066000000000000",
+      "en": "Flying Knee",
+      "display": "Flying Knee",
+      "catalog_index": 224
+    },
+    {
+      "index": 178,
+      "jp": "メテオフィスト",
+      "source_offset": "0x1b65c",
+      "source_hex": "00970088007a009100a5008200890000",
+      "en": "Meteor Fist",
+      "display": "Meteor Fist",
+      "catalog_index": 225
+    },
+    {
+      "index": 179,
+      "jp": "<0x0610><0x0611>拳",
+      "source_offset": "0x1b6c4",
+      "source_hex": "0610061105e300000000000000000000",
+      "en": "Wolf Claw",
+      "display": "Wolf Claw",
+      "catalog_index": 226
+    },
+    {
+      "index": 180,
+      "jp": "地獄突き",
+      "source_offset": "0x1b72c",
+      "source_hex": "013802bc03c500450000000000000000",
+      "en": "Mortal Blow",
+      "display": "Mortal Blow",
+      "catalog_index": 227
+    },
+    {
+      "index": 181,
+      "jp": "コーズニフェクト",
+      "source_offset": "0x1b794",
+      "source_hex": "007f00ad00ee008b009100a7007d0089",
+      "en": "Innga",
+      "display": "Innga",
+      "catalog_index": 228
+    },
+    {
+      "index": 182,
+      "jp": "スクリュスラップ",
+      "source_offset": "0x1b7fc",
+      "source_hex": "0082007d009d00ab0082009c00a900fd",
+      "en": "Rasen",
+      "display": "Rasen",
+      "catalog_index": 229
+    },
+    {
+      "index": 183,
+      "jp": "引き裂き",
+      "source_offset": "0x1b864",
+      "source_hex": "0306004504d200450000000000000000",
+      "en": "Scatter",
+      "display": "Scatter",
+      "catalog_index": 230
+    },
+    {
+      "index": 184,
+      "jp": "毒引っかき",
+      "source_offset": "0x1b8cc",
+      "source_hex": "016b0306007200440045000000000000",
+      "en": "Venom Claw",
+      "display": "Venom Claw",
+      "catalog_index": 231
+    },
+    {
+      "index": 185,
+      "jp": "麻<0x05FC>引っかき",
+      "source_offset": "0x1b934",
+      "source_hex": "017b05fc030600720044004500000000",
+      "en": "Palyze Claw",
+      "display": "Palyze Claw",
+      "catalog_index": 232
+    },
+    {
+      "index": 186,
+      "jp": "羽ばたき",
+      "source_offset": "0x1b99c",
+      "source_hex": "057000dc004e00450000000000000000",
+      "en": "Flap Wings",
+      "display": "Flap Wings",
+      "catalog_index": 233
+    },
+    {
+      "index": 187,
+      "jp": "ベノンニードル",
+      "source_offset": "0x1ba04",
+      "source_hex": "00f9008e00a3008b00ad00f5009e0000",
+      "en": "Venom Needle",
+      "display": "Venom Needle",
+      "catalog_index": 234
+    },
+    {
+      "index": 188,
+      "jp": "パララニードル",
+      "source_offset": "0x1ba6c",
+      "source_hex": "00fb009c009c008b00ad00f5009e0000",
+      "en": "Palyze Needle",
+      "display": "Palyze Needle",
+      "catalog_index": 235
+    },
+    {
+      "index": 189,
+      "jp": "ミンチニードル",
+      "source_offset": "0x1bad4",
+      "source_hex": "009500a30086008b00ad00f5009e0000",
+      "en": "Mince Needle",
+      "display": "Mince Needle",
+      "catalog_index": 236
+    },
+    {
+      "index": 190,
+      "jp": "<0x0612>い撃ち",
+      "source_offset": "0x1bb3c",
+      "source_hex": "06120040013f004f0000000000000000",
+      "en": "Snipe",
+      "display": "Snipe",
+      "catalog_index": 237
+    },
+    {
+      "index": 191,
+      "jp": "乱れ撃ち",
+      "source_offset": "0x1bba4",
+      "source_hex": "01710068013f004f0000000000000000",
+      "en": "Happy Trigger",
+      "display": "Happy Trigger",
+      "catalog_index": 238
+    },
+    {
+      "index": 192,
+      "jp": "数撃ちゃ当たる",
+      "source_offset": "0x1bc0c",
+      "source_hex": "014a013f004f00730369004e00670000",
+      "en": "Lucky Trigger",
+      "display": "Lucky Trigger",
+      "catalog_index": 239
+    },
+    {
+      "index": 193,
+      "jp": "ついばみ",
+      "source_offset": "0x1bc74",
+      "source_hex": "0050004000dc005e0000000000000000",
+      "en": "Picking",
+      "display": "Picking",
+      "catalog_index": 240
+    },
+    {
+      "index": 194,
+      "jp": "バードギムレット",
+      "source_offset": "0x1bcdc",
+      "source_hex": "00f600ad00f500e80096009f00a90089",
+      "en": "Bird Gimlet",
+      "display": "Bird Gimlet",
+      "catalog_index": 241
+    },
+    {
+      "index": 195,
+      "jp": "<0x0613>みちぎり",
+      "source_offset": "0x1bd44",
+      "source_hex": "0613005e004f00ce0066000000000000",
+      "en": "Chewing",
+      "display": "Chewing",
+      "catalog_index": 242
+    },
+    {
+      "index": 196,
+      "jp": "スパイラルバイト",
+      "source_offset": "0x1bdac",
+      "source_hex": "008200fb0077009c009e00f600770089",
+      "en": "Spiral Bite",
+      "display": "Spiral Bite",
+      "catalog_index": 243
+    },
+    {
+      "index": 197,
+      "jp": "体当たり",
+      "source_offset": "0x1be14",
+      "source_hex": "01450369004e00660000000000000000",
+      "en": "Tackle",
+      "display": "Tackle",
+      "catalog_index": 244
+    },
+    {
+      "index": 198,
+      "jp": "ラリアット",
+      "source_offset": "0x1be7c",
+      "source_hex": "009c009d007600a90089000000000000",
+      "en": "Lariat",
+      "display": "Lariat",
+      "catalog_index": 245
+    },
+    {
+      "index": 199,
+      "jp": "ギロチンヒール",
+      "source_offset": "0x1bee4",
+      "source_hex": "00e800a0008600a3009000ad009e0000",
+      "en": "Guillotine Heel",
+      "display": "Guillotine Heel",
+      "catalog_index": 246
+    },
+    {
+      "index": 200,
+      "jp": "毒<0x0613>みつき",
+      "source_offset": "0x1bf4c",
+      "source_hex": "016b0613005e00500045000000000000",
+      "en": "Venom Bite",
+      "display": "Venom Bite",
+      "catalog_index": 247
+    },
+    {
+      "index": 201,
+      "jp": "魅惑<0x0613>みつき",
+      "source_offset": "0x1bfb4",
+      "source_hex": "0176026d0613005e0050004500000000",
+      "en": "Charm Bite",
+      "display": "Charm Bite",
+      "catalog_index": 248
+    },
+    {
+      "index": 202,
+      "jp": "石化<0x0613>みつき",
+      "source_offset": "0x1c01c",
+      "source_hex": "017801630613005e0050004500000000",
+      "en": "Petra Bite",
+      "display": "Petra Bite",
+      "catalog_index": 249
+    },
+    {
+      "index": 203,
+      "jp": "エーテルメイス",
+      "source_offset": "0x1c084",
+      "source_hex": "007900ad0088009e0097007700820000",
+      "en": "Ether Mace",
+      "display": "Ether Mace",
+      "catalog_index": 250
+    },
+    {
+      "index": 204,
+      "jp": "フレアーラッシュ",
+      "source_offset": "0x1c0ec",
+      "source_hex": "0091009f007600ad009c00a9008100ab",
+      "en": "Flare Rush",
+      "display": "Flare Rush",
+      "catalog_index": 251
+    },
+    {
+      "index": 205,
+      "jp": "ランブルラッシュ",
+      "source_offset": "0x1c154",
+      "source_hex": "009c00a300f8009e009c00a9008100ab",
+      "en": "Rumble Rush",
+      "display": "Rumble Rush",
+      "catalog_index": 252
+    },
+    {
+      "index": 206,
+      "jp": "血祭り",
+      "source_offset": "0x1c1bc",
+      "source_hex": "02030476006600000000000000000000",
+      "en": "Blood Fiesta",
+      "display": "Blood Fiesta",
+      "catalog_index": 253
+    },
+    {
+      "index": 207,
+      "jp": "焼<0x066A>拳",
+      "source_offset": "0x1c224",
+      "source_hex": "04c6066a05e300000000000000000000",
+      "en": "Fire Fist Amen",
+      "display": "Fire Fist Amen",
+      "catalog_index": 254
+    },
+    {
+      "index": 208,
+      "jp": "馬<0x0614><0x060F>り",
+      "source_offset": "0x1c28c",
+      "source_hex": "03b10614060f00660000000000000000",
+      "en": "Horseshoe",
+      "display": "Horseshoe",
+      "catalog_index": 255
+    },
+    {
+      "index": 209,
+      "jp": "<0x0615>竹割り",
+      "source_offset": "0x1c2f4",
+      "source_hex": "061505d5023600660000000000000000",
+      "en": "Karatake",
+      "display": "Karatake",
+      "catalog_index": 256
+    },
+    {
+      "index": 210,
+      "jp": "一刀両断",
+      "source_offset": "0x1c35c",
+      "source_hex": "01b705c9052802ff0000000000000000",
+      "en": "Critical Slash",
+      "display": "Critical Slash",
+      "catalog_index": 257
+    },
+    {
+      "index": 211,
+      "jp": "<0x0616>め落とし",
+      "source_offset": "0x1c3c4",
+      "source_hex": "0616006002c60052004a000000000000",
+      "en": "Chin Lock",
+      "display": "Chin Lock",
+      "catalog_index": 258
+    },
+    {
+      "index": 212,
+      "jp": "キリングステップ",
+      "source_offset": "0x1c42c",
+      "source_hex": "007c009d00a300e90082008800a900fd",
+      "en": "Killing Step",
+      "display": "Killing Step",
+      "catalog_index": 259
+    },
+    {
+      "index": 213,
+      "jp": "<0x0638><0x0617>飛び",
+      "source_offset": "0x1c494",
+      "source_hex": "06380617011700dd0000000000000000",
+      "en": "Hasso Beat",
+      "display": "Hasso Beat",
+      "catalog_index": 260
+    },
+    {
+      "index": 214,
+      "jp": "丸かじり",
+      "source_offset": "0x1c4fc",
+      "source_hex": "0592004400d300660000000000000000",
+      "en": "Amazing Gnaw",
+      "display": "Amazing Gnaw",
+      "catalog_index": 261
+    },
+    {
+      "index": 215,
+      "jp": "丸飲み",
+      "source_offset": "0x1c564",
+      "source_hex": "05920244005e00000000000000000000",
+      "en": "Fanatic Eater",
+      "display": "Fanatic Eater",
+      "catalog_index": 262
+    },
+    {
+      "index": 216,
+      "jp": "肉体の悪魔",
+      "source_offset": "0x1c5cc",
+      "source_hex": "020001450057013d0116000000000000",
+      "en": "Diable de Corps",
+      "display": "Body Devil",
+      "catalog_index": 263
+    },
+    {
+      "index": 217,
+      "jp": "腕の一振り",
+      "source_offset": "0x1c634",
+      "source_hex": "0384005701b703530066000000000000",
+      "en": "Mash Flesh",
+      "display": "Mash Flesh",
+      "catalog_index": 264
+    },
+    {
+      "index": 218,
+      "jp": "肉弾",
+      "source_offset": "0x1c69c",
+      "source_hex": "020001e8000000000000000000000000",
+      "en": "Kamikaze",
+      "display": "Kamikaze",
+      "catalog_index": 265
+    },
+    {
+      "index": 219,
+      "jp": "散華",
+      "source_offset": "0x1c704",
+      "source_hex": "051a02b3000000000000000000000000",
+      "en": "Cherry Blossom",
+      "display": "Cherry Bloom",
+      "catalog_index": 266
+    },
+    {
+      "index": 220,
+      "jp": "<0x0619>返し",
+      "source_offset": "0x1c76c",
+      "source_hex": "06190327004a00000000000000000000",
+      "en": "Tatami Shield",
+      "display": "Tatami Shield",
+      "catalog_index": 267
+    },
+    {
+      "index": 221,
+      "jp": "フリフリウォール",
+      "source_offset": "0x1c7d4",
+      "source_hex": "0091009d0091009d007800a800ad009e",
+      "en": "Fury Fury Wall",
+      "display": "Fury Wall",
+      "catalog_index": 268
+    },
+    {
+      "index": 222,
+      "jp": "吸着",
+      "source_offset": "0x1c83c",
+      "source_hex": "01e904cb000000000000000000000000",
+      "en": "Cling",
+      "display": "Cling",
+      "catalog_index": null
+    },
+    {
+      "index": 223,
+      "jp": "逃げる",
+      "source_offset": "0x1c8a4",
+      "source_hex": "02e200d0006700000000000000000000",
+      "en": "Escape",
+      "display": "Escape",
+      "catalog_index": 270
+    },
+    {
+      "index": 224,
+      "jp": "絶滅<0x061A>拳",
+      "source_offset": "0x1c90c",
+      "source_hex": "023f0482061a05e30000000000000000",
+      "en": "Genocide Fist",
+      "display": "Genocide Fist",
+      "catalog_index": 271
+    },
+    {
+      "index": 225,
+      "jp": "焼<0x066A>拳",
+      "source_offset": "0x1c974",
+      "source_hex": "04c6066a05e300000000000000000000",
+      "en": "Scorching Fist",
+      "display": "Scorching Fist",
+      "catalog_index": null
+    },
+    {
+      "index": 226,
+      "jp": "無情の舞",
+      "source_offset": "0x1c9dc",
+      "source_hex": "0162021a005703540000000000000000",
+      "en": "Miss Cold Heart",
+      "display": "Cold Heart",
+      "catalog_index": 273
+    },
+    {
+      "index": 227,
+      "jp": "休む",
+      "source_offset": "0x1ca44",
+      "source_hex": "044a005f000000000000000000000000",
+      "en": "REST",
+      "display": "REST",
+      "catalog_index": 274
+    }
+  ],
+  "races": [
+    {
+      "id": 0,
+      "jp": "魔神",
+      "en": "Deity",
+      "abbreviation": "DE"
+    },
+    {
+      "id": 1,
+      "jp": "女神",
+      "en": "Megami",
+      "abbreviation": "MG"
+    },
+    {
+      "id": 2,
+      "jp": "大天使",
+      "en": "Herald",
+      "abbreviation": "HE"
+    },
+    {
+      "id": 3,
+      "jp": "霊鳥",
+      "en": "Avian",
+      "abbreviation": "AV"
+    },
+    {
+      "id": 4,
+      "jp": "神樹",
+      "en": "Tree",
+      "abbreviation": "TR"
+    },
+    {
+      "id": 5,
+      "jp": "秘神",
+      "en": "Entity",
+      "abbreviation": "EN"
+    },
+    {
+      "id": 6,
+      "jp": "幻魔",
+      "en": "Genma",
+      "abbreviation": "GE"
+    },
+    {
+      "id": 7,
+      "jp": "神獣",
+      "en": "Avatar",
+      "abbreviation": "AT"
+    },
+    {
+      "id": 8,
+      "jp": "聖獣",
+      "en": "Holy",
+      "abbreviation": "HO"
+    },
+    {
+      "id": 9,
+      "jp": "精霊",
+      "en": "Element",
+      "abbreviation": "EL"
+    },
+    {
+      "id": 10,
+      "jp": "御魂",
+      "en": "Mitama",
+      "abbreviation": "MI"
+    },
+    {
+      "id": 11,
+      "jp": "英雄",
+      "en": "Hero",
+      "abbreviation": "HR"
+    },
+    {
+      "id": 12,
+      "jp": "破壊神",
+      "en": "Fury",
+      "abbreviation": "FU"
+    },
+    {
+      "id": 13,
+      "jp": "地母神",
+      "en": "Lady",
+      "abbreviation": "LA"
+    },
+    {
+      "id": 14,
+      "jp": "鬼神",
+      "en": "Kishin",
+      "abbreviation": "KI"
+    },
+    {
+      "id": 15,
+      "jp": "龍神",
+      "en": "Dragon",
+      "abbreviation": "DR"
+    },
+    {
+      "id": 16,
+      "jp": "天使",
+      "en": "Divine",
+      "abbreviation": "DI"
+    },
+    {
+      "id": 17,
+      "jp": "妖鳥",
+      "en": "Flight",
+      "abbreviation": "FL"
+    },
+    {
+      "id": 18,
+      "jp": "妖魔",
+      "en": "Yoma",
+      "abbreviation": "YO"
+    },
+    {
+      "id": 19,
+      "jp": "妖精",
+      "en": "Fairy",
+      "abbreviation": "FA"
+    },
+    {
+      "id": 20,
+      "jp": "龍王",
+      "en": "Snake",
+      "abbreviation": "SN"
+    },
+    {
+      "id": 21,
+      "jp": "魔獣",
+      "en": "Beast",
+      "abbreviation": "BE"
+    },
+    {
+      "id": 22,
+      "jp": "珍獣",
+      "en": "UMA",
+      "abbreviation": "UM"
+    },
+    {
+      "id": 23,
+      "jp": "地霊",
+      "en": "Jirae",
+      "abbreviation": "JI"
+    },
+    {
+      "id": 24,
+      "jp": "夜魔",
+      "en": "Night",
+      "abbreviation": "NI"
+    },
+    {
+      "id": 25,
+      "jp": "堕天使",
+      "en": "Fallen",
+      "abbreviation": "FE"
+    },
+    {
+      "id": 26,
+      "jp": "妖鬼",
+      "en": "Brute",
+      "abbreviation": "BR"
+    },
+    {
+      "id": 27,
+      "jp": "鬼女",
+      "en": "Femme",
+      "abbreviation": "FM"
+    },
+    {
+      "id": 28,
+      "jp": "邪神",
+      "en": "Vile",
+      "abbreviation": "VI"
+    },
+    {
+      "id": 29,
+      "jp": "凶鳥",
+      "en": "Raptor",
+      "abbreviation": "RA"
+    },
+    {
+      "id": 30,
+      "jp": "妖樹",
+      "en": "Wood",
+      "abbreviation": "WO"
+    },
+    {
+      "id": 31,
+      "jp": "死神",
+      "en": "Reaper",
+      "abbreviation": "RE"
+    },
+    {
+      "id": 32,
+      "jp": "妖獣",
+      "en": "Wilder",
+      "abbreviation": "WI"
+    },
+    {
+      "id": 33,
+      "jp": "邪鬼",
+      "en": "Jaki",
+      "abbreviation": "JA"
+    },
+    {
+      "id": 34,
+      "jp": "屍鬼",
+      "en": "Undead",
+      "abbreviation": "UN"
+    },
+    {
+      "id": 35,
+      "jp": "妖虫",
+      "en": "Vermin",
+      "abbreviation": "VE"
+    },
+    {
+      "id": 36,
+      "jp": "魔王",
+      "en": "Tyrant",
+      "abbreviation": "TY"
+    },
+    {
+      "id": 37,
+      "jp": "邪龍",
+      "en": "Drake",
+      "abbreviation": "DK"
+    },
+    {
+      "id": 38,
+      "jp": "幽鬼",
+      "en": "Haunt",
+      "abbreviation": "HA"
+    },
+    {
+      "id": 39,
+      "jp": "悪霊",
+      "en": "Spirit",
+      "abbreviation": "SP"
+    },
+    {
+      "id": 40,
+      "jp": "外道",
+      "en": "Foul",
+      "abbreviation": "FO"
+    },
+    {
+      "id": 41,
+      "jp": "造魔",
+      "en": "Zoma",
+      "abbreviation": "ZO"
+    }
+  ],
+  "affinities": [
+    {
+      "index": 0,
+      "source_offset": "0x19117c",
+      "source_hex": "870188013e013f015400c40300000000160133016b0089018a010000000000000080",
+      "jp": "物理攻撃に弱　　魔法を反射　　　",
+      "lines": [
+        "Weak to Phys",
+        "Repels Magic"
+      ]
+    },
+    {
+      "index": 1,
+      "source_offset": "0x19119e",
+      "source_hex": "460147015400c4030000000000000000000000000000000000000000000000000080",
+      "jp": "火炎に弱　　　　　　　　　　　　",
+      "lines": [
+        "Weak to Fire",
+        ""
+      ]
+    },
+    {
+      "index": 2,
+      "source_offset": "0x1911c0",
+      "source_hex": "870188015400f70100000000000000003601160162015b0100000000000000000080",
+      "jp": "物理に強　　　　破魔無効　　　　",
+      "lines": [
+        "Resists Phys",
+        "Null Light"
+      ]
+    },
+    {
+      "index": 3,
+      "source_offset": "0x1911e2",
+      "source_hex": "160133015400f70100000000000000003601160162015b0100000000000000000080",
+      "jp": "魔法に強　　　　破魔無効　　　　",
+      "lines": [
+        "Resists Magic",
+        "Null Light"
+      ]
+    },
+    {
+      "index": 4,
+      "source_offset": "0x191204",
+      "source_hex": "4d013e013f015400f7010000000000003601160162015b0100000000000000000080",
+      "jp": "全攻撃に強　　　破魔無効　　　　",
+      "lines": [
+        "Resists All",
+        "Null Light"
+      ]
+    },
+    {
+      "index": 5,
+      "source_offset": "0x191226",
+      "source_hex": "4601470189018a0100004e014f015400c40300003601160162015b01000000000080",
+      "jp": "火炎反射　氷結に弱　破魔無効　　",
+      "lines": [
+        "Rpl Fire,WkIce",
+        "Null Light"
+      ]
+    },
+    {
+      "index": 6,
+      "source_offset": "0x191248",
+      "source_hex": "4601470162015b0100004e014f015400c40300003601160162015b01000000000080",
+      "jp": "火炎無効　氷結に弱　破魔無効　　",
+      "lines": [
+        "Null Fire,WkIce",
+        "Null Light"
+      ]
+    },
+    {
+      "index": 7,
+      "source_offset": "0x19126a",
+      "source_hex": "4e014f0189018a010000460147015400c40300003601160162015b01000000000080",
+      "jp": "氷結反射　火炎に弱　破魔無効　　",
+      "lines": [
+        "Rpl Ice,WkFire",
+        "Null Light"
+      ]
+    },
+    {
+      "index": 8,
+      "source_offset": "0x19128c",
+      "source_hex": "5201ae0053015400f7010000460147015400c40300003601160162015b0100000080",
+      "jp": "衝・念に強　火炎に弱　破魔無効　",
+      "lines": [
+        "Res Force/Psy",
+        "WkFire,Null Lt"
+      ]
+    },
+    {
+      "index": 9,
+      "source_offset": "0x1912ae",
+      "source_hex": "4e014f0162015b0100000000000000003601160162015b0100000000000000000080",
+      "jp": "氷結無効　　　　破魔無効　　　　",
+      "lines": [
+        "Null Ice",
+        "Null Light"
+      ]
+    },
+    {
+      "index": 10,
+      "source_offset": "0x1912d0",
+      "source_hex": "51013f0189018a0100002d0338035400f70100003601160162015b01000000000080",
+      "jp": "電撃反射　剣技に強　破魔無効　　",
+      "lines": [
+        "Rpl El,ResSwd",
+        "Null Light"
+      ]
+    },
+    {
+      "index": 11,
+      "source_offset": "0x1912f2",
+      "source_hex": "51013f0162015b0100000000000000003601160162015b0100000000000000000080",
+      "jp": "電撃無効　　　　破魔無効　　　　",
+      "lines": [
+        "Null Elec",
+        "Null Light"
+      ]
+    },
+    {
+      "index": 12,
+      "source_offset": "0x191314",
+      "source_hex": "52013f0189018a01000038035400f70100003601160162015b010000000000000080",
+      "jp": "衝撃反射　技に強　破魔無効　　　",
+      "lines": [
+        "Rpl For,Res Sk",
+        "Null Light"
+      ]
+    },
+    {
+      "index": 13,
+      "source_offset": "0x191336",
+      "source_hex": "5501560189018a0100000000000000003601160162015b0100000000000000000080",
+      "jp": "呪殺反射　　　　破魔無効　　　　",
+      "lines": [
+        "Repels Death",
+        "Null Light"
+      ]
+    },
+    {
+      "index": 14,
+      "source_offset": "0x191358",
+      "source_hex": "53015401e901ea01000000000000000036011601ae005501560162015b0100000080",
+      "jp": "念動吸収　　　　破魔・呪殺無効　",
+      "lines": [
+        "Absorbs Psy",
+        "Null Lt/Death"
+      ]
+    },
+    {
+      "index": 15,
+      "source_offset": "0x19137a",
+      "source_hex": "c5033f01ae003803ae002d03380389018a0100003601160162015b01000000000080",
+      "jp": "突撃・技・剣技反射　破魔無効　　",
+      "lines": [
+        "RplRush/Sk/Sw",
+        "Null Light"
+      ]
+    },
+    {
+      "index": 16,
+      "source_offset": "0x19139c",
+      "source_hex": "550156015400f70100000000000000003601160162015b0100000000000000000080",
+      "jp": "呪殺に強　　　　破魔無効　　　　",
+      "lines": [
+        "Resists Death",
+        "Null Light"
+      ]
+    },
+    {
+      "index": 17,
+      "source_offset": "0x1913be",
+      "source_hex": "3601160189018a010000000000000000870188015400f70100000000000000000080",
+      "jp": "破魔反射　　　　物理に強　　　　",
+      "lines": [
+        "Repels Light",
+        "Resists Phys"
+      ]
+    },
+    {
+      "index": 18,
+      "source_offset": "0x1913e0",
+      "source_hex": "c5033f015400c40300001c011401ae0016014301ae003601160162015b0100000080",
+      "jp": "突撃に弱　精神・魔力・破魔無効　",
+      "lines": [
+        "Weak to Rush",
+        "Null Mn/Mg/Lt"
+      ]
+    },
+    {
+      "index": 19,
+      "source_offset": "0x191402",
+      "source_hex": "52013f015400f70100008f0138035400f70100003601160162015b01000000000080",
+      "jp": "衝撃に強　特技に強　破魔無効　　",
+      "lines": [
+        "Res Force/Skill",
+        "Null Light"
+      ]
+    },
+    {
+      "index": 20,
+      "source_offset": "0x191424",
+      "source_hex": "51013f015400f70100000000000000003601160162015b0100000000000000000080",
+      "jp": "電撃に強　　　　破魔無効　　　　",
+      "lines": [
+        "Resists Elec",
+        "Null Light"
+      ]
+    },
+    {
+      "index": 21,
+      "source_offset": "0x191446",
+      "source_hex": "53015401ae001c011401ae001601430189018a0100003601160162015b0100000080",
+      "jp": "念動・精神・魔力反射　破魔無効　",
+      "lines": [
+        "Rpl Ps/Mn/Mg",
+        "Null Light"
+      ]
+    },
+    {
+      "index": 22,
+      "source_offset": "0x191468",
+      "source_hex": "36011601ae005501560189018a0100003803ae002d0338035400c403000000000080",
+      "jp": "破魔・呪殺反射　技・剣技に弱　　",
+      "lines": [
+        "Rpl Lt/Death",
+        "Wk Skill/Swd"
+      ]
+    },
+    {
+      "index": 23,
+      "source_offset": "0x19148a",
+      "source_hex": "160133015400f70100003d01160157003e013f01ae00c5033f015400c40300000080",
+      "jp": "魔法に強　悪魔の攻撃・突撃に弱　",
+      "lines": [
+        "Resists Magic",
+        "Wk Dem/Rush"
+      ]
+    },
+    {
+      "index": 24,
+      "source_offset": "0x1914ac",
+      "source_hex": "46014701e901ea0100000000000000004e014f01ae00e700a3005400c40300000080",
+      "jp": "火炎吸収　　　　氷結・ガンに弱　",
+      "lines": [
+        "Absorbs Fire",
+        "Weak Ice/Gun"
+      ]
+    },
+    {
+      "index": 25,
+      "source_offset": "0x1914ce",
+      "source_hex": "51013f01e901ea01000000000000000055015601ae00e700a3005400c40300000080",
+      "jp": "電撃吸収　　　　呪殺・ガンに弱　",
+      "lines": [
+        "Absorbs Elec",
+        "Wk Death/Gun"
+      ]
+    },
+    {
+      "index": 26,
+      "source_offset": "0x1914f0",
+      "source_hex": "52013f015400f7010000000000000000e700a3005400c40300000000000000000080",
+      "jp": "衝撃に強　　　　ガンに弱　　　　",
+      "lines": [
+        "Resists Force",
+        "Weak to Gun"
+      ]
+    },
+    {
+      "index": 27,
+      "source_offset": "0x191512",
+      "source_hex": "36011601ae005501560189018a010000460147015400c40300000000000000000080",
+      "jp": "破魔・呪殺反射　火炎に弱　　　　",
+      "lines": [
+        "Rpl Lt/Death",
+        "Weak to Fire"
+      ]
+    },
+    {
+      "index": 28,
+      "source_offset": "0x191534",
+      "source_hex": "460147015400c40300000000000000005501560162015b0100000000000000000080",
+      "jp": "火炎に弱　　　　呪殺無効　　　　",
+      "lines": [
+        "Weak to Fire",
+        "Null Death"
+      ]
+    },
+    {
+      "index": 29,
+      "source_offset": "0x191556",
+      "source_hex": "460147015400c4030000000000000000000000000000000000000000000000000080",
+      "jp": "火炎に弱　　　　　　　　　　　　",
+      "lines": [
+        "Weak to Fire",
+        ""
+      ]
+    },
+    {
+      "index": 30,
+      "source_offset": "0x191578",
+      "source_hex": "46014701ae004e014f015400f70100003601160162015b0100000000000000000080",
+      "jp": "火炎・氷結に強　破魔無効　　　　",
+      "lines": [
+        "Res Fire/Ice",
+        "Null Light"
+      ]
+    },
+    {
+      "index": 31,
+      "source_offset": "0x19159a",
+      "source_hex": "52013f015400f7010000550156015400c40300003601160162015b01000000000080",
+      "jp": "衝撃に強　呪殺に弱　破魔無効　　",
+      "lines": [
+        "ResFor,Wk Dth",
+        "Null Light"
+      ]
+    },
+    {
+      "index": 32,
+      "source_offset": "0x1915bc",
+      "source_hex": "46014701ae004e014f015400c403000036011601ae005501560162015b0100000080",
+      "jp": "火炎・氷結に弱　破魔・呪殺無効　",
+      "lines": [
+        "Weak Fire/Ice",
+        "Null Lt/Death"
+      ]
+    },
+    {
+      "index": 33,
+      "source_offset": "0x1915de",
+      "source_hex": "160133015800e901ea01440062015b01870188015400c40300000000000000000080",
+      "jp": "魔法は吸収か無効物理に弱　　　　",
+      "lines": [
+        "Abs/Null Magic",
+        "Weak to Phys"
+      ]
+    },
+    {
+      "index": 34,
+      "source_offset": "0x191600",
+      "source_hex": "51013f01ae0052013f01ae00530154015400f7010000000000000000000000000080",
+      "jp": "電撃・衝撃・念動に強　　　　　　",
+      "lines": [
+        "Res Elec/Force",
+        "Resists Psy"
+      ]
+    },
+    {
+      "index": 35,
+      "source_offset": "0x191622",
+      "source_hex": "550156015400c4030000000000000000020357001601330154005800f70100000080",
+      "jp": "呪殺に弱　　　　他の魔法には強　",
+      "lines": [
+        "Weak to Death",
+        "Res Other Mgc"
+      ]
+    },
+    {
+      "index": 36,
+      "source_offset": "0x191644",
+      "source_hex": "46014701ae004e014f015400f701000051013f015400c40300000000000000000080",
+      "jp": "火炎・氷結に強　電撃に弱　　　　",
+      "lines": [
+        "Res Fire/Ice",
+        "Weak to Elec"
+      ]
+    },
+    {
+      "index": 37,
+      "source_offset": "0x191666",
+      "source_hex": "46014701e901ea0100000000000000004e014f015400c40300000000000000000080",
+      "jp": "火炎吸収　　　　氷結に弱　　　　",
+      "lines": [
+        "Absorbs Fire",
+        "Weak to Ice"
+      ]
+    },
+    {
+      "index": 38,
+      "source_offset": "0x191688",
+      "source_hex": "4e014f0189018a01000000000000000046014701ae00c5033f015400c40300000080",
+      "jp": "氷結反射　　　　火炎・突撃に弱　",
+      "lines": [
+        "Repels Ice",
+        "Wk Fire/Rush"
+      ]
+    },
+    {
+      "index": 39,
+      "source_offset": "0x1916aa",
+      "source_hex": "52013f0189018a010000000000000000550156015400c40300000000000000000080",
+      "jp": "衝撃反射　　　　呪殺に弱　　　　",
+      "lines": [
+        "Repels Force",
+        "Weak to Death"
+      ]
+    },
+    {
+      "index": 40,
+      "source_offset": "0x1916cc",
+      "source_hex": "51013f01e901ea010000530154015400c40300003601160162015b01000000000080",
+      "jp": "電撃吸収　念動に弱　破魔無効　　",
+      "lines": [
+        "Abs El,Wk Psy",
+        "Null Light"
+      ]
+    },
+    {
+      "index": 41,
+      "source_offset": "0x1916ee",
+      "source_hex": "36011601ae005501560189018a010000870188015400c40300000000000000000080",
+      "jp": "破魔・呪殺反射　物理に弱　　　　",
+      "lines": [
+        "Rpl Lt/Death",
+        "Weak to Phys"
+      ]
+    },
+    {
+      "index": 42,
+      "source_offset": "0x191710",
+      "source_hex": "46014701ae004e014f01ae0051013f015400f7010000000000000000000000000080",
+      "jp": "火炎・氷結・電撃に強　　　　　　",
+      "lines": [
+        "Res Fire/Ice/El",
+        ""
+      ]
+    },
+    {
+      "index": 43,
+      "source_offset": "0x191732",
+      "source_hex": "1601330189018a010000000000000000870188015400c40300000000000000000080",
+      "jp": "魔法反射　　　　物理に弱　　　　",
+      "lines": [
+        "Repels Magic",
+        "Weak to Phys"
+      ]
+    },
+    {
+      "index": 44,
+      "source_offset": "0x191754",
+      "source_hex": "160133015400f7010000000000000000870188015400c40300000000000000000080",
+      "jp": "魔法に強　　　　物理に弱　　　　",
+      "lines": [
+        "Resists Magic",
+        "Weak to Phys"
+      ]
+    },
+    {
+      "index": 45,
+      "source_offset": "0x191776",
+      "source_hex": "2d035400f70100004e014f01ae0052013f01ae00e700a3005400c403000000000080",
+      "jp": "剣に強　氷結・衝撃・ガンに弱　　",
+      "lines": [
+        "Resists Sword",
+        "Wk Ice/For/Gn"
+      ]
+    },
+    {
+      "index": 46,
+      "source_offset": "0x191798",
+      "source_hex": "5501560189018a01000000000000000051013f015400c40300000000000000000080",
+      "jp": "呪殺反射　　　　電撃に弱　　　　",
+      "lines": [
+        "Repels Death",
+        "Weak to Elec"
+      ]
+    },
+    {
+      "index": 47,
+      "source_offset": "0x1917ba",
+      "source_hex": "4601470162015b0100000000000000004e014f015400c40300000000000000000080",
+      "jp": "火炎無効　　　　氷結に弱　　　　",
+      "lines": [
+        "Null Fire",
+        "Weak to Ice"
+      ]
+    },
+    {
+      "index": 48,
+      "source_offset": "0x1917dc",
+      "source_hex": "52013f015400f7010000000000000000870188015400f70100000000000000000080",
+      "jp": "衝撃に強　　　　物理に強　　　　",
+      "lines": [
+        "Resists Force",
+        "Resists Phys"
+      ]
+    },
+    {
+      "index": 49,
+      "source_offset": "0x1917fe",
+      "source_hex": "4e014f01e901ea010000000000000000460147015400c40300000000000000000080",
+      "jp": "氷結吸収　　　　火炎に弱　　　　",
+      "lines": [
+        "Absorbs Ice",
+        "Weak to Fire"
+      ]
+    },
+    {
+      "index": 50,
+      "source_offset": "0x191820",
+      "source_hex": "51013f01e901ea0100000000000000005501560162015b0100000000000000000080",
+      "jp": "電撃吸収　　　　呪殺無効　　　　",
+      "lines": [
+        "Absorbs Elec",
+        "Null Death"
+      ]
+    },
+    {
+      "index": 51,
+      "source_offset": "0x191842",
+      "source_hex": "51013f015400f7010000000000000000000000000000000000000000000000000080",
+      "jp": "電撃に強　　　　　　　　　　　　",
+      "lines": [
+        "Resists Elec",
+        ""
+      ]
+    },
+    {
+      "index": 52,
+      "source_offset": "0x191864",
+      "source_hex": "46014701e901ea010000000000000000000000000000000000000000000000000080",
+      "jp": "火炎吸収　　　　　　　　　　　　",
+      "lines": [
+        "Absorbs Fire",
+        ""
+      ]
+    },
+    {
+      "index": 53,
+      "source_offset": "0x191886",
+      "source_hex": "870188015400f701000000000000000051013f015400c40300000000000000000080",
+      "jp": "物理に強　　　　電撃に弱　　　　",
+      "lines": [
+        "Resists Phys",
+        "Weak to Elec"
+      ]
+    },
+    {
+      "index": 54,
+      "source_offset": "0x1918a8",
+      "source_hex": "55015601e901ea0100000000000000004e014f01ae0051013f0162015b0100000080",
+      "jp": "呪殺吸収　　　　氷結・電撃無効　",
+      "lines": [
+        "Absorbs Death",
+        "Null Ice/Elec"
+      ]
+    },
+    {
+      "index": 55,
+      "source_offset": "0x1918ca",
+      "source_hex": "36011601ae0055015601e901ea0100002d0338035400c40300000000000000000080",
+      "jp": "破魔・呪殺吸収　剣技に弱　　　　",
+      "lines": [
+        "Abs Lt/Death",
+        "Weak to Swd"
+      ]
+    },
+    {
+      "index": 56,
+      "source_offset": "0x1918ec",
+      "source_hex": "52013f01ae00530154015400f7010000000000000000000000000000000000000080",
+      "jp": "衝撃・念動に強　　　　　　　　　",
+      "lines": [
+        "Res Force/Psy",
+        ""
+      ]
+    },
+    {
+      "index": 57,
+      "source_offset": "0x19190e",
+      "source_hex": "55015601ae001401880362015b01000046014701ae00360116015400c40300000080",
+      "jp": "呪殺・神経無効　火炎・破魔に弱　",
+      "lines": [
+        "Null Death/Nrv",
+        "Wk Fire/Light"
+      ]
+    },
+    {
+      "index": 58,
+      "source_offset": "0x191930",
+      "source_hex": "55015601ae00e700a30062015b010000360116015400c40300000000000000000080",
+      "jp": "呪殺・ガン無効　破魔に弱　　　　",
+      "lines": [
+        "Null Death/Gun",
+        "Weak to Light"
+      ]
+    },
+    {
+      "index": 59,
+      "source_offset": "0x191952",
+      "source_hex": "4601470189018a0100005301540162015b0100004e014f015400c403000000000080",
+      "jp": "火炎反射　念動無効　氷結に弱　　",
+      "lines": [
+        "RplFire,Null Ps",
+        "Weak to Ice"
+      ]
+    },
+    {
+      "index": 60,
+      "source_offset": "0x191974",
+      "source_hex": "46014701ae004e014f015400c4030000000000000000000000000000000000000080",
+      "jp": "火炎・氷結に弱　　　　　　　　　",
+      "lines": [
+        "Weak Fire/Ice",
+        ""
+      ]
+    },
+    {
+      "index": 61,
+      "source_offset": "0x191996",
+      "source_hex": "8701880189018a010000550156015400c4030000160133015400c403000000000080",
+      "jp": "物理反射　呪殺に弱　魔法に弱　　",
+      "lines": [
+        "Repels Phys",
+        "Wk Death/Mgc"
+      ]
+    },
+    {
+      "index": 62,
+      "source_offset": "0x1919b8",
+      "source_hex": "4601ae004e01ae005101e901ea010000360116015501560162015b01000000000080",
+      "jp": "火・氷・電吸収　破魔呪殺無効　　",
+      "lines": [
+        "Abs Fire/Ice/El",
+        "Null Lt/Death"
+      ]
+    },
+    {
+      "index": 63,
+      "source_offset": "0x1919da",
+      "source_hex": "360116015501560189018a0100000000870188015400f70100000000000000000080",
+      "jp": "破魔呪殺反射　　物理に強　　　　",
+      "lines": [
+        "Rpl Lt/Death",
+        "Resists Phys"
+      ]
+    },
+    {
+      "index": 64,
+      "source_offset": "0x1919fc",
+      "source_hex": "5501560162015b010000000000000000000000000000000000000000000000000080",
+      "jp": "呪殺無効　　　　　　　　　　　　",
+      "lines": [
+        "Null Death",
+        ""
+      ]
+    },
+    {
+      "index": 65,
+      "source_offset": "0x191a1e",
+      "source_hex": "36011601ae005501560162015b0100001c011401ae001401880362015b0100000080",
+      "jp": "破魔・呪殺無効　精神・神経無効　",
+      "lines": [
+        "Null Lt/Death",
+        "Null Mind/Nrv"
+      ]
+    },
+    {
+      "index": 66,
+      "source_offset": "0x191a40",
+      "source_hex": "36011601ae0055015601ae001c011401ae0014018803ae001601430162015b010080",
+      "jp": "破魔・呪殺・精神・神経・魔力無効",
+      "lines": [
+        "Null Lt/Dth/Mn",
+        "Null Nrv/Magic"
+      ]
+    },
+    {
+      "index": 67,
+      "source_offset": "0x191a62",
+      "source_hex": "36011601ae005501560162015b010000870188015400f70100000000000000000080",
+      "jp": "破魔・呪殺無効　物理に強　　　　",
+      "lines": [
+        "Null Lt/Death",
+        "Resists Phys"
+      ]
+    },
+    {
+      "index": 68,
+      "source_offset": "0x191a84",
+      "source_hex": "36011601ae005501560162015b0100004601ae004e01ae000d06e901ea0100000080",
+      "jp": "破魔・呪殺無効　火・氷・<0x060D>吸収　",
+      "lines": [
+        "Null Lt/Death",
+        "Abs Fire/Ice/El"
+      ]
+    },
+    {
+      "index": 69,
+      "source_offset": "0x191aa6",
+      "source_hex": "36011601ae005501560162015b01000051013f015400c40300000000000000000080",
+      "jp": "破魔・呪殺無効　電撃に弱　　　　",
+      "lines": [
+        "Null Lt/Death",
+        "Weak to Elec"
+      ]
+    },
+    {
+      "index": 70,
+      "source_offset": "0x191ac8",
+      "source_hex": "36011601ae005501560162015b0100003d01160157003e013f0189018a0100000080",
+      "jp": "破魔・呪殺無効　悪魔の攻撃反射　",
+      "lines": [
+        "Null Lt/Death",
+        "Repels Demon"
+      ]
+    },
+    {
+      "index": 71,
+      "source_offset": "0x191aea",
+      "source_hex": "36011601ae00550156015400f7010000000000000000000000000000000000000080",
+      "jp": "破魔・呪殺に強　　　　　　　　　",
+      "lines": [
+        "Res Lt/Death",
+        ""
+      ]
+    },
+    {
+      "index": 72,
+      "source_offset": "0x191b0c",
+      "source_hex": "5501560162015b010000d8013f0162015b010000460147015400c403000000000080",
+      "jp": "呪殺無効　銃撃無効　火炎に弱　　",
+      "lines": [
+        "Null Death/Gun",
+        "Weak to Fire"
+      ]
+    },
+    {
+      "index": 73,
+      "source_offset": "0x191b2e",
+      "source_hex": "5501560162015b01000036011601ae0029028001ae00140188035400f70100000080",
+      "jp": "呪殺無効　破魔・金縛・神経に強　",
+      "lines": [
+        "Null Death",
+        "Res Lt/Bnd/Nr"
+      ]
+    },
+    {
+      "index": 74,
+      "source_offset": "0x191b50",
+      "source_hex": "36011601ae005501560162015b010000870188015400f70100000000000000000080",
+      "jp": "破魔・呪殺無効　物理に強　　　　",
+      "lines": [
+        "Null Lt/Death",
+        "Resists Phys"
+      ]
+    },
+    {
+      "index": 75,
+      "source_offset": "0x191b72",
+      "source_hex": "36011601ae005501560162015b0100001601330162015b0100000000000000000080",
+      "jp": "破魔・呪殺無効　魔法無効　　　　",
+      "lines": [
+        "Null Lt/Death",
+        "Null Magic"
+      ]
+    },
+    {
+      "index": 76,
+      "source_offset": "0x191b94",
+      "source_hex": "36011601ae005501560162015b0100004d013e013f015400f7010000000000000080",
+      "jp": "破魔・呪殺無効　全攻撃に強　　　",
+      "lines": [
+        "Null Lt/Death",
+        "Resists All"
+      ]
+    },
+    {
+      "index": 77,
+      "source_offset": "0x191bb6",
+      "source_hex": "36011601ae005501560162015b0100004d013e013f015400f7010000000000000080",
+      "jp": "破魔・呪殺無効　全攻撃に強　　　",
+      "lines": [
+        "Null Lt/Death",
+        "Resists All"
+      ]
+    },
+    {
+      "index": 78,
+      "source_offset": "0x191bd8",
+      "source_hex": "36011601ae005501560189018a0100001c011401ae001401880362015b0100000080",
+      "jp": "破魔・呪殺反射　精神・神経無効　",
+      "lines": [
+        "Rpl Lt/Death",
+        "Null Mind/Nrv"
+      ]
+    },
+    {
+      "index": 79,
+      "source_offset": "0x191bfa",
+      "source_hex": "36011601ae005501560162015b0100001c011401ae001401880362015b0100000080",
+      "jp": "破魔・呪殺無効　精神・神経無効　",
+      "lines": [
+        "Null Lt/Death",
+        "Null Mind/Nrv"
+      ]
+    },
+    {
+      "index": 80,
+      "source_offset": "0x191c1c",
+      "source_hex": "460147015400f70100000000000000004e014f01ae00530154015400c40300000080",
+      "jp": "火炎に強　　　　氷結・念動に弱　",
+      "lines": [
+        "Resists Fire",
+        "Weak Ice/Psy"
+      ]
+    },
+    {
+      "index": 81,
+      "source_offset": "0x191c3e",
+      "source_hex": "36011601ae005501560162015b01000052013f01ae00530154015400c40300000080",
+      "jp": "破魔・呪殺無効　衝撃・念動に弱　",
+      "lines": [
+        "Null Lt/Death",
+        "Wk Force/Psy"
+      ]
+    },
+    {
+      "index": 82,
+      "source_offset": "0x191c60",
+      "source_hex": "36011601ae0055015601ae00d8013f0162015b010000460147015400c40300000080",
+      "jp": "破魔・呪殺・銃撃無効　火炎に弱　",
+      "lines": [
+        "Null Lt/Dth/Gn",
+        "Weak to Fire"
+      ]
+    },
+    {
+      "index": 83,
+      "source_offset": "0x191c82",
+      "source_hex": "36011601ae005501560162015b0100001c011401ae001401880362015b0100000080",
+      "jp": "破魔・呪殺無効　精神・神経無効　",
+      "lines": [
+        "Null Lt/Death",
+        "Null Mind/Nrv"
+      ]
+    },
+    {
+      "index": 84,
+      "source_offset": "0x191ca4",
+      "source_hex": "36011601ae005501560189018a0100004601ae004e01ae000d0689018a0100000080",
+      "jp": "破魔・呪殺反射　火・氷・<0x060D>反射　",
+      "lines": [
+        "Rpl Lt/Death",
+        "Rpl Fire/Ice/El"
+      ]
+    },
+    {
+      "index": 85,
+      "source_offset": "0x191cc6",
+      "source_hex": "36011601ae005501560189018a010000460147015400c40300000000000000000080",
+      "jp": "破魔・呪殺反射　火炎に弱　　　　",
+      "lines": [
+        "Rpl Lt/Death",
+        "Weak to Fire"
+      ]
+    },
+    {
+      "index": 86,
+      "source_offset": "0x191ce8",
+      "source_hex": "55015601e901ea0100003601160162015b010000460147015400c403000000000080",
+      "jp": "呪殺吸収　破魔無効　火炎に弱　　",
+      "lines": [
+        "AbsDth,Null Lt",
+        "Weak to Fire"
+      ]
+    },
+    {
+      "index": 87,
+      "source_offset": "0x191d0a",
+      "source_hex": "36011601ae005501560162015b010000530154015400c40300000000000000000080",
+      "jp": "破魔・呪殺無効　念動に弱　　　　",
+      "lines": [
+        "Null Lt/Death",
+        "Weak to Psy"
+      ]
+    },
+    {
+      "index": 88,
+      "source_offset": "0x191d2c",
+      "source_hex": "36011601ae005501560189018a010000160133015400f70100000000000000000080",
+      "jp": "破魔・呪殺反射　魔法に強　　　　",
+      "lines": [
+        "Rpl Lt/Death",
+        "Resists Magic"
+      ]
+    },
+    {
+      "index": 89,
+      "source_offset": "0x191d4e",
+      "source_hex": "55015601e901ea0100003601160162015b010000460147015400c403000000000080",
+      "jp": "呪殺吸収　破魔無効　火炎に弱　　",
+      "lines": [
+        "AbsDth,Null Lt",
+        "Weak to Fire"
+      ]
+    },
+    {
+      "index": 90,
+      "source_offset": "0x191d70",
+      "source_hex": "36011601ae005501560162015b0100002d03ae002e065400c4030000000000000080",
+      "jp": "破魔・呪殺無効　剣・<0x062E>に弱　　　",
+      "lines": [
+        "Null Lt/Death",
+        "Wk Swd/Spear"
+      ]
+    },
+    {
+      "index": 91,
+      "source_offset": "0x191d92",
+      "source_hex": "3601160162015b0100005501560189018a010000460147015400c403000000000080",
+      "jp": "破魔無効　呪殺反射　火炎に弱　　",
+      "lines": [
+        "Null Lt,RplDth",
+        "Weak to Fire"
+      ]
+    },
+    {
+      "index": 92,
+      "source_offset": "0x191db4",
+      "source_hex": "36011601ae005501560162015b0100005301540189018a0100000000000000000080",
+      "jp": "破魔・呪殺無効　念動反射　　　　",
+      "lines": [
+        "Null Lt/Death",
+        "Repels Psy"
+      ]
+    },
+    {
+      "index": 93,
+      "source_offset": "0x191dd6",
+      "source_hex": "3601160162015b0100005501560189018a010000160133015400f701000000000080",
+      "jp": "破魔無効　呪殺反射　魔法に強　　",
+      "lines": [
+        "Null Lt,RplDth",
+        "Resists Magic"
+      ]
+    },
+    {
+      "index": 94,
+      "source_offset": "0x191df8",
+      "source_hex": "36011601ae005501560189018a010000160133015400f70100000000000000000080",
+      "jp": "破魔・呪殺反射　魔法に強　　　　",
+      "lines": [
+        "Rpl Lt/Death",
+        "Resists Magic"
+      ]
+    },
+    {
+      "index": 95,
+      "source_offset": "0x191e1a",
+      "source_hex": "9d00ec00ad00f8000000000000000000000000000000000000000000000000000080",
+      "jp": "リザーブ　　　　　　　　　　　　",
+      "lines": [
+        "Reserved",
+        ""
+      ]
+    }
+  ],
+  "demon_list_variants": {
+    "42": "Uka Mitama",
+    "62": "Guansheng",
+    "82": "Takemikazuchi",
+    "119": "Jack Lantern",
+    "124": "Y. Orochi",
+    "129": "Yato Kami",
+    "168": "Yomotsu Ikusa",
+    "178": "Y. Shikome",
+    "261": "Mystery Man",
+    "272": "Platoon Troop",
+    "287": "Guansheng",
+    "293": "Yaso Magatsu"
+  }
+}

@@ -1,0 +1,54 @@
+# pycache
+__pycache__
+.pytest_cache
+
+# macOS
+.DS_Store
+
+# virtualenvs
+.venv*/
+
+# Player-supplied game files. The base JP image lives in smtds-psp-base/,
+# which ships empty; nothing inside it is ever tracked.
+smtds-psp-base/*
+!smtds-psp-base/.gitkeep
+!smtds-psp-base/README.md
+
+# Disc images are never tracked, wherever they turn up. Only the xdelta
+# patches under release/ are distributable.
+*.iso
+*.chd
+*.pbp
+
+# Build outputs contain game data. Distribute the xdelta, never the ISO.
+build-out/
+
+# Extracted copies of the retail game's own data. These are derived from the
+# player's ISO and unmodified, so they are never tracked -- only files this
+# project has actually changed belong in the repository.
+/game-data/*.bin
+/game-data/*_sections/*.bin
+/game-data/*_sections/*.mig
+/game-data/regdata_sections/
+/game-data/sprites/
+/game-data/text/
+
+# Sprite sheets are retail art and never tracked, edited or not. The local
+# editing workspace lives here; edits are committed as pixel patches under
+# translated/sprite-patches/ (see tools/patchers/sprite_patches.py).
+/translated/sprites/**
+!/translated/sprites/README.md
+
+# Generated build/verification reports and review outputs. They embed
+# machine-specific absolute paths and are rewritten by every run.
+/artifacts/tools/
+/artifacts/awkwardness-review/
+/artifacts/overflow-review/
+/artifacts/library_transition_20260910.json
+/artifacts/yarai_title_iso_20260917.json
+
+# Screenshots and generated previews of game art.
+/artifacts/**/*.png
+/artifacts/**/*.jpg
+/tools/preview/assets/type11_en.png
+/.preview-tool.local.json

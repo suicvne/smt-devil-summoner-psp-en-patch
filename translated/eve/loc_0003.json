@@ -1,0 +1,967 @@
+{
+ "schema": "eve-dialogue/1",
+ "source": "flwdat/eve_files.bin",
+ "location": 3,
+ "entries": [
+  {
+   "jp": "女性：ルンルンルン。\n\nモーロックのコンサート予約が取れたのよ！\n\nさっそくチケットガイドで交換しなきゃ。\n<PAUSE>\n\n<END>",
+   "en": "Woman: La la la. I got a reservation for\nthe Moloch concert! I need to trade it\nin at the ticket office right away.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "女性：何？　あの女！\n\n矢東ビルは危ないから入るなって\n\n何が危ないのよ！\n<PAUSE>\n\n<CLEAR>\nこれじゃチケット交換できないじゃない。\n\nまったく訳わかんないわ。\n<PAUSE>\n\n<END>",
+   "en": "Woman: She says the Yatoh Building\n\nis too dangerous to enter!\n\nWhat's so dangerous about it?!\n<PAUSE>\n\n<CLEAR>\nNow I can't trade in my ticket.\n\nThis makes no sense at all.\n<PAUSE>\n\n<END>\n"
+  },
+  {
+   "jp": "女性：もう、矢東ビルって、\n\nいつまで捜査してるの？\n\nチケットの交換どこでするのよ。\n<PAUSE>\n\n<CLEAR>\nモーロックの再結成コンサートなのよ！\n\nミキヤがいなくても、ぜったい、ぜったい\n\nスッゴイ、イベントなのにぃ。\n<PAUSE>\n\n<END>",
+   "en": "Woman: How long will this Yatoh\n\nBuilding investigation take?\n\nWhere do I exchange my ticket?\n<PAUSE>\n\n<CLEAR>\nIt's Moloch's reunion concert!\n\nEven without Mikiya, it's going to\n\nbe a huge event. I just know it!\n<PAUSE>\n\n<END>\n"
+  },
+  {
+   "jp": "女性：このまえＴＶを見てたら、\n\nミキヤの幽霊が映ったのよ。\n\nホントよホント、嘘じゃないってば。\n<PAUSE>\n\n<END>",
+   "en": "Woman: I was watching TV the other\nday, and Mikiya's ghost was on screen. I\nmean it. I'm not lying.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "女の子：アーケードの中って、\n\n見た目より広いのよ。\n\n初めての人は、まず迷うわね。\n<PAUSE>\n\n<END>",
+   "en": "Girl: The arcade is bigger inside\n\nthan it looks.\n\nFirst timers always get lost.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "夫：アーケード街には、\n\n何でもありますからね。\n\nほんと便利ですよ。\n<PAUSE>\n\n<CLEAR>\n妻：私たちにとっては、\n\n中央区よりも矢来区の方が、\n\n<CITY>市の中心地ですわ。\n<PAUSE>\n\n<END>",
+   "en": "H: The arcade district has\n\neverything you could need.\n\nIt really is convenient.\n<PAUSE>\n\n<CLEAR>\nW: To us, Yarai Ward feels more\n\nlike the center of <CITY> than\n\nChuo Ward does.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "男：東亜ＴＶと電波塔を\n\n結んでいる連絡通路を見るたびに\n\n思うことなんですが………\n<PAUSE>\n\n<CLEAR>\nどうやってあんなの、\n\nつくったんでしょうか？\n<PAUSE>\n\n<CLEAR>\n高いところが苦手な私には、\n\nすごく不思議ですよ、ほんとに。\n<PAUSE>\n\n<END>",
+   "en": "Man: Every time I see the passageway\n\nlinking Toa TV and the radio tower,\n\nI wonder about something...\n<PAUSE>\n\n<CLEAR>\nHow did anyone build a thing like that?\n<PAUSE>\n\n<CLEAR>\nFor someone like me, who hates heights,\n\nit's truly hard to understand.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "男：あのＴＶ局には出るそうだよ。\n\nえ、何が出るかって？\n<PAUSE>\n\n<CLEAR>\nそりゃ決まってるでしょ、\n\n出ると言ったら、幽霊ですよ。\n<PAUSE>\n\n<CLEAR>\n噂では、バンド内のいざこざから自殺した\n\nキーボーディストの霊だそうですよ。\n<PAUSE>\n\n<END>",
+   "en": "Man: They say that TV\nstation is haunted.\n\nHaunted by what, you ask?\n<PAUSE>\n\n<CLEAR>\nBy a ghost, of course.\n\nWhat else would haunt it?\n<PAUSE>\n\n<CLEAR>\nRumor says it's the spirit of a\n\nkeyboardist who killed himself after\ntrouble inside the band.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "男：この辺でメシがうまいといえば、\n\nやっぱ、中華街だろうな。\n<PAUSE>\n\n<CLEAR>\n女：うんうん、特に\n\n四川飯店のカニチャーハンは、\n\n文句なしに美味よね。\n<PAUSE>\n\n<CLEAR>\n男：店の雰囲気も悪くないし、\n\n四千年本格派の味は、\n\n値段さえ見なけりゃ星３つだな。\n<PAUSE>\n\n<END>",
+   "en": "Man: If you want good food here,\n\nChina town is the choice.\n<PAUSE>\n\n<CLEAR>\nWoman: Right, especially the crab\nfried rice at Shisen Hanten.\n\nIt's delicious.\n<PAUSE>\n\n<CLEAR>\nMan: Nice atmosphere too.\nThat authentic four thousand year flavor\nis three stars, ignoring price.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "女：いま、中華街って\n\n荒れてるんだってー。\n<PAUSE>\n\n<CLEAR>\n男：あそこは華僑が\n\nきちっと、しめているから、\n\n治安は悪くないはずだけどなぁ。\n<PAUSE>\n\n<CLEAR>\n女：さわらぬ神に、たたりなしよ。\n\n銀座のイノセンスにでも行きましょ。\n<PAUSE>\n\n<END>",
+   "en": "Woman: I hear China town is pretty\n\nrough right now.\n<PAUSE>\n\n<CLEAR>\nMan: The overseas Chinese keep\n\na tight grip on that place.\n\nIt shouldn't be unsafe.\n<PAUSE>\n\n<CLEAR>\nWoman: Better not to poke trouble.\n\nLet's go to Innocence in Ginza instead.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "女：四川飯店の味、最近さらに\n\nよくなったと思わない？\n<PAUSE>\n\n<CLEAR>\n男：思う思う。\n\nしかも、なんでか知らんけど\n\nランチメニューが半額なんだぜ！\n<PAUSE>\n\n<END>",
+   "en": "Woman: Do you think Shisen Hanten\n\ntastes even better lately?\n<PAUSE>\n\n<CLEAR>\nMan: I do, I do.\n\nAnd for some reason,\n\ntheir lunch menu is half off!\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "左の男：中華街の関帝廟は、\n\nあの三国志の関羽を祭ったものなんだぜ。\n<PAUSE>\n\n<CLEAR>\n右の男：関羽は偉人だよ。\n\nほんと、道教の神と呼ぶに相応しいよな。\n<PAUSE>\n\n<END>",
+   "en": "Left: China town's Kantei Temple\n\nis dedicated to Guan Yu from the\n\nRomance of the Three Kingdoms.\n<PAUSE>\n\n<CLEAR>\nRight: Guan Yu was a great man.\n\nHe really deserves to\n\nbe called a Taoist god.\n<PAUSE>\n\n<END>\n"
+  },
+  {
+   "jp": "右の男：俺のダチがさぁ、\n\n中華街で化物が出ただなんて、\n\nねぼけたこと言ってんだよな。\n<PAUSE>\n\n<CLEAR>\n左の男：また、お化けの話かい。\n\nどこに行っても、そんな噂で\n\n盛り上がってるけどよ、そいつら正気？\n<PAUSE>\n\n<CLEAR>\n右の男：さあな。\n\n別に、どうだっていいさ。\n\n俺には関係ねえもん。\n<PAUSE>\n\n<END>",
+   "en": "Right: My friend says a monster\n\nshowed up in China town.\nWhat a half asleep story.\n<PAUSE>\n\n<CLEAR>\nLeft: Another ghost story?\n\nEverywhere, people love those rumors.\nAre they sane?\n<PAUSE>\n\n<CLEAR>\nRight: Who knows.\nIt doesn't matter.\nNothing to do with me.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "左の男：そういえば、\n\n中華街の噂どうなった？\n\n化物が出る、とかいう話。\n<PAUSE>\n\n<CLEAR>\n右の男：さあな、デマだろ。\n\n別に、どうだっていいさ。\n\n俺には関係ねえもん。\n<PAUSE>\n\n<END>",
+   "en": "Left: By the way, what happened to\nthat China town rumor? The one about\na monster showing up.\n<PAUSE>\n\n<CLEAR>\nRight: Who knows. It was probably a\nhoax. Either way, it has nothing to do\nwith me.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ギャル：今、一番ホットな俳優は、\n\nクールでダークな優作さん！\n\n視線が重なるだけで昇天しちゃう。\n<PAUSE>\n\n<CLEAR>\n私、彼のデビュー前から応援してるの。\n\nもちろん工藤優作ファンクラブ、\n\n会員ナンバーはシングル番よ。\n<PAUSE>\n\n<CLEAR>\n今日は彼の番組収録があるから、\n\nここで、待ちぶせしてるんだ。\n\n彼の横顔を見れるだけで幸せー。\n<PAUSE>\n\n<END>",
+   "en": "Gal: The hottest actor now is cool, dark\nMr. Yusaku! Just meeting his eyes sends\nme to heaven.\n<PAUSE>\n\n<CLEAR>\nI've backed him since before debut. Of\ncourse I'm in his fan club. My member\nnumber is one digit.\n<PAUSE>\n\n<CLEAR>\nThey're taping his show today, so I'm\nwaiting here. Just seeing his profile\nwould make me happy.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ギャル：あっれー、\n\n優作さんお休みなのかしらぁ。\n\n野外ロケは来週のはずよねぇ。\n<PAUSE>\n\n<CLEAR>\n風邪でも、ひいてなければ、いいけど。\n\nそれともＴＶ局の中で、\n\n何か問題でも、あったのかしら。\n<PAUSE>\n\n<END>",
+   "en": "Gal: Huh? Is Mr. Yusaku taking\n\nthe day off? The location\n\nshoot should be next week.\n<PAUSE>\n\n<CLEAR>\nI hope he didn't catch a cold.\n\nOr maybe something happened\n\ninside the TV station.\n<PAUSE>\n\n<END>\n"
+  },
+  {
+   "jp": "どこぞの令嬢：何かご用ですか？\n<PAUSE>\n\n<CLEAR>\nもう失礼ね！　用もないのに\n\n気安く声を、かけないでちょーだい。\n<PAUSE>\n\n<CLEAR>\n私は、この雲雀ヶ丘に住んでいますのよ。\n\nそれがどういうことか、わかって？\n\n極めて、お嬢様なのよ、あたくしは。\n<PAUSE>\n\n<CLEAR>\nもっとも、あなたなんかには\n\n一生かかっても、わからないでしょうね。\n\n話すだけ時間のムダ、ほんとムダですわ。\n<PAUSE>\n\n<END>",
+   "en": "Lady: Do you need something?\n<PAUSE>\n\n<CLEAR>\nHow rude! Don't speak to me\nwithout business.\n<PAUSE>\n\n<CLEAR>\nI live in Hibari.\nDo you know what that means?\nI'm a very proper young lady.\n<PAUSE>\n\n<CLEAR>\nYou'd never understand.\nTalking to you is a waste.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "どこぞの令嬢：ちかごろ、\n\n秦野家の様子が、おかしいのよ………\n<PAUSE>\n\n<CLEAR>\nあちらも、折り紙つきの良家、\n\n俗っぽいこととは、無縁のはず。\n\nいったい、なにをしているのかしら。\n<PAUSE>\n\n<CLEAR>\nそういう好奇心って、\n\n一般人みたいで、はしたないけど、\n\nちょっと興味あるわね。\n<PAUSE>\n\n<END>",
+   "en": "Lady: Lately,\n\nthe Hatano household has seemed odd...\n<PAUSE>\n\n<CLEAR>\nThey're a certified fine family,\n\nfar removed from vulgar affairs.\n\nWhat in the world are they doing?\n<PAUSE>\n\n<CLEAR>\nCuriosity like this is so common,\n\nso unladylike,\n\nbut I'm a little interested.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "どこぞの令嬢：ですから………\n\n用もないのに話しかけないで！\n\nこれだから一般人ってのはイヤなのよ。\n<PAUSE>\n\n<CLEAR>\nまったく雲雀ヶ丘も\n\n暴力団の根城が出来たりして、\n\nずいぶんと住民のレベルが落ちましたわ。\n<PAUSE>\n\n<END>",
+   "en": "Lady: As I said...\n\nDon't speak to me without business!\n\nThis is why I dislike commoners.\n<PAUSE>\n\n<CLEAR>\nHonestly, Hibari has fallen\n\nso far in quality since that gang\n\nmade its nest here.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "老紳士：秦野家は旧家の一つ。\n<PAUSE>\n\n<CLEAR>\n老婦人：久美子お嬢さんは、\n\n本当のお嬢様と呼ぶに相応しい\n\n素敵なレディになりましたわ。\n<PAUSE>\n\n<CLEAR>\n老紳士：うむ、たしかに。\n\nはたしてどんな紳士と結ばれるのか、\n\nこれからが楽しみだな。\n<PAUSE>\n\n<END>",
+   "en": "Old: The Hatano family is an old house.\n<PAUSE>\n\n<CLEAR>\nOld Lady: Young Miss Kumiko has\n\nbecome a splendid lady, truly worthy\n\nof being called a proper young miss.\n<PAUSE>\n\n<CLEAR>\nOld: Hm, quite so.\n\nI look forward to seeing what\n\nsort of gentleman she will marry.\n<PAUSE>\n\n<END>\n"
+  },
+  {
+   "jp": "老紳士：秦野家のまわりが\n\n騒がしいようではある。\n\nうむ、何かあったんだろうか？\n<PAUSE>\n\n<CLEAR>\n老婦人：心配いりませんわ。\n\n何かあっても、あの冷静な秦野家の奥様が\n\nいらっしゃれば大丈夫ですよ。\n<PAUSE>\n\n<CLEAR>\n老紳士：うむ。\n\nなら、いいのだが……\n\nとはいうものの、気にはなる。うむ。\n<PAUSE>\n\n<END>",
+   "en": "Old: It seems noisy around the Hatano\n\nhouse. Hm. Did something happen?\n<PAUSE>\n\n<CLEAR>\nOld Lady: Don't worry.\n\nWhatever happens, Mrs. Hatano will\n\nkeep a cool head. It'll be fine.\n<PAUSE>\n\n<CLEAR>\nOld: Hm. If so, good...\n\nEven so, it does concern me. Hm.\n<PAUSE>\n\n<END>\n"
+  },
+  {
+   "jp": "老紳士：秦野家は旧家の一つ。\n<PAUSE>\n\n<CLEAR>\n老婦人：久美子お嬢さんは、\n\n本当のお嬢様と呼ぶに相応しい\n\n素敵なレディになりましたわ。\n<PAUSE>\n\n<CLEAR>\n老紳士：うむ、たしかに。\n\nはたしてどんな紳士と結ばれるのか、\n\nこれからが楽しみだな。\n<PAUSE>\n\n<END>",
+   "en": "Old: The Hatano family is an old house.\n<PAUSE>\n\n<CLEAR>\nOld Lady: Young Miss Kumiko has\n\nbecome a splendid lady, truly worthy\n\nof being called a proper young miss.\n<PAUSE>\n\n<CLEAR>\nOld: Hm, quite so.\n\nI look forward to seeing what\n\nsort of gentleman she will marry.\n<PAUSE>\n\n<END>\n"
+  },
+  {
+   "jp": "おじさま：かわいい犬でしょう。\n\nスカイラークっていう名前は\n\nこの街の名前から、もらいました。\n<PAUSE>\n\n<CLEAR>\n彼と、ゆっくり散歩を楽しむのが、\n\n私にとって最高の楽しみでね。\n\n雲雀ヶ丘は、それができる街なのですよ。\n<PAUSE>\n\n<END>",
+   "en": "Gent: He is a cute dog, is he not?\n\nHis name is Skylark.\n\nI took it from the name of this town.\n<PAUSE>\n\n<CLEAR>\nTaking slow walks with him is\n\nmy greatest pleasure.\n\nHibari is a town where I can do that.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "おじさま：こらこらスカイラーク、\n\nそんなに吠えなくてもいいんだよ。\n\nご近所の皆様に迷惑じゃないか。\n<PAUSE>\n\n<CLEAR>\nいやはや天堂組の前に来ると、\n\n必ず吠えるんですよ、この子は。\n\n犬にも善悪がわかるんでしょうね。\n<PAUSE>\n\n<END>",
+   "en": "Gent: Now, now, Skylark.\n\nYou need not bark so much.\n\nYou will bother the neighbors.\n<PAUSE>\n\n<CLEAR>\nGoodness, whenever we come in front\n\nof the Tendo Group, he always barks.\n\nDogs must know good from evil.\n<PAUSE>\n\n<END>\n"
+  },
+  {
+   "jp": "おじさま：うるさい連中が、いなくなり\n\nようやく私の愛する雲雀ヶ丘が、\n\n以前の美しい街に戻りました。\n<PAUSE>\n\n<END>",
+   "en": "Gent: With those noisy people gone, my\nbeloved Hibari has finally returned to\nthe lovely town it once was.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "少女：何不自由ない生活。\n\n豊かな自然と、あたたかい陽の光。\n<PAUSE>\n\n<CLEAR>\nこれで、友人の愛まであったら、\n\nわたしは、だめになってしまうわ。\n<PAUSE>\n\n<END>",
+   "en": "Girl: A life without any want.\n\nRich nature, warm sunlight.\n<PAUSE>\n\n<CLEAR>\nIf I even had the love of friends,\n\nI would be spoiled beyond saving.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "少女：世界がどう変わろうと、\n\n私のまわりは、いつも同じ色、同じ香り。\n<PAUSE>\n\n<CLEAR>\nこれほどの不幸が、この世の中に\n\nあるなんて、不思議でしょうがないわ。\n<PAUSE>\n\n<END>",
+   "en": "Girl: No matter how the world changes,\n\naround me it's always the same color,\nthe same scent.\n<PAUSE>\n\n<CLEAR>\nIt's strange that such misfortune\n\ncan exist in this world.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "少女：常に光があり、\n\n薄れることなく輝くのなら、\n\n私は、どこに隠れればいいのでしょう？\n<PAUSE>\n\n<CLEAR>\nゆらぎを映す私のヒトミは、\n\nケガレを恐れ、影法師をつくるだけ……\n<PAUSE>\n\n<CLEAR>\n………早く大人になりたいなぁ。\n<PAUSE>\n\n<END>",
+   "en": "Girl: If there's always light,\n\nshining without ever fading,\n\nwhere am I supposed to hide?\n<PAUSE>\n\n<CLEAR>\nMy eyes reflect the wavering,\n\nfear impurity, and only cast shadows...\n<PAUSE>\n\n<CLEAR>\n...I wish I could grow up soon.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "友人：<LNAME>？………じゃねえよな。\n\nわりぃ、他人すぎる人違いだった。\n<PAUSE>\n\n<END>",
+   "en": "Friend: <LNAME>?\n\n...No, you're not. Sorry.\n\nI could not have been more wrong.\n<PAUSE>\n\n<END>\n"
+  },
+  {
+   "jp": "………おっかしいなぁ、\n\n全然、似てねえんだよな。\n<PAUSE>\n\n<END>",
+   "en": "...That's weird.\n\nYou don't look alike at all.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "友人：そこの、おっさん！\n\n俺のダチの家に何か用か？\n\n下手な押売はお断りだぜ。\n<PAUSE>\n\n<END>",
+   "en": "Friend: Hey, mister! What business do\nyou have at my friend's house? We\ndon't want any lousy salesmen.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "友人：あーあ、やりきれねえよな。\n\n意識ねえんじゃ、さすがに\n\n<LNAME>もだめだろうな。\n<PAUSE>\n\n<END>",
+   "en": "Friend: Man, I can't take this.\n\nIf he is unconscious, even\n\n<LNAME> is probably done for.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "友人：よお、<LNAME>じゃないか。\n\nまじめに講義に出て単位取ってるかい。\n<PAUSE>\n\n<END>",
+   "en": "Friend: Hey, if it is not <LNAME>.\n\nGoing to class and getting your credits?\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "友人：よお、<LNAME>。\n\nまじめに働いてるか？　仕事は大変か？\n<PAUSE>\n\n<END>",
+   "en": "Friend: Hey, <LNAME>.\n\nWorking hard? Is the job rough?\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "友人：よお、<LNAME>。\n\n今日はバイトないのか？\n\nフリーターって気楽なもんだな。\n<PAUSE>\n\n<END>",
+   "en": "Friend: Hey, <LNAME>.\n\nNo part time job today?\n\nFreeters sure have it easy.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "友人：よお、<LNAME>。\n\nまだ仕事もバイトもしてないのか？\n\nそんなんで大丈夫か？\n<PAUSE>\n\n<END>",
+   "en": "Friend: Hey, <LNAME>.\n\nStill no job or part time work?\n\nAre you going to be all right?\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "友人：<LNAME>くん！？\n\nあっ、ごめんなさい。\n\nなんでもありません………\n<PAUSE>\n\n<END>",
+   "en": "Friend: <LNAME>!?\n\nOh, I'm sorry.\n\nNothing...\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "まさか、そんなわけないわよね。\n\nあたし、どうかしてるわ………\n<PAUSE>\n\n<END>",
+   "en": "No, there's no way.\n\nSomething is wrong with me...\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "友人：この辺りも物騒になったわ。\n\n帰りが夜遅いときなんて、\n\nつい振り向いちゃうの。\n<PAUSE>\n\n<CLEAR>\n誰もいないとバカみたいだけど、\n\n誰かいたらバカじゃすまないもの。\n<PAUSE>\n\n<END>",
+   "en": "Friend: This area has gotten dangerous.\n\nWhen I get home late at night,\n\nI keep looking over my shoulder.\n<PAUSE>\n\n<CLEAR>\nIf no one is there, I feel silly.\n\nBut if someone is there, silly would\nnot be the word.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "友人：<LNAME>くんが\n\nあんなことになるなんて………\n\nこれじゃ秦野さんが、かわいそう。\n<PAUSE>\n\n<END>",
+   "en": "Friend: To think something like that\n\nhappened to <LNAME>...\n\nPoor Miss Hatano.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "友人：<LNAME>くん。\n\nちゃんと講義に出なさいよ。\n\n試験前にノート貸せって言ってもダメよ。\n<PAUSE>\n\n<END>",
+   "en": "Friend: <LNAME>. Go to your\nlectures properly. Don't ask to borrow\nmy notes before exams.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "友人：<LNAME>くん元気？\n\n仕事がんばってね。\n<PAUSE>\n\n<END>",
+   "en": "Friend: Are you well, <LNAME>?\n\nKeep working hard.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "友人：今、何のバイトやってるの？\n\n<LNAME>くん。\n<PAUSE>\n\n<CLEAR>\nどうせ働くならバイトじゃなくて\n\nちゃんと就職した方がいいんじゃない？\n<PAUSE>\n\n<END>",
+   "en": "Friend: What part time job are you\n\ndoing now, <LNAME>?\n<PAUSE>\n\n<CLEAR>\nIf you're going to work anyway,\n\nshouldn't you get a real job?\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "友人：<LNAME>くん、\n\nちゃんと生活してるの？\n<PAUSE>\n\n<CLEAR>\nいくら不景気だからって、\n\n仕事なんか探せばいくらでもあるわよ。\n<PAUSE>\n\n<END>",
+   "en": "Friend: <LNAME>,\n\nare you living properly?\n<PAUSE>\n\n<CLEAR>\nEven in a bad economy,\n\nthere are plenty of jobs if you look.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "近所のおばさん：まったく、<CITY>市は\n\n下水道の工事やってんのかしら。\n<PAUSE>\n\n<CLEAR>\nこのごろ水がキタナイのよ。\n\nマンホールのフタから臭いは出るし、\n\nほんとに、どうなってるのかしら。\n<PAUSE>\n\n<END>",
+   "en": "Nbr: Honestly, is <CITY> doing sewer\nwork or not?\n<PAUSE>\n\n<CLEAR>\nThe water has been filthy lately.\nThere's a smell from the manhole\ncovers, and I wonder what's going on.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "近所のおばさん：……あら？\n\nちょっとちょっと、あんた！\n\nＴＶに出てた人じゃないの？\n<PAUSE>\n\n<CLEAR>\n確か、お昼のニュースに出てたでしょ。\n\n再開発の話じゃなくて、\n\nあらら、なんの話でしたっけ……\n<PAUSE>\n\n<END>",
+   "en": "Nbr: ...Oh?\n\nWait, wait, you!\n\nAre you not the person I saw on TV?\n<PAUSE>\n\n<CLEAR>\nI'm sure you were on the noon news.\n\nNot the redevelopment story,\n\noh dear, what was it about...\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "近所のおばさん：ちょっとちょっと\n\n聞いた？　<FNAME>さん家の息子が、\n\n入院したんですって。\n<PAUSE>\n\n<CLEAR>\nなんでも工事現場で倒れていたらしくて、\n\n原因がわからないんですって。\n<PAUSE>\n\n<CLEAR>\n変なことする子には、\n\n見えなかったんだけどねぇ………\n<PAUSE>\n\n<END>",
+   "en": "Nbr: Wait, wait,\n\ndid you hear? The son from the\n\n<FNAME> house was hospitalized.\n<PAUSE>\n\n<CLEAR>\nThey say he was found collapsed\n\nat a construction site, and no one\nknows why.\n<PAUSE>\n\n<CLEAR>\nHe didn't look like the sort of boy\n\nwho would do anything strange...\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "近所のおばさん：あーら、おはようさん。\n\n学生さんは、お休みが多くていいわねぇ。\n<PAUSE>\n\n<END>",
+   "en": "Nbr: Well, good morning.\n\nStudents get so many days off.\nHow nice.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "近所のおばさん：あーら、おはようさん。\n\n景気悪くて大変よねぇ。\n<PAUSE>\n\n<END>",
+   "en": "Nbr: Well, good morning. Times are\nhard with the economy so bad.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "近所のおばさん：あーら、おはようさん。\n\n景気悪くて大変よねぇ。\n<PAUSE>\n\n<END>",
+   "en": "Nbr: Well, good morning. Times are\nhard with the economy so bad.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "近所のおばさん：あーら、おはようさん。\n\n景気悪くて大変よねぇ。\n<PAUSE>\n\n<END>",
+   "en": "Nbr: Well, good morning. Times are\nhard with the economy so bad.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "近所の人：自業自得だな。\n\n神聖な神社を移そうとするから、\n\nバチがあたるんだ。\n<PAUSE>\n\n<END>",
+   "en": "Nbr: They brought it on themselves.\n\nThey tried to move a sacred shrine,\n\nso divine punishment struck them.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "近所の人：いい眼をしてるな………\n\nクローバージムの選手か？　いや違うな。\n<PAUSE>\n\n<CLEAR>\nまるで、あんちゃんだけが大事を\n\n抱え込んでいるように見えるぜ。\n\n………ときには息抜きも必要だぞ。\n<PAUSE>\n\n<END>",
+   "en": "Nbr: You have good eyes... Are you a\nClover Gym fighter? No, I guess not.\n<PAUSE>\n\n<CLEAR>\nYou look like you're carrying something\nimportant all by yourself. ...Sometimes\nyou need to take a breather.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "近所の人：ふう、最近の若い者は、\n\n礼儀ってもんを知らねえらしい。\n\n仁義を忘れた奴は、ただのチンピラだ。\n<PAUSE>\n\n<END>",
+   "en": "Nbr: Hmph. Young people these days\ndon't seem to know manners. Anyone\nwho forgets honor is just a punk.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "近所の人：なんだその格好は？\n\nまったく最近の若造は\n\nチャラチャラしやがって。\n<PAUSE>\n\n<END>",
+   "en": "Nbr: What's with that outfit?\n\nYoung punks these days\n\nare all flash and no sense.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "近所の人：ふう………\n\nお兄さんは青春だなぁ。\n<PAUSE>\n\n<END>",
+   "en": "Nbr: Hmph...\n\nYou're young, brother.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "近所の人：ふう、青春時代は\n\nとうに昔の話か………\n\nお兄さんもすぐだぞ。\n<PAUSE>\n\n<END>",
+   "en": "Nbr: Hmph. My youth is\n\nlong behind me now...\n\nYours will be too, soon enough.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "近所の人：ふう、若さか………\n\n俺の可能性は、つぶれちまったが\n\nお兄さんは、そうなるなよ。\n<PAUSE>\n\n<END>",
+   "en": "Nbr: Hmph. Youth...\n\nMy chances are all crushed,\n\nbut don't let that happen to you.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "近所の人：ふう………\n\n働くって字を忘れちまったなぁ。\n\nお兄さんも俺と同じか………\n<PAUSE>\n\n<END>",
+   "en": "Nbr: Hmph...\n\nI've forgotten how work is spelled.\n\nAre you the same as me, brother...?\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "高校の後輩：神社で心霊現象が\n\n起きるんですって。\n\n見たいけど、怖いから私は行かないの。\n<PAUSE>\n\n<END>",
+   "en": "Jr: They say psychic\n\nphenomena are happening at the shrine.\n\nI want to see, but I'm too scared to go.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "高校の後輩：なにか変なのよ。\n\nそこの家のあたりが、気味悪くて。\n<PAUSE>\n\n<CLEAR>\nなにがどうとは、具体的には\n\n言えないんだけど………\n\nなんとなく悪い予感がするのよ。\n<PAUSE>\n\n<END>",
+   "en": "Jr: Something is strange. The area\naround that house feels creepy.\n<PAUSE>\n\n<CLEAR>\nI can't say exactly what is wrong... I\njust have a bad feeling.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "高校の後輩：ビックリしたわー。\n\nガス爆発の音ってすごいのね。\n<PAUSE>\n\n<CLEAR>\n映画よりも、すごい音したのよ。\n\nホント、ホント、ホント、驚いたわ。\n<PAUSE>\n\n<END>",
+   "en": "Jr: That shocked me.\n\nA gas explosion is really loud.\n<PAUSE>\n\n<CLEAR>\nIt was louder than in the movies.\n\nReally, really, really shocking.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "高校の後輩：あの……もしかして、\n\nＴＶドラマに出てる工藤優作さんですか？\n<PAUSE>\n\n<CLEAR>\nえ、違うの？\n\nだったらよかったのに………\n<PAUSE>\n\n<END>",
+   "en": "Jr: Um... are you\n\nKudo Yusaku from the TV drama?\n<PAUSE>\n\n<CLEAR>\nOh, you're not?\n\nToo bad...\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "高校の後輩：この前、初めて、\n\n銃の音を聞いたの。パーンて音だったわ。\n<PAUSE>\n\n<CLEAR>\nとっても、こわかった。\n\n銃犯罪とかって、もう\n\n他人事じゃすまないのね。\n<PAUSE>\n\n<END>",
+   "en": "Jr: The other day,\n\nI heard a gun for the first time.\nIt went bang.\n<PAUSE>\n\n<CLEAR>\nIt was so scary.\n\nGun crime isn't something\n\nwe can treat as someone else's problem.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "高校の後輩：すごい服装ですね。\n\n今日、氷川神社のお祭りでしたっけ？\n<PAUSE>\n\n<CLEAR>\nそういえばあの神社、移転するのよね。\n\nマメを食べにくるハトが可愛かったのに\n\n残念だわ。\n<PAUSE>\n\n<END>",
+   "en": "Jr: What an outfit.\n\nIs Hikawa Shrine having\na festival today?\n<PAUSE>\n\n<CLEAR>\nCome to think of it, that shrine\n\nis moving. The birds that came to eat\n\nbeans were so cute. What a shame.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "高校の後輩：<FNAME>先輩！\n\n大学生の生活って、どんなものですか？\n\n今度、受験の相談にのって下さいね。\n<PAUSE>\n\n<END>",
+   "en": "Jr: <FNAME>! What's college life\nlike? Please advise me on entrance\nexams next time.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "高校の後輩：<FNAME>先輩！\n\nお仕事の調子どうです？\n\nたまには後輩の顔でも見に来て下さいね。\n<PAUSE>\n\n<END>",
+   "en": "Jr: <FNAME>! How is work\ngoing? Come see your old junior once\nin a while.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "高校の後輩：<FNAME>先輩！\n\n今、何のバイトやってるんですか？\n\nたまには後輩の顔でも見に来て下さいよ。\n<PAUSE>\n\n<END>",
+   "en": "Jr: <FNAME>! What part time job\nare you doing now? Come see your old\njunior once in a while.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "高校の後輩：<FNAME>先輩！\n\nぶらぶらしてるのも、いいですけど、\n\nたまには後輩の顔でも見に来て下さいよ。\n<PAUSE>\n\n<END>",
+   "en": "Jr: <FNAME>! It's fine to wander\n\naround, but come see your\n\nold junior sometimes.\n<PAUSE>\n\n<END>\n"
+  },
+  {
+   "jp": "近所の人：神社で工事なんかして、\n\nスサノオのタタリが怖くないんかね。\n\n俺、結構、信心深いんだよ。\n<PAUSE>\n\n<END>",
+   "en": "Nbr: Doing construction at a shrine? Are\nthey not afraid of Susano-o's curse? I'm\npretty devout, you know.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "近所の人：おい！　おい！\n\nこの先、なぜか行けないんだ。\n<PAUSE>\n\n<CLEAR>\nなんかヤバイぜ、なんかがよ！！\n<PAUSE>\n\n<END>",
+   "en": "Nbr: Hey! Hey!\n\nFor some reason, I can't go past here.\n<PAUSE>\n\n<CLEAR>\nSomething is bad. Something!\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "近所の人：すげぇ、爆発だったぜ。\n\n俺の目の前で、ドカーンだよ。\n\n危なく死ぬところだった、マジで！！\n<PAUSE>\n\n<END>",
+   "en": "Nbr: That was one huge explosion.\n\nIt went boom right in front of me.\n\nI almost died. Seriously!\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "近所の人：あんた、いい服着てるな。\n\nイカスよ、イカス。マジで。\n<PAUSE>\n\n<END>",
+   "en": "Nbr: Nice clothes.\n\nThey're sharp. Seriously sharp.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "近所の人：なんだかよぉ、\n\nいきなりアパート値上げだぜ。\n\nこいつも、なんたら議員のせいか？\n<PAUSE>\n\n<END>",
+   "en": "Nbr: You know,\n\nmy apartment rent suddenly went up.\n\nIs this that councilman's fault too?\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "近所の人：おい、顔色すっげえ悪いぞ。\n\n大丈夫かよ、おめえ。\n<PAUSE>\n\n<CLEAR>\nまるで死体が歩いてるみてえだぜ。\n\nマジで。\n<PAUSE>\n\n<END>",
+   "en": "Nbr: Hey, you look awful.\n\nAre you all right?\n<PAUSE>\n\n<CLEAR>\nYou look like a corpse walking around.\n\nSeriously.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "近所の人：おっと、<LNAME>じゃん。\n\n明日のパン教、文化人類学だっけ？\n\nフラ語はたしか休講だよな。\n<PAUSE>\n\n<END>",
+   "en": "Nbr: Oh, <LNAME>. Tomorrow's\ngeneral ed is cultural anthropology,\nright? French is canceled, I think.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "近所の人：おっと、<LNAME>じゃん。\n\n家近いわりには、ひさしぶりだよな。\n\n今度ヒマをみつけて飲みにいこうぜ。\n<PAUSE>\n\n<END>",
+   "en": "Nbr: Oh, <LNAME>.\n\nWe live close, but it has been a while.\n\nLet's find time to go drinking.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "近所の人：おっとっと、<LNAME>じゃん。\n\n明日のバイト遅れるなよ。\n\nなんてったって１日￥８０００だぜ。\n<PAUSE>\n\n<END>",
+   "en": "Nbr: Oh, <LNAME>.\n\nDon't be late for work tomorrow.\n\nIt's 8000 yen a day, after all.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "近所の人：おっとっと、<LNAME>じゃん。\n\nやっぱり、まだ生きてたのかよ。\n\n噂じゃ日本海に沈んでるぜ、お前。\n<PAUSE>\n\n<END>",
+   "en": "Nbr: Oh, <LNAME>. So you're\nstill alive after all. Rumor said you\nsank in the Sea of Japan.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "医者：<LNAME>君のご両親には\n\nわるいが正直なところ、お手上げだ。\n\n現代医学では、どうすることもできん。\n<PAUSE>\n\n<CLEAR>\nしかし、たとえ、さじがあっても我々は、\n\nそれを投げるわけには、いかない。\n<PAUSE>\n\n<END>",
+   "en": "Doctor: I feel bad for <LNAME>'s\n\nparents, but honestly, we're helpless.\n\nModern medicine can do nothing.\n<PAUSE>\n\n<CLEAR>\nBut even if we have a spoon,\n\nwe must not throw it away.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "患者：人間の体って\n\nすごく不思議だよな。\n<PAUSE>\n\n<CLEAR>\n俺は見てのとおり傷だらけだけど、\n\nあの入院患者よりも\n\nある意味、軽傷だもんな。\n<PAUSE>\n\n<END>",
+   "en": "Patient: The human body\n\nis really mysterious.\n<PAUSE>\n\n<CLEAR>\nAs you can see, I'm covered\n\nin wounds, but in a way\n\nI'm less hurt than that patient.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "研修生：意識がない状態って\n\n死んでいるの？　それとも生きているの？\n\n答を出すのが、こわい。\n<PAUSE>\n\n<CLEAR>\n医学は魔法じゃない。\n\nそんなことは、わかってるわ。\n\nだけど神様に祈りたくなるのよ。\n<PAUSE>\n\n<END>",
+   "en": "Intern: If someone is unconscious,\n\nare they dead? Or alive?\n\nI'm afraid to answer.\n<PAUSE>\n\n<CLEAR>\nMedicine isn't magic.\n\nI know that.\n\nBut I still want to pray to God.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ＯＬ：中央公園の林が、\n\n立入禁止になっちゃったの。\n\nどうしてなのかしら。\n<PAUSE>\n\n<CLEAR>\n林の奥にある池のほとりで\n\nボーッとするのが好きだったのに。\n\nあーあ、残念だなぁ。\n<PAUSE>\n\n<END>",
+   "en": "Office Lady: The woods in Central Park\n\nhave been closed off.\n\nI wonder why.\n<PAUSE>\n\n<CLEAR>\nI liked spacing out by the pond\n\ndeep in the woods.\n\nOh well. What a shame.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "市役所職員：ここ中央区は\n\n公官庁街とも呼ばれておりまして、\n\n市政の中心部にあたります。\n<PAUSE>\n\n<CLEAR>\n臨海公園ほど広くはありませんが、\n\nそこの中央公園の木々の美しさは\n\n<CITY>市で１番ですよ。\n<PAUSE>\n\n<END>",
+   "en": "Clerk: Chuo Ward is also\n\ncalled the government district.\n\nIt's the center of city administration.\n<PAUSE>\n\n<CLEAR>\nIt is not as large as Rinkai Park,\n\nbut the trees in Central Park there\n\nare the most beautiful in <CITY>.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "市役所職員：いやはや、\n\n新市庁舎に入れないんですよ。\n\n何が起きたんだか、さっぱりです。\n<PAUSE>\n\n<END>",
+   "en": "Clerk: Good grief,\n\nI can't get into the new city hall.\n\nI've no idea what happened.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "市役所職員：今日も一日、\n\nしっかり、働きましょう。\n\n職場があるだけで私は幸せなんです。\n<PAUSE>\n\n<END>",
+   "en": "Clerk: Let's work hard again today.\n\nI'm happy just to have a workplace.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "警官：きみ、そこのきみ。\n\nここで何やっとるんだ。\n\n名前は？　職業は？\n<PAUSE>\n\n<CLEAR>\nはいはい探偵さんね。\n\nこの辺りは、あんたが追いかける\n\nような事件は何もないよ。\n<PAUSE>\n\n<END>",
+   "en": "Cop: You there.\n\nWhat are you doing here?\n\nName? Occupation?\n<PAUSE>\n\n<CLEAR>\nYes, yes, a det.\n\nThere are no cases around here\n\nfor someone like you to chase.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "警官：きみ、そこのきみ。\n\nここで何やっとるんだ。\n\n名前は？　職業は？\n<PAUSE>\n\n<CLEAR>\nレイ：はいはい、ごくろうさま。\n\n面倒だから、ほっといて先に行きましょ。\n<PAUSE>\n\n<CLEAR>\n警官：あ、こら！　どこにいくんだ。\n\n待ちなさい、待てって言ってるのに！\n<PAUSE>\n\n<END>",
+   "en": "Cop: You there.\n\nWhat are you doing here?\n\nName? Occupation?\n<PAUSE>\n\n<CLEAR>\nRei: Yes, yes, thank you.\n\nThis is annoying.\nIgnore him and move on.\n<PAUSE>\n\n<CLEAR>\nCop: Hey! Where are you going?\n\nStop. I said stop!\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "図書館利用者：人はなぜ本を読むのか？\n\nそこに本があるから…ここには一生\n\nかかっても読み切れないほどの本がある。\n<PAUSE>\n\n<END>",
+   "en": "Rdr: Why read books? Because\n\nthey're there... More books here\n\nthan I could read in a lifetime.\n<PAUSE>\n\n<END>\n"
+  },
+  {
+   "jp": "図書館利用者：さっき、お化けがいた。\n\nお化けは、おばけ屋敷にいる。\n\nしかしここは図書館である。\n<PAUSE>\n\n<CLEAR>\nつまり図書館は、おばけ屋敷であり、\n\n私はお化けに襲われる………\n\nそんなバカなぁぁぁぁぁ！\n<PAUSE>\n\n<END>",
+   "en": "Rdr: There was a ghost here.\n\nGhosts belong in haunted houses.\n\nBut this is a library.\n<PAUSE>\n\n<CLEAR>\nTherefore, the library is a haunted\nhouse, and I'll be attacked by ghosts...\n\nThat's ridiculous!\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "図書館利用者：し、しまった！\n\n「日本古代文明論」がない………\n<PAUSE>\n\n<CLEAR>\nあのとき借りておけば、よかった。\n\n後悔先に立たず、天地相反することなし。\n\nまいったまいった。\n<PAUSE>\n\n<CLEAR>\nしかし、あんなカルトな本を\n\nいったい誰が借りたのだろうか？\n\nふーむ………\n<PAUSE>\n\n<END>",
+   "en": "Rdr: D-drat! \"Ancient Japanese\nCivilization Theory\" is gone...\n<PAUSE>\n\n<CLEAR>\nI should have borrowed it then. Regret\nalways comes too late, and heaven and\nearth never conflict. What a mess.\n<PAUSE>\n\n<CLEAR>\nBut who would borrow such a cultish\nbook? Hmm...\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "図書館利用者：ちょっと、\n\n読書中に話かけないでくれたまえ。\n\n今、面白いとこなんだから。\n<PAUSE>\n\n<END>",
+   "en": "Rdr: Excuse me,\n\ndon't talk to me while I'm reading.\n\nI'm at the good part.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "図書館利用者：ふむー、\n\nまだ「日本古代文明論」がない……\n\nけしからんねぇ。\n<PAUSE>\n\n<CLEAR>\n返却日を守ってもらわんと、\n\n私のように困る人間が出るのだよ。\n\nまったくもって、けしからんねぇ。\n<PAUSE>\n\n<END>",
+   "en": "Rdr: Hmm. \"Ancient Japanese\nCivilization Theory\" is still gone...\nMost improper.\n<PAUSE>\n\n<CLEAR>\nIf people don't obey return dates,\npeople like me are inconvenienced.\nAbsolutely improper.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "図書館利用者：ああ！！　キミぃ！\n\n読書中に話かけないでくれたまえよ。\n\n今、クライマックスなんだから。\n<PAUSE>\n\n<END>",
+   "en": "Rdr: Ah! You there!\n\nDon't talk to me while I'm reading.\n\nI'm at the climax.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "図書館利用者：情報化社会においては\n\n知識の価値などないに等しく、また\n\nＳＷモデルの理論はくずされている。\n<PAUSE>\n\n<CLEAR>\nＳレベルではディスコミュニケーションの\n\n関係が形成され、見えない世界との対話が\n\n進み、かくして人間意識は展開していく…\n<PAUSE>\n\n<CLEAR>\n…と、書かれているのですが、\n\n私にはまったく意味がわかりません。\n\nこれ、本当に料理の本なんでしょうか？\n<PAUSE>\n\n<END>",
+   "en": "Rdr: \"In an info society,\n\nknowledge has almost no value,\nand the SW model has collapsed.\"\n<PAUSE>\n\n<CLEAR>\n\"At S level, discommunication forms,\ntalk with the unseen world advances,\nand human consciousness unfolds...\"\n<PAUSE>\n\n<CLEAR>\n...That's what it says,\n\nbut I don't understand it at all.\n\nIs this really a cookbook?\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "図書館利用者：ここの図書館は、\n\n蔵書数が、とても多いんです。へたな\n\n大学図書館なんか問題になりません。\n<PAUSE>\n\n<END>",
+   "en": "Rdr: This library\n\nhas an enormous collection.\n\nIt puts most school libraries to shame.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "図書館利用者：い、いつのまにか、\n\n閉じこめられてしまいました。\n<PAUSE>\n\n<CLEAR>\nおまけに化け物が出るんですよ。\n\nもう恐くて、どうしていいか\n\nわかりません。\n<PAUSE>\n\n<END>",
+   "en": "Gal: S-somehow, I got locked inside.\n<PAUSE>\n\n<CLEAR>\nAnd there are monsters here too.\n\nI'm so scared, I don't know what to do.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "図書館利用者：しーっ！\n\n図書館では、し・ず・か・に。\n<PAUSE>\n\n<END>",
+   "en": "Rdr: Shh!\n\nIn the library, be qui-et.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "図書館利用者：青白いブタさんが\n\nユラユラ浮かびながら眠ってる………\n\nそんな夢を見たの。\n<PAUSE>\n\n<CLEAR>\n気持ちよさそうだったから、\n\n私も一緒になって寝ようとしたら\n\n目が覚めちゃった。\n<PAUSE>\n\n<CLEAR>\nこの夢分析の本によると、私には\n\n誘惑されたい願望があるってことだけど、\n\nそれって本当なのかしら？\n<PAUSE>\n\n<END>",
+   "en": "Rdr: I dreamed of a pale blue\n\npig sleeping while floating gently...\n\nThat was my dream.\n<PAUSE>\n\n<CLEAR>\nIt looked so comfortable\n\nthat I tried to sleep with it,\n\nand then I woke up.\n<PAUSE>\n\n<CLEAR>\nAccording to this dream analysis book,\n\nI've a desire to be tempted.\n\nCould that be true?\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "図書館利用者：うちのネコちゃん、\n\n私と話が出来るのよ。すごいでしょ。\n<PAUSE>\n\n<CLEAR>\nゴハンが欲しいときはニャーン。\n\n遊んで欲しいときはニャーン。\n\nノミをとって欲しいときはニャーン。\n<PAUSE>\n\n<CLEAR>\nね、微妙に違うでしょ。\n\n楽しいネコ会話のテキストを借りて、\n\nもっと勉強させるつもりなの。\n<PAUSE>\n\n<END>",
+   "en": "Rdr: My little cat can talk\n\nwith me. Amazing, right?\n<PAUSE>\n\n<CLEAR>\nHungry? She meows.\n\nWants to play? She meows.\n\nWants her fleas picked off? She meows.\n<PAUSE>\n\n<CLEAR>\nSee? They're subtly different.\n\nI'll borrow a fun cat conversation\n\ntextbook and study more.\n<PAUSE>\n\n<END>\n"
+  },
+  {
+   "jp": "図書館利用者：「ザ・インキュバス」って\n\n読んだことある？　女性を誘惑して、\n\n罪を重ねていく男の物語なんだけど………\n<PAUSE>\n\n<CLEAR>\nその男は何かが自由自在なんだけど、\n\nそのナニかがナニかっていうのが、\n\nこの物語の最大の謎であり、ナニなのよ。\n<PAUSE>\n\n<CLEAR>\nふう、とってもミステリーだわ。\n<PAUSE>\n\n<END>",
+   "en": "Rdr: Have you read\n\n\"The Incubus\"? It's about a man\n\nwho seduces women and piles up sins...\n<PAUSE>\n\n<CLEAR>\nThat man can use something however\n\nhe wants, but what that something is\n\nis the story's greatest mystery.\n<PAUSE>\n\n<CLEAR>\nWhew. So mysterious.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "図書館利用者：いい童話って、\n\n大人になってから読んでも面白いのよね。\n<PAUSE>\n\n<CLEAR>\nテングが出てきて、いたずらした子供を\n\nこらしめる話を読むと、不思議と\n\nおじいちゃんの顔が浮かんでくるの。\n<PAUSE>\n\n<CLEAR>\nあのころは、よく怒られたわ………\n\n今では、なつかしい思い出になっちゃった。\n<PAUSE>\n\n<END>",
+   "en": "Rdr: Good fairy tales are still fun to\nread as an adult.\n<PAUSE>\n\n<CLEAR>\nWhen I read about a tengu punishing\nnaughty children, I strangely remember\nmy grandfather's face.\n<PAUSE>\n\n<CLEAR>\nHe scolded me often back then... Now\nthey're fond memories.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "図書館利用者：すごい本の数ね。\n\nでも自分の知らない知識が、こんなに\n\nあるのかと思うと気が遠くなるわ。\n<PAUSE>\n\n<END>",
+   "en": "Rdr: What an amazing number of books.\n\nBut when I think about how much\n\nknowledge I don't know, I feel faint.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "図書館利用者：だ、誰か、助けて…\n\n変なお化けが出たのよー！\n<PAUSE>\n\n<END>",
+   "en": "Rdr: S-somebody, help...\n\nA strange ghost appeared!\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "図書館利用者：これはウワサだけど、\n\nここで殺された人がいるらしいの。\n\nウワサよ、ウワサ。\n<PAUSE>\n\n<CLEAR>\nでも火のないところに、\n\nケムリは立たないって言うでしょう……\n<PAUSE>\n\n<END>",
+   "en": "Rdr: This is just a rumor,\n\nbut they say someone was\n\nmurdered here. Just a rumor.\n<PAUSE>\n\n<CLEAR>\nBut they say where there's\n\nsmoke, there's fire...\n<PAUSE>\n\n<END>\n"
+  },
+  {
+   "jp": "図書館利用者：最近の図書館って、\n\n本だけじゃなくてビデオとかも\n\n貸し出してるのね。\n<PAUSE>\n\n<CLEAR>\nこのまえ「ファイナル・ガード」を観たの。\n\nタイトルと同名のお守りを使って、\n\n吸血鬼から逃げ回る、ホラーな映画。\n<PAUSE>\n\n<CLEAR>\nＳＦＸがすごくて、精気を吸われた人が\n\nしなびていくシーンが超リアル。\n\nゾクゾク度２００％もんよ。\n<PAUSE>\n\n<END>",
+   "en": "Rdr: Libraries lend videos\n\nnow, not just books.\n<PAUSE>\n\n<CLEAR>\nI watched \"Final Guard\" recently.\n\nThey use its namesake\n\namulet to flee vampires.\n<PAUSE>\n\n<CLEAR>\nThe SFX were amazing.\n\nThe life draining scene looked\n\nso real. It was double chills.\n<PAUSE>\n\n<END>\n"
+  },
+  {
+   "jp": "図書館利用者：この前見たホラー映画に\n\n人が精気を吸われるシーンがあるんだけど、\n\nそれがまだ頭に残ってるみたいなの。\n<PAUSE>\n\n<CLEAR>\n最近、かならず夢に出てくるのよ。\n\nだから骨董屋で、お守り買っちゃった。\n<PAUSE>\n\n<CLEAR>\nもし、正夢になったら怖いでしょう。\n\nそんなことないとは思うけど………\n\nでも、もしも………\n<PAUSE>\n\n<END>",
+   "en": "Rdr: That horror movie I saw\n\nhad a life draining scene,\nand it's still in my head.\n<PAUSE>\n\n<CLEAR>\nIt appears in my dreams lately,\nso I bought an amulet.\n<PAUSE>\n\n<CLEAR>\nIf it came true, that would be scary.\n\nI doubt it, but... what if...\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "図書館利用者：よく出来た物語って\n\nジャンルがなんであれ、読む者を\n\nひきつけて離さないのよね。\n<PAUSE>\n\n<END>",
+   "en": "Rdr: A well made story\n\nholds the reader and never lets go,\n\nno matter the genre.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "図書館利用者：このコーナー\n\n私の知らない本ばっかりあるわ。\n\n「奥様は造魔」って誰が借りるのかしら？\n<PAUSE>\n\n<END>",
+   "en": "Rdr: This corner is full of books I\ndon't know. Who would borrow \"My\nWife is a Zoma\"?\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "女：もう、いつまでたっても\n\n博物館に入れないじゃない！\n\nちょっと、どうなってるのぉ？\n<PAUSE>\n\n<CLEAR>\n男：ど、どうやら修復作業に\n\n時間がかかるらしくて………\n<PAUSE>\n\n<CLEAR>\n女：つまり、入れないんでしょ。\n\nはっきり言いなさいよ！\n\n時間のムダでしょう、時間の！！\n<PAUSE>\n\n<CLEAR>\n男：そ、そんなに言わなくても\n\nいいじゃないか！\n\n僕は君のゲボクじゃないんだ！！\n<PAUSE>\n\n<CLEAR>\n女：え、違うの？\n\nうっそー、信じられなーい。\n<PAUSE>\n\n<END>",
+   "en": "Woman: Come on, we still can't\n\nenter the museum!\n\nWhat's going on?\n<PAUSE>\n\n<CLEAR>\nMan: I-it seems restoration is slow...\n<PAUSE>\n\n<CLEAR>\nWoman: So we can't go in.\n\nSay it clearly! You're wasting my time!\n<PAUSE>\n\n<CLEAR>\nMan: Y-you don't have\nto say it like that!\n\nI'm not your servant!\n<PAUSE>\n\n<CLEAR>\nWoman: Huh? You're not?\n\nNo way. I can't believe it.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "男：君が観たがっていた展示物、\n\n盗まれたらしいんだけど………\n<PAUSE>\n\n<CLEAR>\n女：それで、その後の行方はどうなったの？\n<PAUSE>\n\n<CLEAR>\n男：え？　さぁ、そこまでは知らないよ。\n\nまさか僕に、探偵まがいのことをしろ、\n\nなんて言うんじゃないよね………\n<PAUSE>\n\n<CLEAR>\n女：言うに決まってるじゃない！\n\nわかんないのぉ？　私の気持ちぃ！\n\nもう、信じられなーい。\n<PAUSE>\n\n<END>",
+   "en": "Man: The exhibit you wanted\n\nwas apparently stolen...\n<PAUSE>\n\n<CLEAR>\nWoman: And where did it go?\n<PAUSE>\n\n<CLEAR>\nMan: Huh? I don't know that much.\nYou're not telling me to play det,\nare you...?\n<PAUSE>\n\n<CLEAR>\nWoman: Of course I am!\nDon't you understand how I feel?\nI just can't believe you.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "女：ちょっとぉー、\n\n博物館、閉まってるじゃない。\n\nどうするのよ、これからー。\n<PAUSE>\n\n<CLEAR>\n男：あれ、おかしいなぁ。\n\n新聞の美術らんには、\n\n今日からだって書いてあったのに。\n<PAUSE>\n\n<CLEAR>\n女：そんなこと知らないわよ。\n\nチケットガイドで確かめなかったの？\n<PAUSE>\n\n<CLEAR>\n男：ごめん、時間なくて……\n<PAUSE>\n\n<CLEAR>\n女：何でしないのよ。信じられなーい。\n<PAUSE>\n\n<END>",
+   "en": "Woman: Heeey, the museum is closed.\nWhat do we do now?\n<PAUSE>\n\n<CLEAR>\nMan: Huh, that's strange.\nThe arts column said it started today.\n<PAUSE>\n\n<CLEAR>\nWoman: I don't care.\nDidn't you check at the ticket office?\n<PAUSE>\n\n<CLEAR>\nMan: Sorry, I didn't have time...\n<PAUSE>\n\n<CLEAR>\nWoman: Why not? I can't believe you.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "女：青い変な像の前で\n\n待ってるって、言ったじゃない。\n\nなんで図書館の前にいたのよ！\n<PAUSE>\n\n<CLEAR>\n男：ごめん。喫茶店の横でビル工事を\n\nしてるだろう。そこで曲る所を\n\n間違えたらしくて、道に迷っちゃった……\n<PAUSE>\n\n<CLEAR>\n女：何で迷うのよ。信じられなーい。\n<PAUSE>\n\n<END>",
+   "en": "Woman: I told you I would wait in\nfront of the weird blue statue. Why\nwere you in front of the library!\n<PAUSE>\n\n<CLEAR>\nMan: Sorry. There's construction beside\nthe cafe. I must have turned the wrong\nway there and got lost...\n<PAUSE>\n\n<CLEAR>\nWoman: Why would you get lost? I\ncan't believe you.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "男：博物館、ずいぶんと\n\n荒らされたみたいだね。\n<PAUSE>\n\n<CLEAR>\n女：内装とか、ずいぶんひどく汚された\n\nみたいよ。何も盗まれなかったのが、\n\n救いといえば救いかしら。\n<PAUSE>\n\n<CLEAR>\n男：そうだね。\n\nでも、ただのドロボウの仕業じゃないなぁ。\n\n嫌がらせだとしたら、ヒドイことだよ。\n<PAUSE>\n\n<END>",
+   "en": "Man: The museum seems to have\n\nbeen vandalized pretty badly.\n<PAUSE>\n\n<CLEAR>\nWoman: The interior and everything\n\nwere dirtied terribly. I suppose the\n\none relief is that nothing was stolen.\n<PAUSE>\n\n<CLEAR>\nMan: True. But it wasn't\n\njust a normal thief.\n\nIf it was harassment, that's awful.\n<PAUSE>\n\n<END>\n"
+  },
+  {
+   "jp": "男：博物館、ずいぶんと\n\n荒らされたみたいだね。\n<PAUSE>\n\n<CLEAR>\n女：めぼしい物は、あらかた\n\n盗まれちゃったみたいよ。\n<PAUSE>\n\n<CLEAR>\n男：まったく、ヒドイことする奴が\n\nいるもんだ。きっと、闇ルートで金に\n\n換えて、高飛びするんだろうな。\n<PAUSE>\n\n<END>",
+   "en": "Man: The museum seems to have been\n\nvandalized pretty badly.\n<PAUSE>\n\n<CLEAR>\nWoman: It looks like almost everything\n\nvaluable was stolen.\n<PAUSE>\n\n<CLEAR>\nMan: Some people do awful things.\n\nThey will probably sell it for cash\n\nthrough black market channels and flee.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "男：博物館は、休館中らしいね。\n\nまあ、珍しいことでもないけど。\n<PAUSE>\n\n<CLEAR>\n女：つい最近まで、\n\n図書館も休館中だったのよね。\n\n市で、施設の総点検でもしてるのかしら。\n<PAUSE>\n\n<END>",
+   "en": "Man: The museum is apparently closed.\nWell, that's not so unusual.\n<PAUSE>\n\n<CLEAR>\nWoman: The library was closed until\njust recently too. Maybe the city is\ninspecting all its facilities.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "男：そこに立っている青い像は、\n\n踊るボディコン娘の像、と呼ばれています。\n<PAUSE>\n\n<CLEAR>\n女：<CITY>市の議員さんが\n\n建てたんですって。それにしても\n\nワケわかんない、カタチですよね。\n<PAUSE>\n\n<END>",
+   "en": "Man: The blue statue standing there is\nthe \"Dancing Bodycon Girl.\"\n<PAUSE>\n\n<CLEAR>\nWoman: A <CITY> councilman had it\nbuilt. Even so, what a baffling shape.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "夫：ここは、いい公園だよね。\n\n図書館や博物館があって、\n\nなぜか病院まである。\n<PAUSE>\n\n<CLEAR>\n天気はいいし、家族３人で、\n\n公園を歩くのは幸せだなあ。\n<PAUSE>\n\n<CLEAR>\n妻：あなた、\n\n３人じゃなくて………\n\n………４人なの。\n<PAUSE>\n\n<CLEAR>\n夫：………ええっ、本当かい？\n<PAUSE>\n\n<END>",
+   "en": "H: This is a nice park.\n\nIt has a library, a museum,\n\nand for some reason, even a hospital.\n<PAUSE>\n\n<CLEAR>\nThe weather is nice, and walking\n\nthrough the park as a family of three\nmakes me happy.\n<PAUSE>\n\n<CLEAR>\nW: Dear, not three...\n\n...four.\n<PAUSE>\n\n<CLEAR>\nH: ...What? Really?\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "夫：博物館は、しばらく休館だそうだよ。\n\nもしかして清掃期間なのかな。\n<PAUSE>\n\n<CLEAR>\n妻：１、２、３、４階建てですから、\n\nお掃除も大変なんでしょうね。\n\n今日はあきらめましょう。\n<PAUSE>\n\n<CLEAR>\n夫：しかたがないねえ。\n\nそれじゃあ日向ぼっこでもしながら、\n\nお腹の子供の、名前でも考えようか。\n<PAUSE>\n\n<CLEAR>\n妻：そうですねぇ。\n\n一人は、あなたの名前から１文字とって、\n\nもう一人の方はお母さまから………\n<PAUSE>\n\n<CLEAR>\n夫：え？　もう一人って……？\n<PAUSE>\n\n<CLEAR>\n妻：あなた………\n\n実は、ふた子だったの。\n<PAUSE>\n\n<CLEAR>\n夫：………ええっ、本当かい？\n<PAUSE>\n\n<END>",
+   "en": "H: The museum is closed a while.\n\nMaybe it's cleaning.\n<PAUSE>\n\n<CLEAR>\nW: Four floors must be hard to clean.\n\nLet's give up today.\n<PAUSE>\n\n<CLEAR>\nH: I suppose so.\n\nLet's sit in the sun and name the baby.\n<PAUSE>\n\n<CLEAR>\nW: Yes. One name can use yours,\nand the other your mother's...\n<PAUSE>\n\n<CLEAR>\nH: Huh? The other...?\n<PAUSE>\n\n<CLEAR>\nW: Dear...\n\nThey're actually twins.\n<PAUSE>\n\n<CLEAR>\nH: ...What? Really?\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "子供：パパァ、ケンちゃんが\n\nお化けを見たんだって。\n<PAUSE>\n\n<CLEAR>\nパパ：博物館でかい？\n\nそれは怖いねえ。いいかい、\n\nお化けにあったら、走って逃げるんだよ。\n<PAUSE>\n\n<CLEAR>\nママ：大丈夫よ、いい子にしていれば\n\n何も怖いこと、ないんだから。それに\n\n来年からミーコも４人の、お姉さんなのよ。\n<PAUSE>\n\n<CLEAR>\n夫：え？　４人のって……？\n<PAUSE>\n\n<CLEAR>\n妻：あなた………\n\n実は、三つ子だったの。\n<PAUSE>\n\n<CLEAR>\n夫：………ええっ、本当かい？\n<PAUSE>\n\n<END>",
+   "en": "Child: Daddy, Ken said he saw a ghost.\n<PAUSE>\n\n<CLEAR>\nDaddy: At the museum? That's scary. If\nyou meet a ghost, run away.\n<PAUSE>\n\n<CLEAR>\nMommy: It's all right. Good children\nhave nothing to fear. Next year Miko\nwill be big sister to four children.\n<PAUSE>\n\n<CLEAR>\nH: Huh? Four children...?\n<PAUSE>\n\n<CLEAR>\nW: Dear... They're actually triplets.\n<PAUSE>\n\n<CLEAR>\nH: ...What? Really?\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "夫：今日も、いい天気だね。\n\nこんなに素晴らしい日を、家族３人で…\n\nいや４人、いやいや６人だったね。\n<PAUSE>\n\n<CLEAR>\n妻：あなた、もしかすると\n\n６人どころじゃないかもしれないの。\n<PAUSE>\n\n<CLEAR>\n夫：………ええっ、本当かい？\n<PAUSE>\n\n<END>",
+   "en": "H: Nice weather today. On a wonderful\nday like this, our family of three...\nNo, four. No, six.\n<PAUSE>\n\n<CLEAR>\nW: Dear, it may be more than six.\n<PAUSE>\n\n<CLEAR>\nH: ...What? Really?\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "容疑者：どないなっとるんだ。\n\n警察も仮装パーティーなんて、やるんか？\n<PAUSE>\n\n<CLEAR>\nギャーギャー叫びながら、\n\n悪魔みたいなのが、うぞうぞと\n\n歩き回ってるんだぜ。\n<PAUSE>\n\n<CLEAR>\n俺も悪いことは、かなりやった方だが、\n\n奴らのつけてる仮面ほど、\n\nまがまがしい表情は見たことがねえよ。\n<PAUSE>\n\n<END>",
+   "en": "Suspect: What's going on? Do the\n\npolice hold costume parties now?\n<PAUSE>\n\n<CLEAR>\nThings that look like\n\ndemons are crawling around,\n\nscreaming their heads off.\n<PAUSE>\n\n<CLEAR>\nI've done plenty of bad things,\n\nbut I've never seen faces as\n\nevil as the masks they wear.\n<PAUSE>\n\n<END>\n"
+  },
+  {
+   "jp": "警官：ひえー、悪魔が出たあ！\n\n悪魔だ、やつらは悪魔なんだ。\n\nお、俺は警官だぞぉ！\n<PAUSE>\n\n<CLEAR>\nそうだ、俺は知らん。\n\nあいつらの相手は\n\n自衛隊が、すればいいんだ！\n<PAUSE>\n\n<END>",
+   "en": "Cop: Eek! Demons!\n\nDemons! They're demons!\n\nI-I'm a police officer!\n<PAUSE>\n\n<CLEAR>\nRight. I know nothing.\n\nThe Self Defense Forces\n\ncan deal with them!\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "婦人警官：ど、どういうこと？\n\n警部は留置所に入れられてるし、\n\n廊下には悪魔があふれてる！\n<PAUSE>\n\n<CLEAR>\nなぜ？　なぜなの？\n\nもうイヤー！\n\n誰か教えてよ！！\n<PAUSE>\n\n<END>",
+   "en": "Policewoman: W-what's happening?\n\nThe inspector is in a holding cell,\n\nand the halls are full of demons!\n<PAUSE>\n\n<CLEAR>\nWhy? Why?\n\nI can't take this!\n\nSomeone tell me what's going on!\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "学生：やっと騒ぎもおさまったか。\n\nまったく化物やら悪魔やらが、\n\n出たとか出ないとか、あーアホらし。\n<PAUSE>\n\n<CLEAR>\nしっかし学食ぐらいなら、\n\n入れてくれても、よかったんじゃねえか。\n\nビンボな俺にはこたえたぜ。\n<PAUSE>\n\n<END>",
+   "en": "Stu: The fuss finally settled down.\nMonsters, demons, all that showed up or\ndidn't show up stuff. How stupid.\n<PAUSE>\n\n<CLEAR>\nStill, they could have at least let me\ninto the cafeteria. That was rough on a\nbroke guy like me.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "学生：ちいっす。\n\nあれっ、二人でどこに行くのかなぁ。\n\nもしかして君たちノリノリ？\n<PAUSE>\n\n<CLEAR>\n久美子：ノリノリ？\n\n意味がわからないわ。\n\nそれは日本語なのかしら？\n<PAUSE>\n\n<CLEAR>\n学生：いや、だから、\n\nつまり男と女がですね………\n\nえーと何でもないっす。\n<PAUSE>\n\n<CLEAR>\n………<FNAME>、何笑ってんだよ。\n\nお前だって一般ピープルなんだからな。\n\nいつまでも、のぼせてんなよ。\n<PAUSE>\n\n<END>",
+   "en": "Stu: Hey. Where are you two going?\n\nAre you two getting in the mood?\n<PAUSE>\n\n<CLEAR>\nK: Getting in the mood?\n\nI don't understand. Is that Japanese?\n<PAUSE>\n\n<CLEAR>\nStu: No, I mean,\nwhen a man and woman...\n\nUh, never mind.\n<PAUSE>\n\n<CLEAR>\n... <FNAME>, why laugh?\nYou're common people too.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "学生：ちいっす。久美子お嬢さんは、\n\n今日も研究室に行くのかな、\n\nと思って声かけたら誰？　その男。\n<PAUSE>\n\n<CLEAR>\nあのー………\n\n秦野さんのお兄さんですか？\n<PAUSE>\n\n<CLEAR>\n久美子：違います。\n<PAUSE>\n\n<CLEAR>\n学生：ま、まさか彼氏？\n<PAUSE>\n\n<CLEAR>\n久美子：違います。\n<PAUSE>\n\n<CLEAR>\n学生：だと思った。\n\n秦野さんとは、つり合わないもんなぁ。\n<PAUSE>\n\n<CLEAR>\n残念だったね、おにいさん。\n\nはっはっはっ。\n<PAUSE>\n\n<END>",
+   "en": "Stu: Hey. I called out to Miss Kumiko,\n\nbut who is that guy?\n<PAUSE>\n\n<CLEAR>\nUh... Is he your brother, Miss Hatano?\n<PAUSE>\n\n<CLEAR>\nK: No.\n<PAUSE>\n\n<CLEAR>\nStu: N-no way. Your boyfriend?\n<PAUSE>\n\n<CLEAR>\nK: No.\n<PAUSE>\n\n<CLEAR>\nStu: I thought not.\nHe doesn't suit you, Miss Hatano.\n<PAUSE>\n\n<CLEAR>\nToo bad, buddy. Ha ha ha.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "久美子：なんて失礼な人！\n\n………ごめんね、<LNAME>君。\n\n自分だけ、かばうようなこと言って……\n<PAUSE>\n\n<END>",
+   "en": "K: What a rude person! ...I'm sorry,\n<LNAME>. I said it as if I were\nonly defending myself...\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "学生：なんだ、お前。\n\n俺に何か用かよ………\n<PAUSE>\n\n<END>",
+   "en": "Stu: What do you want?\n\nDo you need something from me...?\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "警官：おい、大学付近は立入禁止だ。\n\nすぐに、ここから立ち去りなさい。\n<PAUSE>\n\n<END>",
+   "en": "Cop: Hey, the area around the\nschool is off limits.\n\nLeave at once.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "学生：え？　チケット売り場？\n\nチケットガイドは矢来区だぜ。\n<PAUSE>\n\n<END>",
+   "en": "Stu: Huh? The ticket counter?\n\nThe ticket office is in Yarai Ward.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "女子大生：失敗したわ。\n\nしばらく学校サボってたら、\n\n話題に乗り遅れちゃったじゃない！\n<PAUSE>\n\n<CLEAR>\nねえねえ、いったい大学で何があったの？\n\n教授は見つかったの？　もーくやしいなぁ。\n\nすぐに、友達から情報収集しなきゃ。\n<PAUSE>\n\n<END>",
+   "en": "Stu: I messed up. I skipped school for\n\na while, and now I missed all the news!\n<PAUSE>\n\n<CLEAR>\nWhat happened at school?\n\nDid they find the prof? Ugh! I need\n\nto get the scoop from my friends.\n<PAUSE>\n\n<END>\n"
+  },
+  {
+   "jp": "女子大生：ハーイ、久美子、<FNAME>君。\n\n吾妻教授のゼミどう？　あの先生\n\n変人だって噂、本当なんでしょ。\n<PAUSE>\n\n<CLEAR>\nああいうタイプは\n\nほんと何するかわからないから、\n\n気をつけなさいよー。\n<PAUSE>\n\n<CLEAR>\nそうそう、わたしも今日\n\n初めて知ったんだけど、裏口なら\n\n東側から回って行った方が早いわよ。\n<PAUSE>\n\n<END>",
+   "en": "Stu: Hi, Kumiko, <FNAME>.\n\nHow is Prof Azuma's seminar?\nIs it true he's strange?\n<PAUSE>\n\n<CLEAR>\nYou never know what his type will do,\nso be careful.\n<PAUSE>\n\n<CLEAR>\nOh, I learned today the back entrance\nis faster from the east.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "女子大生：ハーイ、久美子。\n\nゼミの研究発表、次は久美子の番でしょ。\n\n大変よねー。\n<PAUSE>\n\n<CLEAR>\n吾妻教授って、変わり者だって\n\n聞いてたけど、ほんとに変人なんだもの。\n\n講義はまあ面白いからいいけど。\n<PAUSE>\n\n<CLEAR>\nそうそう、裏口って、\n\n東側から回って行った方が\n\n近道だったのね。今日、初めて知ったわ。\n<PAUSE>\n\n<END>",
+   "en": "Stu: Hi, Kumiko.\n\nYour seminar report is next, right?\n\nThat's rough.\n<PAUSE>\n\n<CLEAR>\nI heard Prof Azuma was odd,\nbut he really is a weirdo.\n\nHis lectures are fun, though.\n<PAUSE>\n\n<CLEAR>\nOh, the back entrance is faster\nfrom the east. I learned that today.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "女子大生：あの、何か御用ですか？\n\n断っておきますけど、この辺りは\n\n警官の巡回区域になっています。\n<PAUSE>\n\n<CLEAR>\nつまり私が大声を出せば\n\n警官がすぐにかけつけてくれる、\n\nということです。\n<PAUSE>\n\n<CLEAR>\nいたずらしようなんて\n\n思わない方が賢明ですよ。\n<PAUSE>\n\n<END>",
+   "en": "Stu: Um, do you need something?\n\nI should warn you,\n\npolice patrol this area.\n<PAUSE>\n\n<CLEAR>\nThat means if I scream,\n\nan officer will come running right away.\n<PAUSE>\n\n<CLEAR>\nSo you had better not\n\ntry anything funny.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "警官：キミ！　そこのキミ！\n\nここは警戒区域に指定されているんでね、\n\nうろちょろ、されると困るんだよ。\n<PAUSE>\n\n<END>",
+   "en": "Cop: You! You there!\n\nThis area has been designated\n\nas a security zone, so don't wander.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "女子大生：<FNAME>君、どうしたの？\n\nははーん、久美子のおつかいでしょ。\n<PAUSE>\n\n<CLEAR>\nごくろう様ねぇ。\n\nチケットガイドは矢来区にあるわよ。\n<PAUSE>\n\n<END>",
+   "en": "Stu: What's it, <FNAME>?\n\nAha, running an errand for Kumiko?\n<PAUSE>\n\n<CLEAR>\nGood work.\n\nThe ticket office is in Yarai Ward.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "女子大生：あなた、誰？\n\nああ、裏門のところで\n\n久美子と一緒にいた人………\n<PAUSE>\n\n<CLEAR>\nふーん、チケットを取りに行くんだ。\n\nチケットガイドは矢来区にあるわよ。\n<PAUSE>\n\n<END>",
+   "en": "Stu: Who are you?\n\nOh, the person who was\n\nwith Kumiko at the back gate...\n<PAUSE>\n\n<CLEAR>\nHmm, you're going to pick up tickets.\n\nThe ticket office is in Yarai Ward.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "白衣の女学生：いったい、警察は\n\n何のために大学を封鎖してたのかしら？\n<PAUSE>\n\n<CLEAR>\n噂では、吾妻教授の研究が事件のカギを\n\n握っているみたいだけど、あの\n\n「日本古代文明論」にどんな謎が……？\n<PAUSE>\n\n<CLEAR>\n研究室には、まだデータが残っているし、\n\n教授はここ<CITY>市にこだわっていたから、\n\nそう遠くには行かないはず………\n<PAUSE>\n\n<CLEAR>\nやっぱり、本人に聞かないと、\n\n事件の真相はわからないわね。\n<PAUSE>\n\n<CLEAR>\nもっとも、教授が\n\nまだ生きていればの話だけど………\n<PAUSE>\n\n<END>",
+   "en": "Lab: Why did the police\n\nseal off the school?\n<PAUSE>\n\n<CLEAR>\nRumor says Azuma's research is key,\n\nbut what mystery is hidden in \"Ancient\n\nJapanese Civilization Theory\"...?\n<PAUSE>\n\n<CLEAR>\nThe lab still has data, and\n\nhe was obsessed with <CITY>, so\n\nhe can't have gone far...\n<PAUSE>\n\n<CLEAR>\nWe won't know the truth\n\nunless we ask him.\n<PAUSE>\n\n<CLEAR>\nIf the prof is still alive...\n<PAUSE>\n\n<END>\n"
+  },
+  {
+   "jp": "白衣の女学生：こんにちは秦野さん。\n\nふーん、<FNAME>君も一緒なんだ。\n\nもしかして、つきあってるとか？\n<PAUSE>\n\n<CLEAR>\n久美子：そ、そんなんじゃ、ありません！\n\n<LNAME>君は、ただの友達で\n\n先輩が考えているような関係では……\n<PAUSE>\n\n<CLEAR>\n白衣の女学生：はいはい。\n\nその話は、また今度\n\nじっくり聞かせてもらうわ。\n<PAUSE>\n\n<CLEAR>\nそれよりもゼミの発表会、来週でしょ。\n\n頑張ってね、期待してるから。\n<PAUSE>\n\n<END>",
+   "en": "Lab: Hello, Miss Hatano.\n\nHmm, <FNAME> is with you too.\n\nAre you two dating?\n<PAUSE>\n\n<CLEAR>\nK: N-no, nothing like that!\n\n<LNAME> is just a friend,\nnot what you think...\n<PAUSE>\n\n<CLEAR>\nLab: Yes, yes. Tell me later.\n<PAUSE>\n\n<CLEAR>\nYour seminar report is next week.\n\nDo your best. I expect a lot.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "白衣の女学生：こんにちは秦野さん。\n\n今日は彼とデート？\n<PAUSE>\n\n<CLEAR>\n久美子：そ、そんなんじゃ、ありません！\n\nこの人は、ただの友達なんです。\n\n先輩が考えているような関係では……\n<PAUSE>\n\n<CLEAR>\n白衣の女学生：はいはい。\n\nその話は、また今度\n\nじっくり聞かせてもらうわ。\n<PAUSE>\n\n<CLEAR>\nそれよりも、\n\nゼミの発表会、来週でしょ。\n\n頑張ってね、期待してるから。\n<PAUSE>\n\n<END>",
+   "en": "Lab: Hello, Miss Hatano. On a date with\nhim today?\n<PAUSE>\n\n<CLEAR>\nK: N-no, nothing like that! This person\nis just a friend. Not the kind of\nrelationship you think...\n<PAUSE>\n\n<CLEAR>\nLab: Yes, yes. Tell me later.\n<PAUSE>\n\n<CLEAR>\nYour seminar report is next week. Do\nyour best. I expect a lot.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "白衣の女学生：わたくし、\n\nあなたが以前、吾妻教授と\n\nお話なさってるところを見ました………\n<PAUSE>\n\n<END>",
+   "en": "Lab: I saw you\n\nspeaking with Prof Azuma once before...\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "白衣の女学生：なんなの？\n\nこの警官の多さ普通じゃないわ。\n\nいったい何があったのかしら………\n<PAUSE>\n\n<END>",
+   "en": "Lab: What's this?\n\nThis many police officers isn't normal.\n\nWhat in the world happened...?\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "白衣の女学生：え、矢東ビル？\n\nごめんなさい、私も知らないの。\n\n多分、矢来区だと思うわ。\n<PAUSE>\n\n<END>",
+   "en": "Lab: Huh, Yatoh Building?\n\nSorry, I don't know either.\n\nI think it's probably in Yarai Ward.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "男の人：このまえ、\n\n犬の散歩をしてたら、そこの空地に\n\n女の幽霊が出たんだ！\n<PAUSE>\n\n<CLEAR>\n見間違いじゃないさ。\n\n満月だったから月明りだけでも\n\nはっきりと見えたんだ。\n<PAUSE>\n\n<CLEAR>\nはっきりと見えたから、\n\nもしかすると、\n\n幽霊じゃないかもしれない………\n<PAUSE>\n\n<END>",
+   "en": "Man: The other day, I was walking\n\nmy dog when a woman's ghost\n\nappeared in that vacant lot!\n<PAUSE>\n\n<CLEAR>\nI didn't imagine it.\n\nThe moon was full, so the moonlight\n\nwas enough to see clearly.\n<PAUSE>\n\n<CLEAR>\nBut because I saw it so clearly,\n\nmaybe it wasn't a ghost...\n<PAUSE>\n\n<END>\n"
+  },
+  {
+   "jp": "このメッセージが出てたらバグです。\n\n２Ｄの配置に問題があります。\n<PAUSE>\n\n<END>",
+   "en": "If this message appears, it's a bug.\n\nThere's a problem with 2D placement.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "男の人：空地に予定されていた\n\nマンションの建設計画は、\n\n立ち消えになったのかな。\n<PAUSE>\n\n<CLEAR>\nま、学生の僕には関係ないことだけどね。\n\nマンションじゃ犬も飼えないし。\n<PAUSE>\n\n<END>",
+   "en": "Man: I wonder if the apartment building\n\nplanned for that vacant lot\n\nwas canceled.\n<PAUSE>\n\n<CLEAR>\nWell, it has nothing to do with me,\na student.\n\nI could not keep a dog in an apartment.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "女の人：<$11><$17>があった空地に、\n\n自殺したアイドルの亡霊が出るんですって。\n<PAUSE>\n\n<CLEAR>\nデビュー後、１００キロ太って自殺した、\n\n歌手のユリアって覚えてる？\n\n幽霊になるまで私も忘れてたわ。\n<PAUSE>\n\n<CLEAR>\nでも、あの<$11><$17>が壊された、すぐ後でしょう。\n\nそれで幽霊出るって、できすぎてるから、\n\nたぶん誰かのイタズラなんでしょうね。\n<PAUSE>\n\n<END>",
+   "en": "Woman: An idol's ghost appears where\nthe shrine stood.\n<PAUSE>\n\n<CLEAR>\nRemember Yulia, the singer who gained\n100 kilos and killed herself? I forgot\nher until she became a ghost.\n<PAUSE>\n\n<CLEAR>\nBut it was right after the shrine was\ndestroyed. The timing is too perfect, so\nit's probably a prank.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "このメッセージが出たらバグです。\n\n２Ｄの配置に問題があります。\n<PAUSE>\n\n<END>",
+   "en": "If this message appears, it's a bug.\n\nThere's a problem with 2D placement.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "女の人：そこの空地には、\n\nかなり古い<$11><$17>が祭られてたの。\n\n誰も知らない昔々の<$11><$17>がね。\n<PAUSE>\n\n<CLEAR>\n最近、取り壊されちゃったけど……\n\nうちの、おばあちゃんは、\n\nきっとバチがあたるって言ってたわ。\n<PAUSE>\n\n<END>",
+   "en": "Woman: In that vacant lot, a very old\nshrine was enshrined. A shrine from\nlong, long ago that no one knew about.\n<PAUSE>\n\n<CLEAR>\nIt was torn down recently... My\ngrandmother said divine punishment\nwould surely follow.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "このメッセージが出たらバグです。\n\n２Ｄの配置に問題があります。\n<PAUSE>\n\n<END>",
+   "en": "If this message appears, it's a bug.\n\nThere's a problem with 2D placement.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "おじさん：どうやら、\n\n無断で山小屋を使っている\n\n人がいるみたいなんだがね。\n<PAUSE>\n\n<CLEAR>\nそういうの困るんだよねぇ、\n\n管理してる私が後から怒られるんだよ。\n\nま、君にグチをこぼしても仕方ないがね。\n<PAUSE>\n\n<END>",
+   "en": "Man: It seems someone has been using\n\nthe mountain hut without permission.\n<PAUSE>\n\n<CLEAR>\nI'm the caretaker, so I get\n\nyelled at for things like that.\n\nNo use complaining to you, though.\n<PAUSE>\n\n<END>\n"
+  },
+  {
+   "jp": "おじさん：この道は、\n\n笠置山の登山道に、つながっている。\n\n山道は険しいから十分注意しなさい。\n<PAUSE>\n\n<END>",
+   "en": "Man: This road leads to the Mount\nKasagi trail. Mountain paths are steep,\nso be very careful.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "おじさん：そこのかさぎ荘で、\n\n一もんちゃく、あったそうだ。\n\nいや、それともまだ続いているんかな。\n<PAUSE>\n\n<CLEAR>\nなんと化物が出たんだと！\n\nまったく、化物が人を襲うだなんて、\n\n子供だって信じない話さ。\n<PAUSE>\n\n<CLEAR>\nおそらく、ごろつき共が\n\n仮装行列のような格好でもして\n\n騒いでるんだろうよ。\n<PAUSE>\n\n<END>",
+   "en": "Man: I hear there was\n\nsome trouble at Kasagi Lodge.\n\nOr maybe it's still going on.\n<PAUSE>\n\n<CLEAR>\nThey say a monster appeared!\n\nMonsters attacking people?\n\nEven a child would not believe that.\n<PAUSE>\n\n<CLEAR>\nMost likely, some hoodlums dressed up\n\nlike a costume parade and made a fuss.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "組員：親分が欲したのは、\n\n若さだった。不老不死ってやつだ。\n\nその狂気が親分を変えちまった。\n<PAUSE>\n\n<CLEAR>\n金と女にゃ不自由しない、\n\nそれだけじゃ不足だったのか………\n\n俺には親分の本意が、まだわからん。\n<PAUSE>\n\n<END>",
+   "en": "Gang Member: What the boss wanted\n\nwas youth. Immortality, they call it.\n\nThat madness changed him.\n<PAUSE>\n\n<CLEAR>\nHe had all the money and women\n\nhe could want. Was that not enough...?\n\nI still don't understand what he wanted.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "チンピラ：あーん、\n\nどこに目えつけてんじゃ、アホんだら！\n\nしばいたろかボケェ！！\n<PAUSE>\n\n<END>",
+   "en": "Punk: Huh?\n\nWatch where you're looking, idiot!\n\nWant me to pound you, fool!\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "チンピラ：なんじゃい、われ！\n\nどたま、かち割ったろか！\n\nこのガキャーーーー！！\n<PAUSE>\n\n<END>",
+   "en": "Punk: What do you want!\n\nWant your head split open!\n\nYou little brat!\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "組員：親分は変わっちまった。\n\n昔はあんな、お人じゃなかった………\n<PAUSE>\n\n<END>",
+   "en": "Gang Member: The boss changed.\n\nHe wasn't like that before...\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "女の人：最近、仕事も男も\n\nうまくいかないのよね。\n\nふう……占いでもしてみようかしら。\n<PAUSE>\n\n<END>",
+   "en": "Woman: Lately, neither work nor men\nhave been going well for me. Sigh...\nMaybe I should get a fortune told.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "セールスレディ：えーと\n\nあそこが、ヘボ探偵の事務所ね。\n\nまだ誰か残ってるかしら？\n<PAUSE>\n\n<CLEAR>\n………あらぁ？\n\nチョット、あなた死んだんじゃないの？\n\nあなた探偵の葛葉さんでしょう。\n<PAUSE>\n\n<CLEAR>\nもう、生きてたんなら、\n\n保険会社に連絡ぐらいして下さいよ。\n<PAUSE>\n\n<END>",
+   "en": "Seller: Let me see.\n\nThat's the lousy det's office.\n\nIs anyone still there?\n<PAUSE>\n\n<CLEAR>\n...Oh?\n\nWait, did you not die?\n\nYou're Det Kuzunoha, right?\n<PAUSE>\n\n<CLEAR>\nHonestly, if you were alive,\n\nyou should have at least contacted\nthe insurance company.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "セールスレディ：一日中、歩いてるから\n\n足が太くなっちゃうのよね。\n\nどうにか、ならないかしら？\n<PAUSE>\n\n<END>",
+   "en": "Seller: I walk all day,\n\nso my legs get thick.\n\nIs there anything I can do?\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "セールスレディ：私たちの間で\n\n会えないっていうので有名なのが、\n\n吾妻っていう学者さんなんですよ。\n<PAUSE>\n\n<CLEAR>\n家にも大学にも、いないんですの。\n\nやんなっちゃうわ、もう。\n\nああ、しば漬け食べたい。\n<PAUSE>\n\n<END>",
+   "en": "Seller: Among us, the scholar\n\nknown for being impossible to meet\n\nis a man named Azuma.\n<PAUSE>\n\n<CLEAR>\nHe is never at home or at the school.\n\nIt drives me crazy.\n\nAh, I want pickles.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "セールスレディ：占い屋のおばさん\n\nどこに行っちゃったのかしら？\n<PAUSE>\n\n<CLEAR>\nも、もしかしたら霊の呪い！？\n\n他人ごとだから、すっごく知りたいわ。\n<PAUSE>\n\n<END>",
+   "en": "Seller: I wonder where the fortune\n\ntelling lady went.\n<PAUSE>\n\n<CLEAR>\nM-maybe it was a spirit's curse!?\n\nSince it is not my problem,\nI really want to know.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "右の女：走って走って\n\n風になる瞬間が、もう最高！\n<PAUSE>\n\n<CLEAR>\n左の女：欲を言えばスケートを\n\n仕事に活かせれば、いいのになぁ。\n<PAUSE>\n\n<END>",
+   "en": "Woman on Right: Running and running\n\nuntil you become the wind is the best!\n<PAUSE>\n\n<CLEAR>\nWoman on Left: If I could\n\nask for more, I wish I\n\ncould use skating at work.\n<PAUSE>\n\n<END>\n"
+  },
+  {
+   "jp": "姉：走って走って\n\n風になる瞬間が、もう最高！\n<PAUSE>\n\n<CLEAR>\n妹：欲を言えばスケートを\n\n仕事に活かせれば、いいのになぁ。\n<PAUSE>\n\n<END>",
+   "en": "Sis: Running and running\n\nuntil you become the wind is the best!\n<PAUSE>\n\n<CLEAR>\nSis: If I could ask for more,\n\nI wish I could use skating at work.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "姉：いいでしょ、このニーパッド。\n\nこれサバイバルショップの\n\nセルフ・ディフェンスで買ったのよ。\n<PAUSE>\n\n<CLEAR>\n妹：自分の体ぐらい自分で\n\n守れなきゃ、スケーターにはなれないわ。\n\n備えよ常にって、ことよね。\n<PAUSE>\n\n<CLEAR>\n姉：それでもケガしちゃった時は\n\n歯車堂で、きずぐすりを買えば問題なし。\n\n矢来銀座って便利よね。\n<PAUSE>\n\n<CLEAR>\n妹：そして骨董屋には、骨を\n\n折っちゃった時とかに行けばいいのよ。\n<PAUSE>\n\n<CLEAR>\n姉：それはウソ。\n\n金王屋は骨董品を扱っている、\n\nアンティーク・ショップなの。\n<PAUSE>\n\n<CLEAR>\n妹：え、金王屋？\n\nあ、玉じゃないんだ。そうなの、\n\nふーん。なんかがっかり。\n<PAUSE>\n\n<END>",
+   "en": "Sis: Nice knee pads, right?\n\nI got them at Self Defense.\n<PAUSE>\n\n<CLEAR>\nSis: If you can't protect yourself,\nyou can't be a skater.\n<PAUSE>\n\n<CLEAR>\nSis: If you get hurt, buy medicine\nat Hagurumado. Yarai Ginza is handy.\n<PAUSE>\n\n<CLEAR>\nSis: For broken bones,\ntry the antique shop.\n<PAUSE>\n\n<CLEAR>\nSis: That's false.\nKinno-ya sells antiques.\n<PAUSE>\n\n<CLEAR>\nSis: Huh, Kinno-ya?\nOh, not Kintama? How disappointing.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "姉：知ってる？　新しい\n\nセルフ・ディフェンスのプロテクター。\n\nすっごくクールなのよ。\n<PAUSE>\n\n<CLEAR>\n妹：あっ！　なんだ、\n\nもうトライシールド持ってるじゃない。\n\nやっるー、流行に敏感なのね。\n<PAUSE>\n\n<END>",
+   "en": "Sis: Did you hear?\n\nSelf Defense has new protectors.\n\nThey're really cool.\n<PAUSE>\n\n<CLEAR>\nSis: Oh! Hey,\n\nyou already have a Tri Shield.\n\nNice. You keep up with trends.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "姉：知ってる？　新しい\n\nセルフ・ディフェンスのプロテクター。\n\nすっごくクールなのよ。\n<PAUSE>\n\n<CLEAR>\n妹：私たちには、まさに\n\nタカネの花なんだけど欲しいなあ、あれ。\n<PAUSE>\n\n<CLEAR>\n姉：我慢することも時には必要なのよね。\n\nバイトでもして、お金ためましょう。\n<PAUSE>\n\n<END>",
+   "en": "Sis: Did you hear?\n\nSelf Defense has new protectors.\n\nThey're really cool.\n<PAUSE>\n\n<CLEAR>\nSis: They're way\n\nout of our reach, but I want one.\n<PAUSE>\n\n<CLEAR>\nSis: Sometimes you have to be patient.\n\nLet's get jobs and save money.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "姉：そのプロテクターいいわね。\n\nネイチャー・アンティークって感じ。\n\n私、ピーチの香りが特に好きなの。\n<PAUSE>\n\n<CLEAR>\n妹：そろそろ私も新しい\n\nエルボーパッドが欲しいな。\n\n腕って、一番怪我するとこだもん。\n<PAUSE>\n\n<END>",
+   "en": "Sis: That protector is nice.\n\nIt feels nature antique.\n\nI especially like the peach scent.\n<PAUSE>\n\n<CLEAR>\nSis: I want new elbow pads soon too.\n\nArms get hurt the most.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "姉：セルフ・ディフェンスに、\n\n新しいツールが入ったみたいよ。\n<PAUSE>\n\n<CLEAR>\n妹：そろそろ私も新しい\n\nエルボーパットが欲しいな。\n\n腕って、一番怪我するとこだもん。\n<PAUSE>\n\n<END>",
+   "en": "Sis: Self Defense\n\nseems to have new tools in stock.\n<PAUSE>\n\n<CLEAR>\nSis: I want new elbow pads soon too.\n\nArms get hurt the most.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "姉：最近のセルフ・ディフェンスって\n\n手ごろな値段の品がないわ。\n\nお店のおじさん、高級指向だったのね。\n<PAUSE>\n\n<CLEAR>\n妹：もう、私たちの手には\n\n届かないものばっかり置いてあるのよ！\n\nちょっと、高すぎよね。\n<PAUSE>\n\n<END>",
+   "en": "Sis: Self Defense lately\n\nhas nothing at reasonable prices.\n\nThe shopkeeper must like luxury goods.\n<PAUSE>\n\n<CLEAR>\nSis: Everything there\n\nis out of our reach now!\n\nIt's just too expensive.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "姉：セルフ・ディフェンスに、\n\nあのＡシリーズが入ったみたいよ。\n<PAUSE>\n\n<CLEAR>\n妹：ＡシリーズのＡって何のこと？\n\nアニマル？　安全？　安藤くん？\n<PAUSE>\n\n<END>",
+   "en": "Sis: Self Defense\n\nseems to have that A Series in stock.\n<PAUSE>\n\n<CLEAR>\nSis: What does the A\nin A Series stand for?\n\nAnimal? Anzen? Ando?\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "男：喫茶店のマスター、しぶかったなぁ。\n\n僕もアフロにしてみようかな。\n<PAUSE>\n\n<CLEAR>\n女：それだけはやめて。\n<PAUSE>\n\n<END>",
+   "en": "Man: The cafe master was so cool.\n\nMaybe I should get an afro too.\n<PAUSE>\n\n<CLEAR>\nWoman: Anything but that.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "夫：子供ができてから、\n\n買い物の量が増えましたよ。\n\nで、あと何を買えばいいんだい？\n<PAUSE>\n\n<CLEAR>\n妻：そうねぇ、中華街で\n\n今夜のおかずを買いましょうか。\n\nそれで買物は一通り終わり。\n<PAUSE>\n\n<CLEAR>\n夫：それでって、\n\nまだ続きがあるのかい？\n<PAUSE>\n\n<CLEAR>\n妻：ええそうよ。臨海公園の、\n\n図書館に本を返さないと、だめじゃない。\n\nついでに病院にも寄らないと……\n<PAUSE>\n\n<CLEAR>\n夫：はー、生活していくって、\n\nほんと大変なことなんですね。\n<PAUSE>\n\n<END>",
+   "en": "H: Since the child came,\n\nwe buy so much more.\n\nSo, what else do we need?\n<PAUSE>\n\n<CLEAR>\nW: Let's buy dinner in China town.\n\nThen the shopping is basically done.\n<PAUSE>\n\n<CLEAR>\nH: Basically?\n\nThere's more?\n<PAUSE>\n\n<CLEAR>\nW: Yes. Return library books\nin Rinkai Park, then the hospital...\n<PAUSE>\n\n<CLEAR>\nH: Sigh. Life is hard work.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "夫：今日は、もう帰りでね。\n\nのんびりフロにつかってからの、\n\nビールが楽しみですよ。\n<PAUSE>\n\n<CLEAR>\n妻：ダーメ。\n\nお医者様に言われたでしょう。\n\nお酒は当分ひかえるようにって。\n<PAUSE>\n\n<CLEAR>\n夫：………………\n\n自由の日々が、なつかしいっす。\n<PAUSE>\n\n<END>",
+   "en": "H: We're headed home for today.\n\nI'm looking forward to a slow bath\n\nand then a beer.\n<PAUSE>\n\n<CLEAR>\nW: No.\n\nThe doctor told you, remember?\n\nNo alcohol for a while.\n<PAUSE>\n\n<CLEAR>\nH: ............\n\nI miss my days of freedom.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "夫：この子が大きくなったころ、\n\nこの街はどんな風になってるのかな？\n<PAUSE>\n\n<CLEAR>\n妻：銀座は銀座のままでしょうね。\n\nそのころ私は、雲雀ヶ丘で優雅な\n\n生活を送りたいから、あなたがんばってね。\n<PAUSE>\n\n<CLEAR>\n夫：………………\n\nはい、がんばりますか……\n<PAUSE>\n\n<END>",
+   "en": "H: I wonder what this city\n\nwill be like when this child grows up.\n<PAUSE>\n\n<CLEAR>\nW: Ginza will still be Ginza.\n\nBy then I want to live elegantly\n\nin Hibari, so work hard, dear.\n<PAUSE>\n\n<CLEAR>\nH: ............\n\nYes, I suppose I'll...\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "夫：街の外は人気がないけど、\n\nここは変わらぬ活気に満ちているね。\n\nさすが銀座ですよ。\n<PAUSE>\n\n<CLEAR>\n妻：私たちの生活も安定したいわ。\n\nいつから値段を気にせず、買物できる\n\nようになるのかしらねぇ？\n<PAUSE>\n\n<CLEAR>\n夫：………………\n\nまだ上を見るのかい、君は………\n<PAUSE>\n\n<END>",
+   "en": "H: Outside town there are few\n\npeople, but this place still has its\n\nusual energy. That's Ginza for you.\n<PAUSE>\n\n<CLEAR>\nW: I want our life to be stable too.\n\nWhen will we be able to shop\n\nwithout worrying about prices?\n<PAUSE>\n\n<CLEAR>\nH: ............\n\nYou're still looking higher...?\n<PAUSE>\n\n<END>\n"
+  },
+  {
+   "jp": "男の人：さて、仕事しますか。\n\n最近、楽しいことがないけど、\n\n仕事があれば、私は幸せなんです。\n<PAUSE>\n\n<END>",
+   "en": "Man: Well, time to work.\n\nNothing fun has happened lately,\n\nbut I'm happy as long as I've work.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "セールスマン：臨海公園の博物館から\n\n公官庁街の新市庁舎まで、<CITY>市は\n\n組長の屋敷以外、全部まわりました。\n<PAUSE>\n\n<CLEAR>\nあとは、ここ矢来区のＴＶ局で、\n\nノルマが終わるかも知れません。\n\n営業って、つらいっすよ。\n<PAUSE>\n\n<END>",
+   "en": "Seller: I've covered all of <CITY>,\n\nfrom the park museum to city hall.\n\nOnly the gang boss's mansion left.\n<PAUSE>\n\n<CLEAR>\nIf I can finish my quota here\n\nat Yarai Ward's TV station, I\n\nmay be done. Sales is rough.\n<PAUSE>\n\n<END>\n"
+  },
+  {
+   "jp": "セールスマン：おかげさまで\n\nうちの消火器と寝袋、けっこう\n\nさばけましたよ。\n<PAUSE>\n\n<CLEAR>\nどうです、あなたも買いませんか？\n\nトラブルの時は重宝しますよ。\n\nそろそろ、地震とか危ないですしねぇ。\n<PAUSE>\n\n<END>",
+   "en": "Seller: Thanks to you,\n\nour fire extinguishers and sleeping bags\n\nhave sold pretty well.\n<PAUSE>\n\n<CLEAR>\nHow about it? Want to buy some?\n\nThey're useful in trouble.\n\nAnd earthquakes are due any time now.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "セールスマン：本社からの命令で、\n\n雲雀ヶ丘の組長の屋敷にも、\n\n売り込みに行かなければなりません。\n<PAUSE>\n\n<CLEAR>\nこんなに真面目に働いているのに、\n\n何で私ひとりが、これほど苦労せにゃ\n\nあかんのですかねぇ。\n<PAUSE>\n\n<END>",
+   "en": "Seller: Headquarters ordered me\n\nto pitch our goods at the gang boss's\n\nmansion in Hibari.\n<PAUSE>\n\n<CLEAR>\nI work this seriously,\n\nso why am I the only one\n\nwho has to suffer this much?\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "セールスマン：いやぁ、天堂組が\n\n解散するそうで、売り込みに行く\n\n必要がなくなりました。\n<PAUSE>\n\n<CLEAR>\nもしもの事を考え、保険に入ろうか\n\nなどと悩んでいたのですが、\n\nその必要もなくなりましたよ。\n<PAUSE>\n\n<CLEAR>\nこんな私でも、やっぱり\n\n神様って、見てくれているんですねぇ。\n<PAUSE>\n\n<END>",
+   "en": "Seller: Well, I hear the Tendo Group\n\nis disbanding, so I don't have\n\nto go sell to them anymore.\n<PAUSE>\n\n<CLEAR>\nI was even thinking of buying\n\ninsurance, just in case,\n\nbut now I don't need to.\n<PAUSE>\n\n<CLEAR>\nEven someone like me\n\nis watched over by God after all.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "左の男：くずのは探偵事務所って\n\nどんな仕事してんのかな。\n<PAUSE>\n\n<CLEAR>\n右の男：さあな。浮気とか\n\nフリンとかの調査じゃないのか。\n\n俺らには関係ない世界だよ。\n<PAUSE>\n\n<END>",
+   "en": "Left: What kind of work\n\ndoes the Kuzunoha Det Agency do?\n<PAUSE>\n\n<CLEAR>\nRight: Who knows. Affairs\n\nand cheating investigations, maybe.\n\nIt is not our world.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "左の男：ジムに行きてえな。\n\n最近、鍛えてねえもんだから、\n\n体の調子が、どうも今一つでさ。\n<PAUSE>\n\n<CLEAR>\n右の男：わかるわかる、だるいんだろ。\n\n普段、動かしている筋肉を\n\n使わないでいると、そんなもんさ。\n<PAUSE>\n\n<CLEAR>\n左の男：それもあるけどさ、\n\nおやっさんのマッサージが\n\n気持ちいいんだよ。ハリ治療より、きくぜ。\n<PAUSE>\n\n<CLEAR>\n右の男：ま、確かにトレーニングの\n\n疲れなんかは、かるく吹っ飛ぶわな。\n<PAUSE>\n\n<END>",
+   "en": "Left: I want to hit the gym.\n\nI haven't trained, so I feel off.\n<PAUSE>\n\n<CLEAR>\nRight: I know. You feel sluggish\nwhen you stop using trained muscles.\n<PAUSE>\n\n<CLEAR>\nLeft: That too, but the old man's\nmassages feel great.\n<PAUSE>\n\n<CLEAR>\nRight: True. They clear\ntraining fatigue.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "左の男：最近、調子よくってさ、\n\n気分よすぎて、誰か殴りたい気分だぜ。\n<PAUSE>\n\n<CLEAR>\n右の男：あぶねえなぁ。\n\nわからなくも、ないけどよ。\n\nそれはリングの中だけに、しとけよ。\n<PAUSE>\n\n<CLEAR>\n左の男：わあってるって。\n\n最近おまわり、やかましいからな。\n\n俺、昨日も職務質問、受けちまったよ。\n<PAUSE>\n\n<END>",
+   "en": "Left: I feel so good lately,\n\nI almost want to punch someone.\n<PAUSE>\n\n<CLEAR>\nRight: That's dangerous.\n\nI do understand, though.\n\nKeep it in the ring.\n<PAUSE>\n\n<CLEAR>\nLeft: I know.\n\nThe cops have been noisy lately.\n\nI got questioned again yesterday.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "右の男：これからは通信だよ、通信。\n\n面白いんだって、マジで。\n<PAUSE>\n\n<CLEAR>\n左の男：お前がやってんのは、\n\n「ＤＤＳネット」ってやつだろ。\n\nそんなに面白いのか？\n<PAUSE>\n\n<CLEAR>\n右の男：それは使い方しだいさ。\n\n面白さが百あっても、１の楽しみ方しか\n\nしない奴には、つまらんだろうよ。\n<PAUSE>\n\n<END>",
+   "en": "Right: Communication is the future. It's\nfun, seriously.\n<PAUSE>\n\n<CLEAR>\nLeft: You're using that \"DDS Net\" thing,\nright? Is it really that fun?\n<PAUSE>\n\n<CLEAR>\nRight: Depends how you use it. Even if\nit has a hundred fun parts, someone\nwho only enjoys one will be bored.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "右の男：もしも、明日がいきなり\n\n地球最期の日とかだったらどうする？\n<PAUSE>\n\n<CLEAR>\n左の男：どうしようもないんじゃん。\n\nそれよりもさ、昨日が最期の日だった、\n\nとかのほうが怖いよ、俺は。\n<PAUSE>\n\n<END>",
+   "en": "Right: What if tomorrow suddenly\n\nbecame Earth's final day?\n<PAUSE>\n\n<CLEAR>\nLeft: Nothing we could do.\n\nWhat scares me more is if yesterday\n\nhad been the final day.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "女：テクノサーカスのモーロックが\n\n復活するんですって。知ってた？\n<PAUSE>\n\n<CLEAR>\n男：いや初耳。でもさ、\n\nメンバーの誰か他界してなかった？\n<PAUSE>\n\n<END>",
+   "en": "Woman: Moloch from Techno Circus\n\nis getting back together. Did you know?\n<PAUSE>\n\n<CLEAR>\nMan: No, first I've heard.\nBut wait,\n\ndidn't one of the members die?\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "男：知りたいことがあるなら、\n\nイノセンスかエゼキエル、\n\nどっちかに行けば、わかるぜ。\n<PAUSE>\n\n<CLEAR>\n女：エゼキエルはディスコだから、\n\nちょっと、うるさいけどね。\n<PAUSE>\n\n<CLEAR>\n男：ま、それでもわからなきゃ、\n\n占い師にでも、みてもらいな。\n\n当たるかどうかは知らないよ。\n<PAUSE>\n\n<END>",
+   "en": "Man: If there's something you want\n\nto know, go to Innocence or Ezekiel.\n\nOne of them should know.\n<PAUSE>\n\n<CLEAR>\nWoman: Ezekiel is a disco,\n\nso it's a little loud.\n<PAUSE>\n\n<CLEAR>\nMan: Well, if you still can't find out,\n\nask a fortune teller.\n\nI don't know if they're right.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "男：物知りといえば、そこの\n\n妖しいホテルの主人も、\n\nいろんなこと知ってるらしいぜ。\n<PAUSE>\n\n<CLEAR>\n女：あそこの部屋、カルティーで\n\nアタシ好き。昔の洋館みたいでしょう。\n<PAUSE>\n\n<CLEAR>\n男：そうそう、じゃ行こか。\n\nうん行こう。なら行こう。\n<PAUSE>\n\n<END>",
+   "en": "Man: Speaking of know-it-alls,\n\nthe owner of that suspicious hotel\n\nseems to know all sorts of things.\n<PAUSE>\n\n<CLEAR>\nWoman: The rooms there are culty\n\nand I like them. Like an old mansion.\n<PAUSE>\n\n<CLEAR>\nMan: Right, right. Then let's go.\n\nYes, let's. So let's.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "男：知りたい情報は手に入ったかい？\n<PAUSE>\n\n<CLEAR>\n女：クレテイシャスには行った？\n\n普通の人は行かないとこだけど、\n\nそれなりの話は聞けるわよ。\n<PAUSE>\n\n<CLEAR>\n男：ま、後は、あんたの腕しだいだな。\n<PAUSE>\n\n<END>",
+   "en": "Man: Did you get the info you want?\n<PAUSE>\n\n<CLEAR>\nWoman: Have you been to Cretaceous?\n\nNormal people don't go there,\n\nbut you can hear useful things.\n<PAUSE>\n\n<CLEAR>\nMan: Well, the rest is up to your skill.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "女：モーロックのコンサート、\n\n中止になったんですって。\n<PAUSE>\n\n<CLEAR>\n男：へえ、そうなんだ。\n<PAUSE>\n\n<END>",
+   "en": "Woman: Moloch's concert was canceled.\n<PAUSE>\n\n<CLEAR>\nMan: Oh, is that so.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "女：３ＬＤＫで３階より上で、\n\n南向きのフローリングの３年以内なら、\n\nまぁ満足しちゃうかな。\n<PAUSE>\n\n<CLEAR>\n男：いやいや、それだけでは甘いな。\n\n部屋選びのポイントは隣の住人が、\n\nどんな人間かにつきるね。\n<PAUSE>\n\n<CLEAR>\n女：そうそう。でも１番の\n\nポイントは値段なのよね………\n<PAUSE>\n\n<END>",
+   "en": "Woman: 3 beds, living/dining/kitchen,\n\nsouth-facing, above 3F, wood\n\nfloors, under 3 years old.\n<PAUSE>\n\n<CLEAR>\nMan: No, that's naive.\n\nThe key is who lives next door.\n<PAUSE>\n\n<CLEAR>\nWoman: True. But the biggest\n\npoint is the price...\n<PAUSE>\n\n<END>\n"
+  },
+  {
+   "jp": "男：丸瀬不動産のおやじの顔、\n\n見たことあるか？\n\nドケチの人相だよ、あれは。\n<PAUSE>\n\n<CLEAR>\n女：部屋の中も、シャンデリアの光が\n\n変に明るくて、いやらしかったわ。\n\nネコなんて抱いちゃって不気味よ。\n<PAUSE>\n\n<CLEAR>\n男：とはいえ、<CITY>市は不動産屋、\n\nあそこ一軒だけなんだよな。\n\nとほほ。\n<PAUSE>\n\n<END>",
+   "en": "Man: Have you seen the old man\n\nat Maruse Realty?\n\nThat face screams cheapskate.\n<PAUSE>\n\n<CLEAR>\nWoman: Inside, the chandelier light\n\nwas weirdly bright and tasteless.\n\nAnd holding that cat made him creepy.\n<PAUSE>\n\n<CLEAR>\nMan: Even so, <CITY> only has\n\nthat one real estate office.\n\nWhat a pain.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "男：どうも、あの不動産屋が\n\n気になってしようがねえんだ。\n\nあいつ俺らに何か隠してやがる。\n<PAUSE>\n\n<CLEAR>\n女：ねえねえ、行くのやめましょうよ。\n\nなんかいやだわ、あの店。\n<PAUSE>\n\n<CLEAR>\n男：いいや正体を暴いてやる。\n\n奴の、おでこのバンソーコーを、\n\nひっぺがしてみたいんだよ。\n<PAUSE>\n\n<CLEAR>\n女：ばかみたい。\n\nなんの意味があるのよ。\n<PAUSE>\n\n<CLEAR>\n男：別に………\n\nただ、そうしたいだけ。\n<PAUSE>\n\n<END>",
+   "en": "Man: That real estate office bugs me.\n\nHe's hiding something from us.\n<PAUSE>\n\n<CLEAR>\nWoman: Hey, let's not go.\n\nI don't like that shop.\n<PAUSE>\n\n<CLEAR>\nMan: No, I'll expose him.\nI want to rip off his forehead bandage.\n<PAUSE>\n\n<CLEAR>\nWoman: That's stupid. What for?\n<PAUSE>\n\n<CLEAR>\nMan: Nothing...\n\nI just want to.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "男：やっぱり、あの店のオヤジ、\n\nやばい奴だ。客を見てると、かたぎとは\n\n思えない連中ばかりだからな。\n<PAUSE>\n\n<CLEAR>\n女：ねぇ、やめましょうよ。\n\nもうこれ以上かかわらない方がいいわ。\n<PAUSE>\n\n<CLEAR>\n男：そうだな、やめよう。\n<PAUSE>\n\n<END>",
+   "en": "Man: I knew it. The old man\n\nat that shop is bad news. His customers\n\ndon't look like honest people.\n<PAUSE>\n\n<CLEAR>\nWoman: Hey, let's stop.\n\nWe shouldn't get involved any further.\n<PAUSE>\n\n<CLEAR>\nMan: Yeah. Let's stop.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "女子高生：占いの館のマリーおばさんは\n\nよく当てるので有名なのよ、ホンキ。\n<PAUSE>\n\n<CLEAR>\n私の住んでいる<DISTRICT>区にも、\n\nスサノオを祭っている\n\n神社があるんだけど………\n<PAUSE>\n\n<CLEAR>\nそっちに御参りするよりも、\n\nすぐに未来を教えてもらう方が、\n\nＬＬいいじゃない。\n<PAUSE>\n\n<CLEAR>\nちょっとかなりとても、お金が\n\nかかるのが、ハート的に痛いけどね。\n<PAUSE>\n\n<END>",
+   "en": "Girl: Marie's fortunes\n\nare famous for accuracy. Seriously.\n<PAUSE>\n\n<CLEAR>\nIn my <DISTRICT> Ward,\nthere's a shrine to Susano-o...\n<PAUSE>\n\n<CLEAR>\nBut hearing the future now\nbeats praying there.\n<PAUSE>\n\n<CLEAR>\nIt costs a lot, which hurts my heart.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "女子高生：マリーの占いって、本当に\n\nよく当たるのよ。もう行ってみた？\n<PAUSE>\n\n<CLEAR>\n占いコースで、今いちばん人気なのは\n\n「好いたら吸われるな、未然に防ごう\n\nドレドレ・テトラジャ占い」かしら。\n<PAUSE>\n\n<END>",
+   "en": "Girl: Marie's fortunes really\n\ndo come true. Have you gone yet?\n<PAUSE>\n\n<CLEAR>\nThe top reading is \"Love without\n\nthe drain! Dore Dore Tetraja\n\nFortune: prevention is key!\"\n<PAUSE>\n\n<END>\n"
+  },
+  {
+   "jp": "女子高生：最近ねぇ、占いの館だけ\n\nじゃなくて、神社もよくいくんよ。\n<PAUSE>\n\n<CLEAR>\nだって幽霊、見たいもん。\n\n噂じゃ、キレイな女の人だって。\n<PAUSE>\n\n<END>",
+   "en": "Girl: Lately,\n\nI go to the shrine a lot too,\nnot just the fortune house.\n<PAUSE>\n\n<CLEAR>\nBecause I want to see the ghost.\n\nRumor says it's a beautiful woman.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "女子高生：門限きびしくって\n\nめいっぱい遊べないの〜。\n\nストレスたまるきゃ。\n<PAUSE>\n\n<END>",
+   "en": "Girl: My curfew is strict,\n\nso I can't play as much as I want.\n\nIt's so stressful.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "めだま男：詩、それは詩。\n\nそして詩は、まだ歌えない詩。\n\n今、考えているから後で聞いてくれ。\n<PAUSE>\n\n<END>",
+   "en": "Eyeball Man: A poem. It's a poem.\n\nAnd the poem isn't ready to sing.\n\nI'm thinking now, so listen later.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "めだま男：俺っちの\n\n愛しのソングを聞くかい？\n<PAUSE>\n\n<END>",
+   "en": "Eyeball Man: Do you want to hear\n\nmy beloved song?\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ソング：ホテルで女と男はギュイーン！\n\n獣のような、おたけびあげて、\n\n二人一緒に昇天だぜぇーーーー！！\n<PAUSE>\n\n<CLEAR>\nこいつにゃ神様だって、\n\n文句言えない、奴らはあんたが\n\n造ったもんだからぁぁぁぁフー！\n<PAUSE>\n\n<CLEAR>\n好きにやるぜ好きにやるぜ、\n\n誰が相手でも３人相手でも、\n\n気にいりゃギュイーンだぜい！\n<PAUSE>\n\n<CLEAR>\nイェイェイェイ創造の詩ぁーーーーーー！\n\nＴＨＡＮＫ　ＹＯＵ！！\n<PAUSE>\n\n<END>",
+   "en": "Song: In the hotel, woman\n\nand man zing! They howl like\n\nbeasts and ascend together!\n<PAUSE>\n\n<CLEAR>\nEven God can't complain.\n\nYou made them, after all! Whoo!\n<PAUSE>\n\n<CLEAR>\nDo as you like, with anyone,\n\neven three. If you like it, zing!\n<PAUSE>\n\n<CLEAR>\nYeah yeah yeah, song\n\nof creation! THANK YOU!\n<PAUSE>\n\n<END>\n"
+  },
+  {
+   "jp": "あばよ！\n<PAUSE>\n\n<END>",
+   "en": "See ya!\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "めだま男：詩、それは詩。\n\nそして詩は、もう歌えない詩。\n\n僕のことは、ほっといてくれ。\n<PAUSE>\n\n<END>",
+   "en": "Eyeball Man: A poem. It's a poem.\n\nAnd the poem can no longer be sung.\n\nLeave me alone.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "めだま男：そこのホテルは、\n\n怪しいねすごく怪しいかなり怪しい、\n\nめっきりちゃっきりぽっきり妖しい。\n<PAUSE>\n\n<CLEAR>\nリズムにのって君も踊ろう、\n\nそして僕らと一緒になろう。\n<PAUSE>\n\n<END>",
+   "en": "Eyeball Man: That hotel there\n\nis suspicious, very suspicious...\n<PAUSE>\n\n<CLEAR>\nRide the rhythm and dance too,\n\nthen become one with us.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "めだま男：そこのホテルは、\n\nいっつもとってもやってるね、\n\nけっこうケだらけのってるね。\n<PAUSE>\n\n<CLEAR>\nリズムにのって君も踊ろう、\n\nそして彼らと一緒になろう。\n<PAUSE>\n\n<END>",
+   "en": "Eyeball Man: That hotel there\n\nis always really doing it,\n\npretty hairy and riding high.\n<PAUSE>\n\n<CLEAR>\nRide the rhythm and dance too,\n\nthen become one with them.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "めだま男：そこのホテルは、\n\nビックリパックリポックリしてる、\n\nどんなそんなみんな弾けてルンルン。\n<PAUSE>\n\n<CLEAR>\nリズムにのって君も踊ろう、\n\nそしてあの世で一緒になろう。\n<PAUSE>\n\n<END>",
+   "en": "Eyeball Man: That hotel there\n\ngoes surprise, crack, clack,\n\nall kinds of everyone popping la la.\n<PAUSE>\n\n<CLEAR>\nRide the rhythm and dance too,\n\nthen be together in the next world.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "男：………………\n<PAUSE>\n\n<CLEAR>\n……………………\n\n……………………\n<PAUSE>\n\n<CLEAR>\n…………………………\n\n…………………………\n\nエクスキューズ・ミー！！\n<PAUSE>\n\n<END>",
+   "en": "Man: ............\n<PAUSE>\n\n<CLEAR>\n............\n\n............\n<PAUSE>\n\n<CLEAR>\n............\n\n............\n\nExcuse me!\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "金髪黒男：ファイヤー！\n\n　　　　　スティール！\n\nキング　オブ　ザ　エナジー！！\n<PAUSE>\n\n<CLEAR>\n俺、エナジー！\n\nおまえ、エナジー！\n\n協会、買え！　協会、売れ！\n<PAUSE>\n\n<CLEAR>\nマスター！　ブラッドォ！\n\nキング　オブ　ザ　エナジー！！\n<PAUSE>\n\n<END>",
+   "en": "Blond Man: Fire!\n\nSteel!\n\nKing of the energy!\n<PAUSE>\n\n<CLEAR>\nMe, energy!\n\nYou, energy!\n\nSociety, buy! Society, sell!\n<PAUSE>\n\n<CLEAR>\nMaster! Blood!\n\nKing of the energy!\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "金髪黒男：彼はケンです。\n\nケンは私の友達です。\n\n彼はマグを協会でお金に換えます。\n<PAUSE>\n\n<CLEAR>\nまた、その協会は彼のお金を\n\nマグにもしてくれます。\n\nだからケンは大喜びです。\n<PAUSE>\n\n<END>",
+   "en": "Blond Man: Ken is my friend. \nHe converts MAG into money \nover at the Society.\n<PAUSE>\n\n<CLEAR>\nAlso, the Society changes his money \ninto MAG. So Ken is very happy!\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "金髪黒男：エナジーだ！\n\n吸え、吸うんだよ！\n<PAUSE>\n\n<CLEAR>\n逆に吸われるなよ……\n<PAUSE>\n\n<END>",
+   "en": "Blond Man: Energy!\n\nSuck it, suck it in!\n<PAUSE>\n\n<CLEAR>\nDon't get sucked instead...\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "金髪黒男：まだ生きてやがる。\n\nチッ、心配して損したぜ………\n<PAUSE>\n\n<END>",
+   "en": "Blond Man: You're still alive.\n\nTch. Wasted my worry...\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "男：………………\n<PAUSE>\n\n<CLEAR>\nどけ、邪魔だ。\n<PAUSE>\n\n<END>",
+   "en": "Man: ............\n<PAUSE>\n\n<CLEAR>\nMove. You're in my way.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "グラサン：おまえ、奴に似てるな。\n\n地獄からの使者とか言うなよ。\n<PAUSE>\n\n<CLEAR>\nま、キバを持った連中には、\n\n気をつけるこった。\n<PAUSE>\n\n<CLEAR>\nそれと、誰も信じるな。\n\n真実なんか探すだけムダだぞ。\n<PAUSE>\n\n<END>",
+   "en": "Shades: You look like him.\n\nDon't say you're a messenger from hell.\n<PAUSE>\n\n<CLEAR>\nWell, watch out for people with fangs.\n<PAUSE>\n\n<CLEAR>\nAnd trust no one.\n\nSearching for the truth is a waste.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "グラサン：生体エネルギーの売買を\n\nする時は、レートに注意することだ。\n<PAUSE>\n\n<CLEAR>\nみみっちいと思うかもしれんが、\n\n細心の配慮こそ、生き残る術だ。\n\n何も考えずに交換すると後悔するぜ。\n<PAUSE>\n\n<END>",
+   "en": "Shades: When buying or selling life\nenergy, watch the rates.\n<PAUSE>\n\n<CLEAR>\nIt may seem petty, but careful attention\nis how you survive. Trade without\nthinking and you will regret it.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "グラサン：話はない、仕事をしな。\n\nいや、言っておくことがある。\n<PAUSE>\n\n<CLEAR>\n一つの武器にこだわらず、\n\n多彩な得物に精通することだ。\n<PAUSE>\n\n<CLEAR>\n一撃の重みに頼りすぎるな。\n\n小回りのきく武器で、体力を削りとる\n\n戦い方もあることを忘れるなよ。\n<PAUSE>\n\n<CLEAR>\nお前がハンターならば、そうしな。\n<PAUSE>\n\n<END>",
+   "en": "Shades: No talk. Do your work.\n\nNo, there's something I should say.\n<PAUSE>\n\n<CLEAR>\nDon't obsess over one weapon.\n\nMaster a variety of arms.\n<PAUSE>\n\n<CLEAR>\nDon't rely too much on heavy blows.\n\nRemember that nimble weapons can\n\nwear down an enemy's strength too.\n<PAUSE>\n\n<CLEAR>\nIf you're a hunter, do that.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "グラサン：丸瀬のとこで、いい物件が\n\n出たそうだ。そろそろ住み換えの時期だな。\n<PAUSE>\n\n<END>",
+   "en": "Shades: Maruse has a good property\n\nlisted. Time to move.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "グラサン：自分の信念をつらぬけ！\n\n後ろを振り返る時間は、もうない………\n<PAUSE>\n\n<END>",
+   "en": "Shades: Hold to your beliefs!\n\nThere's no time left to look back...\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "女：あなた彼女いるんでしょ。\n\nダメよ、変なとこに行っちゃ。\n\n女はそういうことに敏感なんだから。\n<PAUSE>\n\n<END>",
+   "en": "Woman: You have a girlfriend, right?\nDon't go anywhere strange. Women are\nsensitive to that kind of thing.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "魅惑ガール：うふふふふ。\n\nあなた、かわいいわね。\n\nクレテイシャスに、いらっしゃいな。\n<PAUSE>\n\n<CLEAR>\nマダムのサービスは最高よーん。\n\nもう戻れない人たちで、いっぱい。\n\nすっごく妖しくて気持ちいいわよ。\n<PAUSE>\n\n<CLEAR>\nだまされたと思って来てみなさい。\n\nきっと、だまされるから。\n\nくすくす。\n<PAUSE>\n\n<END>",
+   "en": "Enchantress: Ohohoho. You're cute.\nCome to Cretaceous.\n<PAUSE>\n\n<CLEAR>\nMadam's service is the best. It's full\nof people who can't go back. It's so\nsuspicious, and it feels so good.\n<PAUSE>\n\n<CLEAR>\nCome as if you're being fooled. You\ncertainly will be. Hee hee.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "魅惑ガール：くすくす。\n\nマダムには会えたかしら？\n\n気に入られないと会えないのよ。\n<PAUSE>\n\n<CLEAR>\nマダムは何でも知っているんだから。\n\nうふふふふ。\n<PAUSE>\n\n<END>",
+   "en": "Enchantress: Hee hee.\n\nDid you meet Madam?\n\nYou can't meet her unless she likes you.\n<PAUSE>\n\n<CLEAR>\nMadam knows everything.\n\nOhohoho.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "魅惑ガール：どうだったぁ？\n\nマダムは、いい人でしょう。\n\nだってマダムなんですもん。\n<PAUSE>\n\n<CLEAR>\nああいう人はねぇ、敵にまわしたら、\n\n損なんだから。わかってるの？\n\n市長だって一目おいてるのよん。\n<PAUSE>\n\n<END>",
+   "en": "Enchantress: How was it?\n\nMadam is a good person, right?\n\nBecause she is Madam.\n<PAUSE>\n\n<CLEAR>\nSomeone like her isn't worth making\n\ninto an enemy. Do you understand?\n\nEven the mayor respects her.\n<PAUSE>\n\n<END>\n"
+  },
+  {
+   "jp": "ＴＶ局員：おい、なんだありゃ。\n\n怪談話や怪奇現象のネタは、\n\n季節はずれも、いいとこだぞ。\n<PAUSE>\n\n<CLEAR>\n責任者、呼んでこい！　責任者！\n\nまったく何の番組撮ってんだよ。\n<PAUSE>\n\n<CLEAR>\nそんで、あんた誰？\n\nうちはアポなしはダメだよ。\n<PAUSE>\n\n<END>",
+   "en": "TV: Hey, what's that?\n\nGhost stories and paranormal segments\n\nare way out of season.\n<PAUSE>\n\n<CLEAR>\nGet the person in charge!\nThe person in charge!\n\nWhat kind of show are we shooting?\n<PAUSE>\n\n<CLEAR>\nAnd who are you?\n\nNo one comes in here\nwithout an appointment.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "女性アナ：ゆ、幽霊です！\n\n幽霊が出ました！\n\nと、東亜ＴＶ局内に幽霊です。\n<PAUSE>\n\n<CLEAR>\n私も初めて目撃いたしました。\n\nぼんやりと浮び上がる幽霊の姿、\n\nこの現代に、なんということでしょう。\n<PAUSE>\n\n<CLEAR>\nお願いです………\n\n誰かウソでもいいから、\n\nドッキリだって言ってえ！！\n<PAUSE>\n\n<END>",
+   "en": "Ann: A-a ghost!\n\nA ghost has appeared!\n\nThere's a ghost inside Toa TV.\n<PAUSE>\n\n<CLEAR>\nThis is my first time seeing one.\n\nA ghostly figure rising faintly\n\nin this modern age. What could it mean?\n<PAUSE>\n\n<CLEAR>\nPlease...\n\nSomeone, even as a lie,\n\ntell me this is a prank!\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "ＡＤ：絶対、間違いないっす。\n\nあれはギタリストのスピーディーっすよ。\n\n自分、動力室で見たっす。\n<PAUSE>\n\n<CLEAR>\n危ない薬に手を出して、いっちまった\n\nあのスピーディーに間違いないっすぅ。\n<PAUSE>\n\n<CLEAR>\nうう………お前は天才だった。\n\nわからなかった俺たちがバカだったんだ。\n\n頼むから成仏してくれえー。\n<PAUSE>\n\n<END>",
+   "en": "AD: No mistake. That was Speedy the\nguitarist. I saw him in the power room.\n<PAUSE>\n\n<CLEAR>\nIt was definitely Speedy, the one who\ngot into bad drugs and died.\n<PAUSE>\n\n<CLEAR>\nUgh... You were a genius. We were\nfools for not understanding. Please,\nrest in peace.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "教授：ななな、なんということだ。\n\n恐ろしい、恐ろしいよキミ。\n\n私の想像を超えた生物がいるんだよ！\n<PAUSE>\n\n<CLEAR>\n自然のルールに従っていないんだ。\n\n何かが、こ、壊れてるんだよ。\n\n誰か４００字以内で説明したまえ！！\n<PAUSE>\n\n<END>",
+   "en": "Prof: W-w-w-what's this? Terrifying.\nTerrifying, my boy. There are creatures\nbeyond my imagination!\n<PAUSE>\n\n<CLEAR>\nThey don't obey the rules of nature.\nSomething is b-broken. Someone\nexplain it in under 400 words!\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "学生：な、なんなのよー。\n\nイヤー、来ないで来ないでったら！\n\nあなたが誰かは知らないけどイヤー！\n<PAUSE>\n\n<CLEAR>\nわたしは化物になんか、\n\nなりたくないのよ〜〜〜！！\n<PAUSE>\n\n<END>",
+   "en": "Stu: W-what are you?\n\nNo! I said don't come near me!\n\nI don't know who you are, but no!\n<PAUSE>\n\n<CLEAR>\nI don't want to become a monster!\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "学生：黒ずくめの神父が、\n\n教授の部屋に入って行くのを見たよ。\n\n何か探してるようだったよ、うん。\n<PAUSE>\n\n<CLEAR>\n……なんて冷静になってる場合じゃねえ！\n\nあんたも早く逃げないと、怪物どもに\n\n喰われちまうぞゥ、アヒャ〜〜〜！\n<PAUSE>\n\n<END>",
+   "en": "Stu: I saw a priest in black enter\n\nthe prof's room. It looked like\n\nhe was searching for something.\n<PAUSE>\n\n<CLEAR>\n...This is no time to be calm!\n\nIf you don't run, the monsters\n\nwill eat you, ahyahaha!\n<PAUSE>\n\n<END>\n"
+  },
+  {
+   "jp": "教授：きみきみ、\n\nここは本当に大学なのかね？\n<PAUSE>\n\n<CLEAR>\n自然にかこまれて\n\n学ぶというのも悪くはないが、\n\nお祭り騒ぎは、よろしくないな。\n<PAUSE>\n\n<CLEAR>\n警察の世話にまでなって……\n\nまあ済んだことだから、かまわんがね。\n<PAUSE>\n\n<END>",
+   "en": "Prof: You there.\n\nIs this truly a school?\n<PAUSE>\n\n<CLEAR>\nBeing surrounded by nature\n\nwhile learning isn't bad,\n\nbut festival uproar is unacceptable.\n<PAUSE>\n\n<CLEAR>\nAnd the police became involved...\n\nWell, it's over now, so never mind.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "教授：あー、きみきみ。\n\n第７研究室に行きたいのだが、\n\nどう行けばいいのかな？\n<PAUSE>\n\n<CLEAR>\n……ふむふむ。\n\nどうもありがとう、助かったよ。\n<PAUSE>\n\n<END>",
+   "en": "Prof: Ah, you there. I wish to go to\nLaboratory 7. How do I get there?\n<PAUSE>\n\n<CLEAR>\n...Hmm, hmm. Thank you very much.\nYou have helped me.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "教授：あー、きみきみ。\n\n第７研究室に行きたいのだが、\n\nどう行けばいいのかな？\n<PAUSE>\n\n<CLEAR>\nえ？　知らない？\n\nなんだ、君はここの生徒ではないのか。\n\nそうかそうか、そうなのか。\n<PAUSE>\n\n<END>",
+   "en": "Prof: Ah, you there.\n\nI wish to go to Laboratory 7.\n\nHow do I get there?\n<PAUSE>\n\n<CLEAR>\nHuh? You don't know?\n\nWhat, are you not a student here?\n\nI see, I see. Is that so.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "学生：ここは大学だよな………\n\n俺なんか変なもんでも食ったかな？\n<PAUSE>\n\n<CLEAR>\n悪魔が襲ってきて壁はウネウネ………\n\n幻覚にしては、みょうにリアルだった。\n<PAUSE>\n\n<CLEAR>\nこれから、合宿で使う山小屋の手配を\n\nしなきゃならないのに、オエっ………\n\nまいったな、まだ気持ち悪いぜ。\n<PAUSE>\n\n<END>",
+   "en": "Stu: This is a school, right...?\n\nDid I eat something strange?\n<PAUSE>\n\n<CLEAR>\nDemons attacked, the walls wriggled...\n\nIt was oddly real for a hallucination.\n<PAUSE>\n\n<CLEAR>\nI still have to arrange the mountain hut\n\nfor our training camp. Ugh...\n\nDamn, I still feel sick.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "学生：騒ぎのおかげで、休講になったのは\n\nラッキイだけど、それで合宿まで\n\n中止になったのは、いたいっすよ。\n<PAUSE>\n\n<END>",
+   "en": "Stu: The fuss got class canceled,\n\nwhich was lucky, but if it cancels\n\nthe training camp too, that hurts.\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "助教授：やっと静かになったね。\n\nまったく吾妻教授にも困ったもんだ。\n\nこの騒動も教授のせいなんだろう？\n<PAUSE>\n\n<CLEAR>\nあの人、ホント変わっててね。\n\nこの前も、とつぜん登山靴とか\n\n寝袋とか買い込んできて、\n<PAUSE>\n\n<CLEAR>\nそれで講義もスッポかして、\n\nそのまま行方不明なんだから。\n\nまったく、どこへ行ったのやら……\n<PAUSE>\n\n<END>",
+   "en": "Asst Prof: It's finally quiet.\n\nProf Azuma is such trouble.\nThis fuss was his fault too, right?\n<PAUSE>\n\n<CLEAR>\nHe's so odd. The other day,\nhe bought mountain boots\nand sleeping bags,\n<PAUSE>\n\n<CLEAR>\nthen skipped lectures and disappeared.\n\nWhere did he go...?\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "助教授：吾妻教授はどこに行ったんだ？\n\n発表会もあるのに、私だけでゼミ生の\n\n面倒をみろというのか………\n<PAUSE>\n\n<CLEAR>\nまったく、自分勝手な人ですよ。\n\nまぁ、学者らしいといえば、\n\n学者らしいんですけどね。\n<PAUSE>\n\n<END>",
+   "en": "Asst Prof: Where's Prof Azuma?\n\nWith presentations coming up, am\n\nI to handle his students alone?\n<PAUSE>\n\n<CLEAR>\nHe really is a selfish man.\n\nWell, if you call that scholarly,\n\nthen I suppose it's scholarly.\n<PAUSE>\n\n<END>\n"
+  },
+  {
+   "jp": "学生：いったい、なんだったの？\n\nあれって妖怪？　お化け？\n\nもう、うまく説明できないわ。\n<PAUSE>\n\n<CLEAR>\nそんなことよりゼミの発表会！\n\nまったくもう、吾妻教授は\n\nどこに行っちゃったのかしら？\n<PAUSE>\n\n<CLEAR>\n研究室の連絡ボードには、\n\n「置きガサはダメだよ秦野さん」って\n\n書いてあるけど、いったい何のことかしら？\n<PAUSE>\n\n<END>",
+   "en": "Stu: What was that?\n\nYokai? Ghosts? I can't explain it.\n<PAUSE>\n\n<CLEAR>\nMore importantly, the seminar\nreport! Where did Azuma go?\n<PAUSE>\n\n<CLEAR>\nThe lab board says,\n\"No leaving umbrellas, Miss Hatano.\"\nWhat does that mean?\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "学生：休講の代わりにレポートを\n\n出すなんて、まるで小学校みたい。\n<PAUSE>\n\n<CLEAR>\n秦野さんがいてくれたら、こんなの\n\nチョチョイのチョイなんだけど、\n\n彼女と連絡とれないのよ、どうしよう………\n<PAUSE>\n\n<END>",
+   "en": "Stu: Making us write reports\n\ninstead of canceled classes is like\ngrade school.\n<PAUSE>\n\n<CLEAR>\nIf Miss Hatano were here,\n\nthis would be easy,\n\nbut I can't reach her. What do I do...?\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "警官：ほ、本官、\n\n警官の命とも言うべき拳銃の身柄を\n\n確保したいのでありますが……\n<PAUSE>\n\n<CLEAR>\nフクザツ怪奇な瞬間移動地帯によって、\n\n進路を阻まれておるのであります！\n<PAUSE>\n\n<CLEAR>\nこの瞬間移動、Ａ地点からＢ地点に\n\n飛ばされ、戻ろうとＢ地点に行っても\n\n何も無かったり…\n<PAUSE>\n\n<CLEAR>\nＡ地点にＮから入るとＢ地点に出るのが、\n\nＳから入るとＣ地点に行ったりするので\n\nあります！\n<PAUSE>\n\n<CLEAR>\nま、まさに迷宮入りなのであります！\n<PAUSE>\n\n<END>",
+   "en": "Cop: I-I must secure my pistol,\n\nthe life of any police officer...\n<PAUSE>\n\n<CLEAR>\nBut a bizarre teleport zone\nblocks my path!\n<PAUSE>\n\n<CLEAR>\nIt sends me from point A to B,\nbut going to B doesn't return me...\n<PAUSE>\n\n<CLEAR>\nIf I enter point A from\nN, I come out at B,\nbut from S, I go to C!\n<PAUSE>\n\n<CLEAR>\nIt's truly a labyrinthine case!\n<PAUSE>\n\n<END>"
+  },
+  {
+   "jp": "男：これがワープというやつですか？\n\n飛ばされまくりです。\n\n迷いまくりです。\n<PAUSE>\n\n<CLEAR>\n一番タチが悪いのは、\n\n戻ろうとするとさらに変な場所に飛ばす\n\n「出口が入口」なヤツですよ。\n<PAUSE>\n\n<CLEAR>\nああ、ボクはどうすれば……\n<PAUSE>\n\n<END>",
+   "en": "Man: Is this what they call warping? I\nkeep getting sent everywhere. I keep\ngetting lost.\n<PAUSE>\n\n<CLEAR>\nThe worst ones send you somewhere\neven stranger when you try to go back.\nThe exit's the entrance.\n<PAUSE>\n\n<CLEAR>\nAh, what should I do...?\n<PAUSE>\n\n<END>"
+  }
+ ]
+}

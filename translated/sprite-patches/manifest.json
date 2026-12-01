@@ -1,0 +1,139 @@
+{
+  "format": "sprite-patch/1",
+  "_comment": [
+    "Pixel patches for hand-edited sprite sheets; see tools/patchers/sprite_patches.py.",
+    "Regenerate with: python tools/build/build_release.py --export-sprite-patches"
+  ],
+  "patches": [
+    {
+      "png": "datatit/section_0001.png",
+      "width": 208,
+      "height": 13,
+      "overlay": "datatit/section_0001.overlay.png",
+      "mask": "datatit/section_0001.mask.png",
+      "changed_pixels": 381,
+      "baseline_rgba_sha256": "72ec8f707503b54c27fee7846721a01496062dcb8858cc10cbd8814517cd1093",
+      "result_rgba_sha256": "fe337e78dd8409f78a8c037dd320f3cab7791e3e04f4294ad0412e07545e5115"
+    },
+    {
+      "png": "datatit/section_0002.png",
+      "width": 288,
+      "height": 53,
+      "overlay": "datatit/section_0002.overlay.png",
+      "mask": "datatit/section_0002.mask.png",
+      "changed_pixels": 10144,
+      "baseline_rgba_sha256": "964117361036b22cf57d00dd8fad5a6eca3afaf9e3fbdb9e767381f841fd67c5",
+      "result_rgba_sha256": "33213374ac14d96ff2d14ffa050e2db3c8d7bcc389a91d10589787e0937dae6d"
+    },
+    {
+      "png": "datatit/section_0004.png",
+      "width": 114,
+      "height": 25,
+      "overlay": "datatit/section_0004.overlay.png",
+      "mask": "datatit/section_0004.mask.png",
+      "changed_pixels": 817,
+      "baseline_rgba_sha256": "d98554185573d5cd4832ccd5f42715cdb0d8f486564b88dcc6531a8002611165",
+      "result_rgba_sha256": "ab325bcef53bff657c68936a6e27f2e11da7a4dee45e8a3c843f59e4722c65c7"
+    },
+    {
+      "png": "datatit/section_0005.png",
+      "width": 352,
+      "height": 240,
+      "overlay": "datatit/section_0005.overlay.png",
+      "mask": "datatit/section_0005.mask.png",
+      "changed_pixels": 10832,
+      "baseline_rgba_sha256": "7a315c15cf1076e52bf5f1eb3e8855f1e9c1f158d396e43bfe9c61925c572949",
+      "result_rgba_sha256": "a0cda8038fa49bed0b8eacc57f86e79f11573ffdb3eca5ccd0b8d1211ec0a642"
+    },
+    {
+      "png": "launcher/ICON0.PNG",
+      "width": 144,
+      "height": 80,
+      "overlay": "launcher/ICON0.overlay.png",
+      "mask": "launcher/ICON0.mask.png",
+      "changed_pixels": 6633,
+      "baseline_rgba_sha256": "2ded4b2e4ca0bacc769c756bed6540131144d197522ee24b88ee50290c0ca6e4",
+      "result_rgba_sha256": "548ec8296e8519a8fdc4a4f7f7842d67d2374cb594320ef7c030fea5970ba243"
+    },
+    {
+      "png": "statusw/section_0002.png",
+      "width": 96,
+      "height": 16,
+      "overlay": "statusw/section_0002.overlay.png",
+      "mask": "statusw/section_0002.mask.png",
+      "changed_pixels": 1139,
+      "baseline_rgba_sha256": "c6b134e4910f952a394117158ad47e24aa91e9f89924ab8356207a189b0f1bad",
+      "result_rgba_sha256": "21c7d8a9c07ef1098112004341d509d21cc4bc6cde4478ad7da07505bfea5bc6"
+    },
+    {
+      "png": "statusw/section_0004.png",
+      "width": 168,
+      "height": 32,
+      "overlay": "statusw/section_0004.overlay.png",
+      "mask": "statusw/section_0004.mask.png",
+      "changed_pixels": 219,
+      "baseline_rgba_sha256": "bca612c58c4d14c5e478a5de0451cb4f25925d5bec009c6c1bebc86f631f5d68",
+      "result_rgba_sha256": "cf852cc7abd7603d40b8c80372dc28328889ce19df7d738cfb025597185cb2da"
+    },
+    {
+      "png": "statusw/section_0006.png",
+      "width": 217,
+      "height": 72,
+      "overlay": "statusw/section_0006.overlay.png",
+      "mask": "statusw/section_0006.mask.png",
+      "changed_pixels": 725,
+      "baseline_rgba_sha256": "5fad601a6f875bb5d11fa10bd742d4e5bb5c1d2066487ddd0706ff6cc8086709",
+      "result_rgba_sha256": "24705a283414cf16e3d3f34ffdbcb445bb6b58003ad05ceab8d4aa07eb160d0b"
+    },
+    {
+      "png": "statusw/section_0007.png",
+      "width": 113,
+      "height": 112,
+      "overlay": "statusw/section_0007.overlay.png",
+      "mask": "statusw/section_0007.mask.png",
+      "changed_pixels": 1505,
+      "baseline_rgba_sha256": "9435355f6b2d1d784993269e3e7a80c131fa1c91b79a274fa2ecfb11c12d7bcb",
+      "result_rgba_sha256": "b2c3c330f2e1ad1088d62b7e1ad9d812568870762c1102bb9dfade2f1c1e7ecb"
+    },
+    {
+      "png": "statusw/section_0008.png",
+      "width": 54,
+      "height": 112,
+      "overlay": "statusw/section_0008.overlay.png",
+      "mask": "statusw/section_0008.mask.png",
+      "changed_pixels": 471,
+      "baseline_rgba_sha256": "e3fdab4a15b0b118d52730b6a1555cda625c0d8705e01ca75d0aaa055d0c0d45",
+      "result_rgba_sha256": "525479cf146518a3c2eae6130b99afe6d051301989dd2dd93918f795f4291e35"
+    },
+    {
+      "png": "statusw/section_0009.png",
+      "width": 256,
+      "height": 256,
+      "overlay": "statusw/section_0009.overlay.png",
+      "mask": "statusw/section_0009.mask.png",
+      "changed_pixels": 1446,
+      "baseline_rgba_sha256": "7bd9f15962efbd5fac5566f0687f76c6ca6fd4c110d1dba8ae1cb704bd8cea7c",
+      "result_rgba_sha256": "e323938607b352316bc2c289fe67fe3e7925d59e0ff90360cf13846395a1dcf5"
+    },
+    {
+      "png": "statusw/section_0014.png",
+      "width": 113,
+      "height": 148,
+      "overlay": "statusw/section_0014.overlay.png",
+      "mask": "statusw/section_0014.mask.png",
+      "changed_pixels": 1799,
+      "baseline_rgba_sha256": "bda56b834af7c7015884e8b93838603222735303527a5574cbba6d1d205e3c75",
+      "result_rgba_sha256": "f65b91fc2a42eba9c1dd8e1c32ae35aec98740938231db04887e82b433ebae12"
+    },
+    {
+      "png": "statusw/section_0019.png",
+      "width": 512,
+      "height": 512,
+      "overlay": "statusw/section_0019.overlay.png",
+      "mask": "statusw/section_0019.mask.png",
+      "changed_pixels": 1341,
+      "baseline_rgba_sha256": "d36ea787a91544c71559e9d7e6acbcfbfd5f6eda6ccce353e7a08d2149c11c4d",
+      "result_rgba_sha256": "7d55547499d3f9ecbdf62a449593d3eb05657016addfa2e5cf3f1a886bff3525"
+    }
+  ]
+}

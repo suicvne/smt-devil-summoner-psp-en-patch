@@ -1,0 +1,135 @@
+{
+  "_comment": [
+    "The 21 known text-budget exceptions accepted by the current build.",
+    "build_iso.py --pixel-overflow-baseline fails if the set changes.",
+    "Source: the 2026-09-17 release build report."
+  ],
+  "pixel_overflows": [
+    {
+      "context": "menu 0x1c1a94 'Repel Mind'",
+      "pixels": 84,
+      "limit": 75,
+      "overflow": 9
+    },
+    {
+      "context": "menu 0x1c1aa0 'Repel Phys'",
+      "pixels": 81,
+      "limit": 75,
+      "overflow": 6
+    },
+    {
+      "context": "menu 0x1c1aac 'Repel Magic'",
+      "pixels": 88,
+      "limit": 75,
+      "overflow": 13
+    },
+    {
+      "context": "menu 0x1c1c1c '2-Fusion Chart'",
+      "pixels": 107,
+      "limit": 96,
+      "overflow": 11
+    },
+    {
+      "context": "menu 0x1c1c3c '3-Fusion Chart'",
+      "pixels": 108,
+      "limit": 96,
+      "overflow": 12
+    },
+    {
+      "context": "menu 0x1c1c5c 'Dark 2-Fusion'",
+      "pixels": 104,
+      "limit": 96,
+      "overflow": 8
+    },
+    {
+      "context": "menu 0x1c1c7c 'Dark 3-Fusion'",
+      "pixels": 105,
+      "limit": 96,
+      "overflow": 9
+    },
+    {
+      "context": "menu 0x1c2bfc 'Crushed Ice Rocks'",
+      "pixels": 132,
+      "limit": 125,
+      "overflow": 7
+    },
+    {
+      "context": "help 0x1c0cc0 'MG'",
+      "pixels": 25,
+      "limit": 24,
+      "overflow": 1
+    },
+    {
+      "context": "help 0x1c0e50 'MG'",
+      "pixels": 25,
+      "limit": 24,
+      "overflow": 1
+    },
+    {
+      "context": "help 0x1c0d68 'UM'",
+      "pixels": 26,
+      "limit": 24,
+      "overflow": 2
+    },
+    {
+      "context": "help 0x1c0ef8 'UM'",
+      "pixels": 26,
+      "limit": 24,
+      "overflow": 2
+    },
+    {
+      "context": "help 0x1c0da8 'WO'",
+      "pixels": 26,
+      "limit": 24,
+      "overflow": 2
+    },
+    {
+      "context": "help 0x1c0f38 'WO'",
+      "pixels": 26,
+      "limit": 24,
+      "overflow": 2
+    },
+    {
+      "context": "help 0x1c0e08 'HU'",
+      "pixels": 25,
+      "limit": 24,
+      "overflow": 1
+    },
+    {
+      "context": "help 0x1c0f98 'HU'",
+      "pixels": 25,
+      "limit": 24,
+      "overflow": 1
+    },
+    {
+      "context": "config 0xefb90 'L Button' (8px inset)",
+      "pixels": 72,
+      "limit": 64,
+      "overflow": 8
+    },
+    {
+      "context": "config 0xefb98 'R Button' (8px inset)",
+      "pixels": 73,
+      "limit": 64,
+      "overflow": 9
+    },
+    {
+      "context": "config 0xefba0 'Button' (8px inset)",
+      "pixels": 70,
+      "limit": 64,
+      "overflow": 6
+    },
+    {
+      "context": "config 0xefc44 'Face up' (8px inset)",
+      "pixels": 64,
+      "limit": 60,
+      "overflow": 4
+    },
+    {
+      "context": "config 0xefc50 'Norm' (8px inset)",
+      "pixels": 48,
+      "limit": 44,
+      "overflow": 4
+    }
+  ]
+}

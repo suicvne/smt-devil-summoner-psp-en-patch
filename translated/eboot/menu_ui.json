@@ -1,0 +1,1419 @@
+{
+  "format": "RR menu pointer translations v1",
+  "source_sha256": "740350f0dc9969662475633f6fceee148d98214256b762aaa7f8efd612f3ca60",
+  "entries": [
+    {
+      "source_offset": "0x1C13D8",
+      "source_end": "0x1C13EE",
+      "source_hex": "cc004b0c05104801420147018e05ad0f39010800f2ff",
+      "jp": "１体目はどの悪魔だ？",
+      "en": "Which is the first demon?",
+      "group": "fusion",
+      "max_line_pixels": 300
+    },
+    {
+      "source_offset": "0x1C13F0",
+      "source_end": "0x1C1404",
+      "source_hex": "cd004b0c0510480142011d013d0139010800f2ff",
+      "jp": "２体目はどいつだ？",
+      "en": "Which is the second demon?",
+      "group": "fusion",
+      "max_line_pixels": 300
+    },
+    {
+      "source_offset": "0x1C1404",
+      "source_end": "0x1C1416",
+      "source_hex": "5409b6084701ce004b0c051048010800f2ff",
+      "jp": "最後の３体目は？",
+      "en": "And the third demon?",
+      "group": "fusion",
+      "max_line_pixels": 300
+    },
+    {
+      "source_offset": "0x1C1418",
+      "source_end": "0x1C142E",
+      "source_hex": "cc00a70f05104701680848014201650139010800f2ff",
+      "jp": "１本目の剣はどれだ？",
+      "en": "Which is the first sword?",
+      "group": "fusion",
+      "max_line_pixels": 300
+    },
+    {
+      "source_offset": "0x1C1430",
+      "source_end": "0x1C143C",
+      "source_hex": "cd00a70f051048010800f2ff",
+      "jp": "２本目は？",
+      "en": "And the second sword?",
+      "group": "fusion",
+      "max_line_pixels": 300
+    },
+    {
+      "source_offset": "0x1C143C",
+      "source_end": "0x1C144A",
+      "source_hex": "680848014201650139010800f2ff",
+      "jp": "剣はどれだ？",
+      "en": "Which sword?",
+      "group": "fusion",
+      "max_line_pixels": 300
+    },
+    {
+      "source_offset": "0x1C144C",
+      "source_end": "0x1C145E",
+      "source_hex": "8e05ad0f480142011d013d0139010800f2ff",
+      "jp": "悪魔はどいつだ？",
+      "en": "Which demon?",
+      "group": "fusion",
+      "max_line_pixels": 300
+    },
+    {
+      "source_offset": "0x1C1460",
+      "source_end": "0x1C1478",
+      "source_hex": "8e05ad0f470154011f014701cc004b0c051048010800f2ff",
+      "jp": "悪魔のほうの１体目は？",
+      "en": "Which is the first demon?",
+      "group": "fusion",
+      "max_line_pixels": 300
+    },
+    {
+      "source_offset": "0x1C1478",
+      "source_end": "0x1C1492",
+      "source_hex": "8e05ad0f4701cd004b0c0510480142011d013d0139010800f2ff",
+      "jp": "悪魔の２体目はどいつだ？",
+      "en": "Which is the second demon?",
+      "group": "fusion",
+      "max_line_pixels": 300
+    },
+    {
+      "source_offset": "0x1C1494",
+      "source_end": "0x1C14B0",
+      "source_hex": "a001c1011b0005008201a001b901ca016b01770a320147013901f2ff",
+      "jp": "ドリー・カドモンを出すのだ",
+      "en": "Bring forth Dolly Kadmon.",
+      "group": "fusion",
+      "max_line_pixels": 300
+    },
+    {
+      "source_offset": "0x1C14B0",
+      "source_end": "0x1C14C6",
+      "source_hex": "16094b0c2e0134013f011d011d01470124010800f2ff",
+      "jp": "合体させていいのか？",
+      "en": "Proceed with the fusion?",
+      "group": "fusion",
+      "max_line_pixels": 300
+    },
+    {
+      "source_offset": "0x1C14C8",
+      "source_end": "0x1C14E6",
+      "source_hex": "2c01470116094b0c4401b309210164018e05ad0f25012a0c63014501f2ff",
+      "jp": "この合体に使える悪魔が足りぬ",
+      "en": "Not enough demons for this fusion.",
+      "group": "fusion",
+      "max_line_pixels": 300
+    },
+    {
+      "source_offset": "0x1C14E8",
+      "source_end": "0x1C1504",
+      "source_hex": "2c01470116094b0c4401b30921016401680825012a0c63014501f2ff",
+      "jp": "この合体に使える剣が足りぬ",
+      "en": "Not enough swords for this fusion.",
+      "group": "fusion",
+      "max_line_pixels": 300
+    },
+    {
+      "source_offset": "0x1C1504",
+      "source_end": "0x1C1520",
+      "source_hex": "420147018e05ad0f6b013e0f5a066b01320164016c0139010800f2ff",
+      "jp": "どの悪魔を変化をするんだ？",
+      "en": "Which demon shall be transformed?",
+      "group": "fusion",
+      "max_line_pixels": 300
+    },
+    {
+      "source_offset": "0x1C1520",
+      "source_end": "0x1C1536",
+      "source_hex": "3e0f5a066b01ba095a013f011d011d0124010800f2ff",
+      "jp": "変化を始めていいか？",
+      "en": "Begin the transformation?",
+      "group": "fusion",
+      "max_line_pixels": 300
+    },
+    {
+      "source_offset": "0x1C1538",
+      "source_end": "0x1C1556",
+      "source_hex": "420147018e05ad0f4701210c63016a0f2501a90c630138011d010800f2ff",
+      "jp": "どの悪魔の造り方が知りたい？",
+      "en": "Whose fusion recipe do you seek?",
+      "group": "fusion",
+      "max_line_pixels": 300
+    },
+    {
+      "source_offset": "0x1C1558",
+      "source_end": "0x1C1576",
+      "source_hex": "2c01470116094b0c4001210c650164018e05ad0f480143011d013701f2ff",
+      "jp": "この合体で造れる悪魔はないぞ",
+      "en": "This fusion cannot create a demon.",
+      "group": "fusion",
+      "max_line_pixels": 300
+    },
+    {
+      "source_offset": "0x1C1578",
+      "source_end": "0x1C1588",
+      "source_hex": "5c066b01320164016c0139010800f2ff",
+      "jp": "何をするんだ？",
+      "en": "What will you do?",
+      "group": "fusion",
+      "max_line_pixels": 300
+    },
+    {
+      "source_offset": "0x1C1588",
+      "source_end": "0x1C1598",
+      "source_hex": "2c0165012501210c63016a0f3901f2ff",
+      "jp": "これが造り方だ",
+      "en": "Here is the recipe.",
+      "group": "fusion",
+      "max_line_pixels": 300
+    },
+    {
+      "source_offset": "0x1C1598",
+      "source_end": "0x1C15B0",
+      "source_hex": "79017b019d01b70125011d013c014a011d0139014301f2ff",
+      "jp": "アイテムがいっぱいだな",
+      "en": "Your inventory is full.",
+      "group": "fusion",
+      "max_line_pixels": 300
+    },
+    {
+      "source_offset": "0x1C15B0",
+      "source_end": "0x1C15D4",
+      "source_hex": "d5ffe800dc00e2006b015b0162011d013e0a2a0164012501f3ff61011d0124010800f2ff",
+      "jp": "<MAG>ＭＡＧをもらい受けるが\nよいか？",
+      "en": "I shall take <MAG> MAG.\nIs that acceptable?",
+      "group": "fusion",
+      "max_line_pixels": 300
+    },
+    {
+      "source_offset": "0x1C15D4",
+      "source_end": "0x1C15E4",
+      "source_hex": "d2ff6b01a90a0607300138010200f2ff",
+      "jp": "<DNAME>を召喚した。",
+      "en": "<DNAME> has been summoned.",
+      "group": "fusion",
+      "max_line_pixels": 300
+    },
+    {
+      "source_offset": "0x1C15E4",
+      "source_end": "0x1C161A",
+      "source_hex": "d5ffe800dc00e200bb0e5e1039012501230023002300f3ffe8093a0116096801340125012a0c6301450161011f01390143010200f2ff",
+      "jp": "<MAG>ＭＡＧ必要だが………\n持ち合わせが足りぬようだな。",
+      "en": "You need <MAG> MAG...\nIt seems you do not have enough.",
+      "group": "fusion",
+      "max_line_pixels": 300
+    },
+    {
+      "source_offset": "0x1C161C",
+      "source_end": "0x1C1638",
+      "source_hex": "54074401c20cad0f2501cd05280e470161011f01390143010200f2ff",
+      "jp": "既に仲魔が一杯のようだな。",
+      "en": "Your demon stock is already full.",
+      "group": "fusion",
+      "max_line_pixels": 300
+    },
+    {
+      "source_offset": "0x1C1638",
+      "source_end": "0x1C165E",
+      "source_hex": "54074401a60d31018e05ad0f6b01e51065013f011d01640161011f013901430123002300f2ff",
+      "jp": "既に同じ悪魔を連れているようだな……",
+      "en": "You already have this demon...",
+      "group": "fusion",
+      "max_line_pixels": 300
+    },
+    {
+      "source_offset": "0x1C1660",
+      "source_end": "0x1C1680",
+      "source_hex": "2301450130014701c301b001c20140014801a90a06074001260145010200f2ff",
+      "jp": "おぬしのレベルでは召喚できぬ。",
+      "en": "Your level is too low to summon it.",
+      "group": "fusion",
+      "max_line_pixels": 300
+    },
+    {
+      "source_offset": "0x1C1978",
+      "source_end": "0x1C1980",
+      "source_hex": "190fc51006000080",
+      "jp": "分類：",
+      "en": "Type:",
+      "group": "equipment",
+      "max_line_pixels": 75
+    },
+    {
+      "source_offset": "0x1C1980",
+      "source_end": "0x1C1988",
+      "source_hex": "6e0b390f06000080",
+      "jp": "性別：",
+      "en": "Sex:",
+      "group": "equipment",
+      "max_line_pixels": 75
+    },
+    {
+      "source_offset": "0x1C1988",
+      "source_end": "0x1C1990",
+      "source_hex": "090c6e0b06000080",
+      "jp": "相性：",
+      "en": "Resist:",
+      "group": "equipment",
+      "max_line_pixels": 75
+    },
+    {
+      "source_offset": "0x1C1990",
+      "source_end": "0x1C199C",
+      "source_hex": "e5085508b410000006000080",
+      "jp": "攻撃力　：",
+      "en": "Attack:",
+      "group": "equipment",
+      "max_line_pixels": 75
+    },
+    {
+      "source_offset": "0x1C199C",
+      "source_end": "0x1C19A8",
+      "source_hex": "e80fc10c0000000006000080",
+      "jp": "命中　　：",
+      "en": "Hit:",
+      "group": "equipment",
+      "max_line_pixels": 75
+    },
+    {
+      "source_offset": "0x1C19A8",
+      "source_end": "0x1C19B4",
+      "source_hex": "940fb708b410000006000080",
+      "jp": "防御力　：",
+      "en": "Defense:",
+      "group": "equipment",
+      "max_line_pixels": 75
+    },
+    {
+      "source_offset": "0x1C19B4",
+      "source_end": "0x1C19C0",
+      "source_hex": "9006a30e0000000006000080",
+      "jp": "回避　　：",
+      "en": "Evade:",
+      "group": "equipment",
+      "max_line_pixels": 75
+    },
+    {
+      "source_offset": "0x1C19C0",
+      "source_end": "0x1C19CA",
+      "source_hex": "020d6006cb0869060080",
+      "jp": "追加効果",
+      "en": "Effects",
+      "group": "equipment",
+      "max_line_pixels": 75
+    },
+    {
+      "source_offset": "0x1C19CC",
+      "source_end": "0x1C19D2",
+      "source_hex": "ff0e48070080",
+      "jp": "武器",
+      "en": "Weapon",
+      "group": "equipment",
+      "max_line_pixels": 75
+    },
+    {
+      "source_offset": "0x1C19D4",
+      "source_end": "0x1C19DA",
+      "source_hex": "940f06080080",
+      "jp": "防具",
+      "en": "Armor",
+      "group": "equipment",
+      "max_line_pixels": 75
+    },
+    {
+      "source_offset": "0x1C19DC",
+      "source_end": "0x1C19E6",
+      "source_hex": "a60c9e0aa31058100080",
+      "jp": "男女両用",
+      "en": "Unisex",
+      "group": "equipment",
+      "max_line_pixels": 75
+    },
+    {
+      "source_offset": "0x1C19E8",
+      "source_end": "0x1C19F0",
+      "source_hex": "a60cad0b58100080",
+      "jp": "男専用",
+      "en": "Male",
+      "group": "equipment",
+      "max_line_pixels": 75
+    },
+    {
+      "source_offset": "0x1C19F0",
+      "source_end": "0x1C19F8",
+      "source_hex": "9e0aad0b58100080",
+      "jp": "女専用",
+      "en": "Female",
+      "group": "equipment",
+      "max_line_pixels": 75
+    },
+    {
+      "source_offset": "0x1C19F8",
+      "source_end": "0x1C1A04",
+      "source_hex": "3c003c003c003c003c000080",
+      "jp": "−−−−−",
+      "en": "-----",
+      "group": "equipment",
+      "max_line_pixels": 75
+    },
+    {
+      "source_offset": "0x1C1A04",
+      "source_end": "0x1C1A10",
+      "source_hex": "a5011b00b501c20100000080",
+      "jp": "ノーマル　",
+      "en": "Normal",
+      "group": "equipment",
+      "max_line_pixels": 75
+    },
+    {
+      "source_offset": "0x1C1A10",
+      "source_end": "0x1C1A1C",
+      "source_hex": "4d0c6d062a06000000000080",
+      "jp": "対火焔　　",
+      "en": "Fire",
+      "group": "equipment",
+      "max_line_pixels": 75
+    },
+    {
+      "source_offset": "0x1C1A1C",
+      "source_end": "0x1C1A28",
+      "source_hex": "4d0cc80e5e08000000000080",
+      "jp": "対氷結　　",
+      "en": "Ice",
+      "group": "equipment",
+      "max_line_pixels": 75
+    },
+    {
+      "source_offset": "0x1C1A28",
+      "source_end": "0x1C1A34",
+      "source_hex": "4d0c5c0d5508000000000080",
+      "jp": "対電撃　　",
+      "en": "Elec",
+      "group": "equipment",
+      "max_line_pixels": 75
+    },
+    {
+      "source_offset": "0x1C1A34",
+      "source_end": "0x1C1A40",
+      "source_hex": "4d0cdc0a5508000000000080",
+      "jp": "対衝撃　　",
+      "en": "Force",
+      "group": "equipment",
+      "max_line_pixels": 75
+    },
+    {
+      "source_offset": "0x1C1A40",
+      "source_end": "0x1C1A4C",
+      "source_hex": "4d0c030ea50d000000000080",
+      "jp": "対念動　　",
+      "en": "Psy",
+      "group": "equipment",
+      "max_line_pixels": 75
+    },
+    {
+      "source_offset": "0x1C1A4C",
+      "source_end": "0x1C1A58",
+      "source_hex": "4d0c7b0b230b000000000080",
+      "jp": "対精神　　",
+      "en": "Mind",
+      "group": "equipment",
+      "max_line_pixels": 75
+    },
+    {
+      "source_offset": "0x1C1A58",
+      "source_end": "0x1C1A64",
+      "source_hex": "4d0c170f8410000000000080",
+      "jp": "対物理　　",
+      "en": "Physical",
+      "group": "equipment",
+      "max_line_pixels": 75
+    },
+    {
+      "source_offset": "0x1C1A64",
+      "source_end": "0x1C1A70",
+      "source_hex": "4d0c5c0d5508dc0a55080080",
+      "jp": "対電撃衝撃",
+      "en": "Elec/Force",
+      "group": "equipment",
+      "max_line_pixels": 75
+    },
+    {
+      "source_offset": "0x1C1A70",
+      "source_end": "0x1C1A7C",
+      "source_hex": "4d0c6d062a06c80e5e080080",
+      "jp": "対火焔氷結",
+      "en": "Fire/Ice",
+      "group": "equipment",
+      "max_line_pixels": 75
+    },
+    {
+      "source_offset": "0x1C1A7C",
+      "source_end": "0x1C1A88",
+      "source_hex": "4d0c320b170f000000000080",
+      "jp": "対刃物　　",
+      "en": "Blades",
+      "group": "equipment",
+      "max_line_pixels": 75
+    },
+    {
+      "source_offset": "0x1C1A88",
+      "source_end": "0x1C1A94",
+      "source_hex": "4d0c6d0aa10c000000000080",
+      "jp": "対銃弾　　",
+      "en": "Bullets",
+      "group": "equipment",
+      "max_line_pixels": 75
+    },
+    {
+      "source_offset": "0x1C1A94",
+      "source_end": "0x1C1AA0",
+      "source_hex": "700e7b0b230b000000000080",
+      "jp": "反精神　　",
+      "en": "Repel Mind",
+      "group": "equipment",
+      "max_line_pixels": 75
+    },
+    {
+      "source_offset": "0x1C1AA0",
+      "source_end": "0x1C1AAC",
+      "source_hex": "700e170f8410000000000080",
+      "jp": "反物理　　",
+      "en": "Repel Phys",
+      "group": "equipment",
+      "max_line_pixels": 75
+    },
+    {
+      "source_offset": "0x1C1AAC",
+      "source_end": "0x1C1AB8",
+      "source_hex": "700ee5085508ad0f6c0f0080",
+      "jp": "反攻撃魔法",
+      "en": "Repel Magic",
+      "group": "equipment",
+      "max_line_pixels": 75
+    },
+    {
+      "source_offset": "0x1C1AB8",
+      "source_end": "0x1C1AC4",
+      "source_hex": "9207010e0000000000000080",
+      "jp": "吸熱　　　",
+      "en": "Drain Fire",
+      "group": "equipment",
+      "max_line_pixels": 75
+    },
+    {
+      "source_offset": "0x1C1AC4",
+      "source_end": "0x1C1AD0",
+      "source_hex": "9207c80e0000000000000080",
+      "jp": "吸氷　　　",
+      "en": "Drain Ice",
+      "group": "equipment",
+      "max_line_pixels": 75
+    },
+    {
+      "source_offset": "0x1C1AD0",
+      "source_end": "0x1C1ADC",
+      "source_hex": "92075c0d0000000000000080",
+      "jp": "吸電　　　",
+      "en": "Drain Elec",
+      "group": "equipment",
+      "max_line_pixels": 75
+    },
+    {
+      "source_offset": "0x1C1ADC",
+      "source_end": "0x1C1AE8",
+      "source_hex": "c808940f0608000000000080",
+      "jp": "光防具　　",
+      "en": "Light",
+      "group": "equipment",
+      "max_line_pixels": 75
+    },
+    {
+      "source_offset": "0x1C1AE8",
+      "source_end": "0x1C1AF4",
+      "source_hex": "a805940f0608000000000080",
+      "jp": "闇防具　　",
+      "en": "Dark",
+      "group": "equipment",
+      "max_line_pixels": 75
+    },
+    {
+      "source_offset": "0x1C1AF4",
+      "source_end": "0x1C1B00",
+      "source_hex": "d30b4d0c3d06000000000080",
+      "jp": "全対応　　",
+      "en": "All Types",
+      "group": "equipment",
+      "max_line_pixels": 75
+    },
+    {
+      "source_offset": "0x1C1B00",
+      "source_end": "0x1C1B10",
+      "source_hex": "3c003c003c003c003c003c003c000080",
+      "jp": "−−−−−−−",
+      "en": "-------",
+      "group": "status",
+      "max_line_pixels": 105
+    },
+    {
+      "source_offset": "0x1C1B10",
+      "source_end": "0x1C1B20",
+      "source_hex": "f000e900df00e000dc00df0000000080",
+      "jp": "ＵＮＤＥＡＤ　",
+      "en": "UNDEAD",
+      "group": "status",
+      "max_line_pixels": 105
+    },
+    {
+      "source_offset": "0x1C1B20",
+      "source_end": "0x1C1B30",
+      "source_hex": "ee00ef00ea00e900e000000000000080",
+      "jp": "ＳＴＯＮＥ　　",
+      "en": "STONE",
+      "group": "status",
+      "max_line_pixels": 105
+    },
+    {
+      "source_offset": "0x1C1B30",
+      "source_end": "0x1C1B40",
+      "source_hex": "eb00dc00e700f400f500e00000000080",
+      "jp": "ＰＡＬＹＺＥ　",
+      "en": "PARALYZE",
+      "group": "status",
+      "max_line_pixels": 105
+    },
+    {
+      "source_offset": "0x1C1B40",
+      "source_end": "0x1C1B50",
+      "source_hex": "f100dc00e800eb000000000000000080",
+      "jp": "ＶＡＭＰ　　　",
+      "en": "VAMP",
+      "group": "status",
+      "max_line_pixels": 105
+    },
+    {
+      "source_offset": "0x1C1B50",
+      "source_end": "0x1C1B60",
+      "source_hex": "e800e400ed00ed00ea00ed0000000080",
+      "jp": "ＭＩＲＲＯＲ　",
+      "en": "MIRROR",
+      "group": "status",
+      "max_line_pixels": 105
+    },
+    {
+      "source_offset": "0x1C1B60",
+      "source_end": "0x1C1B70",
+      "source_hex": "de00dc00ed00df000000000000000080",
+      "jp": "ＣＡＲＤ　　　",
+      "en": "CARD",
+      "group": "status",
+      "max_line_pixels": 105
+    },
+    {
+      "source_offset": "0x1C1B70",
+      "source_end": "0x1C1B80",
+      "source_hex": "de00e300dc00ed00e800000000000080",
+      "jp": "ＣＨＡＲＭ　　",
+      "en": "CHARM",
+      "group": "status",
+      "max_line_pixels": 105
+    },
+    {
+      "source_offset": "0x1C1B80",
+      "source_end": "0x1C1B90",
+      "source_hex": "e100ed00e000e000f500e00000000080",
+      "jp": "ＦＲＥＥＺＥ　",
+      "en": "FREEZE",
+      "group": "status",
+      "max_line_pixels": 105
+    },
+    {
+      "source_offset": "0x1C1B90",
+      "source_end": "0x1C1BA0",
+      "source_hex": "ee00e300ea00de00e600000000000080",
+      "jp": "ＳＨＯＣＫ　　",
+      "en": "SHOCK",
+      "group": "status",
+      "max_line_pixels": 105
+    },
+    {
+      "source_offset": "0x1C1BA0",
+      "source_end": "0x1C1BB0",
+      "source_hex": "ee00e700e000e000eb00000000000080",
+      "jp": "ＳＬＥＥＰ　　",
+      "en": "SLEEP",
+      "group": "status",
+      "max_line_pixels": 105
+    },
+    {
+      "source_offset": "0x1C1BB0",
+      "source_end": "0x1C1BC0",
+      "source_hex": "dd00e400e900df000000000000000080",
+      "jp": "ＢＩＮＤ　　　",
+      "en": "BIND",
+      "group": "status",
+      "max_line_pixels": 105
+    },
+    {
+      "source_offset": "0x1C1BC0",
+      "source_end": "0x1C1BD0",
+      "source_hex": "eb00dc00e900e400de00000000000080",
+      "jp": "ＰＡＮＩＣ　　",
+      "en": "PANIC",
+      "group": "status",
+      "max_line_pixels": 105
+    },
+    {
+      "source_offset": "0x1C1BD0",
+      "source_end": "0x1C1BE0",
+      "source_hex": "e300dc00eb00eb00f400000000000080",
+      "jp": "ＨＡＰＰＹ　　",
+      "en": "HAPPY",
+      "group": "status",
+      "max_line_pixels": 105
+    },
+    {
+      "source_offset": "0x1C1BE0",
+      "source_end": "0x1C1BF0",
+      "source_hex": "eb00ea00e400ee00ea00e90000000080",
+      "jp": "ＰＯＩＳＯＮ　",
+      "en": "POISON",
+      "group": "status",
+      "max_line_pixels": 105
+    },
+    {
+      "source_offset": "0x1C1BF0",
+      "source_end": "0x1C1C00",
+      "source_hex": "de00e700ea00ee00e000000000000080",
+      "jp": "ＣＬＯＳＥ　　",
+      "en": "CLOSE",
+      "group": "status",
+      "max_line_pixels": 105
+    },
+    {
+      "source_offset": "0x1C1C00",
+      "source_end": "0x1C1C1C",
+      "source_hex": "8a0c470190019d011b00960190016b017c0857013201240108000080",
+      "jp": "誰のステータスを見ますか？",
+      "en": "Whose status would you like to view?",
+      "group": "fusion",
+      "max_line_pixels": 300
+    },
+    {
+      "source_offset": "0x1C1C1C",
+      "source_end": "0x1C1C2E",
+      "source_hex": "050df40a4701cd002b0b16094b0ccc0e0080",
+      "jp": "通常の２身合体表",
+      "en": "2-Fusion Chart",
+      "group": "fusion",
+      "max_line_pixels": 96
+    },
+    {
+      "source_offset": "0x1C1C3C",
+      "source_end": "0x1C1C4E",
+      "source_hex": "050df40a4701ce002b0b16094b0ccc0e0080",
+      "jp": "通常の３身合体表",
+      "en": "3-Fusion Chart",
+      "group": "fusion",
+      "max_line_pixels": 96
+    },
+    {
+      "source_offset": "0x1C1C5C",
+      "source_end": "0x1C1C6E",
+      "source_hex": "97011b008601cd002b0b16094b0ccc0e0080",
+      "jp": "ダーク２身合体表",
+      "en": "Dark 2-Fusion",
+      "group": "fusion",
+      "max_line_pixels": 96
+    },
+    {
+      "source_offset": "0x1C1C7C",
+      "source_end": "0x1C1C8E",
+      "source_hex": "97011b008601ce002b0b16094b0ccc0e0080",
+      "jp": "ダーク３身合体表",
+      "en": "Dark 3-Fusion",
+      "group": "fusion",
+      "max_line_pixels": 96
+    },
+    {
+      "source_offset": "0x1C1DDC",
+      "source_end": "0x1C1DFE",
+      "source_hex": "670d0211320152012601c20cad0f48011d0143011d0161011f01390143010200f2ff",
+      "jp": "登録すべき仲魔はいないようだな。",
+      "en": "You have no demons to register.",
+      "group": "compendium",
+      "max_line_pixels": 300
+    },
+    {
+      "source_offset": "0x1C1E00",
+      "source_end": "0x1C1E2C",
+      "source_hex": "d30b980a4701640702114101bc0543016401470148012300f3ff2c015d013d01620131015c0143010200f2ff",
+      "jp": "全書の記録と異なるのは…\nこやつらじゃな。",
+      "en": "These demons differ from\nthe Compendium records.",
+      "group": "compendium",
+      "max_line_pixels": 300
+    },
+    {
+      "source_offset": "0x1C1E2C",
+      "source_end": "0x1C1E40",
+      "source_hex": "8a0c6b01670d021132016401470139010800f2ff",
+      "jp": "誰を登録するのだ？",
+      "en": "Who shall I register?",
+      "group": "compendium",
+      "max_line_pixels": 300
+    },
+    {
+      "source_offset": "0x1C1E40",
+      "source_end": "0x1C1E4A",
+      "source_hex": "d30bd805670d0211f2ff",
+      "jp": "全員登録",
+      "en": "Register all",
+      "group": "compendium",
+      "max_line_pixels": 300
+    },
+    {
+      "source_offset": "0x1C1E4C",
+      "source_end": "0x1C1E66",
+      "source_hex": "d30bd8056b01670d021130013f0161011d01470124010800f2ff",
+      "jp": "全員を登録してよいのか？",
+      "en": "Register all of them?",
+      "group": "compendium",
+      "max_line_pixels": 300
+    },
+    {
+      "source_offset": "0x1C1E68",
+      "source_end": "0x1C1E7C",
+      "source_hex": "d30bd8056b01670d02113001380137010200f2ff",
+      "jp": "全員を登録したぞ。",
+      "en": "All have been registered.",
+      "group": "compendium",
+      "max_line_pixels": 300
+    },
+    {
+      "source_offset": "0x1C1E7C",
+      "source_end": "0x1C1EB6",
+      "source_hex": "a60d31018e05ad0f44013d011d013f01540744016407021125011b01640125010100f3ff5309670d021130013f0161011d01470124010800f2ff",
+      "jp": "同じ悪魔について既に記録があるが、\n再登録してよいのか？",
+      "en": "This demon is already recorded.\nOverwrite its record?",
+      "group": "compendium",
+      "max_line_pixels": 300
+    },
+    {
+      "source_offset": "0x1C1EB8",
+      "source_end": "0x1C1ED2",
+      "source_hex": "8e086c094701640702116b013001380138015a0138010200f2ff",
+      "jp": "現在の記録をしたためた。",
+      "en": "I have recorded its current state.",
+      "group": "compendium",
+      "max_line_pixels": 300
+    },
+    {
+      "source_offset": "0x1C1ED4",
+      "source_end": "0x1C1EDA",
+      "source_hex": "a0060a0b0080",
+      "jp": "灰色",
+      "en": "Gray",
+      "group": "compendium",
+      "max_line_pixels": 300
+    },
+    {
+      "source_offset": "0x1C1EDC",
+      "source_end": "0x1C1EEE",
+      "source_hex": "2300100eb410a80c8b085d0c670d02110080",
+      "jp": "…能力値減退登録",
+      "en": "...Register with lower stats",
+      "group": "compendium",
+      "max_line_pixels": 300
+    },
+    {
+      "source_offset": "0x1C2BFC",
+      "source_end": "0x1C2C0E",
+      "source_hex": "24013a01df066301c4019a01860100000080",
+      "jp": "かち割りロック　",
+      "en": "Crushed Ice Rocks",
+      "group": "drink_name",
+      "max_line_pixels": 125
+    },
+    {
+      "source_offset": "0x1C2C18",
+      "source_end": "0x1C2C2A",
+      "source_hex": "9001a8011b008601b60186018c011b000080",
+      "jp": "スパークミクサー",
+      "en": "Spark Mixer",
+      "group": "drink_name",
+      "max_line_pixels": 125
+    },
+    {
+      "source_offset": "0x1C2C34",
+      "source_end": "0x1C2C46",
+      "source_hex": "86011b00c2019001c0017b0197011b000080",
+      "jp": "クールスライダー",
+      "en": "Cool Slider",
+      "group": "drink_name",
+      "max_line_pixels": 125
+    },
+    {
+      "source_offset": "0x1C2C50",
+      "source_end": "0x1C2C62",
+      "source_hex": "4d08bd097109c6017b01ca01000000000080",
+      "jp": "軽子坂ワイン　　",
+      "en": "Karukozaka Wine",
+      "group": "drink_name",
+      "max_line_pixels": 125
+    },
+    {
+      "source_offset": "0x1C2C6C",
+      "source_end": "0x1C2C7E",
+      "source_hex": "8f01ca015400aa01ca018301c00100000080",
+      "jp": "ジン＆ビンガラ　",
+      "en": "Gin and Bingala",
+      "group": "drink_name",
+      "max_line_pixels": 125
+    },
+    {
+      "source_offset": "0x1C2C88",
+      "source_end": "0x1C2C9A",
+      "source_hex": "a1019801bc01c001c201a6017b0100000080",
+      "jp": "ナチュラルハイ　",
+      "en": "Natural High",
+      "group": "drink_name",
+      "max_line_pixels": 125
+    },
+    {
+      "source_offset": "0x1C2CA4",
+      "source_end": "0x1C2CB6",
+      "source_hex": "7901a001c301a101c20194011b0097010080",
+      "jp": "アドレナルソーダ",
+      "en": "Adrenal Soda",
+      "group": "drink_name",
+      "max_line_pixels": 125
+    },
+    {
+      "source_offset": "0x1C2CC0",
+      "source_end": "0x1C2CD2",
+      "source_hex": "b80187019001c101aa017901000000000080",
+      "jp": "メグスリビア　　",
+      "en": "Eyedrop Beer",
+      "group": "drink_name",
+      "max_line_pixels": 125
+    },
+    {
+      "source_offset": "0x1C2CDC",
+      "source_end": "0x1C2CEE",
+      "source_hex": "a5011b008d01ca017f019801c20100000080",
+      "jp": "ノーザンエチル　",
+      "en": "Northern Ethyl",
+      "group": "drink_name",
+      "max_line_pixels": 125
+    },
+    {
+      "source_offset": "0x1C2CF8",
+      "source_end": "0x1C2D0A",
+      "source_hex": "8301b7018e01c4019a01ae01000000000080",
+      "jp": "ガムシロップ　　",
+      "en": "Gum Syrup",
+      "group": "drink_name",
+      "max_line_pixels": 125
+    },
+    {
+      "source_offset": "0x1C2D14",
+      "source_end": "0x1C2D26",
+      "source_hex": "a7017b018101c1018401bc011b00c2010080",
+      "jp": "バイオリキュール",
+      "en": "Bio Liqueur",
+      "group": "drink_name",
+      "max_line_pixels": 125
+    },
+    {
+      "source_offset": "0x1C2D30",
+      "source_end": "0x1C2D42",
+      "source_hex": "b8019601b901c2019f01a2019a0186010080",
+      "jp": "メタモルトニック",
+      "en": "Metamol Tonic",
+      "group": "drink_name",
+      "max_line_pixels": 125
+    },
+    {
+      "source_offset": "0x1C2D4C",
+      "source_end": "0x1C2D5E",
+      "source_hex": "81011b008301900186017b011b0091010080",
+      "jp": "オーガスクイーズ",
+      "en": "Ogre Squeeze",
+      "group": "drink_name",
+      "max_line_pixels": 125
+    },
+    {
+      "source_offset": "0x1C2D68",
+      "source_end": "0x1C2D7A",
+      "source_hex": "770b3b0a000ebf0f00000000000000000080",
+      "jp": "清酒猫又　　　　",
+      "en": "Nekomata Sake",
+      "group": "drink_name",
+      "max_line_pixels": 125
+    },
+    {
+      "source_offset": "0x1C2D84",
+      "source_end": "0x1C2D96",
+      "source_hex": "b5019a01a6018e019f01c401ca0100000080",
+      "jp": "マッハシトロン　",
+      "en": "Mach Citron",
+      "group": "drink_name",
+      "max_line_pixels": 125
+    },
+    {
+      "source_offset": "0x1C2DA0",
+      "source_end": "0x1C2DB2",
+      "source_hex": "9e01b901ca019101b601a401c001c2010080",
+      "jp": "デモンズミネラル",
+      "en": "Demon's Mineral",
+      "group": "drink_name",
+      "max_line_pixels": 125
+    },
+    {
+      "source_offset": "0x1C2EFC",
+      "source_end": "0x1C2F3E",
+      "source_hex": "fe10f208470168012601480b40013d0128013c013801c80e410101807d017b01900184011b002501080b630143013201a50bd80f4701a6011b00b901a2011b000080",
+      "jp": "六甲のわき水でつくった氷と\nウイスキーが織りなす絶妙のハーモニー",
+      "en": "Ice from Rokko spring water and\nwhiskey in exquisite harmony.",
+      "group": "drink_description",
+      "max_line_pixels": 300
+    },
+    {
+      "source_offset": "0x1C2F7C",
+      "source_end": "0x1C2FAE",
+      "source_hex": "81018601c001b201b501240162015d013c013f0126013801018062105b0743017901b801c1018201ca01c6017b01ca010080",
+      "jp": "オクラホマからやってきた\n陽気なアメリカンワイン",
+      "en": "A cheerful American wine\nstraight from Oklahoma.",
+      "group": "drink_description",
+      "max_line_pixels": 300
+    },
+    {
+      "source_offset": "0x1C2FFC",
+      "source_end": "0x1C302C",
+      "source_hex": "ca0ae30d4701060f4801980f62014701bd09320a6b06018055072f079308230d47012e0168015d0124014301720d0080",
+      "jp": "湘南の風は僕らの子守歌\n期間限定のさわやかな奴",
+      "en": "The Shonan breeze is our lullaby.\nA limited-edition refresher.",
+      "group": "drink_description",
+      "max_line_pixels": 300
+    },
+    {
+      "source_offset": "0x1C307C",
+      "source_end": "0x1C30B0",
+      "source_hex": "28013d016601270147014b014101410126016b01018081018e01ba01c30144012806770a30013f0148011d012401250108000080",
+      "jp": "くつろぎのひとときを\nオシャレに演出してはいかが？",
+      "en": "Add a touch of style\nto your time at leisure.",
+      "group": "drink_description",
+      "max_line_pixels": 300
+    },
+    {
+      "source_offset": "0x1C30FC",
+      "source_end": "0x1C3132",
+      "source_hex": "990e650138017b0b230b6b01c101ac01c3019a018e01bc012e01340164010180f40a530a6e0b47011b016401820186019d01c2010080",
+      "jp": "疲れた精神をリフレッシュさせる\n常習性のあるカクテル",
+      "en": "A habit-forming cocktail\nthat refreshes the weary soul.",
+      "group": "drink_description",
+      "max_line_pixels": 300
+    },
+    {
+      "source_offset": "0x1C317C",
+      "source_end": "0x1C31C6",
+      "source_hex": "dc055a01490138013a0157013a01e30ec2097b0743010a0b590944015e0f5701650164010180460782084301100963012501ce0fb4104701300160011f013a015e011f01df0663010080",
+      "jp": "飲めばたちまち不思議な色彩に包まれる\n危険な香りが魅力のしょうちゅう割り",
+      "en": "A shochu mix with a dangerous allure.\nOne sip wraps you in strange colors.",
+      "group": "drink_description",
+      "max_line_pixels": 300
+    },
+    {
+      "source_offset": "0x1C31FC",
+      "source_end": "0x1C323A",
+      "source_hex": "4b0cd70d47017901a001c301a101c101ca014701a40d26016b011c0c0c0f2e01340164010180220b3c01970b43017901c2018a011b00c201dc05a6100080",
+      "jp": "体内のアドレナリンの働きを増幅させる\n真っ赤なアルコール飲料",
+      "en": "A crimson alcoholic drink\nthat boosts adrenaline activity.",
+      "group": "drink_description",
+      "max_line_pixels": 300
+    },
+    {
+      "source_offset": "0x1C327C",
+      "source_end": "0x1C32A6",
+      "source_hex": "dc056c0139011d0a4401a305db0f6b011c10280c3201640101804e01300127014301aa011b00c2010080",
+      "jp": "飲んだ者に安眠を約束する\nふしぎなビール",
+      "en": "A mysterious beer that promises\nits drinker a peaceful sleep.",
+      "group": "drink_description",
+      "max_line_pixels": 300
+    },
+    {
+      "source_offset": "0x1C32FC",
+      "source_end": "0x1C3334",
+      "source_hex": "d808dd075810410130013f015b01b30921016401450f7f10430123013b0a0180e00701074701aa0c6a0f40018705dc052e01650164010080",
+      "jp": "工業用としても使える便利なお酒\n極寒の地方で愛飲される",
+      "en": "A liquor with industrial uses,\nbeloved in the bitter cold.",
+      "group": "drink_description",
+      "max_line_pixels": 300
+    },
+    {
+      "source_offset": "0x1C337C",
+      "source_end": "0x1C33B8",
+      "source_hex": "b40a18004601490163015b0747011b0164011e071d01a001c101ca01860101808a011b00a9011b0041013b0935013f015b0123011d0130011d010080",
+      "jp": "少々ねばり気のある甘いドリンク\nコーヒーと混ぜてもおいしい",
+      "en": "A thick, sweet drink.\nDelicious mixed with coffee, too.",
+      "group": "drink_description",
+      "max_line_pixels": 300
+    },
+    {
+      "source_offset": "0x1C33FC",
+      "source_end": "0x1C3436",
+      "source_hex": "7f01b801c001c201a0018701c1011b00ca01470168072601250101808701c00190014701c10c400124013201240144011f012d015a0128010080",
+      "jp": "エメラルドグリーンの輝きが\nグラスの中でかすかにうごめく",
+      "en": "An emerald gleam\nstirs faintly within the glass.",
+      "group": "drink_description",
+      "max_line_pixels": 300
+    },
+    {
+      "source_offset": "0x1C347C",
+      "source_end": "0x1C34A8",
+      "source_hex": "650cce00470105106b01cb06840b2e013401640101809801b0019a019f01790b5701650147019c0e3b0a0080",
+      "jp": "第３の目を覚醒させる\nチベット生まれの秘酒",
+      "en": "A secret Tibetan brew\nthat awakens the third eye.",
+      "group": "drink_description",
+      "max_line_pixels": 300
+    },
+    {
+      "source_offset": "0x1C34FC",
+      "source_end": "0x1C352C",
+      "source_hex": "6b07ee0d7f0184019001f30d63010180eb096310c407f30b0500d10ec10cd10eb60847014b0cb41090060b0f44010080",
+      "jp": "鬼肉エキス入り\n滋養強壮・病中病後の体力回復に",
+      "en": "Oni-meat extract builds stamina\nand aids recovery from illness.",
+      "group": "drink_description",
+      "max_line_pixels": 300
+    },
+    {
+      "source_offset": "0x1C357C",
+      "source_end": "0x1C35AE",
+      "source_hex": "4b01390147019e093b064001020e4401cc00a70f39012a017b0962016501640101802c013901680163014701d005d90e0080",
+      "jp": "ひだの山奥で年に１本だけ作られる\nこだわりの逸品",
+      "en": "Only one bottle is made each year,\ndeep in the Hida mountains.",
+      "group": "drink_description",
+      "max_line_pixels": 300
+    },
+    {
+      "source_offset": "0x1C35FC",
+      "source_end": "0x1C3638",
+      "source_hex": "650ba10647019f019a01ae0179019001c1011b009f012501a50baa0901804b01410128013a01dc05590139012a014001060f44014301650164010080",
+      "jp": "世界のトップアスリートが絶賛\nひとくち飲むだけで風になれる",
+      "en": "Top athletes worldwide rave about it.\nOne sip and you become the wind.",
+      "group": "drink_description",
+      "max_line_pixels": 300
+    },
+    {
+      "source_offset": "0x1C367C",
+      "source_end": "0x1C36AE",
+      "source_hex": "8e05ad0f4701d40859010a09170f6b010180b80d390f4701c1018401bc011b00c201440156102401300138019c0e1d100080",
+      "jp": "悪魔の好む鉱物を\n特別のリキュールに溶かした秘薬",
+      "en": "Minerals favored by demons,\ndissolved in a special liqueur.",
+      "group": "drink_description",
+      "max_line_pixels": 300
+    },
+    {
+      "source_offset": "0x1C377C",
+      "source_end": "0x1C3788",
+      "source_hex": "ab0ad90e6b010709f30d0080",
+      "jp": "商品を購入",
+      "en": "Buy items",
+      "group": "shop",
+      "max_line_pixels": 300
+    },
+    {
+      "source_offset": "0x1C379C",
+      "source_end": "0x1C37A8",
+      "source_hex": "ab0ad90e6b01370e88070080",
+      "jp": "商品を売却",
+      "en": "Sell items",
+      "group": "shop",
+      "max_line_pixels": 300
+    },
+    {
+      "source_offset": "0x1C37BC",
+      "source_end": "0x1C37D2",
+      "source_hex": "1a0b6307140ca80e1e00140ca80e47013e0fe8080080",
+      "jp": "新規装備／装備の変更",
+      "en": "Change equipment",
+      "group": "shop",
+      "max_line_pixels": 300
+    },
+    {
+      "source_offset": "0x1C37DC",
+      "source_end": "0x1C37EE",
+      "source_hex": "2c014701f10a6b018a106501ab0651010080",
+      "jp": "この場を離れ外へ",
+      "en": "Leave",
+      "group": "shop",
+      "max_line_pixels": 300
+    },
+    {
+      "source_offset": "0x1C385C",
+      "source_end": "0x1C386E",
+      "source_hex": "e800dc00e2006b01360e1d01570132010080",
+      "jp": "ＭＡＧを買います",
+      "en": "Buy MAG",
+      "group": "shop",
+      "max_line_pixels": 300
+    },
+    {
+      "source_offset": "0x1C387C",
+      "source_end": "0x1C388E",
+      "source_hex": "e800dc00e2006b01370e6301570132010080",
+      "jp": "ＭＡＧを売ります",
+      "en": "Sell MAG",
+      "group": "shop",
+      "max_line_pixels": 300
+    },
+    {
+      "source_offset": "0x1C389C",
+      "source_end": "0x1C38AE",
+      "source_hex": "2c014701f10a6b018a106501ab0651010080",
+      "jp": "この場を離れ外へ",
+      "en": "Leave",
+      "group": "shop",
+      "max_line_pixels": 300
+    },
+    {
+      "source_offset": "0x1C38BC",
+      "source_end": "0x1C38EC",
+      "source_hex": "e800dc00e2006b01360e1d01570132010180ea0a59060600570ba80cf30db4101e004509e50506005808bd05a50d0080",
+      "jp": "ＭＡＧを買います\n上下：数値入力／左右：桁移動",
+      "en": "Buy MAG\nUp/Down: value  Left/Right: digit",
+      "group": "shop",
+      "max_line_pixels": 300
+    },
+    {
+      "source_offset": "0x1C38EC",
+      "source_end": "0x1C391C",
+      "source_hex": "e800dc00e2006b01370e6301570132010180ea0a59060600570ba80cf30db4101e004509e50506005808bd05a50d0080",
+      "jp": "ＭＡＧを売ります\n上下：数値入力／左右：桁移動",
+      "en": "Sell MAG\nUp/Down: value  Left/Right: digit",
+      "group": "shop",
+      "max_line_pixels": 300
+    },
+    {
+      "source_offset": "0x1C3A5C",
+      "source_end": "0x1C3A7A",
+      "source_hex": "3f0a1d016b01a30a1d013801d30b3f016b0190060b0f3001570132010080",
+      "jp": "呪いを除いた全てを回復します",
+      "en": "Fully restore, except curses",
+      "group": "shop",
+      "max_line_pixels": 300
+    },
+    {
+      "source_offset": "0x1C3A7C",
+      "source_end": "0x1C3A94",
+      "source_hex": "e300eb000500e800eb006b0190060b0f3001570132010080",
+      "jp": "ＨＰ・ＭＰを回復します",
+      "en": "Restore HP and MP",
+      "group": "shop",
+      "max_line_pixels": 300
+    },
+    {
+      "source_offset": "0x1C3A9C",
+      "source_end": "0x1C3AB8",
+      "source_hex": "90019d011b0096019001bc05f40a6b01ec09aa103001570132010080",
+      "jp": "ステータス異常を治療します",
+      "en": "Cure status ailments",
+      "group": "shop",
+      "max_line_pixels": 300
+    },
+    {
+      "source_offset": "0x1C3ABC",
+      "source_end": "0x1C3AD4",
+      "source_hex": "90019d011b00960190016b01cc0ef1093001570132010080",
+      "jp": "ステータスを表示します",
+      "en": "View status",
+      "group": "shop",
+      "max_line_pixels": 300
+    },
+    {
+      "source_offset": "0x1C3ADC",
+      "source_end": "0x1C3AEE",
+      "source_hex": "2c014701f10a6b018a106501ab0651010080",
+      "jp": "この場を離れ外へ",
+      "en": "Leave",
+      "group": "shop",
+      "max_line_pixels": 300
+    },
+    {
+      "source_offset": "0x1C3AFC",
+      "source_end": "0x1C3B1A",
+      "source_hex": "3f0a1d016b01a30a1d013801d30b3f016b0190060b0f3001570132010080",
+      "jp": "呪いを除いた全てを回復します",
+      "en": "Fully restore, except curses",
+      "group": "shop",
+      "max_line_pixels": 300
+    },
+    {
+      "source_offset": "0x1C3B1C",
+      "source_end": "0x1C3B34",
+      "source_hex": "e300eb000500e800eb006b0190060b0f3001570132010080",
+      "jp": "ＨＰ・ＭＰを回復します",
+      "en": "Restore HP and MP",
+      "group": "shop",
+      "max_line_pixels": 300
+    },
+    {
+      "source_offset": "0x1C3B3C",
+      "source_end": "0x1C3B58",
+      "source_hex": "90019d011b0096019001bc05f40a6b01ec09aa103001570132010080",
+      "jp": "ステータス異常を治療します",
+      "en": "Cure status ailments",
+      "group": "shop",
+      "max_line_pixels": 300
+    },
+    {
+      "source_offset": "0x1C3B5C",
+      "source_end": "0x1C3B74",
+      "source_hex": "90019d011b00960190016b01cc0ef1093001570132010080",
+      "jp": "ステータスを表示します",
+      "en": "View status",
+      "group": "shop",
+      "max_line_pixels": 300
+    },
+    {
+      "source_offset": "0x1C3B7C",
+      "source_end": "0x1C3B8C",
+      "source_hex": "2c014701f10a6b018a10650164010080",
+      "jp": "この場を離れる",
+      "en": "Leave",
+      "group": "shop",
+      "max_line_pixels": 300
+    },
+    {
+      "source_offset": "0x1C3B9C",
+      "source_end": "0x1C3BBA",
+      "source_hex": "a7019a01a00190019d011b00960190016b0190060b0f3001570132010080",
+      "jp": "バッドステータスを回復します",
+      "en": "Cure status ailments",
+      "group": "shop",
+      "max_line_pixels": 300
+    },
+    {
+      "source_offset": "0x1C3BDC",
+      "source_end": "0x1C3C06",
+      "source_hex": "3f0a1d016b018f0626015701320102003f0a1d01140ca80ed90e4801170a3f0162016501570132010080",
+      "jp": "呪いを解きます。呪い装備品は捨てられます",
+      "en": "Lift curses and discard cursed gear.",
+      "group": "shop",
+      "max_line_pixels": 300
+    },
+    {
+      "source_offset": "0x1C3C1C",
+      "source_end": "0x1C3C28",
+      "source_hex": "e80b790b3001570132010080",
+      "jp": "蘇生します",
+      "en": "Revive",
+      "group": "shop",
+      "max_line_pixels": 300
+    },
+    {
+      "source_offset": "0x1C3D3C",
+      "source_end": "0x1C3D4C",
+      "source_hex": "a001c101ca0186016b01c80c250f0080",
+      "jp": "ドリンクを注文",
+      "en": "Order a drink",
+      "group": "shop",
+      "max_line_pixels": 300
+    },
+    {
+      "source_offset": "0x1C3D5C",
+      "source_end": "0x1C3D70",
+      "source_hex": "470ab0054701300b1800410147018e0606110080",
+      "jp": "周囲の人々との会話",
+      "en": "Talk to people nearby",
+      "group": "shop",
+      "max_line_pixels": 300
+    },
+    {
+      "source_offset": "0x1C3D7C",
+      "source_end": "0x1C3D94",
+      "source_hex": "90019d011b00960190016b01cc0ef1093001570132010080",
+      "jp": "ステータスを表示します",
+      "en": "View status",
+      "group": "shop",
+      "max_line_pixels": 300
+    },
+    {
+      "source_offset": "0x1C3D9C",
+      "source_end": "0x1C3DAE",
+      "source_hex": "2c014701f10a6b018a106501ab0651010080",
+      "jp": "この場を離れ外へ",
+      "en": "Leave",
+      "group": "shop",
+      "max_line_pixels": 300
+    },
+    {
+      "source_offset": "0x1C3DBC",
+      "source_end": "0x1C3DD8",
+      "source_hex": "8a0c470190019d011b00960190016b017c0857013201240108000080",
+      "jp": "誰のステータスを見ますか？",
+      "en": "Whose status would you like to view?",
+      "group": "shop",
+      "max_line_pixels": 300
+    },
+    {
+      "source_offset": "0x1C3DD8",
+      "source_end": "0x1C3DF4",
+      "source_hex": "390165014701140ca80e6b013e0fe808300157013201240108000080",
+      "jp": "だれの装備を変更しますか？",
+      "en": "Whose equipment will you change?",
+      "group": "shop",
+      "max_line_pixels": 300
+    },
+    {
+      "source_offset": "0x1C3DF4",
+      "source_end": "0x1C3E08",
+      "source_hex": "8a0c2501c80c250f300157013201240108000080",
+      "jp": "誰が注文しますか？",
+      "en": "Who is ordering?",
+      "group": "shop",
+      "max_line_pixels": 300
+    },
+    {
+      "source_offset": "0x1C3E08",
+      "source_end": "0x1C3E1A",
+      "source_hex": "8a0c41010611300157013201240108000080",
+      "jp": "誰と話しますか？",
+      "en": "Who will you speak to?",
+      "group": "shop",
+      "max_line_pixels": 300
+    },
+    {
+      "source_offset": "0x1C3E1C",
+      "source_end": "0x1C3E32",
+      "source_hex": "79017b019d01b70125011b016301570134016c010080",
+      "jp": "アイテムがありません",
+      "en": "No items available.",
+      "group": "shop",
+      "max_line_pixels": 300
+    },
+    {
+      "source_offset": "0x1C3E34",
+      "source_end": "0x1C3E4C",
+      "source_hex": "4d0ce20a1d0a6b01c90b6c014001280139012e011d010080",
+      "jp": "対象者を選んでください",
+      "en": "Please select a target.",
+      "group": "shop",
+      "max_line_pixels": 300
+    },
+    {
+      "source_offset": "0x1C3E4C",
+      "source_end": "0x1C3E5A",
+      "source_hex": "b801ca01a7011b00d30bd8050080",
+      "jp": "メンバー全員",
+      "en": "All members",
+      "group": "shop",
+      "max_line_pixels": 300
+    }
+  ]
+}
